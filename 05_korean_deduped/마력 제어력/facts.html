@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>마력 제어력</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>마력 제어력</h1>
+
+<div class="total">총 QnA 수: 7</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../스탯 봉인/facts.html">스탯 봉인</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../출력 제한/facts.html">출력 제한</a>, <a href="../공식 빌드/facts.html">공식 빌드</a>, <a href="../쵸작자/facts.html">쵸작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609883709" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609883709</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신체적 장점 &#x27;2 페이즈&#x27; 및 &#x27;최종 페이즈&#x27;의 스탯 봉인 기능은 조금 커스텀해서 작동해도 괜찮을까? 마력 EX 스탯을 봉인하면 마력에 상한치가 걸릴테니까..
+마력 EX 스탯의 &#x27;마력 제어력, 마력을 사용하는 활동의 위력, 마력 총량&#x27; 중에서 앞의 2개만 봉인하고 마력 총량(및 무한 축적)기능은 남겨두는 식의 스탯 봉인이 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 스탯 봉인은 자율이라는 것이에오......이능의 출력에 제한이 걸리는 것이 강제라는 것이에오........
+참고로 이것은 쵸작자가 공식 빌드를 쓰다고 필요해서 권능으로 추가해버린 사항이라는 것이에오.......공식 빌드를 읽고 오면 도움이 될 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 봉인 기능의 커스터마이징 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../매지션 체인지/facts.html">매지션 체인지</a>, <a href="../마법/facts.html">마법</a>, <a href="../7서클 마법사/facts.html">7서클 마법사</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../마나통/facts.html">마나통</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628790499" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628790499</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 매지션 체인지는 분신에게 못쓰나? 마력이 낮아서 써는지는데 마법을 못쓰는건가 후자라면 마력 스톡으로 해결할 수 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마력 스탯이 안 되니까 마력을 얼마나 들이붓든 양동이에 바다를 붓는 격. 마력은 마나통이 아니라 마력에 대한 제어력의 전반이랍니다. 매지션 체인지도......그거 쓰려면 7서클 마법사 수준의 마력이 있어야 하니까 자연스럽게 못 하는 거고........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 분신에게 매지션 체인지를 사용할 수 있는지, 마력 부족 문제를 마력 스톡으로 해결할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력량/facts.html">마력량</a>, <a href="../이능/facts.html">이능</a>, <a href="../마력 위력/facts.html">마력 위력</a>, <a href="../마력 제어력/facts.html">마력 제어력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635859513" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635859513</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니까 엄... 현재는 마력량에 대한 건 수정 예정이니까 현재는 마력량에 한정하여 마력ex를 이능 두개로 쪼개지 마시오! 같은 느낌으로 받아들이면 될까요?
+원래는 마력ex+++로 둘로 쪼개서 두 이능 마력량을 ex로 만들곤 했는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니까 마력량을 쪼개서 대략 원래가 마력량이 2000만MP일 때 이를 1000만/1000만 나누는 건 되지만,
+마력의 위력이나 제어력 같은 건 마력 EX++++++++로 적용됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력량 분할과 마력 EX++++++++의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../서클/facts.html">서클</a>, <a href="../위계/facts.html">위계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636660592" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636660592</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13.숨겨진 개연성[조커]는 마력만 있다면 마력 제어력과 서클/위계를 무시하고 사용할 수 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성[조커]가 마력 제어력과 위계를 무시하고 사용 가능한지에 대한 질문</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../다중캐스팅/facts.html">다중캐스팅</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../마력 해방/facts.html">마력 해방</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_663777507" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_663777507</a></div>
+      <div class="meta-line">날짜: 2025년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 마력스탯이 마력 총량, 마력 제어력, 이능 출력 상승시키는데
+
+9서클 초월마법 3개 다중캐스팅 즉발하기나
+
+이데아의 나라 하나/남극의 절반을 차원 추방의 범위로 지정하기
+
+이런거 하려면 마력 스탯이 Ex에 강화치 몇개 붙은 수준의 마력 제어력이 필요함?
+
+마력스탯 항목에, Ex가 되면 가진 모든 마력 한번에 해방시키가 있는데, 이거 하면 수십년간 모아온 마력을 바닥까지 긁어서 전부 일격에 소모하는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 웬만큼 높아선 시도도 못 합니다. 그러니까 후자를 기준으로.......50개 붙어도 못 할 것 같은데............
+
+2. 맞워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯과 초월 마법, 차원 추방 등의 능력에 필요한 마력 제어력 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력 성장/facts.html">마력 성장</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../마력 제어력/facts.html">마력 제어력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568382723" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568382723</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마력의 경우 EX부터 강화치 하나당 2배씩 늘어나니까 위처럼 마력분배해도 성장성 2번주고 성장하다 보면 마력 감당이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음? ㄴㄴㄴ! 아닙니다!
+
+마력은 두배씩 늘지 않습니다! 마력 EX에 설명이 적혀 있음!
+&#x27;이 이상부터는 강화치가 붙을 때마다 마력 제어력, 마력을 사용하는 활동의 위력, 마력 총량이 소폭 증가할 거야.&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 증가량에 대한 오해를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../마력 총량/facts.html">마력 총량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570268298" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570268298</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마력이 EX+++++++++++++(+13) 정도로 높아지면 기본적인 마법의 위력도 올라가나요?
+아니면 특수한 능력 없으면 똑같나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마력 스탯 설명에 나와있습니다.
+&#x27;이 이상부터는 강화치가 붙을 때마다 마력 제어력, 마력을 사용하는 활동의 위력, 마력 총량이 소폭 증가할 거야.&#x27;이라고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯과 마법 위력 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

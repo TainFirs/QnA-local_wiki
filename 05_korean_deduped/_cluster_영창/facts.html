@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">영창  ·  추가 영창</div>
+<div class="total">총 QnA 수: 62</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../수인/facts.html">수인</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../마력/facts.html">마력</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 캐스팅/facts.html">마법 캐스팅</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571691013" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571691013</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영창과 수인을 서로 다른 마법에 사용해서 동시에 마법 두 개를 캐스팅할 수 있다는데, 이건 다중 캐스팅 갯수와 별개로 계산하나요? 다중 캐스팅+와 조합하면 3(다중캐스팅)+1(수인)으로 마법 4개를 동시에 쓸 수 있는 식으로?
+양손을 따로 써서 3(다중캐스팅)+2(수인)으로 마법 5개를 동시에 쓸 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 수인은 모든 손을 다 사용합니다! 또한 캐스팅을 대체한다기 보다는 영창을 대체하는 것에 가까워요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영창과 수인의 조합, 다중 캐스팅과의 연계 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../재능/facts.html">재능</a>, <a href="../수학/facts.html">수학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572257264" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572257264</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 이능이야 대충 감이 오는데 마법의 재능은 대체 어떤걸까....?
+단순히 머리 좋다고 마법 잘 쓰는 게 아니라는 답변을 봤고, 동시에 마법은 영창과 캐스팅만 외우면 아무 문제 없이 써먹은게 가능하다는 답변도 봐서...
+지능이 아니라면 대체...?
+
+그거 말고도 마법 계열에 따른 재능 차이가 대체 어떤 방식인지 짐작이 안 감...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수학이랑 같은 거죠. 지능 높다고 다 똑같이 수학 잘 하는 건 아니잖아요? 아인슈타인도 집중 장애가 있었는데 물리학의 천재 중 천재이고요.
+
+캐스팅과 영창을 외운다면 사용에 문제가 없지만, 같은 캐스팅을 한다고 꼭 같은 결과가 나오는 건 아닙니다!
+캐스팅과 영창의 시간이나 속도에서도 그러하구요!
+
+마법에 재능이 있다면 재능이 없는 사람보다 마법을 더 강하고, 빠르게 사용하고, 쉽게 익힐 수 있는 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../마도/facts.html">마도</a>, <a href="../즉시 시전/facts.html">즉시 시전</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579044557" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579044557</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무영창 극과 마도의 의지로 영창 필요없이 즉발 시전이면 다중 캐스팅이랑 멀티플 캐스팅은 쓸모가 있나요?
+즉시 시전으로 수십개 사용하면 그게 다중 캐스팅 아닌가 싶어서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거기에 다중이랑 멀티플이 있다면 정신이 받쳐준다는 가정 하에, 수십개 사용할 시간에 적어도 수백개가 나올 텐데 의미가 없을 리가!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../초은폐/facts.html">초은폐</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../영창/facts.html">영창</a>, <a href="../사기/facts.html">사기</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582550810" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582550810</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신성마법 챙기고 무영창 극 찍고 초은폐 찍은 다음에 영창 추가로 굉장히 신성해보이게 바꾸면 흑마법 쓰고도 성법이라고 사기칠 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>절대요. 죽은 마나가 그렇게 보일 수가 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성마법 외형을 이용한 사기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../영창 속도/facts.html">영창 속도</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583104377" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583104377</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법의 영창 속도는 힘스텟의 영향을 받나요? 암만 민첩이ex래도 말하는 속도보다 상대가 공격하는 속도가 더 빠르면 얻어맞을 것 같아서 말하는 속도(영창 속도)는 어느 스텟에 영향을 받는지 궁금합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 영창......영창은 말이라, 기본적으로 민첩-힘 비례이긴 합니다. 근데 정석은, 영창이 필요 없는 하위 마법을 평타처럼, 영창을 중간중간 섞어쓰는 형태라, 영창보다는 캐스팅 속도가 더 중요할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 영창 속도와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘법사/facts.html">힘법사</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../아웃사이더/facts.html">아웃사이더</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583104377" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583104377</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 영창이 필요한 마법을 난사하려면 힘법사가 되어야 하는 거군요 ㅋㅋㅋㅋㅋ 감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>너무 빨리 영창하면 아웃사이더가 될 수도 있다는...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 영창 속도에 대한 답변을 받은 후, 힘법사가 되어 영창을 난사하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../수인/facts.html">수인</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 실력/facts.html">마법 실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583111275" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583111275</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영창과 수인이 없는 마법의 캐스팅은 기본적으로 암산으로 하는 건가요? 설명을 보면 캐스팅의 번거로움을 해결하고자 영창이 나왔다고 하는 것 같아서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영창과 수인이 없는 마법은......아마 없을겁니다! 인체학이나 그런 게 아니라면야......마법 실력이 높아지면 본인 수준보다 낮은 마법을 영창 없이 할 수 있게 되는 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 캐스팅 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583111275" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583111275</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&quot;~때문에 &#x27;영창&#x27;이라는 기술이 생겼어. 말로도 주문을 외우는 거야.
+캐스팅과 영창을 동시에 함으로써 캐스팅의 과정을 크게 단축시킬 수 있게 되었지.&quot;
+이 구절만 보고 초창기에는 영창 없이도 마법을 쓸 수는 있었나? 싶었는데 딱히 그런 건 아닌가 보네요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주술과 꽤나 관련이 있는 게 마법이긴 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영창의 기원과 마법, 주술의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../이능지식/facts.html">이능지식</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../무공비급/facts.html">무공비급</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../지식/facts.html">지식</a>, <a href="../도서관/facts.html">도서관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586026901" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586026901</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 이능지식, 응용법 등이 저장되어 도서관처럼 이용할수있다는것은 무기술이나 무공비급, 마법의 캐스팅과 영창 등을 
+    지식으로서 열람할 수 있다고 이해해도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6-2. 이능지식, 응용법 등이 저장되어 도서관처럼 이용할수있다는것은 무기술이나 무공비급, 마법의 캐스팅과 영창 등을 
+    지식으로서 열람할 수 있다고 이해해도 될까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;초월 다운로딩&#x27; 기술을 통해 얻는 지식의 형태에 대한 질문입니다. 앞선 답변(6)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../케스팅/facts.html">케스팅</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586627904" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586627904</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 마법 하나당 케스팅 영창을 한번에 찾는게 아니라 몇 번 나눠서 해야할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 아뇨. 엥간히 복잡한 마법이 아니라면야 뭐...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시전 시 영창을 한 번에 찾는지, 나눠서 해야 하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../오러 조작/facts.html">오러 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../스피커/facts.html">스피커</a>, <a href="../언령/facts.html">언령</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../전보/facts.html">전보</a>, <a href="../팩스/facts.html">팩스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588629232" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588629232</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 무영창-극 이 있더라도 말하면서 영창하는게 나을까요?
+그리고 오러조작인가 그거로 스피커마냥 말할수있는데, 그거로 영창을 해도 오케이일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 당연히 영창하면 더 낫습니다! 마법적 의미가 강해지거든요. 물론 언령이 있다는 가정.......
+
+2. 오러 조작의 그건 스피커보다는 팩스나 전보 같은 전음에 가깝습니다! 영창이라고 보기는 어렵겠네요.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무영창-극을 이용한 영창 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../영창/facts.html">영창</a>, <a href="../스피커 마법/facts.html">스피커 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588793120" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588793120</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 영창은 힘이 중요해서 힘을 잘 안챙겨가는 마법사들은 영창에 어려움이 생기는데, 화이트 루츠의 잠언 같은 영창을 스피커 마법을 통해 해도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무래도 스피커 마법은 좀.......언령이나 영창 같은 게 있으면 빨리 말하는 건 어렵지 않을 겁니다! 힘 없어도 그 정도야 뭐......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘과 영창의 관계, 그리고 스피커 마법을 이용한 영창 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../영창/facts.html">영창</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588793120" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588793120</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>힘이 아브라카다브라 영창이나 그런 속도에 영향이 있다고 한 것 같아서 걱정했는데 그래도 영창은 어느정도 논외군요
+감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변을 받은 후, 영창 속도에 힘이 미치는 영향에 대한 확인 및 감사를 표하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../재능/facts.html">재능</a>, <a href="../학문/facts.html">학문</a>, <a href="../습득력/facts.html">습득력</a>, <a href="../이해력/facts.html">이해력</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../수정됨/facts.html">수정됨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589081637" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589081637</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 하지만 쵸붕이가 쵸아에서 재능을 얻는 방법은 종특 외에는 그냥 깡으로 그 마법을 사는 수밖에 없지...
+
+그래도 마법을 실제 &#x27;능숙&#x27;하게 사용하는 거랑은 별개로 
+마법을 사용할 수&#x27;는&#x27; 있는 수준으로 영창과 캐스팅을 &#x27;이해&#x27;하는 건 거의 지능이라고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 재능입니다. 물론 지능이기도 하고요.
+
+학문 신재 쵸붕이가 지능 S 쵸붕이와 학문에 한해서 같은 수준의 습득력, 이해력을 가지고, 특정 부분에서는 더더욱 뛰어난 특기를 보이는 것과 같죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸붕이가 마법을 배우는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../말더듬/facts.html">말더듬</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589746847" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589746847</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>말더듬이 단점이 있으면 영창에도 악영향이 가나요?
+&quot;앱..애.앱솔..ㄹ.루트 제..ㅈ 제ㄹ..로!&quot; 같은 느낌으로...
+약화 1~2개 박으면 영창할 땐 제대로 하는걸로 해도 되겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화 사용하시면 오케이!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 말더듬이 단점이 영창에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 위력/facts.html">마법 위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601663333" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601663333</a></div>
+      <div class="meta-line">날짜: 2024년 10월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>+.....정령술로 입을 더달아서 영창을 동시에 하는건 마법 위력 상승에 유의미한 효과가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 체내에 쌓이는데, 체내에서 이루어진다기보다는 외부에서 이루어지는 게 더 맞는 대답입니다.
+
+2. 별 의미 없다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술을 이용한 영창 동시 시전이 마법 위력에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체개조/facts.html">신체개조</a>, <a href="../추가영창/facts.html">추가영창</a>, <a href="../입/facts.html">입</a>, <a href="../동시영창/facts.html">동시영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602447753" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602447753</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무영창-극, 추가 영창이 있는 마법사가 정령술 신체개조로 몸에 입을 엄청 많이 만들고 수많은 입으로 동시영창하면 추가영창 효과가 엄청 올라가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전에 대답한 바가 있는데, 입이 많은 거랑 영창은 별 관계성이 없다고 한 바가 있다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시스템의 영창과 신체 개조를 통한 입의 수 증가가 추가 영창 효과에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../신체개조/facts.html">신체개조</a>, <a href="../입/facts.html">입</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../자기 입/facts.html">자기 입</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602447753" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602447753</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하 그럼 기존 입 말고 신체개조로 생성한 입으로 영창해도 똑같이 적용되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단은 그렇다고 봐야 하려나? 씁. 그래도 자기 입으로 말해야 할 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변을 바탕으로, 신체 개조로 생성된 입을 사용한 영창의 적용 방식에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../시간 동결/facts.html">시간 동결</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../서클/facts.html">서클</a>, <a href="../마나/facts.html">마나</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604295795" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604295795</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 마법은 영창과 캐스팅을 알고 서클과 마나가 있다면 일단 시전은 할 수 있는데 이러면 9서클 마법사가 &#x27;설정집&#x27;으로 초월 마법 &#x27;시간 동결&#x27;의 영창과 캐스팅을 배운다면 숙련도는 부족해도 일단 사용은 가능하니까 시간이 멈춘 것을 인지하고 깨어날 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제대로 익혔다면!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사의 &#x27;시간 동결&#x27; 마법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../추가 영창/facts.html">추가 영창</a>, <a href="../무영창-극/facts.html">무영창-극</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605560535" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605560535</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 마법 사용 능력 &#x27;추가 영창&#x27;의 경우 &#x27;무영창-극&#x27;을 익히고 있다면 패시브로 적용되는걸까?? 아니면 무영창이 있어도 기본 영창만큼은 영창을 해야하는걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원래는 영창을 해야 마법이 시전 -&gt; 영창을 안 해도 시전된다! 그러니까 원래 해야 했던 것만큼 영창하면 고스란히 추가 영창이 되서 위력이 강화된다! 입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;추가 영창&#x27; 능력과 &#x27;무영창-극&#x27;의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../추가 영창/facts.html">추가 영창</a>, <a href="../마법진/facts.html">마법진</a>, <a href="../피버 플로우/facts.html">피버 플로우</a>, <a href="../지속형 마법/facts.html">지속형 마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611466568" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611466568</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 지속형 마법의 경우 캐스팅은 발동된 이후에도 이어지지만 영창은 발동될 때 까지만 하면 되는거지? 그렇다면 마법 사용 능력 &#x27;추가 영창&#x27;이나 &#x27;마법진&#x27; 역시 발동 시에만 유지하면 될까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞다! 영창은 한 번! 다만 지속형을 오래 쓴다면? 그러니까 피버 플로우 같은 걸 몇분 이상 계속 쓴다면 추가 영창의 약발?이 떨어질 수 있으니 재영창하는 것도 좋은 방법.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지속형 마법의 캐스팅과 영창, 그리고 &#x27;추가 영창&#x27; 능력의 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../영창/facts.html">영창</a>, <a href="../전음계통/facts.html">전음계통</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_613218048" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_613218048</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 영창을 전음계통 능력으로 하는 것이 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 안 된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../바위마법/facts.html">바위마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622897120" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622897120</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 바위마법 결계술은 마법이랑 체계가 비슷한 주술에 가깝다는데, 그러면 결계술은 캐스팅이나 영창이 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 방식 자체가 아니라고 보시면 됩니다. 그리고 그냥 주술이 맞음........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술의 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../신성마법/facts.html">신성마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../이능/facts.html">이능</a>, <a href="../방어력/facts.html">방어력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622897120" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622897120</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 신성마법 결계술은 그냥 결계술보다 이능에 대한 방어력이 뛰어남?
+
+아니면 그래도 마법이라 캐스팅이나 영창 필요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇겠네요. 다만 당연히 캐스팅이나 영창은 필요하겠죠?
+아니지 잠깐. 이 문장은 1번 질문에 끼여 있어야 하는 것 같은데 왜 1-2번에 붙어 있담........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성마법 결계술의 방어력과 캐스팅 필요 여부에 대한 질문입니다. 앞선 1번 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../카피/facts.html">카피</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../위력/facts.html">위력</a>, <a href="../쿨타임/facts.html">쿨타임</a>, <a href="../선딜/facts.html">선딜</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 마법 카피하려면 카피한 마법의 하위마법은 다 알고 있어야함?
+
+아니면 그런거 없이 그냥?
+
+조커로 이런 카피마법 쓰려면 쿨타임이나 선딜 필요?
+
+아니면 캐스팅 시간이나 영창같은것도 스킵하고 결과값만 가져옴?
+
+조커로 카피한 마법은 기본적인 위력만 나옴? 아니면 마력 스탯에 맞는 위력 그대로? 그러니까, 조커로 카피하면 그 마법을 쓸 수 있는 마법사들 중 최약체 위력으로 시전됨, 작가의 마력 스탯으로 낼 수 있는 위력으로 시전됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음...........아유. 제대로 안 정해진 선택지로 답변하려니 머리가 터질 것 같다......
+
+쵸붕이 마음에 맡기죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용한 마법 카피의 상세 메커니즘(하위 마법 필요 여부, 캐스팅 스킵, 위력 결정 방식 등)에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../파트너/facts.html">파트너</a>, <a href="../능력/facts.html">능력</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_626146682" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_626146682</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.진짜 쌍둥이를 찍을 경우 마법 능력을 A가 캐스팅과 영창 B가 서클과 마력을 가져간다면 A가 영창을 해주고 B가 발동하는 금x의 갓x의 마물 아이와 파트너 같은 방식이 가능할까요ㅎㅎ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭔지는 모르겠지만, 핫하 불가능합니다.
+흠. 하지만 이걸 이것 그대로만 본다면 매력적인데. 어떻게 가능하게 할 방법이 없으려나.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 능력 분담 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../경험/facts.html">경험</a>, <a href="../재능/facts.html">재능</a>, <a href="../요령/facts.html">요령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629378512" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629378512</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. QNA7에서 마법은 영창이랑 캐스팅 외우면 전부라는데 이 설정은 지금도 유지인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 외우면 마법을 쓰는 데에는 문제 없는 게 맞습니다. 물론 서클과 마나는 기본이고.......
+다만 마법을 잘 쓰는 걸로 따지면 경험이나 재능, 요령 등에도 영향을 받겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QNA7에서 언급된 마법 습득 방식에 대한 설정 유지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../지능/facts.html">지능</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../이해/facts.html">이해</a>, <a href="../암기/facts.html">암기</a>, <a href="../재능/facts.html">재능</a>, <a href="../경험/facts.html">경험</a>, <a href="../요령/facts.html">요령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629939879" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629939879</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위 답변 중에
+Q) QNA7에서 마법은 영창이랑 캐스팅 외우면 전부라는데 이 설정은 지금도 유지인가요?
+A) 그걸 외우면 마법을 쓰는 데에는 문제 없는 게 맞습니다. 물론 서클과 마나는 기본이고.......
+다만 마법을 잘 쓰는 걸로 따지면 경험이나 재능, 요령 등에도 영향을 받겠죠.
+
+에서, 이 &#x27;외운다&#x27;가 단순히 완전기억으로 쑤셔넣는 게 아니라 &#x27;이해까지 완료&#x27;해야 하는거 맞나요?
+저번에 단순 암기는 별로 안 중요하다고 들은거 같아서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QNA7에서 마법 습득 방식에 대한 질문에 대한 답변입니다. &#x27;외운다&#x27;의 의미에 대한 уточнение을 요청하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../극양지체/facts.html">극양지체</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마도의 극의/facts.html">마도의 극의</a>, <a href="../단련/facts.html">단련</a>, <a href="../재능/facts.html">재능</a>, <a href="../영창/facts.html">영창</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633908074" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633908074</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 캐스팅 속도 높이면 거의 의지만으로 쓸수 있대서 무영창 가능인줄...
+하지만 마도의 극의 찍으려면 포인트가 부족하니까 단련으로 재능을 극복하고 무영창 얻어내거나 그냥 영창 하면서 불편함을 감수하기로...
+2. 고럼 지능 S를 찍어뒀으니 극양지체로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무영창 획득 방법과 극양지체 선택에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../마력/facts.html">마력</a>, <a href="../일루전/facts.html">일루전</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634325028" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634325028</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 제 빌드가 무영창을 포기한 빌드라 생각났는데 입으로 영창을 하면서 일루전으로 영창소리가 적에게 안 들리게 차단할 수도 있나용.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무영창을 포기한 빌드에서 일루전을 사용하여 영창 소리를 차단할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../마나/facts.html">마나</a>, <a href="../마나 조작/facts.html">마나 조작</a>, <a href="../마법 정의/facts.html">마법 정의</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635947905" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635947905</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법은 마나 조작으로 현상을 만들어내는 행위 전부를 의미하는 거니까 제가 마나를 등뒤로 옮긴 다음 위아래로 움직여 등을 긁는다면 이걸 등을 긁는 마법이라고 볼수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 식으로 작동하는 마법은 일부인데다가, 그건 마법이라 보기엔 너무 단순무식하군요........
+일단 캐스팅도 영창도 없을 것 같고............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마나 조작을 이용한 행위가 마법으로 인정될 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../마력/facts.html">마력</a>, <a href="../영창/facts.html">영창</a>, <a href="../능력/facts.html">능력</a>, <a href="../개념/facts.html">개념</a>, <a href="../멋/facts.html">멋</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636057350" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636057350</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그러면 증오가 영창할때 일반인한테는 쀏! 꿿랢! 웱! 이렇게 들린다는건가 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래서 멋이 없지 않냐.....라고 한 것이긴 한데, 일단 얘는 무영창 극의라서 영창 자체를 안 할 겁니다. 이 부분은 수정이 필요할지도.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 영창 소리에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../영창/facts.html">영창</a>, <a href="../영창강화/facts.html">영창강화</a>, <a href="../추가영창/facts.html">추가영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636057350" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636057350</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추가영창으로 영창강화 가능하지 않던가 가물가물</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>추가영창으로 영창강화 가능하지 않던가 가물가물</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영창 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../더블캐스팅/facts.html">더블캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636058518" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636058518</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>더블캐스팅 할 때 영창은 하나만 하면 되나요? 아니면 둘다 번갈아가면서? 아냐냐 아냐냐 아냐냐냐냐냐</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다! 이 경우는 두 마법의 영창이 합쳐져서 더 멋있는 영창이 되려나........? 이건 간지네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 더블캐스팅 시 영창 횟수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../마법 숙련 기간/facts.html">마법 숙련 기간</a>, <a href="../설정 변경/facts.html">설정 변경</a>, <a href="../FAQ/facts.html">FAQ</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636751638" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636751638</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 예전에 보니까 마법은 캐스팅, 영창만 외우면 쓰는건 바로 가능하고, 9서클 마법사가 새로운 9서클 마법을 익히고 실전에서 그럭저럭 쓸 수 있게 될 때까지 1년 정도 걸린다는 Q&amp;A 답변이 있었는데, 이 설정은 지금도 유지됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그새 딱히 제 생각이나 설정이 변경된 부분은 아닙니다만, FAQ-1에 따라서 그걸 1년이라고 공인할 수는 없을 것 같네요.
+그러니 기간은 알 수 없음,으로.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사가 새로운 마법을 익히는 데 걸리는 시간에 대한 질문입니다. 이전 답변과의 변경 여부를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../서클/facts.html">서클</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../현실 수학/facts.html">현실 수학</a>, <a href="../구조/facts.html">구조</a>, <a href="../형태/facts.html">형태</a>, <a href="../상태/facts.html">상태</a>, <a href="../마법 구현/facts.html">마법 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649741113" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649741113</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 설정을 보면 마법서 중요한건 3가지 캐스팅 영창 서클인데 영창이야 주문 외우는거고 서클도 타입문 마술각인 비슷한거러 이해가 되는데 캐스팅은 어떤것입니까 쵸아내 예시를 보긴 했는데 구체적으로 어떻게  해야 캐스팅이 되서 마법이 써지는 건가요 
+
+일단 전 캐스팅이 현실 수학이라 머리속에서 구구단(캐스팅) 외우면서 입으로 영창외워서 쓴다 뭐 이정도로 추측했는데 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>0. 오히려 재밌게 해줘서 내가 고맙다 쵸붕!
+
+1. 수학으로 비유를 하자면 그게 맞습니다.
+설정을 좋아하는 쵸붕이를 위해 조금 더 사실적이고 구체적으로 설명을 드리겠습니다.
+
+마법은 구름 만들기라고 볼 수 있습니다. 구름 하나가 있다고 보죠. 이게 바로 마법입니다.
+이 구름을 구성하는 수분 입자들이 마나고요. 이 마나의 구조와 형태, 상태를 조작하는 것으로 구름이 변하며, 그러니까 마법이 각기 다른 현상을 구현하게 됩니다. 그러니까 마나를 조작해서 현상을 구현하는 것을 마법이라고 할 수 있죠.
+
+이때 구름의 입자인 마나는 뇌의 뉴런처럼 서로 얽혀 있습니다. 입자 하나를 건드리면 옆의 입자도 영향을 받고, 특정 성질을 부여하면 이에 따라 다른 입자도 형태와 상태가 변하죠. 이게 마법의 난이도가 높은 이유입니다. 
+
+그러니까 최고위 마법의 캐스팅은 이 구름의 입자를 하나하나 다 고려하며 거대한 한 가지의 현상을 구현하는 싸움이라고 할 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 캐스팅에 대한 질문입니다. 질문자가 마법 설정에 대한 이해를 바탕으로 캐스팅의 작동 방식에 대해 구체적으로 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../학교/facts.html">학교</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 교육/facts.html">마법 교육</a>, <a href="../마법 학문/facts.html">마법 학문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649741113" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649741113</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.학교에선 마법을 가르친다 하면 어떤걸 가르치는건가요 이미 개발된 영창이랑 캐스팅 계산법 이런걸 가르치는건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 맞습니다. 캐스팅과 영창, 마법을 쓰는 법 등등. 많은 것들을 가르치죠. 마법은 학문의 색채가 상당히 짙은 편이니, 학교에서 배우기에는 제일 어울리죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 학교의 교육 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../언령/facts.html">언령</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../마법 숙달/facts.html">마법 숙달</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../마력스탯/facts.html">마력스탯</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../마법 발동 속도/facts.html">마법 발동 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657942695" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657942695</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 9서클 마법사가 새로운 마법 익히는 과정 예상이 이게 맞을까요?
+
+1. 캐스팅 수식과 영창 암기. 이 상태로도 바로 사용은 가능하지만, 아직 시전 속도가 조금 느림
+
+2. 마법 반복숙달하면서 캐스팅 속도, 영창 속도 단축시키기. 무영창과 언령이 있다면 영창 속도 단축시키기는 스킵 가능.
+
+3. 발동 속도를 주력마법급으로 단축시키는 과정에서 마법에 익숙해져 마법의 위력도 오름. 기존에 주력으로 쓰던 마법과 같은 위력이 나올 정도면 그 마법 마스터했다고 봐도 무방.
+
+4. 이 과정에서 서클 자체가 견고해지고 단련되서 전체적인 마법의 위력과 마력스탯 상승이 이뤄짐.
+
+이 과정이 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 맞워요. 물론 약간 달라질 수는 있겠으나, 정석적으로 표현하자면 여기가 맞겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사가 새로운 마법을 익히는 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661030846" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661030846</a></div>
+      <div class="meta-line">날짜: 2025년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 위처럼 여러개의 마법을 캐스팅할 때 영창은 어떻게 함? 입은 하나니까, 영창으로 강화하는 마법은 융화시킨 세개 중 하나만 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무영창이 아니면 시도조차 못 하는 겁니다 그러니 후자가 맞다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 마법을 동시에 캐스팅할 때 영창 문제를 어떻게 해결할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../동시영창/facts.html">동시영창</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661030846" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661030846</a></div>
+      <div class="meta-line">날짜: 2025년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 마법 사용 능력 언령으로 영창을 대충 이미지만 맞는거로 대체 가능하면 세가지 마법 동시영창 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언령 능력을 사용하여 영창을 대체하여 세 가지 마법을 동시에 시전할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../패시브형 마법/facts.html">패시브형 마법</a>, <a href="../마법 강화/facts.html">마법 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806803718" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806803718</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 영창과 언령을 서술로 대체해서 무영창처럼 활용하고 영창과 언령을 한 마법을 전반적으로 강화하고 아브라카다브라나 언령, 잠언 같은 영창 강화도 적용되는 작슝좍 전용 패시브형 마법은 9서클 정도임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재로썬 그건 다소 불가능하군아.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작슝좍 전용 패시브형 마법의 서클 레벨에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../서술/facts.html">서술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809959948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809959948</a></div>
+      <div class="meta-line">날짜: 2025년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법의 영창을 서술로 대신하면 장점이 있을까요? 개인적으로는 영창의 이점을 가져가면서 무영창처럼 사용할 수 있다고 생각하는데 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 봐도 좋읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../오러 조종/facts.html">오러 조종</a>, <a href="../강제 묵언수행/facts.html">강제 묵언수행</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../영창/facts.html">영창</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체적 단점/facts.html">신체적 단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821093671" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821093671</a></div>
+      <div class="meta-line">날짜: 2025년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 서술로 영창을 대체 가능하다는 걸 봤는데, 그렇다면 작가는 무영창 계열이 기본적으로 탑재된다고 생각해도 괜찮을까요?
+신체적 단점 강제 묵언수행이 있을 때, 오러 조종으로 스피커처럼 이용해 영창하거나,
+정령술로 입을 여러개 만들고 영창 여러개 조지는건 안된다고 기억해갖고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭣 그게 그렇게 된다고. 약간의 트릭키한 보조기 정도로 생각했다만.....뭐 어차피 계속 쓰긴 어렵지 않으려나.......약간의 특권 정도로만 봐도 되겠군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영창 대체 수단과 무영창 계열 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../시간 동결/facts.html">시간 동결</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../물마법/facts.html">물마법</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../인지/facts.html">인지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_823209051" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_823209051</a></div>
+      <div class="meta-line">날짜: 2025년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 9서클 물마법 &#x27;시간 동결&#x27;의 경우 시간 동결을 쓸 수 있으면 정지된 시간 속을 인지할 수 있다고 하는데 설정집으로 시간 동결의 캐스팅과 영창을 익혀서 사용할 줄은 알지만 마스터는 못한 9서클 작가는 시간 동결을 인지할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가능함 ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 물마법 &#x27;시간 동결&#x27;의 사용 가능성과 인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마법진/facts.html">마법진</a>, <a href="../능력/facts.html">능력</a>, <a href="../능력 조합/facts.html">능력 조합</a>, <a href="../영창/facts.html">영창</a>, <a href="../속도/facts.html">속도</a>, <a href="../연비/facts.html">연비</a>, <a href="../위력/facts.html">위력</a>, <a href="../능력 준비 시간/facts.html">능력 준비 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861238668" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861238668</a></div>
+      <div class="meta-line">날짜: 2026년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>엣 마법진의 제한이 없으니 마력 2 위력 1로 변환되는 연비 상, 둘다 동시에 써도 연비상승없이 제한없는 위력상승 아닌가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저기에 영창까지 더 얹으면 더 쎄진다는 거임......둘 다 준비 시간이 필요한 계열의 능력이라, 본인 능력이 된다면 둘 다 동시에 써서 속도를 두 배로 올린다고 보면 되겠네오.
+
+물론 기본 골자는 상황에 따라 다르게 쓰는 게 정석이긴 합니다. 마법진은 고정적인 포격대 같은 것이지만 보다 속도가 빠르고, 추가 영창은 언령으로만 발동해서 좀 더 간편하지만 마법진보단 조금 더 느리다고도 해석할 수 있다는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 사용 능력의 추가 영창과 마법진의 시너지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../마법진/facts.html">마법진</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../마력/facts.html">마력</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../극/facts.html">극</a>, <a href="../다중캐스팅+/facts.html">다중캐스팅+</a>, <a href="../캐스팅속도상승++/facts.html">캐스팅속도상승++</a>, <a href="../추가영창/facts.html">추가영창</a>, <a href="../즉발 시전/facts.html">즉발 시전</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861238668" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861238668</a></div>
+      <div class="meta-line">날짜: 2026년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무뭐뭐뭣 마법진이 마법시전할때 쥥쥥 나오는게 아니라, 그려두고 쏘는 것이란 맗인가...?
+
+만약 그렇다면
+마검사 빌드에서 전력 전투중에 멀티태스킹 장점과 높은 민첩을 보유했다 가정할때(기본 Ex+10 이상)
+
+칼질하면서 매직미사일로 바닥에 마법진 그려서 대형마법 즉발이 가능할까요
+무영창 극, 다중캐스팅+, 캐스팅속도상승++, 마도의 의지 다 있다고 가정할때…
+
+그리고 의지와 동시 발동 가능하게 캐스팅 속도 상승++, 마도의 의지에, 무영창-극 까지 있다면, 추가영창은 시간소모없이 즉발로 원하는 위력으로 사용 가능할까요?
+
+같은 수준의 마법도 무영창으로 시전할 수 있어.
+추가 영창을 배운다면 사실상 모든 마법을
+영창을 더해서 강화할 수도 있겠네.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아예 그 자리에 마법진이 깔린다는 건 아닙니다만, 등 뒤에 전개된다는 고런 느낌이구나. 
+그러니 굳이 그렇게 할 필요는 없을 것 같군아. 마법은 캐스팅 없이 즉발할 수도 없고....
+1-1. 그리고 당연히 추가 영창을 사실상 영창 없이 쓰는 건 안 된다는 거시야.....그건 오래 말을 유지할수록 세지는 그런 겁니다잇. 뭐가 되었든 영창을 하고, 오래 주문을 읊을수록 강해지는 것</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법진의 작동 방식과 마검사 빌드에서의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../마탄/facts.html">마탄</a>, <a href="../마력/facts.html">마력</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../마법중첩/facts.html">마법중첩</a>, <a href="../영창축소/facts.html">영창축소</a>, <a href="../멀티플캐스팅/facts.html">멀티플캐스팅</a>, <a href="../마나슬래셔/facts.html">마나슬래셔</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_876049987" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_876049987</a></div>
+      <div class="meta-line">날짜: 2026년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아브라카다브라로 저위계 마법을 근원마법으로 쓸수 있나요?
+
+영창축소+멀티플캐스팅+마법중첩 등으로 근원마법-마탄(6서클)을 소모없이 비처럼 쏟아붓거나
+
+복마어주자마냥 근원마법-마나슬래셔를 소모없이 수천, 수만발을 난사하는게 가능할지.
+
+영창축소로 영창은 하되,
+&#x27;펑!&#x27; 이 유효한 영창이듯,
+드르르륵~ 정도로 마구 때려박는 느낌으로다가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근원 마법으로는 안 되는 걸로 하마......
+
+그나저나 잠깐. 아브라카다브라라도 마법 사용 능력을 무제한으로 적용시키는 건 당연히 무리라는 거시야? 파이어볼을 쓴다고 하면 펑, 으로 시전할 순 있지만, 펑, 으로 마법 중첩 X100이 붙은 100배 파이어볼을 시전하는 건 안 된다는 거시야?
+
+하지만 다른 거야 된다는 거시야. 영창 축소가 있다면 아브라카다브라로 시전하는 마법의 수나 효율이 늘어나는 건 정도야 가능하죠. 근데 말 한 마디로 수천 수만발은 무리.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아브라카다브라를 이용한 근원 마법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../캐스팅 수식/facts.html">캐스팅 수식</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668647250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668647250</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법이 서클, 캐스팅 수식, 영창만 알고있으면 캐스팅이 좀 느리고 위력이 약하긴 해도 바로 쓸 수는 있다고 했었는데, 초월마법을 마스터하는데 긴 시간이 걸리는건, 그만큼 초월마법 캐스팅 수식이 어렵고 응용하는 난이도가 높아서?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마법의 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../위험인물/facts.html">위험인물</a>, <a href="../학문적 지식/facts.html">학문적 지식</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669927349" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669927349</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흑마법은, 그 흑마법에 대한 학문적 지식과 캐스팅 수식&amp;영창을 아는것만으로 위험인물 취급?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법 지식 보유에 대한 위험도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../강신/facts.html">강신</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../마스터/facts.html">마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695715434" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695715434</a></div>
+      <div class="meta-line">날짜: 2025년 05월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마법은 캐스팅 수식과 영창만 외워도 바로 쓸 수는 있지만, 마스터 이전에는 캐스팅도 느리고 위력도 약할거랬는데
+
+그러면 어차피 상대의 동의를 받아야 하고, 위력이 강할 필요도 없고, 캐스팅이 짧을 필요도 없는 빛마법 강신이라던가
+
+마찬가지로 굳이 캐스팅이 짧을 필요 없는 혈마법 피의 운명같은 것들은 &#x27;쓸 수 있다&#x27;까지 도달하는데 더 짧은 시간이 걸림?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 물론 그럴 수도 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 마법(빛마법 강신, 혈마법 피의 운명)의 숙련 기간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../마법 중첩/facts.html">마법 중첩</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712845603" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712845603</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 정령술로 입 여러개 만들고, 그 입들에서 각자 다른 영창 하면서 영창+마법 융화 콤보라거나
+
+무영창으로 해야하는 멀티플 캐스팅이나 마법 중첩을 입 여러개로 같은 마법을 캐스팅해서 영창으로 하거나 하는거 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 안 된다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술로 입을 여러 개 만들어 마법을 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../마력/facts.html">마력</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742296034" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742296034</a></div>
+      <div class="meta-line">날짜: 2025년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 언령에서 나오는 영창의 제한은 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>개인차가 있지만 기본적으로 정해진 형태가 있다는 게 제한이겠네요. 저 경우엔 누군가는 수식만 읊어야 하고, 누군가는 시 같은 영창을 해야만 하지만, 언령이 있다면 그냥 펑! 만 해도 마법이 나갈 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언령 없는 마법 영창에 대한 답변 이후, 언령을 사용하는 경우의 제한에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../영창/facts.html">영창</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742296034" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742296034</a></div>
+      <div class="meta-line">날짜: 2025년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오는 어떤식인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 둘은 영창의 경계를 초월한 마법사입니다. 원하는 형태로 뭐든 할 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문과 함께, &#x27;증오&#x27;라는 마법사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../영창/facts.html">영창</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742296034" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742296034</a></div>
+      <div class="meta-line">날짜: 2025년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>또 총탑주는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 둘은 영창의 경계를 초월한 마법사입니다. 원하는 형태로 뭐든 할 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문과 함께, &#x27;총탑주&#x27;라는 마법사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../증오/facts.html">증오</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../시언/facts.html">시언</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742296034" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742296034</a></div>
+      <div class="meta-line">날짜: 2025년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>평소에 즐겨쓰는 방식은요? 그냥 아무 규칙이나 기호 없이 막 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무영창이 기본이죠. 마법 영창을 쓸 때가 온다는 건 최소 초월자 사이의 격돌이라는 거라 잘 일어나진 않을 겁니다. 영창을 한다고 치면 증오는 마법 이름을 간결하게 말하는 정도로, 총탑주는 시언을 읊는 쪽이 되겠네요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../언변/facts.html">언변</a>, <a href="../자까/facts.html">자까</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../명대사/facts.html">명대사</a>, <a href="../간지폭풍/facts.html">간지폭풍</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752075508" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752075508</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 간지폭풍, 문학 신재, 언변 - 명대사, 지능 EX, 9서클 마법사 자까가 의식적으로 개쩌는 영창을 하려고까지하면 얼마나 멋있을까요...! 상대가 증오여도 순간 오... 싶을 정도??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오.....는 안 해도, 개쩌는 정도는 되고도 남죠. 사실 다른 건 다 필요없고 간지 폭풍 선에서 다 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 능력치와 설정에 따른 멋있는 영창 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../능력/facts.html">능력</a>, <a href="../캐릭터/facts.html">캐릭터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763938005" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763938005</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 영창은 단축영창 추가영창 기본영창이 모두 똑같이 고정된 대사를 읊을까요? 아니면 종종 쓰는 사람에 따라 달라지기도 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사람마다 당연히 다르답니다. 증황은 아주 뛰어난 마법사니 보통은 영창 자체를 안 할 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 영창의 대사 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../완전기억능력/facts.html">완전기억능력</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../마법 숙련/facts.html">마법 숙련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567062949" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567062949</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 일반적으로 9서클 마법사가 새로운 9서클 마법을 익히는 데 얼마나 걸리나요?
+영창과 캐스팅을 완전기억능력으로 전부 암기했다는 전제 하에요.
+
+영창이랑 캐스팅만 외우면 바로 쓸 수 있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.........1년? 쓰다보면 숙련도 올라가는 걸 따졌을 때 완벽하게 시전하려면 그 정도.
+근데 어차피 캐스팅이랑 영창 외우면 마법은 거의 끝입니다. 1년 안 지나도 잘만 쓸 거예요.
+
+2. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사가 새로운 9서클 마법을 익히는 데 걸리는 시간과, 영창 및 캐스팅 암기 후 마법 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../마법/facts.html">마법</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567062949" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567062949</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>일단 사용 자체는 캐스팅이랑 영창만 외우면 되고 나머지는 숙련도 문제인 거군요
+답변 감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 감사 인사 및 확인 질문에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../극/facts.html">극</a>, <a href="../다중캐스팅/facts.html">다중캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../나/facts.html">나</a>, <a href="../캐스팅/facts.html">캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=5#c_567564196" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=5#c_567564196</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법쓸때 무영창-극-하고 다중캐스팅을 끝까지 찍으면 영창 필요 없어지고 3개까지 다중캐스팅이 가능하잖아요?
+
+여기다가 두번째 &#x27;나&#x27; 찍으면 2배로 캐스팅 할수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시스템과 관련된 질문입니다. 무영창, 극, 다중캐스팅, &#x27;나&#x27; 스킬의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../추가 영창/facts.html">추가 영창</a>, <a href="../마법진/facts.html">마법진</a>, <a href="../마법/facts.html">마법</a>, <a href="../마나/facts.html">마나</a>, <a href="../위력 증가/facts.html">위력 증가</a>, <a href="../마법 사용량/facts.html">마법 사용량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609400257" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609400257</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 사용 능력의 &#x27;추가 영창&#x27;과 &#x27;마법진&#x27;은 각기 마나를 두배 사용시 위력을 1.5배로 증가시켜주는데 이 둘을 같이 사용하고 각각의 방식에 마나를 원래 마법의 사용량의 두배씩 사용한다고 하면 위력은 2배가 되는걸까? 아니면 2.25배가 되는걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 위력 증가 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-62">
+    <div class="pair-header">
+      <span class="pair-num">QnA 62</span>
+      <div class="tags">태그: <a href="../추가 영창/facts.html">추가 영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../지속형 마법/facts.html">지속형 마법</a>, <a href="../위력 증가/facts.html">위력 증가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611466568" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611466568</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 지속형 마법의 경우 유지되는 동안 &#x27;추가 영창&#x27;을 통해서 계속 영창하면 추가로 위력을 증가시킬 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>계속 추가 영창을 읊는다면, 추가 영창으로 상승시킬 수 있는 위력의 최대치를 유지할 수 있을 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지속형 마법 유지 중 &#x27;추가 영창&#x27;을 계속 사용했을 때 위력 증가 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

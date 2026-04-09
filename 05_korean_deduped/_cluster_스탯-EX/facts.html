@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">스탯-EX  ·  스텟-EX  ·  스탯 EX  ·  스탯 Ex</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../육체파/facts.html">육체파</a>, <a href="../마법파/facts.html">마법파</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572231360" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572231360</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하위초월자 평균 스탯이 어느정도인가요? 육체파 마법파로 구분한다면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이능에 맞는 EX 스탯 두 개 정도! 강화치는 한두 개 붙을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하위 초월자의 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../웨폰 마스터/facts.html">웨폰 마스터</a>, <a href="../아우라/facts.html">아우라</a>, <a href="../황금 사과/facts.html">황금 사과</a>, <a href="../여의/facts.html">여의</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../그랜드 마스터/facts.html">그랜드 마스터</a>, <a href="../오러 무술/facts.html">오러 무술</a>, <a href="../보구/facts.html">보구</a>, <a href="../스탯-E/facts.html">스탯-E</a>, <a href="../스탯-D/facts.html">스탯-D</a>, <a href="../스탯-C/facts.html">스탯-C</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../단점/facts.html">단점</a>, <a href="../정신 단점/facts.html">정신 단점</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../플레이어 피드백/facts.html">플레이어 피드백</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578567963" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578567963</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 NSFW - C A A, 장점은 50여개? 대신 단점이 76개(위의 단점 60개는 &#x27;정신&#x27; 단점)
+창조력 소모 - 스탯 4개, 그랜드 마스터 달성 1개, 오러 무술 - 4개, 극점, 웨폰 마스터, 아우라 - 4개
+보구 - 황금 사과, 여의 - 2개 -&gt; 총 15개, 창조력 창의력 바꿔서 계산 x
+&#x27;웨폰 마스터&#x27; - 무술 잠재력이 합쳐지는 걸로, 오러 단일 빌드에 3개 무기술 포인트를 합산하여 계산했습니다.
+
+이러니 거의 딱코로 1800 나오는데....저 뭐 잘못한 건가요? ㄷㄷㄷㄷㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........모지. 약간 괴리가 있어서 말이죠.......여태까지 제가 쌓아온 데이터 베이스랑 약간 달라서......뭐, 단점에서 차이가 좀 있었나 봅니다!
+
+그냥 이상해서 말이죠! 전혀 문제는 없습니다! 플레이 해줘서 고마워요! 창조력 15개면 창의력이 어마어마하게 빠졌을 텐데, 어떻게 1800이 떴나 싶어서..............몬가 이상하네요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*가 잠재력 계산에 대한 상세 내역을 제공했고, *censoredUsername*이 그 내역을 검토하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전투/facts.html">전투</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../마법/facts.html">마법</a>, <a href="../효율/facts.html">효율</a>, <a href="../FAQ/facts.html">FAQ</a>, <a href="../페름/facts.html">페름</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579099923" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579099923</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 단순 스탯빨로 도달할수 있는 한계가 궁금해요! 
+
+예를 들어 스탯 증가에 올인하는 초능력 빌드 같은 경우는 오러나 무공, 마법등에 문외한이니 그냥 신체스펙이 단순무식하게 강할뿐 오러나 무공 같은 기교는 많이 부족할텐데 이런 경우 초월자들의 전투에서 어느정도까지 통할수 있을까요?
+
+지금 정신 스탯이 최대 ex에 강화치 10~11개 정도 붙일 수 있으니 스탯 4개를 거의 9단계 이상 한꺼번에 올릴수 있을텐데 힘민내체 전부 ex라면 강화폭 자체는 후덜덜하긴 할텐데.....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 이쪽은 효율이 보다 떨어질 수 있다, 라는 것이지 한계를 두지는 않았습니다! 하도 관련 판정이 어려워서 적절하다고 생각하는 수준으로 맞춰둔 것뿐이죠.......페름이라는 친구가 재생력+신체 능력만으로 아일란을 일대일로 유리하게 이길 수 있는 정도이니, 자체에 한계는 없습니다! 그러나 효율이 좀 안 좋을 수 있는 것......
+
+그리고 약간 착각하신 게.....FAQ에 명시된 것처럼 정신 8개로 위력이 두배 증가한다면 강화치 세 개 정도의 추가 상승이 생기지만, 말씀하신 것처럼 아홉 단계까지는 가지 않습니다! 이러면 두배라 아니라 수치상 16배고......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../인연창/facts.html">인연창</a>, <a href="../스탯 시스템/facts.html">스탯 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581723476" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581723476</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>메타트론의 스텟을 인연창 스텟처럼 뽑는다면 어떤 느낌일까요? 힘 내구 정신 마력 같은 세라프 특화 스텟은 EX일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직 안 알려줄 건데~한심해!
+
+.....물론 EX 스탯이 한 세 개 있을 예정이고, 그 중에 하나는 마력이긴 하겠지만 한심해~!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론의 스텟 구성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../고양이 수인/facts.html">고양이 수인</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../종족/facts.html">종족</a>, <a href="../종족 선택/facts.html">종족 선택</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../초기 스탯/facts.html">초기 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586225013" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586225013</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 아벨의 스탯은 고양이 수인 선택했을 때 적용 되는 스탯보다 확연히 낮던데 작가가 고르는 종족의 초기 스탯값이 종족 평균이상급 스탯값인 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 종족 선택이 끝난 직후, 아냐가 약간 생색내는 대사를 합니다!
+아마 &#x27;내가 생색내는 건 아닌데~네 몸은 네 종족 기준으로도 최상위급으로 맞춰준 거다~다른 동족들은 이렇게 안 강할걸~&#x27;합니다! 작가가 좋은 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨의 스탯과 종족 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아벨/facts.html">아벨</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../대회 출전/facts.html">대회 출전</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610239024" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610239024</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 대회 출전은 남이 내려준 동물도 되나요?
+대충 초월자 작가가 아벨한테 정령술 살짝 가르치고 올 스탯EX 동물 하나 줄라는데 물론 아벨이 테이밍은 한 상태로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그게 본인 능력이라면 된다고 할 텐데, 안 들키게 하시는 게 좋을 듯.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대회 출전에 대한 질문입니다. 아벨과 동물에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../8서클/facts.html">8서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_840608015" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_840608015</a></div>
+      <div class="meta-line">날짜: 2026년 01월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3 네버랜드가 홍해 써도 스탯 ex 못 찍나요? 스탯 ex는 초월자만 얻을 수 있는거로 알고있긴한데, 혹시 특이케이스인가 싶어서
+8서클이 마력 a2인 것도 마력ex 못찍게 해놓은건가 싶고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 못 찍는다는 거시와요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드와 8서클의 스탯 EX 획득 가능성에 대한 질문입니다. 스탯 EX 획득 조건에 대한 앞선 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../스탯-E/facts.html">스탯-E</a>, <a href="../스탯-D/facts.html">스탯-D</a>, <a href="../스탯-C/facts.html">스탯-C</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../계산/facts.html">계산</a>, <a href="../수치/facts.html">수치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670671774" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670671774</a></div>
+      <div class="meta-line">날짜: 2025년 03월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니 최소 50% × 50% × 15% = 2.5배니까 1개 스탯 강화가 12단계 4개 스탯 7단계 정도일 듯 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이게 예전에 답변한 내역이 많은데......기억이 안 나네.................
+QnA 요약본이나 댓글 검색으로 찾는 게 더 정확하실듯..........괜히 본인이 대답했다간 또 찐빠날 것 같음.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 스탯 강화 배율 계산에 대한 질문입니다. 앞선 답변을 바탕으로 계산된 결과에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../스탯-F/facts.html">스탯-F</a>, <a href="../스탯-E/facts.html">스탯-E</a>, <a href="../스탯-D/facts.html">스탯-D</a>, <a href="../스탯-C/facts.html">스탯-C</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717021137" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717021137</a></div>
+      <div class="meta-line">날짜: 2025년 06월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 맞다면 신체적 단점 잠재력 변환을 찍었을 때 스탯이 F에서 유의미하게 오를 때마다 환골탈태가 발동하나요? 아니면 잠재력을 다 개화하고 나서 거기서 더 오를 때 발동하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자도 되긴 합니다. 효과야 좀 낮아지지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환골탈태와 신체적 단점 잠재력 변환의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../잠재력 변환/facts.html">잠재력 변환</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../단점의 잠재력/facts.html">단점의 잠재력</a>, <a href="../스탯-E/facts.html">스탯-E</a>, <a href="../스탯-D/facts.html">스탯-D</a>, <a href="../스탯-C/facts.html">스탯-C</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717021137" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717021137</a></div>
+      <div class="meta-line">날짜: 2025년 06월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-4. 잠재력 변환 때문에 스탯이 낮은 상태에서도 승화의 조건을 만족한다면 승화가 발동할 수도 있나요? 근데 생각해보니까 낮은 스탯에 승화 받아봤자 의미가 있나..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 가능하죠. 그건 스탯의 문제가 아니라서........의미는 있습니다. 단점의 잠재력을 기준으로는 원상태 기준으로 적용된다고 봐도 좋워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 변환과 승화의 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-E/facts.html">스탯-E</a>, <a href="../스탯-D/facts.html">스탯-D</a>, <a href="../스탯-C/facts.html">스탯-C</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../이능/facts.html">이능</a>, <a href="../영구 강화/facts.html">영구 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725887668" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725887668</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14. 스탯 f- 찍어도 영구 강화가 아닌 이능으로 잠시 강화 하는 것 정도는 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 불가능합니다. 고정입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 F-의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-E/facts.html">스탯-E</a>, <a href="../스탯-D/facts.html">스탯-D</a>, <a href="../스탯-C/facts.html">스탯-C</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../스탯 최대치/facts.html">스탯 최대치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769601029" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769601029</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 스탯은 강화치 여섯 개가 단계 하나고, EX이전에 붙을 수 있는 강화치는 다섯 개가 한계라 보면 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 맞는데, B나 C등의 스탯은 강화치 최대치가 2인 셈입니다. 하나 더 붙으면 최대치가 되서 다음 스탯이 되거든........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 강화치와 단계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../프로토콜 오버드라이브/facts.html">프로토콜 오버드라이브</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../올스텟/facts.html">올스텟</a>, <a href="../EX/facts.html">EX</a>, <a href="../스탯-S/facts.html">스탯-S</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../게임 설정/facts.html">게임 설정</a>, <a href="../낭만/facts.html">낭만</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558387652" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558387652</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공 초월을 찍고 EX 안찍어둔채로, 
+프로토콜 오버드라이브 를 초월 강화해둘시, 초월 강화 프로토콜 오버드라이브 하면 순간적으로 EX에 도달하는 강화라 설정해도 되려나요? (마력 제외 모든 스텟 평소에 올스텟 S일시).</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다! 다만 원래 의도는 그게 아니기 때문에 강화 오버드라이브=모든 스탯 세 단계 강화, 라고만 생각하지 않으시면 돼요!
+낭만 허용입니다!
+
+풀동력 기준으로 프로토콜을 한 15분?은 유지할 수 있을 겁니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../성장/facts.html">성장</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-EX/facts.html">스탯-EX</a>, <a href="../성장 루트/facts.html">성장 루트</a>, <a href="../도전과제/facts.html">도전과제</a>, <a href="../평화의 시대/facts.html">평화의 시대</a>, <a href="../제작자/facts.html">제작자</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../CYOA/facts.html">CYOA</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558463382" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558463382</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>몰입력, 열정, 흔들리지 않는, 두뇌파, 용기, 희망, 인내, 근면, 어제보다 나은 오늘, 순간의 의지, 영감, 기억력 증대, 완전 기억 능력, 이해력 강화, 태풍의 눈
+등등과 베이스 스탯 두개가 모두 EX에 행운 B 정도면 어떻게든 되지 않을까요?
+
+평화의 시대 20년 박아둘꺼라 굳이 아카데미에서 S랭크 찍기에 집착할 필요는 없긴 한데 셀프 도전과제라는 느낌으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 제작자 입장에서 특정 조건 만족 시 5년만에 스탯 S를 만들 수 있다고 확답을 드릴 수가 없네요.....
+
+이걸 공식이 인정해버리면 게임 성장 루트처럼 되어버릴 테니깐요.
+제 CYOA가 게임처럼 특정 루트를 탄다면 무조건 뭐가 된다! 라고 말하기를 원치는 않아서요.......
+
+그러니 하기에 따라 될 수 있지만, 힘들 것이다. 라는 대답을 드리겠습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력치와 조건을 만족했을 때 5년 안에 S랭크 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../라이프 스톡/facts.html">라이프 스톡</a>, <a href="../불사/facts.html">불사</a>, <a href="../증오/facts.html">증오</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../신체조작/facts.html">신체조작</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560759896" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560759896</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 모든 혈마법을 전부 적용한 평균스탯 EX의 엘더 뱀파이어가 정령술 재생, 자기강화, 신체조작등을 초월급까지 연마하고 라이프 스톡까지 획득했다면 사실상 이데아에선 불사의 존재라고 볼 수 있을까요? 아니면 증오나 아일란같은 최상위 초월자라면 저런 거머리같은 빌드도 쉽게 제압가능한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 강하긴 하겠죠. 다만 최상위 초월자라면 이길 수도 있는 수준이 아닐까 싶네요.......
+혈마법+정령술 1위계라면 아마 동격의 존재가 아닌가 싶습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더 뱀파이어의 빌드 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../매지션 체인지/facts.html">매지션 체인지</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../7서클 마법사/facts.html">7서클 마법사</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯-A/facts.html">스탯-A</a>, <a href="../스탯-B/facts.html">스탯-B</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560959649" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560959649</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.매지션 체인지에 나오는 7서클 마법사급의 육체는 스탯이 대충 어떻게 되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>민첩이 B++, 마력이 A++, 기타 다른 스탯도 상승. 정도일 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매지션 체인지 능력 사용 후 스탯 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../드래곤로드/facts.html">드래곤로드</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../스텟-EX/facts.html">스텟-EX</a>, <a href="../권능/facts.html">권능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602533501" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602533501</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 드래곤로드는 초월자가 아니니  EX급 스텟이 없나요? 아니면 권능빨로 Ex급 스텟이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>없는데, 짜잔! 이제 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤로드의 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../지능-B/facts.html">지능-B</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../매력-B/facts.html">매력-B</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../스텟-E/facts.html">스텟-E</a>, <a href="../스텟-D/facts.html">스텟-D</a>, <a href="../스텟-C/facts.html">스텟-C</a>, <a href="../스텟-B/facts.html">스텟-B</a>, <a href="../스텟-A/facts.html">스텟-A</a>, <a href="../스텟-S/facts.html">스텟-S</a>, <a href="../스텟-EX/facts.html">스텟-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557465059" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557465059</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 주인공 골라도 신체능력 스텟, 장점, 이능, 아이템이 아닌 지능(신체능력인가?), 마력, 매력, 행운 스텟은 선택한 등급 그대로 처음부터 가져갈 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 적혀 있듯이 대부분 가져갈 수 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공의 능력치 초기화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../제로/facts.html">제로</a>, <a href="../초월/facts.html">초월</a>, <a href="../주인공 버프!/facts.html">주인공 버프!</a>, <a href="../자아의 거울 파편/facts.html">자아의 거울 파편</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../스텟 성장 부스터/facts.html">스텟 성장 부스터</a>, <a href="../성장형 먼치킨/facts.html">성장형 먼치킨</a>, <a href="../운명/facts.html">운명</a>, <a href="../초월의 벽/facts.html">초월의 벽</a>, <a href="../FAQ/facts.html">FAQ</a>, <a href="../성장 시스템/facts.html">성장 시스템</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../스텟-E/facts.html">스텟-E</a>, <a href="../스텟-D/facts.html">스텟-D</a>, <a href="../스텟-C/facts.html">스텟-C</a>, <a href="../스텟-B/facts.html">스텟-B</a>, <a href="../스텟-A/facts.html">스텟-A</a>, <a href="../스텟-S/facts.html">스텟-S</a>, <a href="../스텟-EX/facts.html">스텟-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566305031" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566305031</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>올 스텟 F에 종족 제로, 특성에서 주인공, 초월에서 스텟 성장 부스터, 장르에서 성장형 먼치킨, 아이템으로 주인공 버프, 자아의 거울 파편 고른다면 스텟을 S와  EX를 찍는데 얼마나 걸리나요? 그것을 넘어 단시간 내로 운명급을 찍을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 단시간 운명급은 절대 절대 절대 불가능합니다. 장시간도 불가능에 가까운...아니 운명급은 확률 문제가 아닙니다.
+운명, 그러니까 어떤 이야기를 쓸지에 달렸죠.
+애초에 저거 다 있어도 딱히 관련 잠재력이 없는 상태에서는 초월도 장담할 수 없습니다. 초월의 벽도 아주 높은데, 운명은 애초에 찍으라 만든 것도 아니고요.......
+
+2. 또한 이게 제일 많이 들어오는 질문인데......조만간 FAQ를 만들어야겠어요.......
+~~하면 ~~할 수 있나요, 라는 질문은 제작자가 확답할 수 없습니다.
+그걸 제가 인정하는 순간 루트가 되고, RPG게임의 성장 방향처럼 사냥이나 파밍을 하게 될 테니깐요.
+때문에 저는 항상 이렇게 대답해드립니다. 하기에 따라 할 수도, 못 할 수도, 느리게 할 수도 있다.
+결국 이건 CYOA고 어떤 이야기를 써갈지는 제가 아닌 여러분의 몫이니깐요!
+
+다만 저정도 능력이라면 잠재력이 높은 것은 사실입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초기 능력치와 성장 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../스텟 성장/facts.html">스텟 성장</a>, <a href="../초월 영역/facts.html">초월 영역</a>, <a href="../스텟-E/facts.html">스텟-E</a>, <a href="../스텟-D/facts.html">스텟-D</a>, <a href="../스텟-C/facts.html">스텟-C</a>, <a href="../스텟-B/facts.html">스텟-B</a>, <a href="../스텟-A/facts.html">스텟-A</a>, <a href="../스텟-S/facts.html">스텟-S</a>, <a href="../스텟-EX/facts.html">스텟-EX</a>, <a href="../중첩/facts.html">중첩</a>, <a href="../버그/facts.html">버그</a>, <a href="../수정/facts.html">수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570512320" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570512320</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 영역에 스텟 성장이 10개가 한계인데 의도하신건가요?
+한 스텟당 2번씩 중첩 가능하다고 되어있는데 14중첩이 안됩니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭣......이런. 지금 수정할게요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 영역의 스텟 성장 제한 및 중첩 가능 횟수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../음타의 열매/facts.html">음타의 열매</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../사고방식/facts.html">사고방식</a>, <a href="../철학관/facts.html">철학관</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../니체/facts.html">니체</a>, <a href="../스탯 EX/facts.html">스탯 EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721775242" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721775242</a></div>
+      <div class="meta-line">날짜: 2025년 06월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음타의 열매로 인한 세 스탯 EX는 구체적으로 사고방식이 어떻게 되는걸까요 
+
+너무 좋아서 이것만 있으면 다른 무엇도 필요 없을 정도라, 자제할 이유도, 다른걸 생각할 이유도 없다? 이 정도일까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아예 그 부분의 저 너머로 가버려서, 아예 새로운 철학관을 가지게 된다는 정도입니다.
+NSFW의 니체나 뭐 그런 게 되는 거죠..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음타의 열매 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../신체강화/facts.html">신체강화</a>, <a href="../Ex/facts.html">Ex</a>, <a href="../S+/facts.html">S+</a>, <a href="../S+++/facts.html">S+++</a>, <a href="../반주/facts.html">반주</a>, <a href="../스탯 Ex/facts.html">스탯 Ex</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_630856261" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_630856261</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>반주 계열로는 스탯이 Ex 안된다는데, 그럼 반주 먼저 쓰고, 다른 신체강화계열 기술을 쓰면 스탯 Ex 만들기 가능한가요?
+
+예를 들어 기본이 S+, 내구 반주를 써서 S+++로 만들고, 성법 신체강화로 강화치 세개 붙여서 Ex 만들기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 당연히 아뇨. 순서의 차이로 그게 되면 의미가 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 반주와 신체강화 기술을 순서대로 사용했을 때 스탯 Ex 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

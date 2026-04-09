@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">학생  ·  고등학생  ·  여학생</div>
+<div class="total">총 QnA 수: 16</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../선생님/facts.html">선생님</a>, <a href="../침잠 증오/facts.html">침잠 증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../가르침/facts.html">가르침</a>, <a href="../성격/facts.html">성격</a>, <a href="../학생/facts.html">학생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580851787" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580851787</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>침잠 증오는 선생님으로서 어떤 스타일인가요? 일단 아일란보단 덜 빡세게 가르칠 것 같단 예상은 드는데..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엄격하게 하려고는 하는데, 성격상 엄격하게는 못 하고, 잘못 했다간 오히려 학생에게 휘말려서 같이 놀러갈 것 같군요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 침잠 증오라는 캐릭터의 성격 및 교육 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../강의/facts.html">강의</a>, <a href="../학생/facts.html">학생</a>, <a href="../인기/facts.html">인기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586567019" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586567019</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 아일란 강의할때마다 학생들 엄청 몰릴듯</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란 오면 다른 학부 학생들도 쓱 빠져나와서 보고 가는 게 일상.....궁금하잔아?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 강의에 다른 학부 학생들의 관심에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../능력 감지/facts.html">능력 감지</a>, <a href="../마법/facts.html">마법</a>, <a href="../위장/facts.html">위장</a>, <a href="../학생/facts.html">학생</a>, <a href="../초월자 판별/facts.html">초월자 판별</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602385901" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602385901</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 빌드로 아카데미에서 총탑주 마주치면 총탑주도 초월자니까 상대가 초월했다는 건 알아보겠죠? 뭘로 초월했는지나 몇번 초월했는지도 알아보나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정말 특별한 방법으로 숨기는 게 아니면 무조건 알아볼 수밖에 없긴 합니다.
+
+2. 이건 훨씬 알아보기 어렵긴 한데, 이 또한 숨기지 않는다면 마법 몇번으로 걸리는 부분.
+
+3. 머리 빠르게 굴러갈듯.......솔직히 믿기 어려운 현실이라, 이게 학생인지 아니면 위장한 초월자인지부터 확인하려고 하지 않을까......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미에서 총탑주와 마주쳤을 때 초월자임을 알아볼 수 있는지, 그리고 총탑주의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../학생/facts.html">학생</a>, <a href="../위장/facts.html">위장</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602385901" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602385901</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 학생으로 위장한 초월자인가 학생으로 입학한 초월자인가...
+둘 사이에는 무슨 차이가 있는가 하고 게슈탈트 붕괴 올 거 같은 총탑주님</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정말 특별한 방법으로 숨기는 게 아니면 무조건 알아볼 수밖에 없긴 합니다.
+
+2. 이건 훨씬 알아보기 어렵긴 한데, 이 또한 숨기지 않는다면 마법 몇번으로 걸리는 부분.
+
+3. 머리 빠르게 굴러갈듯.......솔직히 믿기 어려운 현실이라, 이게 학생인지 아니면 위장한 초월자인지부터 확인하려고 하지 않을까......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 학생 신분의 초월자를 의심하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인기/facts.html">인기</a>, <a href="../짝사랑/facts.html">짝사랑</a>, <a href="../외모/facts.html">외모</a>, <a href="../가문/facts.html">가문</a>, <a href="../성격/facts.html">성격</a>, <a href="../학생/facts.html">학생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스는 친해지고 싶은 사람이 있으면 어떻게 다가갈까요?
+그럼 호감이 있는 상대를 유혹할 때는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1.적힌 그대로 보시면 되는데, 일단 예쁘죠? 가문도 좋죠? 성격은........커엽잔아! 그래서 또래나 선배 사이에선 인기가 많아요. 짝사랑하는 남자애도 있음......교수진 입장에선 아직은 평범한? 학생입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 다가가는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../삼중신분/facts.html">삼중신분</a>, <a href="../학생/facts.html">학생</a>, <a href="../스트리머/facts.html">스트리머</a>, <a href="../괴도/facts.html">괴도</a>, <a href="../장점/facts.html">장점</a>, <a href="../보정/facts.html">보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625536798" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625536798</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중신분 찍고 이중신분 말고 삼중신분은 안될까요? 아님 (학생 - 스트리머) / 괴도 같은식으로 두개로 나누면 보호해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 됩니다.
+
+뭐 더 운영하시는 건 문제 없지만, 장점의 보정이 없겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중 신분 시스템에 대한 질문입니다. 삼중 신분이나 신분 분할에 대한 질문에 답변합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../흑마법 아카데미/facts.html">흑마법 아카데미</a>, <a href="../학생/facts.html">학생</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../도구/facts.html">도구</a>, <a href="../부하/facts.html">부하</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627176626" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627176626</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 증오는 흑마법 아카데미 학생들을 어떻게 생각하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 도구 겸 부하</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 캐릭터 &#x27;증오&#x27;의 시각에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../수배/facts.html">수배</a>, <a href="../학생/facts.html">학생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_656142839" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_656142839</a></div>
+      <div class="meta-line">날짜: 2025년 02월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 랑 나름 수배중인데 아카데미아에 그대로 같이 데려가도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>평범한 힘없는 학생이거나, 아니면 힘없는 &#x27;척&#x27; 하고 있는 학생이라면 문제가 생길 수 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수배 중인 캐릭터 &#x27;랑&#x27;을 아카데미아에 데려가는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../오러 학부/facts.html">오러 학부</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../교수/facts.html">교수</a>, <a href="../소드마스터/facts.html">소드마스터</a>, <a href="../가르침/facts.html">가르침</a>, <a href="../폭행/facts.html">폭행</a>, <a href="../학생/facts.html">학생</a>, <a href="../피떡/facts.html">피떡</a>, <a href="../보건실/facts.html">보건실</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_818547770" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_818547770</a></div>
+      <div class="meta-line">날짜: 2025년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그러고보니 문라이트 아카데미 오러 학부에 아일란이 등판하면 다른 학생들 가르치던 교수들도 다른 학생들이랑 마찬가지로 아일란한테 가르침을 받는 진풍경이 벌어지나요?
+
+오러 학과 교수1(87세, 소드마스터)이 아일란한테 가르침(폭행)받고 피떡으로 보건실에 실려가는 진풍경이...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아황이 미쳤다고 사람을 막 피떡으로 패진 않을 텐데, 무조건 진풍경은 벌어지겠군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 오러 학부 아일란의 등장과 교수들의 가르침/폭행 가능성에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../작가/facts.html">작가</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../처벌/facts.html">처벌</a>, <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../역바니/facts.html">역바니</a>, <a href="../학생/facts.html">학생</a>, <a href="../수업/facts.html">수업</a>, <a href="../용납 범위/facts.html">용납 범위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710389433" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710389433</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월자인 작가가 오보 사건에 휘말려 크게 엿먹은 뒤 책임자를 직접 처벌하고 싶다고 하면 어디까지 용납되나요?
+책임자에게 역바니 옷을 입히고 문라이트 아카데미아에서 학생들 사이에 섞여 수업 듣게 하는 건 세이프?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 가능....하긴 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 작가가 오보 사건의 책임자를 처벌하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../학교/facts.html">학교</a>, <a href="../교육 기관/facts.html">교육 기관</a>, <a href="../학생/facts.html">학생</a>, <a href="../나이대/facts.html">나이대</a>, <a href="../보편성/facts.html">보편성</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717024463" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717024463</a></div>
+      <div class="meta-line">날짜: 2025년 06월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에는 문 라이트 아카데미처럼 성인들이 다니는 아카데미 외에도 지구처럼 어린이~청소년 계층이 다니는 일반적인 학교도 존재하나요?
+존재한다면 학생 나이대는 학교를 다니는 게 보편화 되어 있는 편일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 있고, 다니는 게 보편적이고 일반적이랍니다.
+하지만 세상이 꽤나 낭만적이고 위험한 만큼 그렇지 않은 사람의 비율도 상당히 있워요. 한국이랑 비교하면 좀 많이 높겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 교육 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../이능력/facts.html">이능력</a>, <a href="../초월자급/facts.html">초월자급</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../관계자/facts.html">관계자</a>, <a href="../학생/facts.html">학생</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558209198" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558209198</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자급 이능력자가 다른 이능력을 배우고 싶다. 라면서 아카데미에 입학하면 관계자들이나 학생들은 무슨 반응을 보일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>미친놈인가?
+
+또는 
+
+미친사람인가?
+
+일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자급 이능력자가 아카데미에 입학하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../교수/facts.html">교수</a>, <a href="../학생/facts.html">학생</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../7서클/facts.html">7서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559337458" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559337458</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아카데미 최강자가 궁금해요 학생과 교수로 나눠서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 교수 최강자는 일단 등록도 되어 있고 가끔씩 나오는 아일란입니다. 학생 중 최강자는 자유입니다. 열려 있어요. 다만 7서클 마스터 마법사 정도는 될걸요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미의 학생 및 교수 중 최강자를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../황족/facts.html">황족</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../신분/facts.html">신분</a>, <a href="../성별/facts.html">성별</a>, <a href="../능력/facts.html">능력</a>, <a href="../지위/facts.html">지위</a>, <a href="../평등/facts.html">평등</a>, <a href="../특혜/facts.html">특혜</a>, <a href="../학생/facts.html">학생</a>, <a href="../아카데미아/facts.html">아카데미아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560244526" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560244526</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아카데미에선 신분성별능력지위 관계없이 다들 &quot;평등&quot;한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 평등이 아니라 &#x27;평등&#x27;은 뭔가 어감이 의미심장하네요.......
+일단 평범한 아카데미아처럼 신분이나 지위에 따라 특혜를 받을 수는 있지만, 현실보다는 훨씬 클린합니다.
+그렇지만 아무리 판타지라도 황족 같은 학생이 일반생과 같은 대우를 받지는 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 내의 사회적 평등에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../괴롭힘/facts.html">괴롭힘</a>, <a href="../고등학생/facts.html">고등학생</a>, <a href="../15세/facts.html">15세</a>, <a href="../100세 이하/facts.html">100세 이하</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582448695" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582448695</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니까 똑같이 드래곤 or 드래곤 블러드 찍고 괴롭히면 핏덩이(15세 or 100세 이하)가 고등학생 괴롭히는 거니까 괜찮다는 뜻</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220823sac/78bcd06cb3256618f494062b80896cddc424d319da63a603e4c14eda7cfdc8dc.mp4?expires=1777597200&amp;key=7SixPfDMPe9LvZn9iyX6dA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤/드래곤 블러드 스킬과 관련된 상황에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../교복/facts.html">교복</a>, <a href="../여학생/facts.html">여학생</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../브루 아카이브/facts.html">브루 아카이브</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717024463" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717024463</a></div>
+      <div class="meta-line">날짜: 2025년 06월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>과연... 교복 입은 여학생들이 이데아에도 있긴 한 거였군요
+감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>브루 아카이브</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에 교복을 입은 여학생이 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

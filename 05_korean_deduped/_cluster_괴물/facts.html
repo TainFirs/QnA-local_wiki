@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">괴물  ·  몬스터</div>
+<div class="total">총 QnA 수: 41</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능 폭주/facts.html">이능 폭주</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571883042" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571883042</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사람이 침잠해서 괴물이 된 사례는 있지 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 이능 폭주 정도로 알려져 있는 거죠. 그게 더 흔하다 보니....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 침잠으로 인해 괴물이 된 사례가 있는지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../남극이/facts.html">남극이</a>, <a href="../불멸의 괴물/facts.html">불멸의 괴물</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../저주/facts.html">저주</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586492987" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586492987</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>헉! 남극이의 정체가 지성체가 서로를 저주하는 감정에서 태어난 불멸의 괴물이었다니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극의 정체에 대한 새로운 정보에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../독학/facts.html">독학</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../마법 지식/facts.html">마법 지식</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_602971639" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_602971639</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어떻게 7서클 이상의 마법 지식을 얻었는가에 대한 추궁 정돈 받을 줄 알았는데 그냥 독학으로 뚫은 괴물 취급이었다니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241007sac/ff6db87370498e818b284aa06ba1a6c2c453486ea0230f864ea5a8675aa315af.png?expires=1777597200&amp;key=nSElJlvoHHx95AGZ8bLsYA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 후속 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../능력 발전/facts.html">능력 발전</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../개사기/facts.html">개사기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632922375" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632922375</a></div>
+      <div class="meta-line">날짜: 2024년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 직후부터?
+
+개사기잖아...
+
+그냥 처음부터 괴물이었던 거잖아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>서서히.......그러니까 그때 단초를 잡고, 천천히 발전시켜나갔다는 말이죠,.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 빙결 능력 발현 시점에 대한 질문과 불만, 그리고 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../양성/facts.html">양성</a>, <a href="../반응/facts.html">반응</a>, <a href="../세간의 반응/facts.html">세간의 반응</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_639902949" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_639902949</a></div>
+      <div class="meta-line">날짜: 2025년 01월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 만약 양성이 혼자뿐인데 이것이 알려지면 세간에서는 어떻게 반응하나요? 괴물같다는 반응이라든지 반응이 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 이건 신기하다는 느낌이 큽니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 양성 캐릭터가 공개되었을 때의 세상 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../작가/facts.html">작가</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../정신 지배/facts.html">정신 지배</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661251890" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661251890</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 에이도스의 힘에는 아직 숨겨진게 있다? 10억년 작가에 +@의 힘까지 있는 운명급 위의 괴물이었던건가!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 역시 어떤 질문이 와도 반은 맞다고 하면 혼란에 빠지는군!
+나는 쵸붕이들의 생각을 지배할 수 있다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스의 힘과 10억년 작가의 힘에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../변질/facts.html">변질</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../해석/facts.html">해석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806548916" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806548916</a></div>
+      <div class="meta-line">날짜: 2025년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 어느쪽이 이기든 분명 서로 섞이긴 할텐데, 그럼 남이 봤을때 대충 어떤 느낌? 솔직히 어떨지 감도 안잡힘...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 해석하기 나름인데, 이건 변질되서 뭐 이상한 괴물이 나올지도 모름.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 승리한 쪽의 영향력이 섞일 경우의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../광속/facts.html">광속</a>, <a href="../전조/facts.html">전조</a>, <a href="../능력/facts.html">능력</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_676229716" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_676229716</a></div>
+      <div class="meta-line">날짜: 2025년 03월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사실 굳이 광속까지 갈 필요는 없지만, 증오랑 아일란은 진짜 광속인 1.0 빛이 있으라도 전조 읽고 피하는 미친 괴물들이고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그렇게 생각해도 되려나.....일단 열여두는 걸로 하죠. 광속은 건드리기 쉽지 않아서</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛이 있으라 초월기 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../괴물/facts.html">괴물</a>, <a href="../자아/facts.html">자아</a>, <a href="../생물/facts.html">생물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696230087" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696230087</a></div>
+      <div class="meta-line">날짜: 2025년 05월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-1. 액체 괴물도 자아를 가진 생물인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8-1. 그건 열린 부분.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 액체 괴물의 자아 유무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../블랙 드래곤/facts.html">블랙 드래곤</a>, <a href="../미스틸테인/facts.html">미스틸테인</a>, <a href="../부활/facts.html">부활</a>, <a href="../제보당의 괴수/facts.html">제보당의 괴수</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../성법 초월/facts.html">성법 초월</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../나무/facts.html">나무</a>, <a href="../동물/facts.html">동물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717734133" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717734133</a></div>
+      <div class="meta-line">날짜: 2025년 06월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 일전에 정령술이나 성법 초월 정도면 겨우살이나무(미스틸테인) 부활시킬 수 있을거라 했는데 블랙 드래곤(검은 상아)이나 은빛 갈기 늑대 괴물(제보당의 괴수)도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 블랙 드래곤은.......없는 거야..............
+식물은 동물이랑 좀 경우가 다르달까. 나무야 가지 하나 꽂아서 키우면 살 수도 있지만, 사람 손가락 꽂고 영양분 공급한다고 살아나지는 않자너.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미스틸테인 부활 가능성에 대한 이전 대화에 이어, 다른 괴물들의 부활 가능성을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마수화/facts.html">마수화</a>, <a href="../인간/facts.html">인간</a>, <a href="../환수/facts.html">환수</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../변신/facts.html">변신</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../외형 변화/facts.html">외형 변화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720463432" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720463432</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술 마수화는, 아예 반인반수인 괴물형태로 변신하는거? 아니면 뿔이랑 꼬리 생기는 정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 전자가 맞는데, 사실 후자로 해도 괜찮음......멋있는 게 중요하거든</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 마수화의 형태에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../바퀴벌레/facts.html">바퀴벌레</a>, <a href="../관리자/facts.html">관리자</a>, <a href="../4m 바퀴벌레/facts.html">4m 바퀴벌레</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../공포/facts.html">공포</a>, <a href="../유머/facts.html">유머</a>, <a href="../상상/facts.html">상상</a>, <a href="../기상천외/facts.html">기상천외</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726936216" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726936216</a></div>
+      <div class="meta-line">날짜: 2025년 06월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와 씨발 잠깐만 4m짜리 바퀴벌레&#x27;들&#x27;?
+
+미친 상상했어 시발</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 평화롭게 커피를 마시고 있는데 허공에서 떨어지는 거지.....운이 안 좋으면 관리자의 머리 위로 말이다......그럼 바퀴벌레한테 깔려서 넘어지겠지? 넘어지면 바퀴벌레가 까슬까슬한 다리로 관리자의 몸 위를 잔뜩 기어다니면서 더듬이로 머리를</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 4m 바퀴벌레에 대한 놀람과 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../제로/facts.html">제로</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730106052" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730106052</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보너스 포인트+페일라이더의 검귀+제로가 더해져서 의?외로 되더라고요
+페일 라이더 안야캐욧</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>보너스 포인트가 괴물을 만들었구나....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 빌드(보너스 포인트, 페일라이더의 검귀, 제로)의 강력함에 대한 언급에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../괴물/facts.html">괴물</a>, <a href="../무리/facts.html">무리</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_733356320" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_733356320</a></div>
+      <div class="meta-line">날짜: 2025년 07월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시 아무리 괴물이라도 그건 무리인가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241207sac/e32d7c583957358ec7cac622fe449f9acf0bf184d59f758f74297abc00f121b6.png?expires=1777597200&amp;key=pPfDMemJF4v3oYx8j47sTw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마수화/facts.html">마수화</a>, <a href="../외형/facts.html">외형</a>, <a href="../변화/facts.html">변화</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764350685" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764350685</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 마수화의 외형은 변화를 최대한 내부에 한정해도 확실히 마수다 라고 느낄 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 내부에 한정 음.....뭐 딱히 빡빡하게 괴물 같아야 하는 건 아닙니다. 외형에 변화가 크다는 정도죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수화 시 외형 변화의 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../세계수/facts.html">세계수</a>, <a href="../남극/facts.html">남극</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../황금기/facts.html">황금기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769621482" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769621482</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세계수는 황금기 이전부터 살아왔는데, 그럼 남극의 괴물에 대해 알고있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수의 지식 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../유희왕/facts.html">유희왕</a>, <a href="../데스피아/facts.html">데스피아</a>, <a href="../드래그마/facts.html">드래그마</a>, <a href="../신자/facts.html">신자</a>, <a href="../성흔/facts.html">성흔</a>, <a href="../변이/facts.html">변이</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../신성/facts.html">신성</a>, <a href="../죽은 마나/facts.html">죽은 마나</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557676908" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557676908</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.유희왕의 카드군 &#x27;데스피아&#x27;와 &#x27;드래그마&#x27;에서 모티브를 따와서 신자에게 &#x27;성흔&#x27;을 세기고, 나중에 그 성흔을 토대로 신자를 괴이와 비슷한 괴물로 변이시켜 보려고 합니다. ...이게 가능하려면 뭘 어떻게 해야 할까요? 혹은 불가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어......그게 뭔지는 모르겠지만 신성으로 그런 건 불가능합니다........그런 걸 가능하게 하려면 초고위의 흑마법사가 신성 원천을 장악하고 신성 대신 죽은 마나를 풀고 그래야 할걸요........말씀하신 건 흑마법에 가까워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 유희왕 카드군 데스피아와 드래그마를 모티브로 신자를 괴물로 변이시키는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563414277" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563414277</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 네크로폴리스는 괴이에 대해 어떻게 생각하고 대처하고 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 기본적으로는 그냥 괴물 정도일 겁니다.
+네크로폴리스는 거의 피해를 받지 않으니 그냥 재밌게 구경만 함.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스가 괴이를 어떻게 인식하고 대처하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../악마/facts.html">악마</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법 의식/facts.html">마법 의식</a>, <a href="../초자연적인 존재/facts.html">초자연적인 존재</a>, <a href="../귀신/facts.html">귀신</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../인간형/facts.html">인간형</a>, <a href="../NSFW DLC/facts.html">NSFW DLC</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../이계 존재/facts.html">이계 존재</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../사이비 종교/facts.html">사이비 종교</a>, <a href="../희생 의식/facts.html">희생 의식</a>, <a href="../임신/facts.html">임신</a>, <a href="../실험/facts.html">실험</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567068887" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567068887</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 영생교와 비슷한 대규모 사이비 종교에서 진행하는 흑마법+마법 의식 or 마법창조로 
+초자연적인 존재를 창조하는 방식으로 다양한 결과를 도출할 수 있을까요? (그만큼 100년의식 집단일원 전체 희생의식이라거나)
+예를들어 특정 마법적 절차를 통해 귀신을 임신시키거나 귀신의 아이를 몸에 벤다거나, 악마를 소환해서 임신시키던가,
+괴물+인간형같은 모습을 창조하는것과 같은 실험이 가능한지 궁금합니다!
+
+극악의 확률이라도 될수 있는지
+이상한 형태의 이상한 존재를 만들수 있는지 궁금합니다!
+
+2.괴이와 세계수를 합칠수도 있나요? 아니면 이런것도 불가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰루? 초자연적인 존재가 뭔가요? 귀신이랑 뭔가를 하는 건 NSFW DLC의 힘이 아니라면 불가능합니다만.
+애초에 악마는 이미 있잔아...
+
+대상이 뭔지 모르겠습니다....인보케이션의 이계 존재를 말하시는 건가요?
+
+괴이랑 합치는 건 뭐든 절대 불가능합니다. 애초에 그전에 세계수한테 뿌리 펀치 맞고 죽을 확률이 99%라 봅니다만....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초자연적인 존재 창조 및 괴이와 세계수의 합치 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../생체융합/facts.html">생체융합</a>, <a href="../살점 골렘/facts.html">살점 골렘</a>, <a href="../영혼 합치기/facts.html">영혼 합치기</a>, <a href="../인신공양/facts.html">인신공양</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../능력/facts.html">능력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567068887" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567068887</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 음 그냥 생체융합으로 이것저것 다 섞고 살점 골렘 만들고 영혼도 합치고 최종적으로 인신공양으로 눈9개 달리고 잘생긴 극 초월 괴물같은걸 만들어보고싶었는데  2번에서 안될것 같네요..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220825sac2/58f851e6aff0cc194e4665b2a2ce34f6bc34ffe02cebe78f93a1e62a6407936f.jpg?expires=1777597200&amp;key=EVBbHqHV0jSdE1-kRT0Lkw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴물 창조에 대한 구체적인 아이디어를 제시하며 아쉬움을 표현하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../사자의 서/facts.html">사자의 서</a>, <a href="../현자의 돌/facts.html">현자의 돌</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../매력/facts.html">매력</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마수/facts.html">마수</a>, <a href="../종교/facts.html">종교</a>, <a href="../금기술/facts.html">금기술</a>, <a href="../인신공양/facts.html">인신공양</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../비단거미집/facts.html">비단거미집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567473958" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567473958</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저기 질문이 하나더 생겼는데요...
+만약 대규모 미친 흑마법 집단 종교에서 
+최상급 마수를 수백 번 소환하고, 이를 융합한 후 
+다른 종족과도 합쳐서, 사자의 서, 비단거미집, 현자의 돌, 
+인신공양 등 다양한 금기술을 수백 년 동안 실험한다면 이를 통해 
+극초월 괴물은 아니더라도 그에 준하는 수준의 중급 초월자나
+ 인간형의 매력적인 괴물을 만들어낼 수 있을까요????</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 안 될 건 없죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴물 생명체 창조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../의지/facts.html">의지</a>, <a href="../자아/facts.html">자아</a>, <a href="../침식/facts.html">침식</a>, <a href="../이성/facts.html">이성</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../변이/facts.html">변이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567737589" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567737589</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>확인차 물어보는 건데, &#x27;어떤 형태로도 이전 사람의 잔재나 자아가 남아 있지 않는다&#x27;는 것은 인간이 침식된다 치면 그 후 전혀 인간 모습도 아니고 어떠한 형태로든 이성이 남아있지 않아야 한다는 뜻인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>모습은 상관 없습니다! 자아를 말하는 것! 흔히 나오는 괴물로 변했지만 의지의 힘을 발휘하여 잠시나마 살의를 억제하고 전 동료들에게 도망칠 시간을 벌어주는.....요런 게 절대 불가능하다는 뜻입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 уточнение 질문입니다. &#x27;잔재나 자아가 남아 있지 않다&#x27;는 의미에 대한 구체적인 확인을 요청합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../의지/facts.html">의지</a>, <a href="../자아/facts.html">자아</a>, <a href="../침식/facts.html">침식</a>, <a href="../이성/facts.html">이성</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../변이/facts.html">변이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567737589" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567737589</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>확인차 물어보는 건데, &#x27;어떤 형태로도 이전 사람의 잔재나 자아가 남아 있지 않는다&#x27;는 것은 인간이 침식된다 치면 그 후 전혀 인간 모습도 아니고 어떠한 형태로든 이성이 남아있지 않아야 한다는 뜻인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>모습은 상관 없습니다! 자아를 말하는 것! 흔히 나오는 괴물로 변했지만 의지의 힘을 발휘하여 잠시나마 살의를 억제하고 전 동료들에게 도망칠 시간을 벌어주는.....요런 게 절대 불가능하다는 뜻입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 уточнение 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../외형/facts.html">외형</a>, <a href="../랜덤/facts.html">랜덤</a>, <a href="../괴물/facts.html">괴물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569160047" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569160047</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 침잠 이후의 외형 결정은 랜덤인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 괴물 같은 게 될 테니....랜덤이라고 봐야죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 침잠 후 외형 결정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../리치/facts.html">리치</a>, <a href="../데미리치/facts.html">데미리치</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572776181" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572776181</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸작자는 엘더 리치와 별개로 데미리치를 추가하라!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>데미리치 추가</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../몬스터/facts.html">몬스터</a>, <a href="../전리품/facts.html">전리품</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../몬스터 해체/facts.html">몬스터 해체</a>, <a href="../부산물 처리/facts.html">부산물 처리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573542690" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573542690</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 몬스터를 쓰러뜨리면 그 전리품은 직접 몬스터를 해체해야하나요?(그렇다면, 몬스터 해체업자, 부산물 처리업 같은것도 활성화되어 있는지...)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 몬스터...는 없습니다! 기본적으로요! 혹시 괴이를 말하시는 거라면 괴이 시체는 하나도 쓸데가 없어서 소각 후 폐기가 기본....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 몬스터/괴이 사냥 후 전리품 처리 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../정령/facts.html">정령</a>, <a href="../알 수 없음/facts.html">알 수 없음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579118016" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579118016</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>없긴 헌디...몬스터 융합같은거 보고 정령은 융합시키면 어찌될 지 궁금했서오...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알 수 없음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 추가 설명 및 정령 융합에 대한 궁금증입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../무덤이/facts.html">무덤이</a>, <a href="../회피기동/facts.html">회피기동</a>, <a href="../공격/facts.html">공격</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580862513" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580862513</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤을 공격하면 무덤이는 회피기동을 시도하나요, 아님 공격을 무시하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>피하겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤 공격에 대한 무덤이의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../질서와 순리/facts.html">질서와 순리</a>, <a href="../초신성/facts.html">초신성</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582664523" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582664523</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 세라프 
+
+질서와 순리
+세계의 순리와 질서에 따라,
+모든 삿된 것을 순리대로 되돌릴 수 있어.
+법칙을 거스르는 모든 존재에게 가하는 피해가 두배 증가해.
+기본적으로는 언데드와 몬스터 정도가 포함돼.
+특정한 몇몇의 괴이에게도 이 효과를 적용할 수 있어.
+
+초신성
+넌 이치와 순리의 수호자.
+신성의 주관자야.
+네 성법에 적용되는 질서의 위력이 크게 증가할 거야.
+
+질서와 순리 두배 적용이 초신성 크게 증가 안에 포함되는 거임?
+아니면 초신성으로 먼저 질서의 위력이 크게 증가하고, 거기에 더해 질서와 순리로 언데드에게는 2배인거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>더해서 두배.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 버법 님이 질문한 세라프 능력 &#x27;질서와 순리&#x27;와 &#x27;초신성&#x27;의 중첩 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../레이스/facts.html">레이스</a>, <a href="../테러 와이트/facts.html">테러 와이트</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584501989" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584501989</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.레이스에 대해 자세히 알려주실 수 있나요? 이쪽도 벤시랑 비슷한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 벤시의 고위........고위의 고위입니다. 뭐가 더 붙을 예정인데, 아직은 몰루.............
+아마 이름은 테러 와이트로 바뀔 것 같고............아, 근데 제가 레이스라는 단어를 다른 데에도 몇번 써서,
+몬가 제가 말한 거랑 다르게 묘사되는 부분이 있을 수 있습니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 레이스에 대한 질문입니다. 앞선 답변에서 벤시의 상위 존재에 대해 언급한 후의 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../좀비/facts.html">좀비</a>, <a href="../공포게임/facts.html">공포게임</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../변형/facts.html">변형</a>, <a href="../외형/facts.html">외형</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../게임 디자인/facts.html">게임 디자인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586130926" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586130926</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 원래는 한 공포게임에서 복도 앞에 등장해 눈코입에서 피와 비슷한 물질을 흘리며 빨리 나가지 않으면 익사하는 타입의 친구였는데....대가리를 떼서 다니긴뭐한거 같아서....나쁘지 않으려나...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 전 QnA에서 답했는데? 한심해~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 복도에 등장하는 공포 게임 괴물에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../환수/facts.html">환수</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../와이번/facts.html">와이번</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../설정/facts.html">설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631762307" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631762307</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에는 와이번같은, 드래곤이랑 닮았는데 드래곤은 아닌 몬스터같은게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 쵸붕이의 자유로운 설정이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관 내 몬스터 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../신비한 동물/facts.html">신비한 동물</a>, <a href="../적대자/facts.html">적대자</a>, <a href="../구분 기준/facts.html">구분 기준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_850492239" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_850492239</a></div>
+      <div class="meta-line">날짜: 2026년 02월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 예전에 이데아에는 전형적인 몬스터는 없고 하늘 고래같은 신비한 동물 정도는 있을 수 있다고 했는데, 둘을 구분하는 건 기본적으로 인간에게 적대적인 쪽을 몬스터라고 하는 거 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 구분하는 기준 같은 건 없다예요! 전형적인 몬스터는 고블린이나 오크 같은 걸 얘기한 거라 이거 빼곤 얼추 열린 부분이랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 몬스터와 신비한 동물의 구분 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../힘/facts.html">힘</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744541212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744541212</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Domination on monsters (torn souls)? Magic creation for it?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 물리적으로 힘듭니다. 하지만 수단이 하나 생기긴 할 거예요. ...</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../마수/facts.html">마수</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../이세계/facts.html">이세계</a>, <a href="../종족/facts.html">종족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770232901" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770232901</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 마수는 뭐하는 종족인가요? 자가 성장이나 수명은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 이데아 산이 아닌 이세계의 신종, 그 중에서도 몬스터로 분류될만한 것들은 싹 다 마수입니다. 종의 명칭보다는 통칭, 사실 그 중에서도 묶어부르는 명칭이죠. 실제론 다 다릅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수의 정의와 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../몬스터/facts.html">몬스터</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557648085" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557648085</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이데아에 괴이말고 전형적인 몬스터들이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 몬스터 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../몬스터/facts.html">몬스터</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557648085" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557648085</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 있다면 어느정도 있나요? 중세 판타지처럼 이동할 때 호위가 필요할정도인가요? 아니면 현대화의 바람에 휩쓸려 오지에나 있는 멸종위기종인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 몬스터는 괴이로 대체되었답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에 몬스터가 있다면 그 규모와 분포에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../종족/facts.html">종족</a>, <a href="../오크/facts.html">오크</a>, <a href="../고블린/facts.html">고블린</a>, <a href="../트롤/facts.html">트롤</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_558016108" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_558016108</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 오크, 고블린, 트롤처럼 세계관에 따라 몬스터로 나오기도 하고 지성체로 나오기도 하는 종족은 이데아에선 어떤가요? 추후 종족으로 추가할 생각이 있나요, 아니면 괴이 취급인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이데아에는 몬스터가 없습니다! 앞으로 추가 예정도 아닙니다...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 종족 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../판타지/facts.html">판타지</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../유니콘/facts.html">유니콘</a>, <a href="../하늘고래/facts.html">하늘고래</a>, <a href="../카벙클/facts.html">카벙클</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../신수/facts.html">신수</a>, <a href="../마법 나무/facts.html">마법 나무</a>, <a href="../비판타지/facts.html">비판타지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561287716" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561287716</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에 몬스터는 없다고 하셨는데
+유니콘이나 하늘고래나 카벙클 같은 판타지나 상상의 생물도 없나요?
+동물이나 식물들이 아예 비판타지인것도 낭만이 없고 설정짜기도 힘드네요. 미개척지나 세계일주하면서 만나는 신비의 동물이나 식물같은 로망 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 그런 건 있습니다! 다만 오크나 고블린 같은 게 없다는 뜻......
+
+세계수랑 괴이가 있는데 당연히 신수나 마법 나무는 차고 넘치죠!
+로망은 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 몬스터 및 판타지 생물 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../괴수/facts.html">괴수</a>, <a href="../드레이크/facts.html">드레이크</a>, <a href="../와이번/facts.html">와이번</a>, <a href="../그리폰/facts.html">그리폰</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566105919" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566105919</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에는 괴수 이외에 드레이크나 와이번, 그리폰 같은 사람을 공격하는 짐승 같은 몬스터가 존재하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 열려 있는 부분입니다만, 일단은 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 몬스터 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../마수/facts.html">마수</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../게임 세계관/facts.html">게임 세계관</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566845889" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566845889</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아엔 괴이도 있고 마수도 있는 거 같은데 이 둘의 차이점이 무엇일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마수는 그냥 몬스터입니다. 괴물은 맞는데, 섭리에 반하는 친구들은 아니죠. 그냥 포악하고 흉악한 생명체 정도이니.
+
+괴이는.....괴이한 무언가입니다. 존재하면 안 되는 무언가요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 &#x27;마수&#x27;와 &#x27;괴이&#x27;의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

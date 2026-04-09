@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>사고 속도</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>사고 속도</h1>
+
+<div class="total">총 QnA 수: 17</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../전투/facts.html">전투</a>, <a href="../사고 속도/facts.html">사고 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573062000" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573062000</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.힘 스탯이 높다면 속도도 빨라질텐데 전투하면서 완벽하게 다루려면 사고 속도도 빨라야하니 민첩도 높아야 될 것 같은데 예시로 힘 EX 강화치 30개라면 민첩은 어느정도가 되어야 하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 개인의 자유죠. 그러나 저는 S라도 충분하다고 봅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘 스탯과 민첩 스탯의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../여의/facts.html">여의</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../보구/facts.html">보구</a>, <a href="../속도/facts.html">속도</a>, <a href="../음속/facts.html">음속</a>, <a href="../사고 속도/facts.html">사고 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578488207" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578488207</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보구 &#x27;여의&#x27;의 늘어나는 속도는 얼마나 빠른가요? 사용자의 근력? 민첩? 사고 속도? 어느 것에 비례할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 정해져 있지는 않습니다만, 음속 정도로 보시면 됩니다! 그러나 고정.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보구 &#x27;여의&#x27;의 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시그마급/facts.html">시그마급</a>, <a href="../밸런싱/facts.html">밸런싱</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584111243" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584111243</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 시그마급 초능력으로 사고 속도만 증가 시킬때 몇배율까지 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>백 단위 이상! 그것만 있다면 천 배도 될듯.........아, 근데 사고하면서 행동하는 건 제외하고 밸런싱한 답변이니 참조해주세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사고 속도 증가 초능력의 최대 배율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../반사신경/facts.html">반사신경</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../능력/facts.html">능력</a>, <a href="../조종/facts.html">조종</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587379985" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587379985</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 융합 선택지로 염동력으로 조종하는 물체에 한해 민첩증가를 선택하면
+자신의 본체를 조종하는것보다 훨씬더 세밀하게 그리고 더 빠르게 조종할수 있는건가요?
+자신의 반사신경보다 염동력으로 움직이는 물체가 더 빠른수준?
+
+아님 염동력으로 물체를 조종할때만 사고속도가 올루는건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 융합 선택지 중 염동력과 민첩증가에 대한 질문입니다. 앞선 대화에서 염동력에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../강환/facts.html">강환</a>, <a href="../유사 분신/facts.html">유사 분신</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../연재/facts.html">연재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588518786" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588518786</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>강환으로 유사 분신을 생성하고 스스로와 곂쳐 사고 속도를 높이는 무공을 연재에서 만들어야...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>[연재]의 힘을 쓴다면........!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 강환을 이용한 유사 분신 생성 및 사고 속도 증가 무공에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../힘/facts.html">힘</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 효과/facts.html">스탯 효과</a>, <a href="../대체 가능성/facts.html">대체 가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606235601" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606235601</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사고 속도 증가 장점과 높은 민첩이 지닌 사고 속도 증강 효과는 세세한 차이가 더 있나요?
+없다면 특별히 사고 속도에 특화할 게 아니라면 그냥 민첩으로 커버가 되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 둘 다 있으면 더 좋은 거고, 없어도 민첩이 있다면 대체 가능한 것이죠!
+아냐가 말했듯이 몇몇 선택지는 스탯의 능력을 분할해둔 거랍니다.
+
+2. 맞아용.
+
+3. 위에서 말했듯이 있으면 더 좋습니다. 없어도 되고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사고 속도 증가와 민첩의 차이점에 대한 질문입니다. 질문자가 사고 속도 증가의 필요성에 대해 문의하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../용기/facts.html">용기</a>, <a href="../근면/facts.html">근면</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 효율/facts.html">스탯 효율</a>, <a href="../정신적 장점/facts.html">정신적 장점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606235601" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606235601</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>죄송함당 질문의 요지가 계속 바뀌네욤 아무래도 정신 스탯이 높아도 용기나 근면 같은 정신적 장점이 있으면 그에 맞게 더 최적화 되는 것처럼 민첩과 사고 속도 증가도 사고 속도 관련해서 더 큰 변화가 있는지 인쵸아 텍스트 말고도 설정상 더 차이가 있는지를 물어보려고 했습니당</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 둘 다 있으면 더 좋은 거고, 없어도 민첩이 있다면 대체 가능한 것이죠!
+아냐가 말했듯이 몇몇 선택지는 스탯의 능력을 분할해둔 거랍니다.
+
+2. 맞아용.
+
+3. 위에서 말했듯이 있으면 더 좋습니다. 없어도 되고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문의 요지가 계속 바뀌고 있음을 사과하며, 정신 스탯과 유사하게 민첩과 사고 속도 증가가 설정상 차이가 있는지 질문합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../집력/facts.html">집력</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617230187" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617230187</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력 - 집력의 설명에 &#x27;오랫동안 정신을 극도로 집중하는 것으로 네 초능력의 위력을 일시적으로 올릴 수 있어.&#x27;라고 되어 있는데 집력 속도는 사고 속도에 비례할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 집력 속도와 사고 속도의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../능력/facts.html">능력</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../집력 속도/facts.html">집력 속도</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617230187" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617230187</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1번이 맞다면 사고 속도를 가속하는 계열의 능력을 사용하면 그만큼 집력 속도가 빨라지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 &#x27;수도&#x27; 있는 겁니다. 아닐 수도 있는 거고, 사고 속도가 빨라진다고 도움이 될 초능력인지 생각해봐야 할 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사고 속도 가속 능력과 집력 속도 증가의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../힘/facts.html">힘</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../집중력/facts.html">집중력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617230187" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617230187</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위의 경우 무아지경을 가지고 있다면 더욱 사고 속도가 빨라질까요 ? 맞다면 어느정도로 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 집중력이지 사고 속도랑 관계가 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경 상태에서의 사고 속도 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../능력/facts.html">능력</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../가속/facts.html">가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622714359" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622714359</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.장점의 사고 속도 증가, 육체 개조의 사고 가속은 몇 % 정도 빠르게 해 줄까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 이런 건 느낌으로 받아들이세요. 구체적인 수치는 열여둬야 해!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사고 속도 증가 및 사고 가속의 구체적인 수치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../능력/facts.html">능력</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../과거 회상/facts.html">과거 회상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622714359" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622714359</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3번 정도는 쉽게 말하면 사고 속도에 비례한 과거 회상같은 단순한 능력이니 될 줄 알았는데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>너무 강하거나, 능력이 과하단 게 아니라, 어빌리티가 그런 게 아니라는 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;회상&#x27; 어빌리티에 대한 이전 답변에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../신앙심/facts.html">신앙심</a>, <a href="../초월/facts.html">초월</a>, <a href="../전령의 날개/facts.html">전령의 날개</a>, <a href="../성법/facts.html">성법</a>, <a href="../전이/facts.html">전이</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../마력 캐스팅 속도/facts.html">마력 캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_681152417" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_681152417</a></div>
+      <div class="meta-line">날짜: 2025년 04월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 작가는 세라프 외의 종족에 신앙심 없어도, 쵸아에서 성법으로 초월했으면 전이 이후에도 성법 쓸 수 있음?
+
+아니면 정신적 장점 신의 뜻대로로 강한 신앙심을 가지는게 아니면 쵸아 내에서 성법 골라서 초월했어도 성법 못씀?
+
+신앙심이 없어도 성법을 쓸 수 있는 세라프 빌드여도, 성법으로 쵸아 내부에서 찍은것 이상으로 성법을 성장시키려면 초월급의 신앙심이 필요함? 아니면 세라프는 거기서 예외?
+
+전령의 날개는 움직이는것 뿐 아니라 검을 휘두르는 거라던가, 사고속도라던가, 마법 캐스팅 속도같은 거에도 영향을 줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨 못 씁니다.
+
+2. 꼭 그건 아닌데, 제 힘을 내려면 신앙이 필요하긴 하겠죠.
+
+3. 세라프는 좀 예외긴 합니다.
+
+4. 그건 사고 속도까지는 뇌절인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸아에서의 성법 초월과 세라프 빌드에 대한 질문입니다. 신앙심 유무와 성법 사용 가능성, 세라프의 예외적인 경우, 전령의 날개 효과에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../능력/facts.html">능력</a>, <a href="../사고 속도/facts.html">사고 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_681152417" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_681152417</a></div>
+      <div class="meta-line">날짜: 2025년 04월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 세라프 진짜 씹간지네... 신앙이 없어도 강해질 수 있다니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨 못 씁니다.
+
+2. 꼭 그건 아닌데, 제 힘을 내려면 신앙이 필요하긴 하겠죠.
+
+3. 세라프는 좀 예외긴 합니다.
+
+4. 그건 사고 속도까지는 뇌절인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 빌드에 대한 감탄과 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../독존고검/facts.html">독존고검</a>, <a href="../시간가속/facts.html">시간가속</a>, <a href="../클락업/facts.html">클락업</a>, <a href="../오러/facts.html">오러</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../시간 능력/facts.html">시간 능력</a>, <a href="../기모으기/facts.html">기모으기</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710549083" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710549083</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 시간가속 클락업 어빌리티는, 기모으는 시간이라거나 사고속도라던가 그런걸 늘이는 대신 오러 소모량이 격렬함?
+
+시간 능력은 너무 강한 능력이라 제한이 크다던데
+
+초능력에 기모아서 쎄게 치는 시간 줄이기라던가, 독존고검 여러바퀴 회전해서 파괴력 극도로 높이는 시간 줄인다던가에 쓰려 하는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 어빌리티의 오러 소모량과 파쇄 어빌리티의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../시너지/facts.html">시너지</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../사고 질/facts.html">사고 질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_712346925" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_712346925</a></div>
+      <div class="meta-line">날짜: 2025년 06월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 스탯 설명에서 민첩이 사고의 속도를 올린다면, 지능은 사고의 질 자체를 올린다고 하는데, 그럼 민첩과 지능은 서로 시너지가 생겨서 곱연산 같은 느낌으로 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>시너지가 나는 게 맞습니다. 제곱 수준으로 불어나는 건 아니겠지만.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯(민첩, 지능) 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../가속/facts.html">가속</a>, <a href="../사고 속도/facts.html">사고 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.그럼 일단은 위에 스펙이면 대충 최대 얼마나 가속이 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 원래 사고 속도 기준으로 백배가 될 정도가 아닐까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 스펙을 가진 초능력자의 시간 가속 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

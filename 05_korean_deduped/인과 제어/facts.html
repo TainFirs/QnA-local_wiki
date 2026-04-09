@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>인과 제어</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>인과 제어</h1>
+
+<div class="total">총 QnA 수: 33</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-S/facts.html">힘-S</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572318836" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572318836</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 인과제어로 행운을 분할해서 모으는것도 가능할까요? 원래 행운은 EX지만 평소에는 B~A수준을 유지하면서 여분을 모으는 식으로 쓸때는 한번에 쓰지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....뭐 그 정도야 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과제어로 행운을 분할하여 모으는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../벽/facts.html">벽</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572424001" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572424001</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>S와 EX 사이의 벽이 굉장히 두꺼운 것 같은데 행운 S에서 충분한 시간 동안 F로 인과 제어한다면 일시적으로 EX의 벽을 뚫을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠.......시간이 충분하다면요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력치 S에서 EX로의 도약 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../마력/facts.html">마력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589584947" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589584947</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운스텟이 인과제어 이용해서 운을
+모을수 있는걸로 아는데 s급이 며칠
+모으면 ex급 운을 하루 쓸수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몇십~몇백 년?</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../플롯 아머/facts.html">플롯 아머</a>, <a href="../남극 탐사/facts.html">남극 탐사</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611094016" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611094016</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 안찍은 상태에서 인과제어로 운 조금씩 수십년 단위로 모아서 남극 탐사에서 무사히 돌아갈 수 있게 한번에 소모하면 무사히 돌아갈 확률 높아지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 보통 그런 경우에는 행운이 EX니, 안전하죠.
+플롯 아머 뚫릴 수도 있으니 전력으로 도망가시길.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐사 성공을 위한 행운과 인과제어 활용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../H스테이터스/facts.html">H스테이터스</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611094016" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611094016</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 행운 스테이터스 안찍고, 인과 제어만 찍은 뒤, 수십에서 수백년 단위로 조금씩 운을 모아 &#x27;남극 탐사에서 무사히 탈출하기&#x27;에만 몰빵하는게 베스트겠군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐사 성공을 위한 행운과 인과제어 활용에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../리치/facts.html">리치</a>, <a href="../매개체/facts.html">매개체</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../장점/facts.html">장점</a>, <a href="../소울 링크/facts.html">소울 링크</a>, <a href="../이능/facts.html">이능</a>, <a href="../누락/facts.html">누락</a>, <a href="../쵸작자/facts.html">쵸작자</a>, <a href="../저주받은 리치/facts.html">저주받은 리치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611214191" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611214191</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 매개체 고른 작가 외에도 찾아보면 매개체 단점을 가진 존재를 찾아볼 수도 있을까요?
+
+12-1. 장점 소울 링크나 인과 제어는 매개체가 손에 없어도 발동 가능한가요? 아니면 이능에 속하는 장점 개연성도 봉인?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>12. 그런 건 저주받은 리치 밖에는 없을 것이다.
+
+12-1. 본인이 알기로 그건 장점도 막힌다고 되어 있을 텐데 아닌가?
+아니라면 누락이거나, 쵸작자 찐빠다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매개체와 장점에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../운명/facts.html">운명</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../생사경/facts.html">생사경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 B~A가 인과제어로 수십년 동안 운 축적했다가 생사경의 단초를 얻는 것에 한번에 사용하면 결정적인 힌트 얻기 가능할까요? 그것만으로 운명급은 무리겠지만 그걸 여러번 반복하면서 운명급이라는 탑을 쌓아나가는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>16. 행운 A 따위가 어떻게 운명의 경지에 영향을 줄 수 있겠는가 휴먼?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;행운&#x27; 스탯과 &#x27;인과제어&#x27;를 통해 생사경의 단초나 운명급 경지에 도달하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../불운/facts.html">불운</a>, <a href="../사고/facts.html">사고</a>, <a href="../재해/facts.html">재해</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../입양/facts.html">입양</a>, <a href="../남극 탐사/facts.html">남극 탐사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과 제어의 불은은 어느정도 제한이 가능한가요? 집이 불타고, 사고가 일어나는 정도의 불운이 아니라 소소하게 뽑기 운이 나빠지고, 길가다 머리 위로 화분이 떨어지거나 하는 정도의 사소한 불운 정도로요
+아벨 입양하고, 남극 탐사 무사귀환을 위해 수십년 단위로 운 모아서 무사귀한 한정 행운 Ex까지 모으고 남극탐사 가려 했는데, 아벨 입양했는데 집이 불타고 부모자식끼리 외출 나갔는데 사고가 덮치고... 너무 슬프짆아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 어느 정도의 행운을 억제하느냐에 달린 문제인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;인과 제어&#x27;를 통해 불운의 강도를 조절하거나 제한하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../증오/facts.html">증오</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>45. 컨디션 좋은 날에서, 싸우는 날에는 항상 컨디션이 가장 좋고 컨디션이 나쁜 날에는 싸울 일이 아예 없어지려면 스탯 몇정도의 행운이 필요함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>45. 상대에 따라 확확 바뀌는데, 초월자 같은 경우 인과를 제어하는 행운에 면역이 점차 생기기 때문에 증오 같은 녀석를 기준으로는 최소 S가 맞다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장점 &#x27;컨디션 좋은 날&#x27;과 행운 스탯의 관계에 관한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../종족/facts.html">종족</a>, <a href="../자식/facts.html">자식</a>, <a href="../장생종/facts.html">장생종</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615965924" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615965924</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 제로 작가랑 백도흑도가 아이를 낳는다면 매우 드문 확률로 드래곤 블러드가 나온다고 말씀하셨던 것 같은데, 행운 스텟을 개방하지 않았을 때 기준, 얼마 정도의 행운을 비축하면 인과제어를 통해 자식의 종족을 드래곤 블러드로 고정시킬 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 흠..........이건 디테일한 질문이네요! 많은, 장생종을 기준으로도 아주 긴 시간이다, 라고 할 수 있을 정도의 시간은 있어야 시도라도 해볼 수 있지 않을까..............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 블러드 출산 확률과 행운 스텟에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../운/facts.html">운</a>, <a href="../남극 탐사/facts.html">남극 탐사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616483590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616483590</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11-2. 인과제어로 모은 운을 사용하는건 남극 탐사 출발 전에 무사히 돌아오는것에 미리 써두면 되나요, 아니면 출발해서 베이스캠프 설치하고 주변 조사하다가 경보기 울려서 도망칠 때에 써야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11-2. 이건 자유롭게 상상해라 쵸붕.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과제어로 모은 운을 남극 탐사의 어느 시점에 사용하는 것이 효율적인지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../흑도/facts.html">흑도</a>, <a href="../분탕/facts.html">분탕</a>, <a href="../억까/facts.html">억까</a>, <a href="../어그로/facts.html">어그로</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617011239" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617011239</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 행운 ex로 인과제어로 s정도로낮추고 여분은 모으며
+
+분탕치는식으로 흑마탑에 밑도끝도없는 억까를 선사하다
+
+선악대전때 난입해서 수십년치 행운을 몽땅 쏟아내며
+
+&#x27;그동안 니 일 망친거 나야 흑도쉐꺄&#x27; 박아주면
+
+흑도 목 날아가는 순간까지-어차피 행운처맞고 가드못하겠지만- 이성잃고 발광하게 어그로가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 쵸붕이 하기에 달렸죠.
+다만 충분히 할 수 있는 일인 것 같다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑에 대한 억까와 선악대전 난입 시나리오에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘/facts.html">힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626551218" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626551218</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.이전에 마력 EX를 절반으로 나누면 S+5라는 답변을 봤었는데 인과 제어 장점으로 행운을 절반으로 나눠서 S+5만큼의 행운을 계속해서 모아두고 나머지 S+5에 행운의 부적으로 +1해서 EX 상태 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 당연히 안 되죠. 핫하 죽어라 빌드.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 능력치와 인과 제어 장점, 행운의 부적 조합에 대한 질문입니다. 마력 EX에 대한 이전 답변이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629896598" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629896598</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 행운 A에 인과 제어로 평시에 불운한 수준이 아니라 행운 B로 다니다가 한 번에 모은 행운을 사용하는 것도 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 그럴 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 A와 인과 제어를 이용한 행운 B 활용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법사용 능력/facts.html">마법사용 능력</a>, <a href="../운/facts.html">운</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632102414" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632102414</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과제어로 운 모아서 피의 운명으로 마법사용 능력 얻을 확률을 높일 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 능력 획득 확률에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운의 부적/facts.html">행운의 부적</a>, <a href="../불행/facts.html">불행</a>, <a href="../행운/facts.html">행운</a>, <a href="../운/facts.html">운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632295973" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632295973</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 인과 제어로 운 모으면서 닥쳐오는 불행 행운의부적으로 어느정도 상쇄 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 인과 제어로 딱 평범한 수준까지 운을 내렸다면, 불운도 평범하게 찾아올 테고,
+행운의 부적이 있다면 최종적으로 좀 운이 좋은 사람이 되겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과 제어와 행운의 부적에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../행운의 부적/facts.html">행운의 부적</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633948144" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633948144</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 스탯을 상승시킬 수 있는 방법은 어떤 것이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재로써 명확한 건 네 개.
+
+1. 히든 스탯: 행운 선택
+
+2. 초능력
+
+3. 아이템 행운의 부적
+
+4. 인과 제어를 이용한 행운 저축-일시적</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 행운 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../페름/facts.html">페름</a>, <a href="../괴이대침공/facts.html">괴이대침공</a>, <a href="../남극이/facts.html">남극이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_661836043" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_661836043</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 페름 인과삭제하면 괴이대침공에도 페름 못나온다는데
+
+남극이가 금역 밖에서 페름놈아 나와서 일해라 하면서 주먹질해도 인과삭제 하면 페름이 괴이대침공 참여할 일은 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거의 없다. 하지만 그렇게까지 한다면 깨지긴 할 텐데.........인과 제어라서 그 상황이 안 오는 게 정설.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름의 인과삭제와 괴이대침공 참여 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_661836043" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_661836043</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과제어 성능 쩔어...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거의 없다. 하지만 그렇게까지 한다면 깨지긴 할 텐데.........인과 제어라서 그 상황이 안 오는 게 정설.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_661917162" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_661917162</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 행운 B/A를 인과제어로 행운 E까지 내리고, 행운 S만큼의 운을 모으려면 각각 몇년 정도 모아야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>복잡해! 넘긴다. S는 몇십년에서 몇백년이라 답한 적이 있음.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 능력치에 대한 질문입니다. 행운 B/A를 E로 낮추고 S를 모으는 데 걸리는 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력/facts.html">능력</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664150289" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664150289</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 행운 S를 인과제어로 F로 낮춰서 Ex급 한번 발동하려면 20년 이상이랬는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아니 몇십년이지 20년이라고 한 적은 없는데..........
+어쨌든 행운 EX가 너무 강하니까 그렇다고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 S를 인과제어로 낮춰 Ex급을 발동하는 데 필요한 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../행운/facts.html">행운</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../마력/facts.html">마력</a>, <a href="../신/facts.html">신</a>, <a href="../능력/facts.html">능력</a>, <a href="../격상/facts.html">격상</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825141904" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825141904</a></div>
+      <div class="meta-line">날짜: 2025년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.주인공을 찍었을때는 다른건 올라가는 방식이 이해되는데 매력이나 행운은 어떤 방식으로 올려야 할까요?
+인과제어를 사용하여 행운을 다루는 연습?
+매력은 환골탈태를 통한 외모 변화?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>매력은 존재감과 영향력의 부분에서, 행운은.....뭐 사실상 거진 없다고 보는 것이.......이건 신이나 격상의 존재에게 권능을 받거나 그런 쪽이 가장 직관적이지 않나 싶네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공 스탯을 올리는 방식 중 매력과 행운을 올리는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../매력/facts.html">매력</a>, <a href="../힘 조절/facts.html">힘 조절</a>, <a href="../기습의 달인/facts.html">기습의 달인</a>, <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../회광반조/facts.html">회광반조</a>, <a href="../딱 한 걸음 차이/facts.html">딱 한 걸음 차이</a>, <a href="../무기 링크/facts.html">무기 링크</a>, <a href="../완전무결/facts.html">완전무결</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../약점/facts.html">약점</a>, <a href="../치명적 약점/facts.html">치명적 약점</a>, <a href="../약화 물질/facts.html">약화 물질</a>, <a href="../강제 묵언수행/facts.html">강제 묵언수행</a>, <a href="../과통증/facts.html">과통증</a>, <a href="../저항불가/facts.html">저항불가</a>, <a href="../근손실/facts.html">근손실</a>, <a href="../불결/facts.html">불결</a>, <a href="../만만함/facts.html">만만함</a>, <a href="../골다공증/facts.html">골다공증</a>, <a href="../소란스러움/facts.html">소란스러움</a>, <a href="../수분 부족/facts.html">수분 부족</a>, <a href="../둔재/facts.html">둔재</a>, <a href="../사고뭉치/facts.html">사고뭉치</a>, <a href="../이능 통제 이상/facts.html">이능 통제 이상</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../맞서 싸워!/facts.html">맞서 싸워!</a>, <a href="../잔병치레/facts.html">잔병치레</a>, <a href="../졸려/facts.html">졸려....</a>, <a href="../기면증상/facts.html">기면증상</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../마력 분해/facts.html">마력 분해</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../누수/facts.html">누수</a>, <a href="../밑 빠진 독/facts.html">밑 빠진 독</a>, <a href="../노화되는 신체/facts.html">노화되는 신체</a>, <a href="../빈혈/facts.html">빈혈</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../수상한 미소/facts.html">수상한 미소</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../매력-EX/facts.html">매력-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714641250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714641250</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. &quot;증오가 어디있는지는 모른다, 내부 구조또한 모른다
+
+하지만 최종적으로 모두 죽이면 되는것이다!!!!&quot;
+
+라며 네크로폴리스를 내부에서 다 때려 부수는 놈 과
+
+
+밖에서 칼질하는 아일란
+
+
+증오는 둘중 누굴먼저 죽이려 듬?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. &#x27;일단 2대1은 ㅈ될 것 같으니 혼자 있는 저 무친놈부터 죽여야지&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 등장인물(증오)의 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769601029" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769601029</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 인과 제어는 일시적으로 중단했다가 다시 할 수 있음? 사용하진 않은 채 잠깐 원래 운으로 있다가 다시 모으는 식으로.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 되죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과 제어 능력의 사용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../운 축적/facts.html">운 축적</a>, <a href="../운 조절/facts.html">운 조절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558495140" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558495140</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과 제어의 운을 축적하는 정도는 조절 가능하나요? 행운 C급 일때 E급 정도의 운만 찾아오게 하고 나머지 운은 축적하거나 하는 식으로요
+
+운을 축적하다가 중간에 사용하지는 않은 채로 축적만 멈춰 두고 나중에 다시 축적을 시도하는건 가능하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 1. 가능합니다!
+
+2. 가능합니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../마력/facts.html">마력</a>, <a href="../운명/facts.html">운명</a>, <a href="../자기증강계열/facts.html">자기증강계열</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559799521" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559799521</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2 내가 그것을 원한다가 인과나 운명도 비틀수 있다고 했는데 자기증강계열에는 쓸모가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그쪽은 운명을 바꾼다거나, 염동력으로 시간 같은 것까지 끌어당겨서 느리게 한다거나, 하는 용도이기 때문에
+자기 증강 계열하고는 딱히 궁합이 안 맞는 편이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;내가 그것을 원한다&#x27; 능력의 활용처에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../이능/facts.html">이능</a>, <a href="../즉결심판/facts.html">즉결심판</a>, <a href="../마법/facts.html">마법</a>, <a href="../서술/facts.html">서술</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562700792" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562700792</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아오린씨 강하네요....
+다른 개연성이라면 이능이 약화될 만한 상황이 조성되어 있어야 한다는 뜻인가요?
+이능이라면 즉결심판이 꽂혀있다던가 행운이라면 인과 제어 등으로 행운을 상쇄시킨다던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 그냥 이런 느낌입니다. &#x27;만전 상태의 마법사가 나타났다!&#x27; -&gt; &#x27;만전 상태였던 마법사가 나타났다! 왠지 모르겠지만 서클 과부하가 걸린듯하다!&#x27; 처럼 일단 서술이 이어지긴 해야 된다는 뜻입니다. 사실 중요한 건 아니고 말만 된다면 가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술 개변 능력에 대한 추가 질문입니다. 앞선 질문에서 서술 개변으로 이능을 무력화하는 것이 가능한지에 대한 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../폐름/facts.html">폐름</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../잔혹동화/facts.html">잔혹동화</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565368313" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565368313</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.행운S 찍고 인과제어로 계속 쌓아두다가 폐름이나 꽃무덤 같이 잔혹동화급 괴이 상대할때 사용하면 유의미한 도움이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 행운은 늘 도움이 되죠. S급이라면 더더욱요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 능력치와 괴이 상대 시 활용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../인과조절/facts.html">인과조절</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566448315" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566448315</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 치트키는 인과조절이 상시패시브나 다름없어서
+인과조작도 필요없다는거신가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>행운 EX에 대한 질문은 저도 답변할 수가 없습니다.......어디까지 가능하나 모르기 때문...........근데 행운 EX만 해도 최상위 초월자는......이길 수 있을걸요.....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과조절 치트키가 상시 패시브와 유사하다는 전제 하에 인과조작의 필요성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 묵히기/facts.html">스탯 묵히기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568174661" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568174661</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 누가 행운 A를 인과제어로 C정도로 낮춘 뒤에 1~2년 묵혔다 한번에 쓰면 행운 S정도로 쓸 수 있다던데 사실인가?
+
+2. 아니라면 S급의 행운을 쓸려면 A를 몇년정도 묵혀야 하는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. F로 낮추셔야 할 겁니다. 한순간이라면 됨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 능력의 레벨 조정 및 사용 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568434135" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568434135</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과제어로 모은 행운들을 찔끔찔끔 쓸 수 있나요?
+아니면 인과제어 풀자마자 강제로 행운이 몰아닥쳐 오는 식인가요?
+
+예) 아 오늘 최애캐 가챠 픽업인데 오늘만 인과제어 풀고 원래의 행운으로 돌아가야지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......일단 쓰기로 했으면 한 번에 써야하지만, 축적할지 말지, 다시 돌아갈지는 자유입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과제어 능력의 행운 사용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../행운-F/facts.html">행운-F</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569080463" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569080463</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 인과제어로 행운 S급을 F급으로 내려서 축적하고, 그게 EX급의 성능을 내기 위해선... 얼마나 걸릴까..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠........100년?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과제어와 행운 수치에 대한 질문입니다. 행운 S급을 F급으로 낮추는 데 걸리는 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../별첨/facts.html">별첨</a>, <a href="../스택/facts.html">스택</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569111861" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569111861</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이전에 행운ex 빔 물어봤었는대
+
+행운을 ex에서 s로 낮춘만큼 인과제어로 모으고
+
+서술개변과 별첨을 더한다면
+
+몇개의 별첨을 모아야 
+
+이전의 60년 스택+서술개변+별첨빔과 맞먹을수있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 서술개변이 껴있으니 아주 한참이요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운ex 빔과 관련된 질문이며, 행운 수치 조정, 인과제어, 서술개변, 별첨 등의 구체적인 조건이 언급되었습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

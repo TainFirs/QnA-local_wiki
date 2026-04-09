@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">완성  ·  완결성</div>
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../음식/facts.html">음식</a>, <a href="../재료/facts.html">재료</a>, <a href="../완성/facts.html">완성</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584545425" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584545425</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 또한 재료를 넣는다면 어느정도 시간이 지나야 음식이 완성되어 나오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 10분에서 최대 한 시간 정도!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음식 제조기의 크기와 조리 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../언데드/facts.html">언데드</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../자연발생/facts.html">자연발생</a>, <a href="../완성/facts.html">완성</a>, <a href="../불안정/facts.html">불안정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=5#c_587958291" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=5#c_587958291</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.자연발생한 언데드는 네크로맨시로 제작한 언데드보다 어딘가 불안정하다던가 하는 문제가 있나요, 아니면 일단 완성만 되면 둘 다 똑같나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단 완성이 제대로 된다면 똑같습니다. 물론 완성이 제대로 되기 어렵기 때문에 대부분 하자가 생깁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연발생 언데드와 네크로맨시 제작 언데드의 완성도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../미완성/facts.html">미완성</a>, <a href="../완성/facts.html">완성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557021306" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557021306</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하아하 미완성 기준이였군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 완성 기준으로는 패스파인더가 더 셀걸요. CYOA에 나온 패스파인더는 미완이라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패스파인더의 완성도에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../무기술/facts.html">무기술</a>, <a href="../만상의 만물/facts.html">만상의 만물</a>, <a href="../어빌 만상/facts.html">어빌 만상</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../완성/facts.html">완성</a>, <a href="../일격/facts.html">일격</a>, <a href="../경지/facts.html">경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611455610" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611455610</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 3. 만약 운명급에 달한다면 완성 무기술 만상의 만물과 어빌 만상(무기 하나가 모든 무기의 형상을 띔)을 이용한 모든것을 담은 일격을 할 수 있을까요? 아님 이건 운명 이상?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도는 해당 경지의 범위 내에 있을 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 경지에 도달했을 때 가능한 기술에 대한 질문입니다. &#x27;만상&#x27;이라는 기술과 관련된 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../초월/facts.html">초월</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../검술/facts.html">검술</a>, <a href="../완성/facts.html">완성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632756398" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632756398</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>패스파인더가 10% 미완성 검술인데 창조력 1이면
+
+완성 패스파인더는 창조력 10짜리 검술임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>진짜 완성본이라면 초월의 틀을 벗어난 정도니 굳이 따지면 그 정도라고 봐도 될 겁니다.
+
+근데 사실 옳은 기준은 아니니 일단 이걸 기준으로 볼 필요는 없음!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패스파인더의 미완성도와 창조력에 따른 완성된 검술의 창조력 수치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../기술/facts.html">기술</a>, <a href="../미완성/facts.html">미완성</a>, <a href="../완성/facts.html">완성</a>, <a href="../공격력/facts.html">공격력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669790155" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669790155</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아, 10%인 시점에서도 공격력으로는 원탑?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것은 또 아닌 것. 미완성인 대신에 완성만 한다면 더 격이 높은 기술이라고 보시면 됩니다. 그것 자체에 메리트가 있는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패스파인더의 공격력에 대한 이전 대화에 이은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../작가/facts.html">작가</a>, <a href="../작가의 힘/facts.html">작가의 힘</a>, <a href="../전차원/facts.html">전차원</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../힘 성장/facts.html">힘 성장</a>, <a href="../완성/facts.html">완성</a>, <a href="../한계/facts.html">한계</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_734010213" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_734010213</a></div>
+      <div class="meta-line">날짜: 2025년 07월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그게 안된다고는 안하네?? 전차원을 이데아에 통합시켜서 하나로 만들면 작가의 힘도 그만큼 강해져요? 그러니까, 작가로서의 힘이 성장할수도 있음?? 
+
+작가의 힘은 이미 완성된 힘이라는 언급이 있었는데 완성이랑 한계는 다른거니까 성장할 수도 있나...? 원래도 존나 센 힘이라 그런지 너무 당연하게 작가의 힘도 성장할 수 있을거라고는 생각 못했네</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230804sac/7baf0c962b56c1d5ed925caacaa3c7434919aca2742c15694bcc83da7d887fe1.png?expires=1777597200&amp;key=TdXtiJaoB3GN9rFCEh0ImQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가의 힘의 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../비현실적 현실 CYOA/facts.html">비현실적 현실 CYOA</a>, <a href="../완성/facts.html">완성</a>, <a href="../choose your own adventure/facts.html">choose your own adventure</a>, <a href="../이후의 이야기/facts.html">이후의 이야기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559036719" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559036719</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 같은거는 커녕 모조품이라 창의력의 낭비군요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비현실적 현실 CYOA는 너무 현재의 완성만 보고 달릴 필요는 없을 겁니다.
+물론 그렇다면 좋겠지만, 쵸아는 choose your own adventure니까요. 이후의 이야기가 한참은 더 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 이후, 게임 진행에 대한 조언입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../CYOA/facts.html">CYOA</a>, <a href="../비현실적 현실/facts.html">비현실적 현실</a>, <a href="../완성/facts.html">완성</a>, <a href="../선택/facts.html">선택</a>, <a href="../이후 이야기/facts.html">이후 이야기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559036719" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559036719</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 다른 CYOA를 할때는 이걸로 캐릭터가 완성된다고 생각하니까 느낌이 또 다르네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비현실적 현실 CYOA는 너무 현재의 완성만 보고 달릴 필요는 없을 겁니다.
+물론 그렇다면 좋겠지만, 쵸아는 choose your own adventure니까요. 이후의 이야기가 한참은 더 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 이후, 게임 진행에 대한 조언입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../비현실적 현실/facts.html">비현실적 현실</a>, <a href="../CYOA/facts.html">CYOA</a>, <a href="../완성/facts.html">완성</a>, <a href="../이후의 이야기/facts.html">이후의 이야기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559036719" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559036719</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 앗, 아아…</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비현실적 현실 CYOA는 너무 현재의 완성만 보고 달릴 필요는 없을 겁니다.
+물론 그렇다면 좋겠지만, 쵸아는 choose your own adventure니까요. 이후의 이야기가 한참은 더 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 이후, 게임 진행에 대한 조언입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../비현실적 현실/facts.html">비현실적 현실</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../CYOA/facts.html">CYOA</a>, <a href="../완성/facts.html">완성</a>, <a href="../이야기/facts.html">이야기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559036719" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559036719</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. &amp; 5. 혹시나가 역시나군요. 단점이 무섭거나 해서 피하려고 하면 제로는 손해에 가깝군요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비현실적 현실 CYOA는 너무 현재의 완성만 보고 달릴 필요는 없을 겁니다.
+물론 그렇다면 좋겠지만, 쵸아는 choose your own adventure니까요. 이후의 이야기가 한참은 더 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 이후, 게임 진행에 대한 조언입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../열정/facts.html">열정</a>, <a href="../체력/facts.html">체력</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../작업 과정/facts.html">작업 과정</a>, <a href="../창작/facts.html">창작</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../자기 세뇌/facts.html">자기 세뇌</a>, <a href="../어려움/facts.html">어려움</a>, <a href="../완성/facts.html">완성</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../아이디어/facts.html">아이디어</a>, <a href="../구조/facts.html">구조</a>, <a href="../갈아엎기/facts.html">갈아엎기</a>, <a href="../자기 암시/facts.html">자기 암시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568659131" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568659131</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하.......음. 이건 개인적인 생각인데, 결국 다 심적인 걸로 극복이 되더라구요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저도 만들면서 진짜진짜 하기 싫은 부분이 많았어요. 하다가 엎은 적도 많았고.......비현현의 몇몇 부분은 구조가 네다섯 번은 갈아엎어졌죠.
+
+특히 제일 힘든 건 명확하지 않은 부분을 만들 때였습니다. 여기에 뭔가를 넣어야 하는데 뭘 넣을지 확신도 안 들고, 일단 작업을 하긴 하는데 의구심은 들고, 그러니 당연하게 아이디어도 안 나오고.....결국 하루종일 머리만 아프고 진척은 하나도 안 된 적이 꽤 있었죠. 
+
+심지어 다음날 보니까 별로 있을 필요도 없는 부분처럼 보이더라구요? 그래서 한숨을 내쉬고 어제 한 작업을 다 지워버린 적도 많고요.
+
+그런데 참 신기한 게, 그렇게 하루 하고 나면 무조건 해결법이 생기더라고요? 그것도 보다 깔끔하고 쉬운 해결책이요. 하루동안 노력한 작업물은 그냥 델리트 키 하나로 사라졌는데, 또 결과적으로 보면 하루동안 노력해서 작업물이 나온 셈이 되니.....아이러니하죠.
+
+그러다 보니까 하기 싫거나, 힘든 순간이 닥치면 이런 생각이 듭니다. 이 순간만 버티면 완성이나 다름없는 거라는 생각이요. 왜냐면 실제로 그래왔고, 앞으로도 그렇게 만들면 되는 거잖아요? 결국 다 이런 식으로 이겨내서 완성작까지 냈으니.....
+
+애초에 제가 뭐 대단한 재능이 있는 것도 아닌데, 그냥 열정이랑 자기 세뇌 같은 걸로 만든 게 비현현입니다. 하지만 비현현은 많은 사랑을 받게 되었잖아요?
+
+그러니까 이젠 하고자 하면 할 수 있다는 느낌이 듬.....그래서 작업 속도가 느릴 수가 없는 것 같아요.
+
+.....물론 이건 제가 시간도 많고, 컨디션도 좋아서 그런 거긴 합니다! 피곤하면....이건 체력이라 어쩌기 힘들죠............하지만 체력 문제도 정신적인 게 어느 정도는 도움이 되더라고요! 밤새해도 쌩쌩한 적 많았고......물론 북한식 정신론 마냥 아예 신경 안 쓰면 미친 거지만요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 작업 방식에 대한 공감과 자신의 경험을 공유하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../열정/facts.html">열정</a>, <a href="../체력/facts.html">체력</a>, <a href="../작가/facts.html">작가</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../글쓰기/facts.html">글쓰기</a>, <a href="../창작 과정/facts.html">창작 과정</a>, <a href="../심리적 어려움/facts.html">심리적 어려움</a>, <a href="../자기 세뇌/facts.html">자기 세뇌</a>, <a href="../완성/facts.html">완성</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../메타/facts.html">메타</a>, <a href="../자기 극복/facts.html">자기 극복</a>, <a href="../아이디어/facts.html">아이디어</a>, <a href="../구조/facts.html">구조</a>, <a href="../갈아엎기/facts.html">갈아엎기</a>, <a href="../피로/facts.html">피로</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568659131" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568659131</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>확실히 내가 원하는 그 부분을 쓸 때면 그런 느낌이긴 하지. 누워 있더라도 머릿속에서 이야기의 다음 부분이 떠오르고, 이것만 쓰고 잘까 하다가 새벽을 넘어간 게 한두 번도 아니고.
+하지만 글이라는 건 심력을 많이 잡아먹는 일이니까. 쓰다가 피곤해지면 멍하니 있으면서 유튜브나 보게 되더라.
+
+그런 느낌으로 잘 써지거나 못 써지거나 하는 시기가 왔다갔다 하는데, 길다면 긴 그 많은 분량을 다 쓸 동안 쉬지 않고 할 수 있었단 게 대단하다 싶어.
+물론 html 태그라거나 기술적으로 필요한 더미 선택지 같은 게 있으니 실질 분량은 말하는 것만큼 많진 않겠지만, 그래도 여태껏 쵸챈에서 나왔던 그 누구보다도 많은 것을 단시간만에 만들었으니까.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.......음. 이건 개인적인 생각인데, 결국 다 심적인 걸로 극복이 되더라구요.
+
+저도 만들면서 진짜진짜 하기 싫은 부분이 많았어요. 하다가 엎은 적도 많았고.......비현현의 몇몇 부분은 구조가 네다섯 번은 갈아엎어졌죠.
+
+특히 제일 힘든 건 명확하지 않은 부분을 만들 때였습니다. 여기에 뭔가를 넣어야 하는데 뭘 넣을지 확신도 안 들고, 일단 작업을 하긴 하는데 의구심은 들고, 그러니 당연하게 아이디어도 안 나오고.....결국 하루종일 머리만 아프고 진척은 하나도 안 된 적이 꽤 있었죠. 
+
+심지어 다음날 보니까 별로 있을 필요도 없는 부분처럼 보이더라구요? 그래서 한숨을 내쉬고 어제 한 작업을 다 지워버린 적도 많고요.
+
+그런데 참 신기한 게, 그렇게 하루 하고 나면 무조건 해결법이 생기더라고요? 그것도 보다 깔끔하고 쉬운 해결책이요. 하루동안 노력한 작업물은 그냥 델리트 키 하나로 사라졌는데, 또 결과적으로 보면 하루동안 노력해서 작업물이 나온 셈이 되니.....아이러니하죠.
+
+그러다 보니까 하기 싫거나, 힘든 순간이 닥치면 이런 생각이 듭니다. 이 순간만 버티면 완성이나 다름없는 거라는 생각이요. 왜냐면 실제로 그래왔고, 앞으로도 그렇게 만들면 되는 거잖아요? 결국 다 이런 식으로 이겨내서 완성작까지 냈으니.....
+
+애초에 제가 뭐 대단한 재능이 있는 것도 아닌데, 그냥 열정이랑 자기 세뇌 같은 걸로 만든 게 비현현입니다. 하지만 비현현은 많은 사랑을 받게 되었잖아요?
+
+그러니까 이젠 하고자 하면 할 수 있다는 느낌이 듬.....그래서 작업 속도가 느릴 수가 없는 것 같아요.
+
+.....물론 이건 제가 시간도 많고, 컨디션도 좋아서 그런 거긴 합니다! 피곤하면....이건 체력이라 어쩌기 힘들죠............하지만 체력 문제도 정신적인 게 어느 정도는 도움이 되더라고요! 밤새해도 쌩쌩한 적 많았고......물론 북한식 정신론 마냥 아예 신경 안 쓰면 미친 거지만요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 글쓰기 경험에 대한 공감과 자신의 경험을 공유하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../지능/facts.html">지능</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../능력 발전/facts.html">능력 발전</a>, <a href="../완결성/facts.html">완결성</a>, <a href="../전투 경험/facts.html">전투 경험</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../전투 재능/facts.html">전투 재능</a>, <a href="../경우의 수/facts.html">경우의 수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586848117" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586848117</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전투신재는 선택을 잘하는 능력이라 봐서, 발전은 제일없는쪽이라고 생각했음.
+
+이미 최고, 슈퍼컴퓨터급 최적의 판단을 내리고 있는건데, 발전의 여지가 없는 완결함인거지,
+
+왜냐하면 가진 기술폭내에서만 낼수있고, 상황에 최적화된 기술을 정확히 내는 기술을 이미 갖춘거니까... https://arca.live/b/cyoa/116917131 -
+전투 재능이 신재라면 전투 재능이 없는 경우 보다 더 양질의 전투 경험을 쌓고 경험만으로 전투 신재에 닿은 아일란보다 더 나아갈 수 있을 거라고 생각했는데, 듣고 보니 위에 의견도 일리가 있는 것 같아서 질문 드립니다
+
+전투 신재가 있다면 이 이상으로 나아가기는 어려운 완결성에 가까운 영역에 도달할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 전투를 그런 시각으로 보는 것도 틀린 것은 아니죠! 
+
+다만 실제 싸움은 턴제가 아니고, 애초에 경우의 수를 차마 계산하지도 못 할 정도로 방대하지 않습니까?
+저는 더 나아갈 여지가 있다고 생각합니다! 애초에 완전/완결에 달하는 능력은 없도록 생각하는 중이기도 하고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투 신재의 발전 가능성에 대한 질문입니다. 앞선 대화에서 전투 신재의 정의와 아일란의 사례에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

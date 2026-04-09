@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">집중  ·  집중력  ·  집중도</div>
+<div class="total">총 QnA 수: 39</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../독자/facts.html">독자</a>, <a href="../작가/facts.html">작가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../집중/facts.html">집중</a>, <a href="../대화/facts.html">대화</a>, <a href="../독서/facts.html">독서</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572155510" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572155510</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>책이라는 세계도 읽으면서 이데아도 주시중이고 작가한테 말도 걸고 한번에 전부 하는거군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 할 수 있는데, 그걸 동시에 다 하지는 않을 거예요! 글을 읽을 때면 글에만 집중하고 싶어할 겁니다! 대화할 때는 대화에만 집중하고요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 여러 활동을 동시에 할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../있을 수 없는 것/facts.html">있을 수 없는 것</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../집중/facts.html">집중</a>, <a href="../내가 원한다/facts.html">내가 원한다</a>, <a href="../인과반동 차단/facts.html">인과반동 차단</a>, <a href="../시간/facts.html">시간</a>, <a href="../이능 왜곡/facts.html">이능 왜곡</a>, <a href="../능력 레벨/facts.html">능력 레벨</a>, <a href="../개사기/facts.html">개사기</a>, <a href="../파워 밸런스/facts.html">파워 밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579083005" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579083005</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현실왜곡 계열 생각보다 쓰레긴건가요.... 오메가+집중 2개+내가 원한다+있을 수 없는 것+인과반동 차단 찍었는데 시간 못 쓰면 현실왜곡 중에 어떤 개념이 시간보다 이능 왜곡이 쉬운가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>반대로 보셔야죠. 이게 되면 개사기잔아....그걸로 못 이기는 인연이 있는지 모르겠습니다.
+
+그냥 원하시는 수준이 너무 오버 파워인 것! 적당히 본인에게만 써도 어마어마한 효용을 발휘할 겁니다.
+
+아무리 공격을 맞아도 시간을 돌려서 다 회복하거나, 허공을 벤 다음에 3초 이후 이 허공의 시간을 3초 전으로 돌려서 시간차로 허공 베기를 쓴다거나.....이미 엄청 좋은데요......
+
+어쨌든 말씀하시는 이능 왜곡이 정확히 뭔지는 모르겠지만, 이미 충분히 좋으니 그냥 이거 쓰셔도 될 겁니다. 말씀하신 선택지라면 여기서 보다 더 좋은 거고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실 왜곡 계열 능력의 성능과 시간 왜곡보다 쉬운 왜곡 개념에 대한 질문입니다. 오메가, 집중, 내가 원한다, 있을 수 없는 것, 인과반동 차단 등의 선택지가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../자아의 거울 파편/facts.html">자아의 거울 파편</a>, <a href="../낡고 헤진 검/facts.html">낡고 헤진 검</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584213468" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584213468</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 무아지경/정신EX로 정신EX로 강하면서 단 한가지 적을 죽인다에 순수하게 집중한 의지면 낡고 헤진 검 풀로 활용 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 쉽게 말할 수 있는 경지가 아닙니다. 자아의 거울 파편과 비슷한 수준임........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력과 집중력을 활용한 낡고 헤진 검 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../집중/facts.html">집중</a>, <a href="../벽을 꿰뚫어보기/facts.html">벽을 꿰뚫어보기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604771155" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604771155</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. 감각 EX는 집중하면 원자의 움직임도 볼 수 있는데 그렇다면 혹시 집중하면 벽을 꿰뚫어보거나 하는 일도 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-1. 그거야 여러 수단으로 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감각 EX의 능력 확장 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../다중 캐스팅+/facts.html">다중 캐스팅+</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../캐스팅 패널티/facts.html">캐스팅 패널티</a>, <a href="../정신적 용량/facts.html">정신적 용량</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609400257" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609400257</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 민첩이 EX+20쯤되도 4중 다중 캐스팅은 불가능하겠지? 그럼 남는 정신적 용량으로 9서클 마법을 다중 및 멀티플 캐스팅한다거나 마법 사용 능력 &#x27;다중 캐스팅+&#x27;로 3중 다중 캐스팅을 해서 캐스팅 패널티를 받아도 다른 마법사보다 캐스팅이 빠르다거나 하는 식의 이득이 최선인걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그러면 그냥 정신을 집중해서 마법을 빨리 끝내버리고 또 다음 마법을 연산하거나 하는 것이 맞긴 하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 스탯과 다중 캐스팅에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력 스톡/facts.html">마력 스톡</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611130317" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611130317</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신체적 장점 &#x27;마력 스톡&#x27;의 경우 저장된 마력을 꺼내는데 집중이 필요하지는 않겠지? 꺼낸다고 마음먹고 10초정도만 지나면 저절로 꺼내질까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 후자가 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스톡 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../전투/facts.html">전투</a>, <a href="../격차/facts.html">격차</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611130317" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611130317</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마력의 격차로 찍어누르기..!
+
+2. 10초 동안 집중은 필요없으니 전투 시작하고 바로 꺼내기 선언해둬도 되겠구나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>친절한 답변 정말 고마워!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력시와 마력 스톡 능력에 대한 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../편두통/facts.html">편두통</a>, <a href="../집중/facts.html">집중</a>, <a href="../전투/facts.html">전투</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625613905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625613905</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무아지경으로 극도로 집중하면서 싸우면, 전투 중에 편두통 일어나도 그거 못느끼고 싸우다 싸움 끝난 다음 몰아서 아플 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음.........단점이라 될지 안 될지는 쵸붕이의 집중도와 정신력에 달린 겁니다.
+어떨 땐 그럴 수도 있고, 계속 집중을 유지할 수도 있고, 몇번은 삐긋해서 두통이 터질 수도 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경으로 극도로 집중하면서 싸우면, 전투 중에 편두통이 일어나도 그것을 못 느끼고 싸우다 싸움 끝난 다음 몰아서 아플 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마조히즘/facts.html">마조히즘</a>, <a href="../새디즘/facts.html">새디즘</a>, <a href="../정신/facts.html">정신</a>, <a href="../전투/facts.html">전투</a>, <a href="../육체/facts.html">육체</a>, <a href="../고통/facts.html">고통</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628499219" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628499219</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마조히즘이나 새디즘이 전투에 치명적일 수 있다는 점은 전투중 지나치게 해당 방향으로 집중하게 되는 정신의 문제인가요?
+아니면 고통받거나 고통을 주기만 해도 느껴지는 육체의 문제인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 둘의 구분이 있을지가 의문이군요! 둘 다가 아닐까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마조히즘/새디즘이 전투에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마조히즘/facts.html">마조히즘</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../음란도/facts.html">음란도</a>, <a href="../사디즘/facts.html">사디즘</a>, <a href="../전투/facts.html">전투</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628679374" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628679374</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 음란도 S에, 사디즘 마조히즘 둘 다 골라도 무아지경으로 전투에 집중하면 문제없이 전투 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무아지경이라면 그럴 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 음란도 및 성향 선택과 전투 집중도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../집중/facts.html">집중</a>, <a href="../수련 효율/facts.html">수련 효율</a>, <a href="../경지/facts.html">경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631745066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631745066</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>민첩이 집중하면 1초를 몇십초로 느낄 수 있다는데, 그럼 극도로 집중하면 수련 효율도 올라감?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 오히려 이 정도 경지일 땐, 제대로 집중하지 않으면 수확을 얻기 어려울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 능력과 집중을 통한 수련 효율 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../연구/facts.html">연구</a>, <a href="../집중/facts.html">집중</a>, <a href="../사고속도/facts.html">사고속도</a>, <a href="../이해력/facts.html">이해력</a>, <a href="../제자 보정/facts.html">제자 보정</a>, <a href="../태극지체 보정/facts.html">태극지체 보정</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631745066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631745066</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 민첩 Ex로 1초를 수십초로 느끼는 상태에서, 무아지경으로 극도로 집중, 사고속도 가속과 두뇌파로 머리회전을 더더욱 빠르게 하고, 이해력 증가로 연구효율 증가, 타고난 제자 보정과 태극지체 보정이 있다면... 혈마법 8서클까지 10년 안에 찍을 수 있겠는데?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10년 내내 한순간도 안 쉬고 그렇게 살 자신이 있나 쵸붕...........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 8서클 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../힘/facts.html">힘</a>, <a href="../간섭력/facts.html">간섭력</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a>, <a href="../무공/facts.html">무공</a>, <a href="../팔씨름/facts.html">팔씨름</a>, <a href="../선택/facts.html">선택</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650760172" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650760172</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 어느쪽 방식이던 동격의 존재가 간섭력 다툼을 벌이는 와중에 다른 행동을 하는게 가능한 일인걸까?
+
+   간섭력 싸움이 대등하다면 혹은 한쪽이 다소 유리하거나 불리하지만 어느쪽이건 간섭력 싸움에 몰두하는 상황에서 다른 이능
+   예를 들어 마법을 시전한다던가 무공을 사용한다던가 하는 행동이 가능한걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 그 순간에서의 개인의 선택이고, 당연히 가능하죠. 하지만 정신을 그렇게 흐트러트리면 간섭력 싸움에서 쭉 밀려버릴 수도 있는 겁니다. 정말 치열한 상황이라면 순식간에 밀려버릴 수도 있고요. 이 예시에서의 간섭력은 2번의 두 번째 상황인데, 이건 그런 느낌입니다. 팔씨름을 하고 있다랄까? 팔에 줄 힘을 약간 빼서 상대를 공격?하거나, 다른 행동을 취할 수는 있지만, 정말 팽팽하다면 약간만 힘을 빼도 일순에 져버릴 수 있는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 간섭력 다툼 중 다른 행동의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661053577" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661053577</a></div>
+      <div class="meta-line">날짜: 2025년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 뇌도 마력을 집중해서 재생 속도를 늘릴 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 그건 사실상 기본이랍니다. 뭐든지 집중하면 더 강하고 빨라지는 것이죠.
+문제는 이 기간 동안 다른 걸 못 한다는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울의 뇌 재생 속도에 마력 집중이 미치는 영향에 대한 질문입니다. 앞선 질문에서 구울의 뇌 손상에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../전투/facts.html">전투</a>, <a href="../감정/facts.html">감정</a>, <a href="../집중/facts.html">집중</a>, <a href="../무아상태/facts.html">무아상태</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664246702" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664246702</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무아지경으로 전투에 집중하면 다른 감정 조금도 없는 무아상태? 아니면 어느정도 감정은 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자가 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경 상태에서 감정 유무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../약화/facts.html">약화</a>, <a href="../숨특/facts.html">숨특</a>, <a href="../집중/facts.html">집중</a>, <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../예열/facts.html">예열</a>, <a href="../전력전개/facts.html">전력전개</a>, <a href="../취향/facts.html">취향</a>, <a href="../능력 영향/facts.html">능력 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775950059" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775950059</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 숨특 무아지경이 잡념 전부 지우고 극도로 집중하는건데
+
+그럼 신체적 단점에 처음에 전력 안내고 천천히 예열하는 단점 찍고 무아지경 발동하면, 예열 없이 처음부터 전력으로 싸움?
+
+아니면 무의식적으로 예열함?
+
+1-2. 약화 하나 넣어서 그렇게 싸움을 즐기는 취향으로 약화시킨다면, 무아지경 켜서 처음부터 전력전개 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 서로 영향을 주지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경과 신체적 단점 예열에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../멀티 태스킹/facts.html">멀티 태스킹</a>, <a href="../마력/facts.html">마력</a>, <a href="../다중 이능/facts.html">다중 이능</a>, <a href="../원소 마법/facts.html">원소 마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../시너지/facts.html">시너지</a>, <a href="../능력 조합/facts.html">능력 조합</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_822991343" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_822991343</a></div>
+      <div class="meta-line">날짜: 2025년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기억이 좀 헷갈리긴 한데 예전에 멀티 태스킹을 찍어도 다중 이능 동시 사용은 좀 힘들 거라고 하셨던 거 같은데
+만약 그렇다면 예를 들어 원소 마법+같은 원소 조작 정령술처럼 거의 비슷한 걸 골라 시너지를 뽑을 땐 어떤 식으로 서로에게 도움을 주는 것인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그랬섰나? 기억은 안 나는군아........딱히 그렇게 생각한 적은 없으니, 아마 그때 전달이 잘못되었거나, 아니면 상황상 안 되는 예시였던 게 아닌가 싶군아. 그 정도는 집중하면 가능하지 않을까 싶은데오...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억의 도서관 멀티 태스킹과 다중 이능 동시 사용에 관한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../증오/facts.html">증오</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../정욕/facts.html">정욕</a>, <a href="../데우스/facts.html">데우스</a>, <a href="../이슈타르/facts.html">이슈타르</a>, <a href="../아프로디테/facts.html">아프로디테</a>, <a href="../권능/facts.html">권능</a>, <a href="../강제/facts.html">강제</a>, <a href="../집중/facts.html">집중</a>, <a href="../정신 조작/facts.html">정신 조작</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_677781604" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_677781604</a></div>
+      <div class="meta-line">날짜: 2025년 03월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면, 데우스나 이슈타르나 아프로디테같은, 사랑을 담당하면서 정욕까지 포함하는 신들은 좀 야한 권능같은게 있을 수도 있을것같고
+
+그렇게 강제로 집중시키는 권능을 받게 되면, 증오도 싸우다 정신팔려서 빡치게 만들 수 있음? 아니면 이건 진짜 쉽지 않음? 아니면 아무리 그래도 이런 권능은 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있을 수도 있죠. 근데 그렇게 쉽지는 않겠지만. 가능성이야 늘 열려 있는 법.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 만신전으로 하사받는 권능의 종류와 효과에 대한 질문입니다. 특히 사랑과 정욕을 담당하는 신들의 권능과, 강제적인 매력 권능이 증오에 영향을 줄 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아벨/facts.html">아벨</a>, <a href="../랑/facts.html">랑</a>, <a href="../수련/facts.html">수련</a>, <a href="../마법/facts.html">마법</a>, <a href="../검술/facts.html">검술</a>, <a href="../집중/facts.html">집중</a>, <a href="../생활/facts.html">생활</a>, <a href="../조절/facts.html">조절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692391611" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692391611</a></div>
+      <div class="meta-line">날짜: 2025년 04월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무아지경으로 집중해서 마법공부나 검술수련 하고있으면, 같이 살고있는 아벨이나 랑이 부르는것도 무시함? 수련하다 밥때 놓쳐서 아벨, 랑이 외롭게 밥먹거나 밥때 놓쳐서 굶거나 하는건 위험한데
+
+그정도는 조절 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경 수련 시 주변 상황 인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../숨특/facts.html">숨특</a>, <a href="../집중/facts.html">집중</a>, <a href="../외부 자극/facts.html">외부 자극</a>, <a href="../잡념/facts.html">잡념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692813703" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692813703</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨특 무아지경의 심도를 조절할 수 있음? 아예 완전 무념으로 집중하는게 아니라, 외부 자극에는 반응하지만 잡념으로 방해되지는 않는 수준으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨특 무아지경의 심도 조절 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../고양이/facts.html">고양이</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../강화/facts.html">강화</a>, <a href="../집중/facts.html">집중</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../버그/facts.html">버그</a>, <a href="../수정 요청/facts.html">수정 요청</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736733431" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736733431</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인지
+고양이의 초인적인 민첩성이, 초월적으로 진화했어.
+
+네가 집중한다면 항상 민첩이 한 단계 증가해.
+
+집중하지 않는다면 강화치 하나만큼 증가할 거야.
+즉, 그냥 자고 있어도 민첩이 항상 강화된다는 거지.
+-
+여전히 이렇게뜨네요...
+아무래도 계속 시간 잡아먹힐 문제 같은데 나중에 여유 되실때 천천히 수정해주세요
+화이팅</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그으건 진짜 캐시 맞을 것 같은데.....파일 바꿔서 거의 확실하다는 거시야....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수정 후에도 문제가 지속된다는 사용자 피드백에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../경지/facts.html">경지</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559424658" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559424658</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 초능력자도 민첩이 그렇게까지 높은 필요는 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떤 초능력이냐에 따라 다릅니다.
+
+자기 증강의 힘 강화라면 딱히 민첩이랄 할만한 것이 필요 없겠죠. 그냥 때려박으면 그만이니깐요.
+하지만 외부 조작의 염동력이라면? 이쪽도 민첩이 크게 높을 필요는 없지만, 민첩이 F정도라면
+그냥 돌을 들어서 던지는 것밖에 못 할 겁니다. 그것도 경지와 상관 없이 집중의 부재로 커봤자 집채만한 것 정도를요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력자의 민첩 스탯 필요성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../인간미/facts.html">인간미</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../전투/facts.html">전투</a>, <a href="../일상생활/facts.html">일상생활</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../완벽/facts.html">완벽</a>, <a href="../집중/facts.html">집중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560480833" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560480833</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 이건 쇼거스랑 관련은 없는건데 인간미 단점이 육체적 실수를 늘리는 단점이라고 되있는데 전투시에는 해당이 없고 일상생활에서 이미지 손실만 일어나는 단점인건가요? 초월자들끼리의 싸움이 누가 더 완벽한지 겨루는거면 실수가 많은거 자체가 치명적일것 같아서요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 능력이나 실력, 민첩에 따라 전투 중처럼 극도로 집중하는 상황에서는 줄어들 수도 있습니다. 다만 싸울 때도 얼마든지 일어날 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;인간미&#x27; 단점에 대한 질문입니다. 앞선 질문들과 달리 쇼거스와 직접적인 관련은 없습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../집력/facts.html">집력</a>, <a href="../강화/facts.html">강화</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../집중/facts.html">집중</a>, <a href="../원기옥/facts.html">원기옥</a>, <a href="../영혼 붕괴/facts.html">영혼 붕괴</a>, <a href="../한계/facts.html">한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569783154" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569783154</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.집력의 집중으로 하는 강화는 한계가 없다는데 한 몇년간 집중하면서 원기옥 모으는것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 이론상 됩니다. 대신 12시간 지나서 영혼 붕괴되서 죽을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 집력의 집중을 통한 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../명상/facts.html">명상</a>, <a href="../무아/facts.html">무아</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574462704" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574462704</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 명상하면 무아에 가까운 집중력으로 잡생각이 나지 않는 수준의 초능력자는 이데아에 몇 정도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>고건 초능력과 별 관계가 없습니다! 아마 없지 않을까요......? 무공쪽으로 가면 몰라도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 명상을 통한 집중력과 초능력자의 이데아 랭크에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../증오/facts.html">증오</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../고정 캐스팅 시간/facts.html">고정 캐스팅 시간</a>, <a href="../주문/facts.html">주문</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../행동 제약/facts.html">행동 제약</a>, <a href="../타나토피아/facts.html">타나토피아</a>, <a href="../차원추방/facts.html">차원추방</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580225819" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580225819</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>타나토피아나 차원추방같이 고정캐스팅시간 있는주문들도 정신과 집중력으로 캐스팅하면서 다른행동하기 가능?
+즉사기 쓸것처럼 굴어서 상대행동 제약하기 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>웬만한 실력으로는 꿈도 못 꾸겠지만 불가능은 아닙니다.
+
+증오도 잘 못 하는 것이니 참조!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 고정 캐스팅 시간 주문과 다른 행동을 동시에 하는 것, 그리고 즉사기를 활용한 행동 제약 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../집중력/facts.html">집중력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589282575" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589282575</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 무아지경의 정해진 지속시간이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일단? 은? 없습니다. 근데 집중력이 떨어져서 유지를 못 하지 않을지? 정해진 건 아닌데, 사람 정신으로 하는 거니까 뭐........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경의 지속시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../힘/facts.html">힘</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../집중력/facts.html">집중력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617230187" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617230187</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위의 경우 무아지경을 가지고 있다면 더욱 사고 속도가 빨라질까요 ? 맞다면 어느정도로 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 집중력이지 사고 속도랑 관계가 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경 상태에서의 사고 속도 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../캐릭터 메이킹/facts.html">캐릭터 메이킹</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../작가의 힘/facts.html">작가의 힘</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../영혼 회복/facts.html">영혼 회복</a>, <a href="../스트레스/facts.html">스트레스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624316586" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624316586</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 캐릭터 메이킹 하면 아냐 집에서 영혼 회복하면서 만든 캐릭터 서사 구경한다고 들었는데, 평범한 인간 정신으로는 캐릭터 삶 구경하다가도 집중력 끊기거나 10억년 못버텨서 힘들거나 할것같음
+
+캐릭터 메이킹으로 순수한 작가의 힘만을 가지게 되면, 정신에도 어느정도 보정을 받음? 아니면 진짜 그냥 쌩으로 버텨야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그러면 중간에 쉬면 되죠 뭐.........딱히 보정이라할 건 없지만, 딱히 힘들거나 스트레스를 받을만한 곳도 아니잖아요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹으로 순수한 작가의 힘만을 가지게 되면 정신에 보정을 받는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../무한지속/facts.html">무한지속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_784063032" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_784063032</a></div>
+      <div class="meta-line">날짜: 2025년 10월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 무아지경 무한지속은 이론상 가능은 하지만 결국 사람 정신으로 집중하는거라 집중력을 유지하는데에 한계가 있어서 무한지속은 불가능하다던데
+
+정신 Ex 기준 무아지경은 몇시간, 혹은 며칠 동안 유지 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 정하지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경의 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../양의심공/facts.html">양의심공</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../무공/facts.html">무공</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../타이능/facts.html">타이능</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../뇌용량/facts.html">뇌용량</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../심상/facts.html">심상</a>, <a href="../역량/facts.html">역량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_826035119" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_826035119</a></div>
+      <div class="meta-line">날짜: 2025년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 멀티태스킹, 양의심공이 있으면 조화심결로 펼치는 타이능과 다른 무공을 동시에 펼칠 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 고건 너무 과함......그건 뭐랄까. 쵸붕이의 뇌용량은 100인데 한 번에 1000 쓰겠다는 거임........사실 무공 하나만 써도 그걸 극성으로 펼치는 것만으로 충분하다는 거임........역량이나 집중력, 한 번에 펼칠 수 있는 심상의 한계도 그렇고. 그건 무리무리. 민첩이 EX+30이 넘으면 몰루일까.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 멀티태스킹, 양의심공, 조화심결을 이용한 이능과 무공 동시 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../이능/facts.html">이능</a>, <a href="../최상위 이능/facts.html">최상위 이능</a>, <a href="../전투/facts.html">전투</a>, <a href="../노래/facts.html">노래</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../성법 기적/facts.html">성법 기적</a>, <a href="../전투 굉음/facts.html">전투 굉음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거, 증오랑 아일란이 싸우는 도중, 서로에게 집중하고 있을 때 기습적으로 노래 불러서 증오의 빈틈을 만들 수 있음? 아일란은 여러번 작가 노래 들려줘서 익숙해지게 하고, 전투의 굉음은 성법 기적같은거로 커버한다 치고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노래만으로 해당 생사결의 집중력을 깨려면 노래를 매개로 하는 동급의 최상위 수준 이능을 써야 할 것이다 쵸붕...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 노래를 이용한 증오의 빈틈 만들기 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../작가/facts.html">작가</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../환상/facts.html">환상</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../인식/facts.html">인식</a>, <a href="../기습/facts.html">기습</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693807472" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693807472</a></div>
+      <div class="meta-line">날짜: 2025년 04월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 증오와 작가가 1 vs 1로 싸울 때, 작가가 빛마법 초월자라는걸 증오가 알고, 아일란이 다른 전장에서 흑마탑을 쓸어버리고 있다는걸 알고있을 때
+
+치열하게 싸우다 외형/마력/목소리/움직임까지 완벽하게 똑같은 아일란이 증오의 지척에서 기습하는 환상을 보여준다면
+
+이건 환상이라고 인식하고 침착하게 대응함, 아니면 알고있는데도 경악해서 잠깐이나마 집중력이 흐뜨러짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 상황 따라 이야기 따라.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 환상의 심리적 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../숨특/facts.html">숨특</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_705600755" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_705600755</a></div>
+      <div class="meta-line">날짜: 2025년 05월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아일란, 증오가 싸울 때의 집중력과
+
+숨특 무아지경의 집중력 중
+
+어느쪽이 더 심도가 깊음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 무아지경.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란, 증오의 집중력과 숨특 무아지경의 집중력 심도 비교 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../약점/facts.html">약점</a>, <a href="../힘/facts.html">힘</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../통증/facts.html">통증</a>, <a href="../신체적 단점/facts.html">신체적 단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708962416" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708962416</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체적 단점 약점의 통증은, 무아지경의 집중력이면 그냥 눈썹 한번 찡그리고 넘길 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>집중력에는 전혀 방해가 안 될 겁니다. 근데 아픈 건 아프긴 할듯.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 집중력과 통증 내성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../불의 정령왕/facts.html">불의 정령왕</a>, <a href="../불 초월마법/facts.html">불 초월마법</a>, <a href="../집중력/facts.html">집중력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_749401666" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_749401666</a></div>
+      <div class="meta-line">날짜: 2025년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불의 정령왕은 불 초월마법처럼 꺼지지 않는 불같은거 만들 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>반 정도는? 계속 집중한다면 안 꺼지게 할 수는 있으나, 다른 누군가가 집중력과 힘을 뛰어넘을 정도로 힘을 쏟아붓는다면 꺼질 수도 있는 느낌이랄까</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불의 정령왕이 만들어낼 수 있는 불의 지속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../섬세한 움직임/facts.html">섬세한 움직임</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../통제/facts.html">통제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559253183" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559253183</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 장점 - 섬세한 움직임이랑 초능력 부문의 통제 관련 선택지들을 찍으면 민첩이 낮아도 초능력을 정밀하고 섬세하게 사용할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 기본적으로 민첩이 높아야 하겠지만, 그 둘이라면 &#x27;어느 정도&#x27;는 커버가 될 겁니다. 하지만 민첩이 낮으면 집중력이 떨어질 테고, 전투 중과 같은 급박한 순간에서는 문제가 생길 수도 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩이 낮은 경우 초능력 통제 관련 장점 선택지로 어느 정도 커버가 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../마법/facts.html">마법</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../바람마법/facts.html">바람마법</a>, <a href="../일산화탄소 중독/facts.html">일산화탄소 중독</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../캐스팅/facts.html">캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561159691" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561159691</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 마법으로 불마법+바람마법 섞어서 일산화탄소 중독 건다던가 그런것도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되죠! 성공만 한다면 집중력이랑 캐스팅 실력을 잡칠 수는 있을 듯?
+근데 체력이 높아서.....좀 오래 중독되어야 함.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 마법 능력 질문에 대한 후속 질문으로, 특정 마법 조합의 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../신체 강화 이능/facts.html">신체 강화 이능</a>, <a href="../사고력/facts.html">사고력</a>, <a href="../집중도/facts.html">집중도</a>, <a href="../이능 조합/facts.html">이능 조합</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573522103" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573522103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전에 &#x27;민첩 EX에 멀티태스킹 장점이 있다면 상극, 오러 하트라도 신력 극대화를 다른 신체 강화 이능과 같이 사용 가능할까요 ?&#x27;라는 질문에 &#x27;정신을 많이 잡아먹어서 쉽진 않겠지만 가능! 대신 그만큼 정신 소모량이 심하니 다른 기술에 쓸 심력이 적다는 것만 유의해주세요!&#x27;라고 답변 해 주셨었는데 그럼 상극, 오러 하트를 빼면 오러 + 다른 이능 + 다른 이능 해서 3개까지도 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러 하트는 출력에 영향을 주는 거고 마법이 아닌 다른 이능이니 뭐....큰 차이는 없지 않을까 싶네요!
+
+그 정신보다는 민첩의 사고력쪽입니다. 정신 사납다 할 때 그 정신이요! 이게 난이도가 상당한 게, 다른 이능하고 같이 쓸 때 사고력을 엄청 잡아 먹어서 집중도를 유의미하게 감소시킬 수도 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 EX, 멀티태스킹, 오러 하트 등의 이능 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">오  ·  아  ·  오.  ·  으악</div>
+<div class="total">총 QnA 수: 6</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../감정/facts.html">감정</a>, <a href="../오/facts.html">오</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655641209" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655641209</a></div>
+      <div class="meta-line">날짜: 2025년 02월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. ㄱㅅㄱㅅ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오/facts.html">오</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655641209" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655641209</a></div>
+      <div class="meta-line">날짜: 2025년 02월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 오</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../대화/facts.html">대화</a>, <a href="../네/facts.html">네</a>, <a href="../오/facts.html">오</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=17#c_876782942" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=17#c_876782942</a></div>
+      <div class="meta-line">날짜: 2026년 04월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 긍정적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../단말/facts.html">단말</a>, <a href="../프/facts.html">프</a>, <a href="../아/facts.html">아</a>, <a href="../동생/facts.html">동생</a>, <a href="../페리/facts.html">페리</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../초월마수/facts.html">초월마수</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657913717" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657913717</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단말기로도 힘 쓸 수 있을 텐데 프vs아, 동생 vs 페리 하고 세계수 단말+초월마수 군단 vs 총탑주... 우리 총탑주가 불쌍해져!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 단말 대수림 밖으로 못나가지 않나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 단말의 활동 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오/facts.html">오.</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572318836" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572318836</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오. 될지도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 될지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수소환 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../QnA/facts.html">QnA</a>, <a href="../강도/facts.html">강도</a>, <a href="../으악/facts.html">으악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585863133" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585863133</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 15 내놔!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>으아악 QnA 강도다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername* 사용자가 &#x27;수정됨 15&#x27;에 대한 정보를 요청하는 질문에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

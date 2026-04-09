@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>확률 조작</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>확률 조작</h1>
+
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../제육감/facts.html">제육감</a>, <a href="../마력/facts.html">마력</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../나비 효과/facts.html">나비 효과</a>, <a href="../진흑막/facts.html">진흑막</a>, <a href="../흑막/facts.html">흑막</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583188227" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583188227</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 극도로 높은 행운을 높은 지능으로 일부나마 이해하고 제어할 수 있을까요? 가령 이런 빌드가 가능할까요?
+
+핵심 능력치인 행운 S, S 이상의 지능, 제육감과 진흑막, 그 외 흑막질에 좋을 장점들과 작가 필력 능력을 왕창 집고
+흑막 관련 장점과 높은 지능, 그리고 제육감을 종합해 내가 원하는 결과가 일어날 확률을 높이는 행동을 유추해서 밑밥을 깔아둔 뒤
+이렇게 깔아둔 밑밥들이 행운 S에 의해 서로 연쇄를 일으키면서 내가 원했던 큰 사건 하나를 터트리게 만드는 본격 나비현상 빌드</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 되는데, 행운이 S면 지능 없어도 됩니다. 그냥 &#x27;난 운이 좋다. 그러니까 과학적으로 분석해보건데, 이것도 된다.&#x27; = 됨
+다만 반대로 보자면, 지능을 쓴다고 행운의 효과가 올라가는 걸 기대하기는 힘들다는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운과 지능을 활용한 빌드 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../행운/facts.html">행운</a>, <a href="../지능/facts.html">지능</a>, <a href="../재생력 증가/facts.html">재생력 증가</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../자가증강/facts.html">자가증강</a>, <a href="../코인/facts.html">코인</a>, <a href="../데미지 증가/facts.html">데미지 증가</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../능력 증가 효과/facts.html">능력 증가 효과</a>, <a href="../능력 발동 확률/facts.html">능력 발동 확률</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../동전 던지기/facts.html">동전 던지기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583536829" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583536829</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.근데 자가증강 능력이 지능이나 행운 올릴수있나요?
+(행운은 사기라안될거같긴함)
+2.코인사용해서 다음공격한정 데미지증가나 재생력증가 같은방식으로 사용가능한가요
+
+3. 50%디버프 제약이면 능력증가효과 풀로받을수있나요?
+
+4.확률조작으로 능력발동확률 올리기 ㄱㄴ?
+
+5.행운A기준으로 동전던지기 틀리려면 몆번던져야하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 신체 강화 능력은 FAQ를 참조해주세요!
+
+2. 됩니다. 행운 지능 둘 다. 물론 일반 스탯보다는 몇배 넘게 상승폭이 줄긴 하겠지만요.
+
+3. 그렇죠!
+
+4. 흠. 초월급에서는 그게 좀 감면되는데................실패 확률이 존재합니다. 
+그리고 확률론적으로 언젠가 한 번은 터질 겁니다. 이것만 명심하세요!
+
+5. 그냥 동전은 몰루겠네요.........몇시간은 던져야 하지 않을까요......물론 초월급 초능력은 이게 좀 덜 받을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자가증강 초능력의 세부적인 기능 및 제한 사항에 대한 여러 질문을 묶어서 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../증오/facts.html">증오</a>, <a href="../신재/facts.html">신재</a>, <a href="../쿼터 드래곤/facts.html">쿼터 드래곤</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../호문클루스/facts.html">호문클루스</a>, <a href="../생명 창조/facts.html">생명 창조</a>, <a href="../아일란 생체 물질/facts.html">아일란 생체 물질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584604344" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584604344</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아하...그러면 그냥 확률 조작으로 쿼터 드래곤이 아닌 드래곤 블러드가 만들어진 확률을 높이는게 나으려나요?(증오랑 아일란 생체 물질, 연금술 신재로 호문클루스나 생명 창조.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐.........그거야 그렇죠? 사실 전 질문 기억 잘 안 남........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 블러드 생성 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../살리트/facts.html">살리트</a>, <a href="../계약/facts.html">계약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587058769" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587058769</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 확률 조작이 살리트가 도우러 올 확률도 가능한지!?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 바빠서 계약 후 한 번 부르면 그걸로 끝.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 살리트의 계약 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588469781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588469781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>확률조작깜빡했다! 아무튼 그걸로 행운 겁나모으면 어떻게든 되겠지!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 그래서 어느 정도의 위력이냐고? 안 알려줄 건데~ 한심해!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 구체적인 위력에 대한 후속 질문입니다. 확률 조작을 깜빡했다는 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../변수/facts.html">변수</a>, <a href="../능력/facts.html">능력</a>, <a href="../비장의 패/facts.html">비장의 패</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604036084" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604036084</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.여지껏 확률조작을 주능력으로삼은것처럼 보이던 초월자가 
+한번도 보여준적없는 염동력으로 후려치면 그건 흰/흑 도마뱀을 당황시켜 변수로 작용 할수있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이 또한 염동력이 이 둘에게 미칠 정도로 실력이 된다면 변수입니다!
+그리고 예상하지 못 한 초월급의 능력은 그 자체로 비장의 패라고 할 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 확률 조작 능력을 가진 초월자가 염동력을 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../코인토스/facts.html">코인토스</a>, <a href="../방어 무시/facts.html">방어 무시</a>, <a href="../필중/facts.html">필중</a>, <a href="../내기/facts.html">내기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605621475" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605621475</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능 조율로 코인토스로 뒷면 나오면 나한테, 앞면 나오면 적한테 방무필중고정뎀 입히는 능력에 행운 Ex라 항상 앞면만 나오는 초능력 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 필중과 방어 무시는 공존할 수 없습니다! 이건 상당히 특별한 방법을 쓰든지 해야 할 겁니다.
+서로 동의한 내기를 해서 진사람이 저런 피해를 입는다거나, 요런 건 문제 없다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../자폭/facts.html">자폭</a>, <a href="../팀킬/facts.html">팀킬</a>, <a href="../초월급/facts.html">초월급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605621475" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605621475</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 1%확률로 적한테 공격 필중, 99% 확률로 자폭이나 팀킬, 여기에 행운 Ex 조합 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 위력은 위력인데, 같은 초월급이니 행운의 인과 역전력도 반감될 겁니다!
+즉, 언젠가 한 번은 사고가 터질지도? 이후 어떤 일이 벌어질지는 직접 상상에 맡기겠다 쵸붕........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../능력/facts.html">능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../자멸/facts.html">자멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605621475" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605621475</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 사상병기처럼 관통확률, 명중확률, 회피확률같은 것들을 100%로 만들거나, 상대의 이능이 갑자기 발동이 안되게 만들거나 하는게 가능한가요? 갑자기 내부 에너지 흐름이 뒤틀려서 자멸하게 만든다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 된다고 보셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력/facts.html">능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../격/facts.html">격</a>, <a href="../흑도흑도/facts.html">흑도흑도</a>, <a href="../무적/facts.html">무적</a>, <a href="../파훼/facts.html">파훼</a>, <a href="../자멸/facts.html">자멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605621475" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605621475</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 사상병기처럼 관통확률, 명중확률, 회피확률같은 것들을 100%로 만들거나, 상대의 이능이 갑자기 발동이 안되게 만들거나 하는게 가능한가요? 갑자기 내부 에너지 흐름이 뒤틀려서 자멸하게 만든다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 근데 하나만 명심하시면 돼요.......그거 무적이 아니라는 거.......
+상대의 격에 따라서 충분히 뚫리거나/파훼되거나/패배할 수 있습니다!
+
+물론 흑도흑도 정도야 안정적으로 이길 것 같긴 하지만.........!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 효과와 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../초능력 사용 감지/facts.html">초능력 사용 감지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606528569" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606528569</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아뇨 그 예전에 확률조작 초능력 가지고 카지노가서 돈 따려고 초능력 사용하면 마력장이 있어서 들킨다고 봤던거 같은데 패시브로 항상 적용되는 초능력을 사용해도 초능력을 사용하고 있다는걸 다른 사람들이 눈치채나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마력장이 어떻게 발동하는 걸 말씀하시는 건가요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 추가 설명과 함께, 패시브 초능력 사용 시 마력장 발동 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../패시브/facts.html">패시브</a>, <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../인식/facts.html">인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608734213" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608734213</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니까 다른 사람들이 볼 때 패시브로 적용되는 초능력을 눈치 챌 수 있나요? 신체 강화 패시브나 확률 조작 패시브 같은 경우에</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 결국 이능은 이능입니다. 이게 질문이 다소 애매하긴 한데, 알아챌 수도 있고 아닐 수도 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패시브 초능력을 다른 사람이 눈치챌 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../개연성 조작/facts.html">개연성 조작</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809333994" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809333994</a></div>
+      <div class="meta-line">날짜: 2025년 11월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 현실왜곡계 초능력으로 확률 조작 가능할까요? 개연성 확률 조작 초능력 판으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 웨않됌</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실왜곡계 초능력의 확률 조작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실왜곡계/facts.html">현실왜곡계</a>, <a href="../운명 조작/facts.html">운명 조작</a>, <a href="../오메가 초능력/facts.html">오메가 초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824483040" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824483040</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 현실왜곡계 초능력의 범주가 감이 안 잡힘니다. 확률조작은 어째서 운명조작과 어느부분이 다른 건가요? 운명 조작은 어느 범주인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>급이 다릅니다. 확률은 그저 경우의 수 측면에서 아주 단편적인 한 면을 건드릴 뿐이고.....운명은 총체적인 정해진 결과 같은 겁니다. 그건 오메가 초능력으론 안 된다고 보는 게 맞죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실왜곡계 초능력의 세부 능력 분류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../페름/facts.html">페름</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../전투/facts.html">전투</a>, <a href="../능력/facts.html">능력</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825141904" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825141904</a></div>
+      <div class="meta-line">날짜: 2025년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.행운EX는 페름과 꽃무덤의 전투에서 어디까지 통용하나요?
+저번에 최상위 강자들 싸움에서는 행운EX가 거의 통용하지 않는다는 걸 본거 같아서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하나의 큰 수단이 될 순 있는데, 그 이상은 무리일 겁니다. 상대가 그 정도라면 냅다 싸운다는 가정 하엔 일반적으로 행운 EX만으론 잠시 시간이 끌릴 뿐 그 이상은 무리가 아닐까 싶군아. 근데 행운의 힘은 근본적으로 상대의 일을 계속 망가트린다는 느낌이라, 상대하긴 개같을 것.........단기간의 싸움이 아니라, 몇 년 단위로 길게 보면 잘 해결될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 EX 능력의 페름과 꽃무덤 전투에서의 활용도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../매력/facts.html">매력</a>, <a href="../힘 조절/facts.html">힘 조절</a>, <a href="../기습의 달인/facts.html">기습의 달인</a>, <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../회광반조/facts.html">회광반조</a>, <a href="../딱 한 걸음 차이/facts.html">딱 한 걸음 차이</a>, <a href="../무기 링크/facts.html">무기 링크</a>, <a href="../완전무결/facts.html">완전무결</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../약점/facts.html">약점</a>, <a href="../치명적 약점/facts.html">치명적 약점</a>, <a href="../약화 물질/facts.html">약화 물질</a>, <a href="../강제 묵언수행/facts.html">강제 묵언수행</a>, <a href="../과통증/facts.html">과통증</a>, <a href="../저항불가/facts.html">저항불가</a>, <a href="../근손실/facts.html">근손실</a>, <a href="../불결/facts.html">불결</a>, <a href="../만만함/facts.html">만만함</a>, <a href="../골다공증/facts.html">골다공증</a>, <a href="../소란스러움/facts.html">소란스러움</a>, <a href="../수분 부족/facts.html">수분 부족</a>, <a href="../둔재/facts.html">둔재</a>, <a href="../사고뭉치/facts.html">사고뭉치</a>, <a href="../이능 통제 이상/facts.html">이능 통제 이상</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../맞서 싸워!/facts.html">맞서 싸워!</a>, <a href="../잔병치레/facts.html">잔병치레</a>, <a href="../졸려/facts.html">졸려....</a>, <a href="../기면증상/facts.html">기면증상</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../마력 분해/facts.html">마력 분해</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../누수/facts.html">누수</a>, <a href="../밑 빠진 독/facts.html">밑 빠진 독</a>, <a href="../노화되는 신체/facts.html">노화되는 신체</a>, <a href="../빈혈/facts.html">빈혈</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../수상한 미소/facts.html">수상한 미소</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../매력-EX/facts.html">매력-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714641250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714641250</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. &quot;증오가 어디있는지는 모른다, 내부 구조또한 모른다
+
+하지만 최종적으로 모두 죽이면 되는것이다!!!!&quot;
+
+라며 네크로폴리스를 내부에서 다 때려 부수는 놈 과
+
+
+밖에서 칼질하는 아일란
+
+
+증오는 둘중 누굴먼저 죽이려 듬?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. &#x27;일단 2대1은 ㅈ될 것 같으니 혼자 있는 저 무친놈부터 죽여야지&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 등장인물(증오)의 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../주사위/facts.html">주사위</a>, <a href="../기적/facts.html">기적</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765054282" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765054282</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 A면, 주사위 10개를 한번에 던졌을 때, 그 전부가 원하는 숫자로 저격해서 나오는 정도의 기적이 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할듯....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 A 랭크의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../EX/facts.html">EX</a>, <a href="../남극/facts.html">남극</a>, <a href="../흑마탑주/facts.html">흑마탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564188574" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564188574</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>+남극 탐험 기준 위험할 만한 괴이나 흑마탑주 등한테도 저 확률 개념이 통할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>EX는 치트입니다. 다만 남극은........예외. 흑마탑주한테는 통할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: EX 능력의 효과가 남극 탐험과 흑마탑주에게 적용되는지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../행운/facts.html">행운</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../이능력자/facts.html">이능력자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569111861" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569111861</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초능력자중에서 행운을통한 확률조작과
+
+초능력을통한 확률조작의 차이를 눈치챌 이들이 있을까?
+
+행운으로 확률조작초능력자 호소인하려고 ㅎㅎ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 초능력자는 정신장이 있어서 피부 같은 곳에 마력 개입이 불가능합니다. 이능력자의 마력장과 같은 거죠.
+본인이 초능력자인데, 이게 없으면 좀 이상할듯......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운을 통한 확률 조작과 초능력을 통한 확률 조작의 차이를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../인과 조작/facts.html">인과 조작</a>, <a href="../인과적 능력/facts.html">인과적 능력</a>, <a href="../시간 조작/facts.html">시간 조작</a>, <a href="../규칙 조작/facts.html">규칙 조작</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570675649" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570675649</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 &#x27;인과를 건드리는 초능&#x27; 이라 하셨는데, 그럼 인과적 능력에 해당하는 능력의 예시는 무엇이 있습니까?
+시간조작(정지, 가속, 회귀)이나 확률 조작 같은게 포함되는 능력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;만지는 물건을 폭탄으로 바꾼다&#x27;가 대표적인 인과 무시라고 생각합니다.
+
+아니, 말이 안 되잔아...같은 소리가 나오는 건 대부분 인과.
+시간 조작은 인과라기보다는 규칙을 조작하는 것이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과적 능력의 정의와 예시에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

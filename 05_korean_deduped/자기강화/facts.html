@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>자기강화</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>자기강화</h1>
+
+<div class="total">총 QnA 수: 24</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../원펀맨/facts.html">원펀맨</a>, <a href="../능력/facts.html">능력</a>, <a href="../정상화/facts.html">정상화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571458575" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571458575</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기강화 올인은 이능 없이 초월찍고 원펀맨을 만들고 싶은 사람들의 원념 아니었을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 자꾸 다른 능력 덧붙여서 힘 Ex+50 이런 걸 초능 1초월만으로 만드니까 어쩔 수 없는 것.....정상화!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기강화 빌드의 능력치 설정에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../공간조작/facts.html">공간조작</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../텔레포트/facts.html">텔레포트</a>, <a href="../현실왜곡/facts.html">현실왜곡</a>, <a href="../능력 밸런스/facts.html">능력 밸런스</a>, <a href="../능력 금지/facts.html">능력 금지</a>, <a href="../오메가 주류 능력/facts.html">오메가 주류 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579305530" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579305530</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공간조작(외부조작)
+ㄴ공간조작으로 장악한 공간을 자신의 외부 감각기관으로 삼아서 자신의 감각과 민첩 8단계 상승(자기강화)
+ㄴ자신이 한번 가본곳이나 공간조작 범위내부에서 자유로운 텔레포트(초능조율)
+ㄴ자신의 공간조작으로 인한 공격이 상대의 방어를 관통하거나 약화(현실왜곡)
+
+이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 잠깐.......이건 너무 심하잔아...
+
+ 공간 조작 하나만 해도 이미 충분한데, 부가 계열에 이런 걸 붙이면 어케 합니까..........이 중에 하나만 떼와도 오메가 주류 능력 수준인데.....
+
+그리고 현실 왜곡 능력은 원리가 이상합니다. 이미 공간 공격은 방어 무시인데, 관통 약화는 어떤 원리로 적용되는지도 없고 애초에 약화가 붙는 것까지 욕심!
+
+금지입니다. 뭘 빼든 다이어트 좀 강하게 하세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간조작 초능력의 부가 계열 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../야수화/facts.html">야수화</a>, <a href="../신체변형자/facts.html">신체변형자</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체조작자/facts.html">신체조작자</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../신체변형/facts.html">신체변형</a>, <a href="../1위계/facts.html">1위계</a>, <a href="../2차각성/facts.html">2차각성</a>, <a href="../고점/facts.html">고점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579732050" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579732050</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 쇼거스 신체변형자를 한다고 할때
+정령술 야수화+신체조작자와 초능력 자기강화+신체변형
+능력자중에 어느게 더 어울릴까요?
+둘다 1위계랑 2차각성을 찍었다는 전제하에 고점이
+높은게 어디인지 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 저라면 신체 변형합니다. 저게 쇼거스의 장점을 극대화하는 조합!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스 신체변형자 능력자 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../신체변형자/facts.html">신체변형자</a>, <a href="../2차각성/facts.html">2차각성</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 보너스/facts.html">스탯 보너스</a>, <a href="../변신 형태/facts.html">변신 형태</a>, <a href="../가변형 능력/facts.html">가변형 능력</a>, <a href="../오메가 초능력/facts.html">오메가 초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579732050" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579732050</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기강화 신체변형자 말인데
+2차각성으로 어떻게 변하냐에 따라
+스탯에 다른 보너스를 주는 능력이 가능할까요?
+4개 스탯 +5단계, 3개스탯+6단계, 2개스탯+8단계
+1개 스탯+12단계 
+인건 같지만 변신 형태에 따라 다르게 스탯에 보너스를 받는 식으로요
+근육만 미친듯이 만들면 힘+12단계 받고
+거기에 피부경화도 시키면 힘+8, 내구+8 받는 식의 가변형이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>문제 없긴 합니다만, 오메가 초능력 탭에서 사건의 지평선을 골라주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2차 각성 시 스탯 보너스에 대한 질문입니다. 앞선 대화에서 쇼거스의 신체 변형 능력에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../신체변형/facts.html">신체변형</a>, <a href="../반동/facts.html">반동</a>, <a href="../자기제어/facts.html">자기제어</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580131935" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580131935</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 자기강화, 신체변형 능력도 반동이 심하나요? 자기제어는 찍었는데 여기서 내가 그것을 원한다를 꼭 골라야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 반동은 초능력으로 원래 못 할 거, 건드리면 안 될 거를 건드려야 오는데, 자기 강화는 반동이 사실상 없다고 봐야죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 사용 시 반동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../내구/facts.html">내구</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 분배/facts.html">스탯 분배</a>, <a href="../스탯 균형/facts.html">스탯 균형</a>, <a href="../단계/facts.html">단계</a>, <a href="../FAQ/facts.html">FAQ</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581246460" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581246460</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 자기강화 능력으로 동물화 같은거 만들면
+힘,내구,민첩,감각 을 꼭 균등히 5단계씩 올리지 않고
+힘은 6단계 감각은 4단계 이렇게 총량은 변하지 않고
+균일하지 않게 올릴수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아무래도 그렇죠? 그치만 그거 정비례로 올릴 수는 없습니다. 여기서 한 단계 빼고, 저기서 한 단계 더하면 한 스탯을 거의 16 단계는 올릴 수 있게 되버려..........FAQ의 기준을 참조해주셍요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기강화 능력으로 동물화 능력치를 올리는 방식에 대한 질문입니다. 총량은 유지하면서 특정 능력치만 더 올릴 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../내구/facts.html">내구</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../초능융합/facts.html">초능융합</a>, <a href="../원소화/facts.html">원소화</a>, <a href="../키자루/facts.html">키자루</a>, <a href="../마법 공격/facts.html">마법 공격</a>, <a href="../감쇄/facts.html">감쇄</a>, <a href="../신체원소화/facts.html">신체원소화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582392144" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582392144</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 위의 신체원소화 능력을 자기강화 계통의 부가초능으로 얻는게 가능할까요? 단순 부가초능이 아니라
+초능융합으로 강화해서 적의 공격을 &#x27;흘리는&#x27; 성질을 강화시킬수 있나요? 신체능력 상승말고 흘리기에만 몰빵해서
+마법공격에도 감쇄를 가지고 싶군요, 물론 진짜 무조건 흘리는건 아니고 일정수준 이상의 공격은 못흘리고 맞거나 감쇄하는 정도로 그치는 수준으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 되죠. 자기 증강을 섞으시고, &#x27;원소화&#x27;처럼 몸의 일부를 순간적으로 빛으로 바꾼다든지....이러면 딱 키자루죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체원소화 능력을 부가초능으로 얻고 강화하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../원피스/facts.html">원피스</a>, <a href="../자연계/facts.html">자연계</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../견문색/facts.html">견문색</a>, <a href="../패기/facts.html">패기</a>, <a href="../현실왜곡/facts.html">현실왜곡</a>, <a href="../원자화/facts.html">원자화</a>, <a href="../만류능력/facts.html">만류능력</a>, <a href="../인과관계/facts.html">인과관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584544269" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584544269</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아 원피스 자연계 느낌이라 기본 자기강화+외부조작 이긴 합니다
+사실 여기다가 초능조율로 견문색 패기를 넣을 예정이었는데
+아얘 현실왜곡으로 원자화 상태에서 기술을 사용할수 있고 강화된다...같은걸 넣은
+만류능력은 어떨까요? 근데 이거 넣을려고 현실왜곡까지 섞는건 묘하게 아쉽단 말이죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 현실왜곡이면 가능합니다. 인과적으로 오케이하면 되죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원피스 자연계 능력과 현실 왜곡 능력의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../현실조작/facts.html">현실조작</a>, <a href="../질량 조작/facts.html">질량 조작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586647905" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586647905</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.초능력으로 자신이나 물건에 가상의질량을부여한다
+부여된질량은 중력의영향을받지않는다
+정도로 만들면
+이건 자기강화+현실조작계열인가요?
+아니면 자기강화단일?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가상의 질량? 근데 중력 영향은 안 받아? 개사기잔아...??? 운동량에는 영향 받음...........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력안/facts.html">마력안</a>, <a href="../마력시/facts.html">마력시</a>, <a href="../투시/facts.html">투시</a>, <a href="../천리안/facts.html">천리안</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../초능조율/facts.html">초능조율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600225481" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600225481</a></div>
+      <div class="meta-line">날짜: 2024년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>투시가 붙은 천리안은 자기강화 초능력 일까요?
+아님 초능조율 일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>천리안 자체가 시력보다는 맵핵에 가까우니, 후자가 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천리안 초능력의 분류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초능융합/facts.html">초능융합</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../재생능력/facts.html">재생능력</a>, <a href="../혈액 조작/facts.html">혈액 조작</a>, <a href="../혈액 고체화/facts.html">혈액 고체화</a>, <a href="../혈액 폭파/facts.html">혈액 폭파</a>, <a href="../능력 융합/facts.html">능력 융합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605319811" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605319811</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초능융합으로 자기강화와 외부조작 융합해서
+자신의 몸에서 재생능력으로 혈액을 지속적으로
+뽑아내고 그 혈액을 조작하는 능력을 만들수 있을까요?
+만약 여기서 혈액을 고체로 바꾸거나 폭파시키는
+능력을 발현하려면 외부조작 능력이 추가로 필요할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 2번의 이유에 따라 불가능하답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 융합을 통한 혈액 조작 능력 구현 가능성에 대한 질문입니다. 앞선 2번 질문의 답변을 전제로 합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../불로/facts.html">불로</a>, <a href="../사건의 지평선/facts.html">사건의 지평선</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../기믹/facts.html">기믹</a>, <a href="../마력+10단계/facts.html">마력+10단계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607760697" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607760697</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 여기다가 몸을 마력체로 바꾸는 자기강화 초능력으로
+마력+10단계 &amp; 사건의 지평선+패시브로 공격당할시
+채력대신 마력이 소모되는 기믹(마력이 0이되면 죽음)
+이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그것은 기믹이 아닌 것이다! 정확히는 너무 관련이 없으며, 너무 강하다. 개념적 능력이라고도 볼 수 있기 때문에 불가!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 초능력과 패시브를 조합한 기믹의 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../간G/facts.html">간G</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../현실왜곡/facts.html">현실왜곡</a>, <a href="../슈퍼맨/facts.html">슈퍼맨</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../안구빔/facts.html">안구빔</a>, <a href="../비행/facts.html">비행</a>, <a href="../근력/facts.html">근력</a>, <a href="../속력/facts.html">속력</a>, <a href="../관계성/facts.html">관계성</a>, <a href="../테마 통일/facts.html">테마 통일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614258188" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614258188</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기강화+외부조작+현실왜곡 융합으로
+1. 자신의 몸을 슈퍼아우라로 강화해서 근,민,내,감을 강화
+2. 외부조작으로 자기자신에 한정된 염동력으로 비행
+3. 현실왜곡으로 자신의 눈빛을 열선으로 왜곡
+
+해서 슈-퍼맨이 되는게 가능할까요?
+
+그리고 간G장점으로 쓰러지는 건물을 들때 원래라면
+그 부분만 뚫어야 되지만 멋지게 건물 자체를 들어서
+옮긴다는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2번 3번을 바꾸는 게 좋을 것 같다는 생각이 드는 것이다!
+
+외부 조작으로 안구빔을 발사하고, 현실 왜곡으로 근력에 비례한 속력을 낼 수 있게 되는 것! 이러면 비행할 수 있게 된다!
+그리고 아래에 이건.......흠. 사실 계열이 다르긴 한데, 융합이니깐 그냥 현실 왜곡에 합치도록 하지!
+
+근데 사실 이게 조합이 애매할 수도 있다! 왜냐면 관계가 다소 없다! 아무 초능력이나 못 붙이니깐.
+그러니 안구빔을 근력 비례로 만들어 버린 후에, 근력 관련 테마로 통일하면 좋을 것 같다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슈-퍼맨 빌드 초능력 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../아군 처묵/facts.html">아군 처묵</a>, <a href="../적 처묵/facts.html">적 처묵</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../컨셉/facts.html">컨셉</a>, <a href="../척살/facts.html">척살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657622473" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657622473</a></div>
+      <div class="meta-line">날짜: 2025년 02월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 잔혹동화급 괴이중에 아군이나 적 처묵처묵해서 자기강화 하는놈이 있나요?
+있다면 빌드랑 컨셉 겹쳐서 0순위로 척살하고 그 금역에 눌러앉을건데
+그냥 있다 없다만 알려줄수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 안 알려줘야지~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잔혹동화급 괴이의 존재 여부에 대한 질문입니다. 특정 괴이를 제거하고 영역을 점령하려는 의도가 담겨 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../이능/facts.html">이능</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../외부발산형 이능/facts.html">외부발산형 이능</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../성법/facts.html">성법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_667029488" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_667029488</a></div>
+      <div class="meta-line">날짜: 2025년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-3. 마법처럼 자기강화가 아니라 외부에 힘을 발산하는 이능은, 자기 자신을 강화시키는게 아니라 마력장이 성법의 빛에 영향 안받음? 자기강화도, 외부발산형 이능도 안쓰고 그냥 달려가서 주먹질이나 검 휘두르고 싸우면 마력장이 깎일 일은 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법이 왜 자기 강화인가 쵸붕....발산의 전형적인 이능 버전이다! 그리고 이능을 안 쓰면 당연히 영향을 안 받아!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 종류에 따른 성법의 영향에 대한 질문입니다. 앞선 질문(7)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../타인강화/facts.html">타인강화</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../마력 총량/facts.html">마력 총량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.4. 부가로 선택한 타인강화는 정신ex기준 자기강화의 절반정도의 효과일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어느 정도의 힘을 담느냐에 따라 다르고, 당연하다면 당연한 말인데 쵸붕이의 힘에는 총량이 있으니 사람이 많으면 강화량도 줄 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 타인 강화 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../질서의 광휘/facts.html">질서의 광휘</a>, <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../신상필벌/facts.html">신상필벌</a>, <a href="../네 죄에 질식할지어다/facts.html">네 죄에 질식할지어다</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../성법사/facts.html">성법사</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../극악인/facts.html">극악인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670706778" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670706778</a></div>
+      <div class="meta-line">날짜: 2025년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>질서의 광휘나 신상필벌/네 죄에 질식할지어다로 마력장을 계속 두들기다보면 마력장이 잠깐 깨질 수도 있다고 했는데, 아일란이나 증오는 최상위라 이 마력장도 겁나 단단할것 같은데
+
+자기강화로 인해 질서의 광휘가 마력장 계속 두들기는 아일란이나, 극악인이라 마력장 더 강하게 두들겨지는 증오는, 메타트론급의 성법사가 계속 질서의광휘/신상필벌/네 죄에 질식할지어다로 마력장을 몇시간 정도 두들겨야 마력장이 깨짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 수도 있죠. 극단적인 상황이 아니면 그렇게까지 깨지진 않겠지만....가능성이 없는 건 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력장 파괴에 대한 질문입니다. 아일란과 증오의 마력장 강도에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../정신/facts.html">정신</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../소울서커/facts.html">소울서커</a>, <a href="../초능/facts.html">초능</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../영혼 흡수/facts.html">영혼 흡수</a>, <a href="../혼원일기공/facts.html">혼원일기공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709723511" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709723511</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>예~전에 여쭤봤던, 소울서커 초능&lt;&lt;자기강화 계통인가요, 아니면 외부조작 계통인가요?
+
+포인트상으로 같긴하다만… 아무튼 앱실론이면 낭낭하게 된다하셨었는데
+
+1. 무력화 된 이의 영혼을 흡수한다
+2. 흡수한 영혼을 분석하여 지식과 경험을 추출하여 자신의 것으로 소화시킨다
+3. 흡수한 영혼을 코스트로 혼원일기공 사용이 가능하다
+4. 흡수속도는 정신, 민첩스탯을 따른다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능 조율이랍니다. 외부 조작은 보다 물리적이고, 자기 강화는 자기 자신이 주가 되거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>소울서커 초능의 계통에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../불사/facts.html">불사</a>, <a href="../부활/facts.html">부활</a>, <a href="../보스전/facts.html">보스전</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../종특/facts.html">종특</a>, <a href="../완전각성/facts.html">완전각성</a>, <a href="../페이즈 전환/facts.html">페이즈 전환</a>, <a href="../출력 강화/facts.html">출력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713654652" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713654652</a></div>
+      <div class="meta-line">날짜: 2025년 06월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월급 초능력 자기강화로 종특 혹은 장단점을 강화한다고 할 때 불사를 강화하면 단순히 수명이 없는걸 넘어 어느정도 위력으로는 죽어도 부활한다던가, 보스전과 완전각성을 강화하면 죽을만큼 쎈 공격 맞고 완전각성으로 부활 → 페이즈 전환 및 출력 강화가 여러번 반복되는 것도 가능?
+후자는 10번은 못 넘길 것 같긴한데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하지 않을까 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 초능력 자기강화를 통한 종특 강화 가능성에 대한 질문입니다. 불사, 보스전, 완전각성 등의 특정 종특 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../폭발/facts.html">폭발</a>, <a href="../체인소맨/facts.html">체인소맨</a>, <a href="../원피스/facts.html">원피스</a>, <a href="../폭폭열매/facts.html">폭폭열매</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769621482" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769621482</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 체인소맨 레제나 원피스 폭폭열매처럼 몸에서 폭발을 일으키는 초능력은 자기강화? 아니면 초능 조율?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 레제가 뭔지는 몰루지만........그건 외부 조작인 것 같네요. 단순 폭발을 일으키는 것만이라면 그게 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../기계 강화/facts.html">기계 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559815198" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559815198</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기강화 초능력으로 기계도 강화 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 원리와 한계만 명확하다면 초능력에 제한은 없습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기강화 초능력의 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../인간/facts.html">인간</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../성장 속도/facts.html">성장 속도</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../오러/facts.html">오러</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../그랜드 마스터/facts.html">그랜드 마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559841367" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559841367</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 인간이나 제로가 초월급 초능력으로 자기강화를 재능이랑 스탯이나 이능의 성장속도에만 몰빵하면 다른 이능의 예를들어 오러를 마스터나 그랜드 마스터에 도달하는데 얼마나 걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떤 초능력인지에 따라 다릅니다. 어떤 초능력인지를 알아야 얼추 밸런스를 얘기해드릴 수 있어요!
+
+일단 확실한 것은, 성장 속도가 높든 낮든, 초월급을 날로 먹을 수는 없습니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../라이프 스톡/facts.html">라이프 스톡</a>, <a href="../불사/facts.html">불사</a>, <a href="../증오/facts.html">증오</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../신체조작/facts.html">신체조작</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560759896" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560759896</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 모든 혈마법을 전부 적용한 평균스탯 EX의 엘더 뱀파이어가 정령술 재생, 자기강화, 신체조작등을 초월급까지 연마하고 라이프 스톡까지 획득했다면 사실상 이데아에선 불사의 존재라고 볼 수 있을까요? 아니면 증오나 아일란같은 최상위 초월자라면 저런 거머리같은 빌드도 쉽게 제압가능한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 강하긴 하겠죠. 다만 최상위 초월자라면 이길 수도 있는 수준이 아닐까 싶네요.......
+혈마법+정령술 1위계라면 아마 동격의 존재가 아닌가 싶습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더 뱀파이어의 빌드 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../초월자급/facts.html">초월자급</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../능력/facts.html">능력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../단계/facts.html">단계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560768328" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560768328</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자급 자기강화 능력 초능력자는 스탯을 몇단계나 올릴수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하나만 상승이라면 12단계는 오를 겁니다.</p>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">해결  ·  문제 해결  ·  해결 방법  ·  해결법</div>
+<div class="total">총 QnA 수: 13</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../평화의 시대/facts.html">평화의 시대</a>, <a href="../에피소드/facts.html">에피소드</a>, <a href="../사건/facts.html">사건</a>, <a href="../선택/facts.html">선택</a>, <a href="../해결/facts.html">해결</a>, <a href="../미뤄두기/facts.html">미뤄두기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571442419" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571442419</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>평화의 시대때는 사건도 발생하지 않는걸로 알고있는데 대형 에피소드가 터진 시점이라면 도중에 고른 사건도 해결해야하나요? 아니면 뒤로 미뤄지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>평화의 시대를 선택한 만큼 모든 에피소드와 사건의 발생이 밀린다!, 라고 강조해서 적어뒀는데.......
+
+쵸붕이! 꼼꼼히 읽으라구요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 평화의 시대 선택 시 사건 발생 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../행복/facts.html">행복</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../전원 행복/facts.html">전원 행복</a>, <a href="../증오 상사상애/facts.html">증오 상사상애</a>, <a href="../해결/facts.html">해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_789221593" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_789221593</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 안싸우게 하기는 어렵지 않아도, 전원 행복하게 만들기는 증오 상사상애 만큼이나 어려움?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 쵸붕이가 생각하고 해결해봐야 할 몫인 거시다. 본인의 생각은 비교적 중요하지 않지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 하렘 관련 질문에 대한 후속 질문입니다. 하렘의 행복을 만드는 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../홍진호/facts.html">홍진호</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../능력/facts.html">능력</a>, <a href="../관계/facts.html">관계</a>, <a href="../생각/facts.html">생각</a>, <a href="../해결/facts.html">해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_789221593" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_789221593</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 스포를 바라는게 아니라, 그냥 쵸작자 개인 생각만... 대충 느낌으로라도 좋으니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>홍진호 어째서 홍진호 어째서
+
+1. 쵸붕이의 능력의 문제입니다. 잘 해보세요. 직접 관계를 이루어야 하는 겁니다.
+
+2. 그건 쵸붕이가 생각하고 해결해봐야 할 몫인 거시다. 본인의 생각은 비교적 중요하지 않지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 괴이대침공 vs 하렘 행복 질문에 대한 후속 질문입니다. 쵸작자의 개인적인 의견을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../밤 활동/facts.html">밤 활동</a>, <a href="../해결/facts.html">해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744541212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744541212</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Condition style + Sexual condition -&gt; overcoming via &quot;nightly activities&quot;?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 가능!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../단점/facts.html">단점</a>, <a href="../선행 단점/facts.html">선행 단점</a>, <a href="../상위 단점/facts.html">상위 단점</a>, <a href="../해결/facts.html">해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566201688" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566201688</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>광기 같은 선행 단점을 극복한다면 광인 같은 상위 단점은 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....일단은 자연스럽게 사라질 겁니다. 다만 상위 단점을 해결 못 하는데 하위 단점을 해결할 수 있을 리가 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선행 단점과 상위 단점의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../해결/facts.html">해결</a>, <a href="../성공/facts.html">성공</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568067927" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568067927</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하! 해결했어요. 고맙습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230404sac/93c481f2bff8874ee424947846ed2046d0540bd59ba5728d7dd888007bb1f7f7.png?expires=1777597200&amp;key=izSUKVTRl5DN-_YQMXRj7g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 여백 관련 질문에 대한 해결 완료 및 감사 인사입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../암살/facts.html">암살</a>, <a href="../비밀/facts.html">비밀</a>, <a href="../해결/facts.html">해결</a>, <a href="../목격자/facts.html">목격자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568296261" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568296261</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>헉!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰래 하면 다 해결되는 법입니다! 목격자가 없으면 암살인 것처럼 말이죠......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../계획가/facts.html">계획가</a>, <a href="../계략/facts.html">계략</a>, <a href="../흑막/facts.html">흑막</a>, <a href="../장점/facts.html">장점</a>, <a href="../악행/facts.html">악행</a>, <a href="../히틀러/facts.html">히틀러</a>, <a href="../악한/facts.html">악한</a>, <a href="../문제 해결/facts.html">문제 해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581487477" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581487477</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 증오가 가진, 계략이나 흑막? 관련 장점으로는 뭐가 있을까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 장점이라......일단 없는 장점이긴 한데, 나쁜 쪽으로 머리 굴러가는 게 100%입니다. 악한 쪽으로 문제를 해결하는 것에는 이만큼 머리 잘 돌아가는 놈도 없을 것.........히틀러가 절하면서 가르쳐 달라고 하는 온갖 악행 전략이 있습니다. 일반인은 차마 상상도 못 할 계획들이 말이죠. 심지어 이런 계획을 많이 성공했기 때문에 온갖 물건이나 다른 꼼수들도 천지라는 것........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../남극/facts.html">남극</a>, <a href="../문제 해결/facts.html">문제 해결</a>, <a href="../능력/facts.html">능력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624377974" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624377974</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>모든 난제 해결 버튼은 아니여도, 남극이 제외 거의 모든 문제는 해결되지 않나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230220sac2/466b69519b5fbbb59452ea8733998455db02d3b55714386aa0f48a01fe087dda.jpg?expires=1777597200&amp;key=1__Xz_KEgsG1_MSsue_RLQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 능력으로 해결 가능한 문제의 범위에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../슬로우 라이프/facts.html">슬로우 라이프</a>, <a href="../공식 지원/facts.html">공식 지원</a>, <a href="../능력/facts.html">능력</a>, <a href="../문제 해결/facts.html">문제 해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569989638" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569989638</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오 원래는 1개인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 다섯 개인데 저거........공식 지원 슬로우 라이프라 비싼 건데!!! 저거 찍으면 모든 문제가 거의 다 해결된단 말이다!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제 가격에 대한 대화 중입니다. 질문자가 원래 가격에 대해 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../세이브/facts.html">세이브</a>, <a href="../행복/facts.html">행복</a>, <a href="../무결한 정신/facts.html">무결한 정신</a>, <a href="../코드/facts.html">코드</a>, <a href="../로드/facts.html">로드</a>, <a href="../F5/facts.html">F5</a>, <a href="../문제 해결/facts.html">문제 해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570079457" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570079457</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>안 되는 거 같아요ㅠㅠ
+코드 세이브 로드가 코드를 복사한 다음에 붙여넣기 하는거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......네. 코드를 복사하셔서, F5로 새로고침하시고, 로드 -&gt; 다른 건 건드리지 마시고 일단 다른 단점을 빼주세요. 이후 행복을 빼고 무결한 정신을 고르시면 문제가 없을 겁니다......이래도 문제가 생기면....그건 고쳐야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행복과 무결한 정신 버그 해결을 위한 이전 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../강신/facts.html">강신</a>, <a href="../설정집/facts.html">설정집</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../마나 감응력/facts.html">마나 감응력</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../영약/facts.html">영약</a>, <a href="../해결 방법/facts.html">해결 방법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727860140" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727860140</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 클라우디아의 마나 감응력 문제는, 빛마법 강신으로 몸 빌려서 마법 쓰는 감각 느끼게 하기, 총탑주한테 부탁하기 외에, 설정집으로 찾아내는 영약같은거로도 해결 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 다 유효하게 할 수 있는 방법입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아의 마나 감응력 문제 해결 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../설정/facts.html">설정</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../기억/facts.html">기억</a>, <a href="../정리/facts.html">정리</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../해결법/facts.html">해결법</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698913900" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698913900</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. QnA 내용을 기억못할거 같은데 나중에 중요한 설정은 정리하실 생각은 있으신가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 포기했어.............이젠 아예 틀릴 수 있다는 걸 전제로 답할 때도 있고.....그때 그렇게 말했나? 그렇다면 이젠 아니야! 라든지, 그렇다면 그걸로 하지! 같은 느낌으로.........애초에 이건 이제 불가능의 영역이라......다만 해결법이 곧 생기긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QnA 내용의 일관성 유지 및 설정 정리 계획에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

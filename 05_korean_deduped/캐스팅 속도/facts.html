@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>캐스팅 속도</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>캐스팅 속도</h1>
+
+<div class="total">총 QnA 수: 28</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../네크로맨서/facts.html">네크로맨서</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../정신 연결/facts.html">정신 연결</a>, <a href="../병렬컴퓨팅/facts.html">병렬컴퓨팅</a>, <a href="../연산 속도/facts.html">연산 속도</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../동시 캐스팅/facts.html">동시 캐스팅</a>, <a href="../마나/facts.html">마나</a>, <a href="../죽은 마나/facts.html">죽은 마나</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../능력 공유/facts.html">능력 공유</a>, <a href="../주인-언데드 관계/facts.html">주인-언데드 관계</a>, <a href="../정신 세계/facts.html">정신 세계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582881305" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582881305</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 네크로맨서는 자신이 조종하는 언데드와 정신(?)을 병렬컴퓨팅 해서 연산속도를 극단적으로 끌어올리고, 능력을 어느정도 공유할수 있을까요?
+
+간단하게 표현하자면, 증오혼자 연산해야할 것을, 증오 + 10000마리의 벤시가 나눠서 연산하는 구조고, 증오는 캐스팅하겠다는 생각만 하면, 이지가 없는 영혼들이 좌라라라라라락 계산을 하는거죠. 이 방식으로 캐스팅 속도와 동시 캐스팅 갯수를 극단적으로 늘리고, 아브라카다브라-덜지로 계속 사기, 죽은마나를 무한 충당하면서 싸우는 방식 &lt;&lt; 가능할까요?
+증오의 연산을 대리로 맡아서 하는만큼, 그쪽 언데드를 기점으로 9서클 마법도 발동 가능한 식으로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨! 정신이 없어서 못 하거나, 있는 언데드는 주인을 증오할 테니, 그렇게 정신 연결하면 정신 세계에서 뚜까 맞을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로맨서의 언데드와 정신 연결을 통한 연산 속도 증가 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../영창 속도/facts.html">영창 속도</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583104377" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583104377</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법의 영창 속도는 힘스텟의 영향을 받나요? 암만 민첩이ex래도 말하는 속도보다 상대가 공격하는 속도가 더 빠르면 얻어맞을 것 같아서 말하는 속도(영창 속도)는 어느 스텟에 영향을 받는지 궁금합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 영창......영창은 말이라, 기본적으로 민첩-힘 비례이긴 합니다. 근데 정석은, 영창이 필요 없는 하위 마법을 평타처럼, 영창을 중간중간 섞어쓰는 형태라, 영창보다는 캐스팅 속도가 더 중요할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 영창 속도와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../솔라윈드/facts.html">솔라윈드</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../마법 시전 시간/facts.html">마법 시전 시간</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_603933639" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_603933639</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9서클 마법 솔라윈드의 캐스팅 시간은 캐스팅 속도 ++,마도의 의지 기준 몇초정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 동서클의 마법 시전에는 5초 가량이 걸리니 요걸 기준으로 계산하시면 되겠습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법 솔라윈드의 캐스팅 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../캐스팅 속도 상승++/facts.html">캐스팅 속도 상승++</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607853603" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607853603</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>캐스팅 속도 상승++에 누구도 너보다 빠르지 않을거다, 시그니쳐로 역사에 기록될거다 하는 언급이 있는데 증오는 캐스팅 속도 상승+ 까지만 찍은건가요? 아니면 아냐의 구라인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &quot;이 정도로 캐스팅이 빠른 마법사는 역사적으로도 거의 존재하지 않았어.&quot;라고 적혀 있습니다......................제대로 읽고 음해해라 휴먼.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 캐스팅 속도와 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마법사/facts.html">마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607853603" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607853603</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오는 캐스팅 속도 상승+ 까지만 찍은 건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &quot;이 정도로 캐스팅이 빠른 마법사는 역사적으로도 거의 존재하지 않았어.&quot;라고 적혀 있습니다......................제대로 읽고 음해해라 휴먼.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 캐스팅 속도와 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../마법/facts.html">마법</a>, <a href="../마나 소모/facts.html">마나 소모</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609115325" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609115325</a></div>
+      <div class="meta-line">날짜: 2024년 11월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 마법 융합으로 마법을 합쳐서 사용하는 것은 캐스팅 속도와 마나 소모만 마법 두 개 판정인가요? 다중 캐스팅이 있어야 마법 두 개를 동시에 캐스팅하는 것이 가능해지는데, 마법 융합설명에는 다중 캐스팅이 없어도 50% 느려질 뿐 사용이 가능하다고 되어있어서..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>12. 마법 두 개는 맞는데, 없어도 쓸 수 있는 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 융합과 다중 캐스팅에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../3중 캐스팅/facts.html">3중 캐스팅</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612720286" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612720286</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 저 조합은 격하상대로 틀어막는데 써야겠구나
+하나 궁금한게 일반적인 9서클이면
+캐스팅속도++와 3중 캐스팅은 기본이라고
+보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230511sac/70c905bb9d02a83d9808c4895e8b5927584ceb3253759e020cd86582874b568e.mp4?expires=1777597200&amp;key=WHj86E-ZWQbiit32BW2cTQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사의 캐스팅 속도와 3중 캐스팅에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마도/facts.html">마도</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_613358901" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_613358901</a></div>
+      <div class="meta-line">날짜: 2024년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 마도의 의지를 찍으면 마법 사용 능력에 있는 것들(캐스팅 속도 상승 같은거)은 안찍어도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아니다. 다 있으면 그만큼 더 빠르고 강해지는 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마도의 의지 스킬과 마법 사용 능력 스킬의 중복 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../재능/facts.html">재능</a>, <a href="../능력/facts.html">능력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../다중 영창/facts.html">다중 영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624547255" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624547255</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>재능에 해당하는 능력은 어떤건지 알려줄 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대표적인 걸로는 캐스팅 속도, 다중 영창, 멀티플 캐스팅, 무영창 등등.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 재능의 종류에 대한 후속 질문입니다. 앞선 답변에서 재능과 노력의 영역으로 구분됨을 확인했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마법 시전 능력/facts.html">마법 시전 능력</a>, <a href="../능력 단계/facts.html">능력 단계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626336827" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626336827</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 총탑주 캐스팅속도는 어느정도로 빠른가요? 마법시전능력에 있는 총 3단계 구성의 선택지 중 몇단계쯤?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 음......아직은 비밀!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 캐스팅 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../수호/facts.html">수호</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../골드드블/facts.html">골드드블</a>, <a href="../종족/facts.html">종족</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법/facts.html">마법</a>, <a href="../2초월/facts.html">2초월</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../정신방벽/facts.html">정신방벽</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../초월 조건/facts.html">초월 조건</a>, <a href="../특전/facts.html">특전</a>, <a href="../조율계/facts.html">조율계</a>, <a href="../치유술-광휘/facts.html">치유술-광휘</a>, <a href="../자가치유/facts.html">자가치유</a>, <a href="../신성의 화살/facts.html">신성의 화살</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../다중초월/facts.html">다중초월</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_627050809" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_627050809</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 아래 빌드면 대충 중위 초월자쯤의 전투력을 낼 수 있을까요?
+종족은 골드드블. 성법과 마법으로 2초월인데 신성마법과 체내신전을 찍었습니다.
+능력치는 민첩, 내구, 마력을 EX 찍고 정신은 A에다 정신방벽 더한 빌드입니다. 지능은 S입니다.
+
+마법은 빛마법-환상실체화 빌드고 마법사용능력은 캐스팅 속도 만렙이랑 필요한 것만 찍었습니다.
+익힌 성법은 초월 조건 아슬아슬하게 맞출 정도(보다 약간 더?)로 익혔고 신성 마법 외에는 주로 특전이랑 조율계 위주로 익혔습니다. 
+다만 치유술-광휘랑 자가치유는 익혔고, 신성의 화살로 평타 날리거나 수호로 약간의 방어는 가능할듯.
+
+초월의 영역 탭에서 고르는 스킬은 현인신만 고르고 다른건 창조력 부족해서 못고름...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.............일단 겉으로만 보면 이미 총탑주보다 강할 수밖에 없죠. 다중초월인걸요.
+
+그치만 공격 수단이 초월자 레벨에선 전무한 게 조금 흠이군요........
+마법 실력도 비슷하거나 더 뛰어나려나?
+
+어쨌든 저도 실제로 이렇다!라고 딱 말할 수는 없습니다만, 일단 수치상으로는 더 나을 겁니다.
+아, 마력이나 그런 건 EX++++~정도는 되겠죠? 
+제가 보는 건 선택지의 유무일뿐이고, 쵸붕이가 생각하는 그려진 빌드의 연계까진 헤아릴 수 없으니 일단 제 평가보단 더 강하지 않을까 싶네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 골드드블 종족, 2초월 성법/마법 빌드의 전투력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../성법 조율 가속/facts.html">성법 조율 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627136616" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627136616</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마도의 의지 + 캐스팅 속도++ + 성법 조율 가속이면, 증오보다도 캐스팅 속도가 빨라지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 현재로썬 아닙니다. 같은 수준.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마도의 의지, 캐스팅 속도, 성법 조율 가속 버프를 받았을 때 캐스팅 속도가 증오보다 빨라지는지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐속+/facts.html">캐속+</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631715610" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631715610</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그건 캐스팅속도를 골랐을 때 추가로 증가되는 거 아닌가
+적어도 의지만으로 자기서클 마법 발동하는 건 캐스팅속도 만렙 찍고 마도의 의지 찍어야 가능할거 같긴 한데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>캐속+만 골랐으면 ++급 되고
+
+캐속++ 골랐으면 의지만으로 발동되는 그런게 아닐까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시전 속도와 마도의 의지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../시전 속도/facts.html">시전 속도</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633908074" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633908074</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐가 귀엽고, 캐스팅속도 최대한 찍은 다음에 마도의 의지 찍으면 사실상 의지만으로 동서클마법 사용 가능한 걸로 마도의 의지 선택지에 적혀있었는데
+이러면 무영창이 있을때랑 없을때 어떤 차이가 생기나요? 미묘한 시전속도 차이?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아냐가 귀엽다! 그리고 무영창이 없다면 마법을 시전할 때마다 계속 말을 해야 할 테니 상당히 불편해지지 않을까 싶네요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 능력과 마도의 의지 선택지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../극양지체/facts.html">극양지체</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마도의 극의/facts.html">마도의 극의</a>, <a href="../단련/facts.html">단련</a>, <a href="../재능/facts.html">재능</a>, <a href="../영창/facts.html">영창</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633908074" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633908074</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 캐스팅 속도 높이면 거의 의지만으로 쓸수 있대서 무영창 가능인줄...
+하지만 마도의 극의 찍으려면 포인트가 부족하니까 단련으로 재능을 극복하고 무영창 얻어내거나 그냥 영창 하면서 불편함을 감수하기로...
+2. 고럼 지능 S를 찍어뒀으니 극양지체로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무영창 획득 방법과 극양지체 선택에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../증오/facts.html">증오</a>, <a href="../페이즈/facts.html">페이즈</a>, <a href="../초월의 영역/facts.html">초월의 영역</a>, <a href="../마도/facts.html">마도</a>, <a href="../봉인/facts.html">봉인</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../노템/facts.html">노템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_644915785" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_644915785</a></div>
+      <div class="meta-line">날짜: 2025년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>20. 페이즈로 초월의 영역 마도의 의지 봉인하면 캐스팅 속도가 더 빨라져서 노템으로 증오급 캐속 얻을 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>20. 현재로썬 확답이 어렵지만, 역량에 따라 가능할 수도 있습니다. 이건 차후에 변화할 여지가 있는 답.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페이즈와 캐스팅 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../체화/facts.html">체화</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마법 위력/facts.html">마법 위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664153001" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664153001</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/cyoa/129078165/657942695?target=comment&amp;keyword=%EB%A7%88%EB%B2%95+%EC%84%9C%ED%81%B4+%EA%B2%AC%EA%B3%A0&amp;p=1#c_657942695 여기서, 캐스팅 속도 단축이나 마법 위력 주력급으로 상승시키기는 여러번 써봐야함?
+
+아니면 따로 방법이 있음?
+
+초월마법은 여러번 써보기에는 후폭풍도, 마력소모도 커서 반복으로 써볼 기회가 적을것 같은데, 초월마법은 어떻게 체화시킴?
+
+체화시키려다 지도를 다시 만들어야 할것같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그게 가장 정석적이긴 할 거예요. 하지만 단순히 시전 직전까지만 가는 것도 괜찮을 겁니다.
+게다가 초월 마법은 체화의 비중이 좀 적기도 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 캐스팅 속도 단축 및 마법 위력 상승, 초월 마법 체화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초월마법/facts.html">초월마법</a>, <a href="../체화/facts.html">체화</a>, <a href="../마법융화/facts.html">마법융화</a>, <a href="../동시캐스팅/facts.html">동시캐스팅</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../9서클 마법/facts.html">9서클 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666031658" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666031658</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월마법은 체화의 비중이 적다 했는데, 그럼 초월마법 체화는 위력보다는 캐스팅 속도 단축, 초월마법과 7~8서클 동시캐스팅, 초월마법 마법융화 숙련도 이런거에 더 중점을 둔다고 보면 됨?
+
+9서클 마법도 쓰는것 자체는 캐스팅 수식과 영창만 외워도 바로 쓸 수는 있지만, 무영창 즉발캐스팅 수준으로 단축시키기나 동시캐스팅, 마법융화시키기 이런게 어려워서 마법 하나를 1년간 연습하고 써보고 해야 초월마법을 제대로 쓴다고 할 수 있게 되는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 쵸붕이 판단에 달린 문제.
+클래식한 마법으로 봐도 되고, 9서클 마법은 좀 특별하게 봐도 된다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마법 체화의 중점 사항에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../서클/facts.html">서클</a>, <a href="../민첩 스탯/facts.html">민첩 스탯</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../지능 스탯/facts.html">지능 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809959948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809959948</a></div>
+      <div class="meta-line">날짜: 2025년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 고정 캐스팅인 마법을 제외하고 마법의 캐스팅 시간을 줄이는 수단이 마법 사용 능력의 캐스팅 속도 증가, 서클 상승, 마도의 의지, 민첩 스탯, 마력 스탯, 지능 스탯 정도가 끝인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법 실력이 그냥 느시면 됩니다. 하나 더 있네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 캐스팅 시간 단축 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../초월능력/facts.html">초월능력</a>, <a href="../코스트/facts.html">코스트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861238668" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861238668</a></div>
+      <div class="meta-line">날짜: 2026년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>엩.
+무영창-극, 캐스팅 속도 상승 ++ 에서
+
+네 캐스팅 속도가 한계에 다다랐어.
+그 누구도 너보다 캐스팅이 빠른 존재는 없을 거야.
+너와 같은 서클의 마법 캐스팅은 8할,
+한 단계 이상 낮은 서클의 마법 캐스팅은
+사실상 즉시 사용할 수 있어.
+
+요러케 적혀있고
+
+초월능력인 마도의 의지에서
+
+캐스팅 속도 또한 크게 빨라져.
+만약 네 캐스팅 속도가 원래도 극에 이를 정도로 빨랐다면, 사실상 의지만으로도 순간에 마법을 발동할 수 있어.
+
+라고 되있길래, 9서클마법을 생각의 속도로 시전하는거라 생각했는데...
+
+단. 9서클은 빼고가 생략되어있었다고
+
+구라냐 네이년</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8할 감소에 빨라져도 생각과 동시에 시전되는 게 힘들 정도로 코스트가 높다는 거시야
+9서클은 빼고가 아니라 원래 9서클 이치가 그래...
+생각의 속도면 아예 시전 시간이 없어야 하는데 그건 9서클 마법을 소화할 때 구현할 수 없는 정도라는 거시야. 디멘션 컨트롤 정도면 가능할 수 있겠지만서도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무영창-극과 마도의 의지 능력을 조합했을 때 9서클 마법의 시전 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../증오/facts.html">증오</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871016677" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871016677</a></div>
+      <div class="meta-line">날짜: 2026년 03월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 캐스팅 속도 상승++ 과 마도의 의지를 동시에 사용하면 증오보다 월등히 캐스팅 속도가 빠를까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비슷하거나 밀릴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐스팅 속도 증가 효과에 대한 질문입니다. &#x27;캐스팅 속도 상승++&#x27; 스킬과 &#x27;마도의 의지&#x27;를 함께 사용했을 때의 효과를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../의지/facts.html">의지</a>, <a href="../증오/facts.html">증오</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마도/facts.html">마도</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../적대자/facts.html">적대자</a>, <a href="../충격/facts.html">충격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871016677" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871016677</a></div>
+      <div class="meta-line">날짜: 2026년 03월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그렇다면 이걸로 미니 금역을......
+
+3. 뭐멋? 캐스팅 속도 상승 ++에 적힌 &#x27;너보다 캐스팅이 빠른 존재는 없을 거야&#x27;라는 게 구라냐 무브였다고? 사실 증오도 인자강 아일란이랑 맞먹으니 비슷한 정도까지 나올 순 있겠다고 예상하고 한 질문인데 마도의 의지까지 찍고도 이 정도라니 충격이군아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래서 빠르진 않고 비슷할 것 같다는 거임.....동수가 아니려나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 질문으로, 캐스팅 속도 상승++ 스킬의 효과와 마도의 의지를 함께 사용했을 때의 캐스팅 속도에 대한 재확인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../8서클/facts.html">8서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_703789624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_703789624</a></div>
+      <div class="meta-line">날짜: 2025년 05월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 예전에 초월마법은 체화의 비중이 적다고 했었는데
+
+그럼 초월마법은 쓸 수는 있다와 마스터했다의 위력차는 8서클까지의 마법에 비해 그리 크지 않고, 캐스팅속도/다중캐스팅 숙련도/마법융화가 가능하냐로 쓸 수는 있다와 마스터했다가 나뉨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 봐도 좋습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마법의 숙련도와 위력 차이에 대한 질문입니다. 이전 답변에서 초월마법의 체화 비중이 적다는 내용이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706087878" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706087878</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 이 숙련도라는거, 단순히 마법의 위력? 아니면 캐스팅속도, 마법융화같은 것들까지 포함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 포함.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숙련도의 범위에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../잠언/facts.html">잠언</a>, <a href="../마법/facts.html">마법</a>, <a href="../마력 효율/facts.html">마력 효율</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../9서클 마법/facts.html">9서클 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712787901" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712787901</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 잠언+언령+아브라카다브라면 마법에 어느정도의 보정이 들어가나요? 9서클 마법도 마력 효율이 크게 증가하고 캐스팅 속도가 빨라지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 느낌으로 받아들여라........일단 없는 것과 비교하자면 차이가 영창 부문에서만 어마어마하긴 하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 스킬 조합의 마법 보정 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../증오/facts.html">증오</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../격하의 존재/facts.html">격하의 존재</a>, <a href="../동격의 존재/facts.html">동격의 존재</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772158734" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772158734</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 디멘션 컨트롤 캐스팅이 피하지도 못할 만큼 빠르지는 않아서 피하거나 쳐내는게 된다고 했는데
+
+증오 - 의지만으로 9서클 마법 쓴다고 할 정도로 캐스팅 속도 빠름
+
+디멘션 컨트롤 - 9서클 마법 치고 캐스팅 속도가 짧은편
+
+그럼 증오는 디멘션 컨트롤 사용이 무지막지하게 빠르다는건데
+
+의지만으로 쓴다는게, 수사적인 표현이지 진짜로 의지만으로 발동하는 수준으로 빠른건 아님?
+
+아니면 2.0에 디멘션 컨트롤의 설정이 변경되는걸 지금 말한거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거진 생각하는 속도가 맞고, 격하의 존재라면 애초에 저항이 불가능할 정도일 수 있읍니다. 근데 일단 동격의 존재라면 대처할 수 있을 정도라고 이해하시면 되겠구나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디멘션 컨트롤과 증오의 캐스팅 속도 및 발동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../세이브/facts.html">세이브</a>, <a href="../버그/facts.html">버그</a>, <a href="../결산창/facts.html">결산창</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐시 새로고침/facts.html">캐시 새로고침</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565474666" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565474666</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거 버그인거같은데  마법사용능력에서 캐스팅속도 상승을 고르니까 캐스팅속도 상승+가 닫히고 포인트가 늘어남</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 결산창 문제인 것 같습니다.
+
+결산창을 0페이지로 넘겨주시고 세이브 -&gt; 캐시 새로고침하시고 로드하면 멀쩡하게 고쳐질 거예요.
+결산창 페이지를 넘기실 때는 다른 창을 닫고 넘겨 주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 사용 능력의 캐스팅 속도 상승 옵션 선택 시 발생하는 버그에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../마법/facts.html">마법</a>, <a href="../재능/facts.html">재능</a>, <a href="../노력/facts.html">노력</a>, <a href="../시전 능력/facts.html">시전 능력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../스크롤 제작/facts.html">스크롤 제작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567148634" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567148634</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 사용 능력은 대체 어디부터까지가 재능이고 어디부터가 노력으로 가능한 부분일까...?
+다중 캐스팅이나 캐스팅 속도 같은 부분은 확실히 재능 같은데 스크롤 제작 같은 부분은 또 잘 모르겠음....
+그러다 보니 전부 찍고 포인트에 더 허덕이게 되는 듯.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........솔직히 말하자면 시간과 노력으로 모든 시전 능력을 마스터할 수 있습니다. 다만 그게 오래 걸리고, 매우 힘들 뿐인 거죠.
+
+개인적으로 재능이 크다! 하는 것을 꼽자면 말하신 다중 캐스팅, 캐스팅 속도, 무영창 정도입니다! 이외에는 노력으로도 충분히 가능!</p>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

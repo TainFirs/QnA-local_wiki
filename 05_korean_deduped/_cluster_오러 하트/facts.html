@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">오러 하트  ·  오러하트</div>
+<div class="total">총 QnA 수: 41</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../이능/facts.html">이능</a>, <a href="../단점 무시/facts.html">단점 무시</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571928926" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571928926</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 하트 설명에 이능 약화되는 단점을 드래곤 하트 특성으로 무시할 수 있다고 되어있는데, 이게 마법만 일까요? 아니면 마력을 사용하는 이능은 전부 오러 하트 단점을 무시할 수 있는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>드래곤 하트가 있다면 오러의 방해 성질을 안 받게 되는 것이니 다른 이능 모두입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트와 드래곤 하트의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../신력/facts.html">신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572950069" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572950069</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.민첩 EX에 멀티태스킹 장점이 있다면 상극, 오러 하트라도 신력 극대화를 다른 신체 강화 이능과 같이 사용 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 정신을 많이 잡아먹어서 쉽진 않겠지만 가능! 대신 그만큼 정신 소모량이 심하니 다른 기술에 쓸 심력이 적다는 것만 유의해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 EX와 멀티태스킹의 장점을 활용한 신력 극대화 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../신체 강화 이능/facts.html">신체 강화 이능</a>, <a href="../사고력/facts.html">사고력</a>, <a href="../집중도/facts.html">집중도</a>, <a href="../이능 조합/facts.html">이능 조합</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573522103" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573522103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전에 &#x27;민첩 EX에 멀티태스킹 장점이 있다면 상극, 오러 하트라도 신력 극대화를 다른 신체 강화 이능과 같이 사용 가능할까요 ?&#x27;라는 질문에 &#x27;정신을 많이 잡아먹어서 쉽진 않겠지만 가능! 대신 그만큼 정신 소모량이 심하니 다른 기술에 쓸 심력이 적다는 것만 유의해주세요!&#x27;라고 답변 해 주셨었는데 그럼 상극, 오러 하트를 빼면 오러 + 다른 이능 + 다른 이능 해서 3개까지도 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러 하트는 출력에 영향을 주는 거고 마법이 아닌 다른 이능이니 뭐....큰 차이는 없지 않을까 싶네요!
+
+그 정신보다는 민첩의 사고력쪽입니다. 정신 사납다 할 때 그 정신이요! 이게 난이도가 상당한 게, 다른 이능하고 같이 쓸 때 사고력을 엄청 잡아 먹어서 집중도를 유의미하게 감소시킬 수도 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 EX, 멀티태스킹, 오러 하트 등의 이능 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../강화/facts.html">강화</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../출력/facts.html">출력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573522103" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573522103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.오러 하트에도 다른 이능을 사용하기 힘들어진다고 적혀 있던데 마법만 아니면 별 상관이 없을 정도인건가요 ? 
+
+2.그럼 상극, 오러 하트 있어도 민첩 EX, 멀티태스킹, 무아지경이면 오러 포함해서 3단 강화하면서도 충분히 집중하면서 싸울 수 있을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 출력이 떨어지는 거지 사용 자체까지 힘들게 하는 건 마법 정도! 다른 이능은 사용은 괜찮아도 출력은 떨어지는 그런 느낌이죠!
+
+2. 흠. 글쎄요............강화치 네 개만 더 붙이면 문제 없을 듯?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트와 다른 이능의 조합, 그리고 강화치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../마력/facts.html">마력</a>, <a href="../출력/facts.html">출력</a>, <a href="../폐기/facts.html">폐기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573522103" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573522103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 하트가 사용하기 힘들어진다는게 출력을 깎아먹는 것이라니... 상극만 가져가고 오러 하트는 폐기다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac/3e7f83e593e9debb4c73c67d93d0b380d6faf88b367c03f5e88cda5ec4ecc46f.png?expires=1777597200&amp;key=HV5WZIOv2pR2PPI2c7R61Q</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트의 효율성에 대한 공전의 의견에 대한 *censoredUsername*의 반응입니다. (이모티콘)</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../아우라/facts.html">아우라</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../신력/facts.html">신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579698792" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579698792</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.무거움과 강력함, 오러 하트, 아우라같은 것들로 오러의 위력이 올라가면 신력 극대화같은 것들도 상승량이 더 높아지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 강화 효과가 신력 극대화에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a>, <a href="../출력 약화/facts.html">출력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579698792" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579698792</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.오러 하트는 다른 이능의 출력을 얼마나 약화시키나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 약해진 것이 체감이 될 정도일 겁니다. 마법이라면 좀 많이 심함.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트의 이능 약화 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../정신/facts.html">정신</a>, <a href="../약화/facts.html">약화</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579698792" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579698792</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2.오러 하트는 정신 기반인 초능력도 예외 없이 약화시키나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>예외 없이 약화됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트의 정신 기반 초능력 약화 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582625363" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582625363</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화이트 루츠는 오러하트 단점 무시 못하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니 드래곤 하트는 없고, 때문에 오러 하트의 단점을 무시할 수도 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화이트 루츠의 마나허브와 드래곤하트, 오러하트의 관계에 대한 질문입니다. 앞선 질문에 대한 답변의 연장선상입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../구조물/facts.html">구조물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588001679" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588001679</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 흠 그럼 구조물을 키우고, 범위를 줄이면 못할것도 없는건가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오러 하트가 더 강한 건데, 이것도 소화할 수 있기 때문에 그렇다고 보시면 됩니다!
+
+3. 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다. 특정 능력이나 아이템의 효과 및 획득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../상극/facts.html">상극</a>, <a href="../마력/facts.html">마력</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../이능 방해/facts.html">이능 방해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588001679" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588001679</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아하... 상극의 이능방해 또한 오러하트처럼 드래곤하트가 있으면 해결되는 부분일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오러 하트가 더 강한 건데, 이것도 소화할 수 있기 때문에 그렇다고 보시면 됩니다!
+
+3. 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다. 특정 능력이나 아이템의 효과 및 획득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../능력/facts.html">능력</a>, <a href="../전생/facts.html">전생</a>, <a href="../3서클/facts.html">3서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588001679" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588001679</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 3서클 요구가 있지만, 전생 후 얻을 수는 없는 능력으로 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오러 하트가 더 강한 건데, 이것도 소화할 수 있기 때문에 그렇다고 보시면 됩니다!
+
+3. 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다. 특정 능력이나 아이템의 효과 및 획득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../심장/facts.html">심장</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 판정/facts.html">능력 판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556640603" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556640603</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.오러 하트를 골랐는데 심장이 없는 종족이라면 판정이 어떻게 되나요? 외형 극복한 페일 라이더가 심장에 칼이 박혔다고 하면 오러 사용에 지장이 생기나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 보다 근본적인 체력이기 때문에 오러 하트가 그대로 적용됩니다. 심장에 칼이 박힌다면......아마 이능을 방해하는 칼만 아니라면 큰 이상이 없겠죠.....일단 타격을 좀 입기는 해도 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트 선택과 심장 부상 시 이능력 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../오러/facts.html">오러</a>, <a href="../이능/facts.html">이능</a>, <a href="../마도공학/facts.html">마도공학</a>, <a href="../신체 개조/facts.html">신체 개조</a>, <a href="../과학/facts.html">과학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607020706" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607020706</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.오러 선택지의 상극과 오러 하트에서 말하는 이능 사용시의 악영향이 오토마톤의 신체 개조에도 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노노. 적용되지 않는다. 실제로 이능은 아니고 과학이기 때문.
+아, 마도공학 기체는 예외. 이건 방해받을 수 있다! 물론 오러 기체라면 당연히 영향을 받지 않겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러의 상극과 악영향이 오토마톤에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../기립성 저혈압/facts.html">기립성 저혈압</a>, <a href="../두 개의 심장/facts.html">두 개의 심장</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612492486" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612492486</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 기립성 저혈압의 경우 두개의 심장으로 우회 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 있으면 낫긴 한데, 우회는 안 됩니다. 오러 하트를 무시하는 건 드래곤 하트뿐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 개의 심장과 기립성 저혈압의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../상극/facts.html">상극</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 선택지/facts.html">오러 선택지</a>, <a href="../오러 성질/facts.html">오러 성질</a>, <a href="../강맹/facts.html">강맹</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_652941526" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_652941526</a></div>
+      <div class="meta-line">날짜: 2025년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>에테르로 오러선택지중 못하는게 오러하트,오러성질(강맹등등)
+,상극 이거말고 더있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음.....오러 탭의 자잘한 능력만 해도 백 개가 넘어서......일단은 그것들과 명백하게 &#x27;오러&#x27;라는 에너지의 성질을 이용하는 것을 제외한 나머지는 다 되는 걸로 보셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에테르를 이용한 오러 능력 선택의 제한 사항에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../심장/facts.html">심장</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../육체 개조/facts.html">육체 개조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857987613" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857987613</a></div>
+      <div class="meta-line">날짜: 2026년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심장이 오러 하트가 되면 그림자비술, 초능력, 육체 개조 사용에도 영향이 가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>육체 개조만 제외인 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심장이 오러 하트로 변환되었을 때 발생하는 능력 사용에 대한 영향 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 학습/facts.html">오러 학습</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862502703" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862502703</a></div>
+      <div class="meta-line">날짜: 2026년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가만 가능한 기예같긴 한데 오러 하나도 안 배우고 오러 하트만 찍은 경우 오러 학습 속도도 빨라지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러 학습이 오러 그 자체를 다루는 능력이라면 맞워요. 충분히 영향을 주죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트 스킬을 찍었을 때 오러 학습 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 상극/facts.html">오러 상극</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능 방해/facts.html">이능 방해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744664501" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744664501</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.제2인격이 대신 사용해주는 그림자 비술은 오러의 상극이나 오러 하트의 이능 방해 작용을 안받을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 안 받습니다. 독립적인 개체가 되거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제2인격이 사용하는 그림자 비술이 오러의 상극이나 방해 작용을 받는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../두 개의 심장/facts.html">두 개의 심장</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../패널티/facts.html">패널티</a>, <a href="../효율/facts.html">효율</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285252" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285252</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 개의 심장과 오러 하트를 찍으면 양 심장을 다 오러 하트로 만들어서 효용을 늘리거나, 한 심장만을 오러 하트로 만들어서 오러 하트의 패널티를 우회할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 둘 다 만드는 건 불가능하고......전자로 페널티를 좀 우회할 수는 있는데, 상쇄할 순 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심장과 오러 하트 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../두 개의 심장/facts.html">두 개의 심장</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법 공존/facts.html">마법 공존</a>, <a href="../마법 약화/facts.html">마법 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563106677" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563106677</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심장이 두개면 각각 심장에 오러 하트랑 서클 공존 가능한가요?
+
+
+
+신성 마법으로 흑마법 사용 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.......공존 자체는 가능하고 방해 효과가 덜 하겠지만 여전히 마법이 약해질 겁니다.
+
+2. 그럴 리가요! 불가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심장 개수와 마법 공존 가능성, 신성 마법과 흑마법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../에테르/facts.html">에테르</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../상극/facts.html">상극</a>, <a href="../일반마법/facts.html">일반마법</a>, <a href="../오러/facts.html">오러</a>, <a href="../의념실체화/facts.html">의념실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563917679" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563917679</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 일반마법 에테르는 오러를 대체할수 있는 기술로 알고있는데, 신력 극대화까지 사용가능할까요? 오러 어빌리티를 사용할수 있는만큼, 의념실체화까지는 가능해보이는데,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오러 하트나 상극을 제외하고 다 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에테르와 오러, 신력 극대화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568854764" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568854764</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그림자 비술은 마력을 그대로 사용한다고 했는데, 그래도 오러 하트가 있으면 사용하기 힘들어질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술과 오러 하트의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../오러하트/facts.html">오러하트</a>, <a href="../개화/facts.html">개화</a>, <a href="../선택지/facts.html">선택지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572311915" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572311915</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 오러하트는 선택지에서 안고르고 나중에 개화시킬수 있는걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다! 근데 쉽지는 않을 듯....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트의 개화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../에테르/facts.html">에테르</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 사용 방해/facts.html">마법 사용 방해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582246464" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582246464</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 에테르로 오러하트가 만들어지면 이것도 마법의 사용을 방해할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 방해합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트 생성과 마법 사용 방해 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../마도공학 기체/facts.html">마도공학 기체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../초월강화/facts.html">초월강화</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../마나하트/facts.html">마나하트</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../오러하트/facts.html">오러하트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582246464" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582246464</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 초월강화 마도공학 기체(오러or무공)에다가 천무지체까지 곁드리면 시너지가 상당하겠군요
+
+동력원-마나하트는 드래곤하트를 모방한 물건이라는 데 이녀석은 오러하트의 단점 무시를 못하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월강화 마도공학 기체와 천무지체의 시너지, 마나하트와 오러하트의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../두개의 심장/facts.html">두개의 심장</a>, <a href="../신성/facts.html">신성</a>, <a href="../마나/facts.html">마나</a>, <a href="../우회/facts.html">우회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612492486" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612492486</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 오러하트+두개의 심장으로 우회 가능하나요? 아니면 태극지체 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 태극지체랑 관계 없이 안 되는 것입니다. 태극지체가 있다고 신성에 죽은 마나가 소멸되는 현상이 사라지는 게 아닌 것처럼 말이죠,</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트, 두 개의 심장, 태극지체의 조합과 우회 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../상극/facts.html">상극</a>, <a href="../정명한 존재/facts.html">정명한 존재</a>, <a href="../천족/facts.html">천족</a>, <a href="../체내 신전/facts.html">체내 신전</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../이능/facts.html">이능</a>, <a href="../무공의 조화심결/facts.html">무공의 조화심결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629344003" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629344003</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.종족을 제로로 선택하고 오러하트,상극,정명한 존재,천족,체내 신전등의 이능이 다른 이능을 방해를 것을 해결할방법이 있을까요? 무공의 조화심결,태극지체로 해결할수있을지 확신이 서지가 않네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그런 건 해결 못 합니다! 적어도 그것들로는 확실히 불가능. 애초에 원천차단되는 방식이라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로 종족 선택 후 특정 이능들이 다른 이능을 방해하는 문제를 해결하는 방법에 대한 질문입니다. 무공의 조화심결, 태극지체 등의 해결책에 대한 확신을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../상극/facts.html">상극</a>, <a href="../마력/facts.html">마력</a>, <a href="../페널티/facts.html">페널티</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../신성/facts.html">신성</a>, <a href="../정령술/facts.html">정령술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651745438" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651745438</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러하트/상극의 페널티는 드래곤하트로 씹을 수 있댔는데, 이건 마법이 아니라 신성, 정령술같은 것도 포함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠. 신성과 정령술이 정확히 어떻게?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트/상극 페널티 무시 효과가 다른 속성에도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../페널티/facts.html">페널티</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러-정령술/facts.html">오러-정령술</a>, <a href="../오러-성법/facts.html">오러-성법</a>, <a href="../2초월/facts.html">2초월</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651745438" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651745438</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그냥 오러-정령술 2초월이나, 오러-성법 2초월인데 드래곤이면 오러하트의 페널티를 무시하고 정령술이나 성법 쓸 수 있나 해서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하다고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 하트 효과와 오러-정령술/성법 2초월 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../능력 진화/facts.html">능력 진화</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../습득/facts.html">습득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.2. 오러를 배울시 오러하트나 신력 극대화같은 기술도 계속 진화하고 경험을 쌓는다면 습득할수있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......질문이 잘 이해가지 않는구나.......경험을 쌓고 진화했으면 이미 익힌 거 아님.......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 기술 습득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../부작용/facts.html">부작용</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_783542709" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_783542709</a></div>
+      <div class="meta-line">날짜: 2025년 10월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>태극지체 찍으면 상극과 오러하트로 인한 부작용을 줄일 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇읍니다. 근데 그것만 노리고 선택하기엔 우책입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체 선택의 장단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../마법/facts.html">마법</a>, <a href="../오러하트/facts.html">오러하트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809333994" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809333994</a></div>
+      <div class="meta-line">날짜: 2025년 11월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 화이트루츠는 드래곤하트가 있나요? 마법과 오러하트 병행할 수 있는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화이트루츠의 드래곤하트 보유 여부 및 마법/오러하트 병행 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../마나허브/facts.html">마나허브</a>, <a href="../마법/facts.html">마법</a>, <a href="../정령술/facts.html">정령술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_820319392" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_820319392</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 드래곤하트가 있다면 오러하트의 단점이 무시되는게 마법한정인가? 
+아니면 골드드래곤(성법), 그린드래곤(정령술)도 가능? 
+화이트 루츠의 마나허브도 오러하트 무시 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그 경우는 말이 되는군아....되는 걸로 하지. 화이트 루츠도 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤하트와 오러하트의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../아우라/facts.html">아우라</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../개념 간섭/facts.html">개념 간섭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_822593861" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_822593861</a></div>
+      <div class="meta-line">날짜: 2025년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. + 아우라/오러하트 하고 마력Ex+8임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 개념에 간섭하고 싶으면, 특정 부분 하나를 아주 끝까지 뚫으세요. 초능력으로만 가도 어려운데 어빌리티 하나로 될 리는 없다는 거시다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아우라/오러하트와 마력에 대한 질문입니다. 앞선 질문 6에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../성법-체내신전/facts.html">성법-체내신전</a>, <a href="../단점 회피/facts.html">단점 회피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_826035119" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_826035119</a></div>
+      <div class="meta-line">날짜: 2025년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 태극지체로 상극, 오러하트, 성법-체내신전 단점을 회피할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐입니다. 그건 불가능함......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체를 이용한 특정 단점 회피 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../반인반수/facts.html">반인반수</a>, <a href="../마력/facts.html">마력</a>, <a href="../구현/facts.html">구현</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력/facts.html">능력</a>, <a href="../부작용/facts.html">부작용</a>, <a href="../종족 특성/facts.html">종족 특성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871319572" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871319572</a></div>
+      <div class="meta-line">날짜: 2026년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러하트를 선택할 때 다른 이능을 사용하기 힘들어지는 부작용을 드래곤하트가 있다면 무시할 수 있다고 했는데, 이걸 정령술의 반인반수 능력으로도 해결할 수 있나요? 드래곤하트를 구현하는 식으로요. 물론 마력 증가의 특성까지 구현하는 건 안되겠지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 쵸아에 명시된 종족 특성을 구현할 수 있는 건 아니라는 거시야.....완화할 순 있겠지만 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트와 드래곤하트, 그리고 정령술의 반인반수 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../상극/facts.html">상극</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../무공/facts.html">무공</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../병행/facts.html">병행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560741104" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560741104</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러에서 상극, 오러하트는 본인이 펼치는 다른 이능에 방해가 된다는데 무공과 병행하려면 선택하지 않는 편이 좋나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무래도 그렇죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러, 오러하트, 무공 병행에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../상극/facts.html">상극</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../내공/facts.html">내공</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../성법/facts.html">성법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564233997" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564233997</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러하트&amp;상극&lt;&lt; 현경찍어도 내공 사용에 문제 생길까요? 아니면 그냥 정신력 이슈?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>문제가 생깁니다! 성법과 비슷한 판정!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트와 상극에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../오러하트/facts.html">오러하트</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565136720" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565136720</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.오러하트가 있으면 초능력이나 그림자 비술은 쓰는게 얼마나 불편해지나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 주 이능으로 쓰기는 힘들 겁니다. 보조 정도로는 쓸만하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트 아이템이 초능력 및 그림자 비술 사용에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마법/facts.html">마법</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../무공/facts.html">무공</a>, <a href="../이능 호환/facts.html">이능 호환</a>, <a href="../마법-초능력/facts.html">마법-초능력</a>, <a href="../무공-오러/facts.html">무공-오러</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569346805" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569346805</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무슨 이능들이 가장 호환이 잘 될까요? 초능력은 마력을 잡아먹지 않는 특성상 오러를 제외한 대부분의 이능이랑 잘 어울리고 (마법은 능지가 좀 높아야 하겠지만), 오러 같은 경우는 오러하트때문에 대부분의 이능과 잘 안 어울릴꺼 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 막 정할 수 있는 게 아니라.....왜냐면 각 이능 안에도 빌드가 크게 나뉘는데, 아무래도 나누기가 어렵죠.
+다만 마법-초능력이나 무공-오러는 좀 별로라고 생각합니다. 마법 초능력은 그냥 안 어울리고,
+무공이랑 오러는 같이 못 쓴다고 아냐가 계속 말함.........오러는 극사실주의라면 무공은 인상주의라서요.
+특수한 수단이 아니라면 오러와 무공은 어울리지 않을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 이능 조합의 호환성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

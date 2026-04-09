@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>증강</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>증강</h1>
+
+<div class="total">총 QnA 수: 21</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../최종 데미지/facts.html">최종 데미지</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../공격 위력/facts.html">공격 위력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력/facts.html">능력</a>, <a href="../계산/facts.html">계산</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572227056" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572227056</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.오러 어빌리티중에 &#x27;증강&#x27; 이 최종뎀 2배 증가라고 적혀있는데 이건 오러나 다른 재능들로 강화치 다 붙인다음 마지막에 곱연산 하는건가요? 
+강회치 6개당 4배니까 강화치로 따지면 마지막에 +3개 더 붙이는 식으로?
+아니면 단순하게 최종 강화치가 +6개면 4배해서 +24?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 강화치보다는 공격의 위력에 가깝긴 한데, 계산으로 따지자면 전자! 애초에 후자는 힘이 256배 강해지는 거고 그거.......
+
+2. 음. 못 합니다? 오러탭 신력극대화의 능력은 애초에 스탯 하나를 중복 불가로 최대 세 단계 강화입니다.
+다른 스탯에도 같이 써서 그냥 전 스탯이 오르는 것뿐! 그게 되면 안 됨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 &#x27;증강&#x27;의 최종 데미지 증가 방식과 아일란의 전투 시 스탯 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../낭비/facts.html">낭비</a>, <a href="../추월/facts.html">추월</a>, <a href="../권능/facts.html">권능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572227056" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572227056</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 오러 어빌리티가 증강인 초월자가 극점으로 힘에 강화치 몰빵하는 빌드도 안될까요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 증강은 공격 강화지 신력 증강이 아닙니다만.......어빌리티를 그냥 &#x27;힘&#x27; 같은 걸로 하시면.....네 단계? 다섯 단계? 정도는 받을 수 있을 겁니다. 근데 솔직히 낭비임........이걸로 추월 같은 권능을 얻을 수도 있는데 힘은 몬가몬가 낭비.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 이어서, 증강 어빌리티를 가진 초월자가 힘에 강화치를 몰빵하는 빌드의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../극점/facts.html">극점</a>, <a href="../아우라/facts.html">아우라</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../강맹/facts.html">강맹</a>, <a href="../포악/facts.html">포악</a>, <a href="../둔기술/facts.html">둔기술</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../어빌리티 효과/facts.html">어빌리티 효과</a>, <a href="../강화치/facts.html">강화치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585855862" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585855862</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.그리고 오러 어빌리티를 예시 1번에 있는 증강으로 하고 오러의 성질이 강맹과 포악이며 둔기술 위주라면 극점과 아우라를 종합해서 더 강한 증강에 추가특성으로 초월급 내에선 무엇이든 두들겨 부수지 못할 것이 없어진다고 할 수 있을까요?
+
+만약 무엇이든이 절대적이라 문제라면 어지간해선 부수지 못할 것이 없어진다고 고치면 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 무엇이든 부수지 못 할 것이 없다? 흠...........글쎄요.......절대는 없으니 단언하기는 어렵죠! 진짜 셀 것 같긴 한데.........
+
+어빌리티의 효과니까, 이것의 한계나 그런 게 중요해서 애매한 문제입니다.
+예를 들어 이능의 마력을 부술 수 있게 된다- 이거 하나만 해도 증강에 붙기에는 너무 체급이 강해지기도 하니깐 말이죠!
+
+3-1. 원하시는 느낌을 짐작해보건데, 강화치를 한 개에서 두 개만 붙이시는 게 좋을 수도 있겠습니다! 그 정도면 충분.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티의 증강 효과와 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../증강/facts.html">증강</a>, <a href="../극점/facts.html">극점</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../위력/facts.html">위력</a>, <a href="../강화치/facts.html">강화치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586111288" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586111288</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오러 어빌리티의 증강은 원래도 두배, 그 이상까지 공격의 위력을 강화할 수 있다고 예시에 나와있는데 극점까지 고른다면 네배까지도 강화 할 수 있을까요?
+
+그리고 만약 네배까지 강화가 가능하다면 힘ex+(15) 상태에서 극점 증강을 통해 힘ex+(60)급 파괴력을 지닌 공격이 가능해지는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉. 네 배는 에바!
+
+그리고 그 네 배는 단순 숫자를 곱하기 4 한 것이고, 실제로 따진다면.....강화치 차이가 45, 위력이.....이게 2의 15승이니까 몇이지? 
+아, 원래의 32768배라는 위력이 나오네요......................숫자를 곱하는 게 아니라, 네 배면 강화치 여섯 개가 느는 것과 같은 위력! 이런 느낌이죠. 물론 이건 힘이 는 거고, 위력은 다른 요소, 오러 블레이드나, 다른 가속 요소를 합쳐서 네 배니까 이것보단 더더욱 강하겠지만 말이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티의 증강 정도에 대한 질문입니다. 힘ex+(15) 상태에서 극점 증강을 통한 파괴력 증가 가능성에 대한 질문도 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../어빌리티/facts.html">어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589938401" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589938401</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 전에 증강이 어빌리티라고 하셨습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>응? 내가 그랬다고?????</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../페리/facts.html">페리</a>, <a href="../오러/facts.html">오러</a>, <a href="../어빌리티/facts.html">어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589938401" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589938401</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>QNA 9에서
+2. 페리는 오러 어빌리티가 뭔가요?
+2. 증강입니다! 위력 X2~3배!
+라고 하셨네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비밀로 한다! 증강이라는 건 삭제.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리의 오러 어빌리티가 증강이라고 언급되었지만, *censoredUsername*가 이를 번복하고 비밀로 하겠다고 결정한 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../비밀/facts.html">비밀</a>, <a href="../증강/facts.html">증강</a>, <a href="../페리/facts.html">페리</a>, <a href="../오러어빌리티/facts.html">오러어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589938401" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589938401</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이럼 이제 페리의 오러어빌리티는 증강인가요 비밀인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비밀로 한다! 증강이라는 건 삭제.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리의 오러 어빌리티가 증강이라고 언급되었지만, *censoredUsername*가 이를 번복하고 비밀로 하겠다고 결정한 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../증강/facts.html">증강</a>, <a href="../힘/facts.html">힘</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../능력 소모/facts.html">능력 소모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616655475" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616655475</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오 그럼 일단 융합하면 정신력 소모는 정상화가 되는건가... 그럼 굳이 계열 마다 어떤 초능력인지까지 정해진 위에를 베이스로 안하고 그냥 자기 증강, 현실 왜곡, 초능 조율 융합으로 3가지 기능 다 들어있는 식으로 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력 하나에 능력이 많으면 그만큼 필요한 힘도 많아지니 딱히 3의 소모가 1이 되는 건 아닙니다. 좀 줄기는 해도요.
+
+그리고..................흠. 에이 이후의 일은 몰라! 일단 되는 걸로 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 융합 후 정신력 소모량과 융합 방식의 자유도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 잠깐.........이게 뭐야? 1년 반 동안 신체 능력이라고 써놓은 걸 모르고 있었잔아?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../스탯 올리기/facts.html">스탯 올리기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 잠깐잠깐 이거 이때까지 완전히 반대로 답하고 있었잔아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단....쵸붕이 말 대로 안 되는 게 맞군아 젠장 이걸 내가 써놓고 까먹었다고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../증강/facts.html">증강</a>, <a href="../극점/facts.html">극점</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러어빌리티/facts.html">오러어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736933069" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736933069</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러어빌리티 예시중에 아냐가 보여준 증강을 그대로 쓰고 싶은데요, 여기다가 극점도 박으면 몇배까지 뛸 수 있을까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재 기준으로는 일단 세 배 이상이 아닐지......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 오러어빌리티 증강과 극점을 함께 사용했을 때의 능력치 증가 배율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../수치화/facts.html">수치화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746796778" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746796778</a></div>
+      <div class="meta-line">날짜: 2025년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 증강이 두 배로 늘려주는거니 100% + 100% = 200% 느낌이라서 마력 EX+8이면 + 200% 느낌일까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>씁 쵸붕아. 수치화하지 말도록. 재미 없단다....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 EX+8일 때 증강 효과에 대한 구체적인 수치 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../초월/facts.html">초월</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../능력 조합/facts.html">능력 조합</a>, <a href="../능력 위력/facts.html">능력 위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558067726" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558067726</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증강 초월을 조합한 한 형식으로 어빌리티를 만들수 있나요? 대신 두능력 함께 쓰는대신 각각 위력은 절반정도로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 증강 초월이 뭔가요? 예시 어빌리티 &#x27;증강&#x27;을 얘기하시는 건가요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 어빌리티 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../증강/facts.html">증강</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../속도/facts.html">속도</a>, <a href="../위력/facts.html">위력</a>, <a href="../추월/facts.html">추월</a>, <a href="../힘과 위력/facts.html">힘과 위력</a>, <a href="../어빌리티 조합/facts.html">어빌리티 조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558067726" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558067726</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>앗 초월이 아니라 추월이요 ㅜ 죄송합니다 어빌리티 예시보면 증강은 힘과 위력을 증강 시키고 추월은 순간적으로 속도를 가속한다는 내용인데 이 둘을 합쳐서 하나의 개념으로 쓸수 있냐는 질문이었습니다 대신 위력은 둘다 절반으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;속도는 곧 힘&#x27; 같은 어빌리티라면 안 될 것도 없죠! 어빌리티는 자유랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;증강&#x27;과 &#x27;추월&#x27; 어빌리티를 조합하는 것에 대한 질문입니다. 질문자가 용어 사용에 실수를 인정하고 질문을 명확히 했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../복속/facts.html">복속</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562714735" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562714735</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술의 강화나 증강은 본인에게도 사용 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨! 복속 중인 생명체, 또는 제어 중인 생명체에게만 사용할 수 있습니다. 같은 맥락으로 사람에게 쓰는 것도 불가능함....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 강화/증강 능력 사용 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../증강/facts.html">증강</a>, <a href="../마력/facts.html">마력</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563362540" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563362540</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>과연과연 그럼 단순하게 간단한 힘 증강계열 어빌리티를 사용한다고 
+할때 강화치 몇개분량의 힘을 증가시킬수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>증강은 힘 증가가 아니라 그냥 위력 곱연산 증가입니다! 두배~전력 낸다면 일시적 다섯배도 가능할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;약자멸시&#x27; 어빌리티에 대한 논의 이후, 힘 증강계열 어빌리티의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../마음을 실현시키는 오러 어빌리티/facts.html">마음을 실현시키는 오러 어빌리티</a>, <a href="../조건부 어빌리티/facts.html">조건부 어빌리티</a>, <a href="../리스크/facts.html">리스크</a>, <a href="../선택/facts.html">선택</a>, <a href="../인명 구조/facts.html">인명 구조</a>, <a href="../괴이 퇴치/facts.html">괴이 퇴치</a>, <a href="../청기사/facts.html">청기사</a>, <a href="../오러 성질/facts.html">오러 성질</a>, <a href="../오러 강화/facts.html">오러 강화</a>, <a href="../오러 총량/facts.html">오러 총량</a>, <a href="../기술 감퇴/facts.html">기술 감퇴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564803988" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564803988</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음.... 오러 어빌리티에 대해 질문드리겠습니다. 이거... 되나열...?
+
+어빌리티 이름은 고민중인데... 일단은, 쓰기 위한 조건은 아래와 같습니다.
+
+이 싸움에서 자신이 무엇을 할 것인지를 확실히 할 것. 괴이가 침공한 도시에서 괴이들과 싸운다면, 인명 구조를 우선할 것인지, 괴이 퇴치를 우선할 것인지 등이 있겠죠.
+
+그것에 대한 리턴은, 쵸야에서 예로 들었던 &#x27;증강&#x27;의 그것처럼 단순한 오러나 위력이나 그런 것들의 강화와 더불어, 오러에 세로운 성질이 생기거나 강화됩니다.
+
+청기사의 경우 원래 굳건한 오러였으니 지키겠다고 맹새하고 어빌리티를 쓰면 선택지를 두번 찍은 것 같은 굳건함의 오러가 되는 것이고, 괴이를 죽이는걸 우선하겠다고 하면 기존 선택지에서 강맹하고 포악한 오러의 선택지를 추가로 찍은 느낌이 되는 식이죠.
+
+근데 리스크도 있습니다. 다짐한 것을 어기면 오러의 총량이 줄어든다던가 기술이 감퇴된다던가 함...
+
+말하자면 &#x27;마음을 실현시키는 오러 어빌리티&#x27;정도 되겠네열.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전혀 문제가 없는 것 같습니다만? 합격!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../증강/facts.html">증강</a>, <a href="../신력/facts.html">신력</a>, <a href="../최종 위력/facts.html">최종 위력</a>, <a href="../최종 내구/facts.html">최종 내구</a>, <a href="../힘 내구도/facts.html">힘 내구도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570141944" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570141944</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 힘 내구도만 신력 증강 3배까지는 괜찮을까요? 자꾸 질문해서 죄송합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>질문하라고 만든 곳인데 죄송할 필요가 없습니다!
+
+뭐 그 정도야 문제가.....없나.....? 흠....네! 없습니다! 근데 그것보다는 최종 위력 두배, 최종 내구 두배, 가 더 예쁘고 강할 것 같습니다! 증강에 극점이면 두배~세배까지는 될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 20배 증강이 불가능하다는 답변 이후, 증강 배율을 낮춰서 다시 질문한 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../증강/facts.html">증강</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../해양합일/facts.html">해양합일</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../위력/facts.html">위력</a>, <a href="../오메가 초능력자/facts.html">오메가 초능력자</a>, <a href="../스탯 상승/facts.html">스탯 상승</a>, <a href="../이능/facts.html">이능</a>, <a href="../육체적 활동/facts.html">육체적 활동</a>, <a href="../최종 위력/facts.html">최종 위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570756377" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570756377</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그리고 해양합일의 정확한 매커니즘이 궁금함. 
+
+최종 위력 기준이라고 했는데, 실질적으로는 강화치 6개 정도가 상시 붙어있는 느낌인건지
+
+아니면 물리공격 할때는 힘+민첩, 회피는 민첩, 마법은 마력, 민첩 등등 행동에 따라 유동적으로 변하는 건지
+
+아니면 말 그대로 공격에만 한정되는 건지 
+
+그리고 증강 계열 적용 부분도 궁금한게, 위에 적혀있긴 하다만 내가 이해력이 딸리는지 잘 이해가 안됨
+
+신력 극대화 기준으로 강화치 6개 붙는걸 4배 해서 24개 붙는건 아니라는 건데 
+
+그러면 강화치 6개를 배율로 치환해서 4×4=16으로 강화치 12개로 계산하는게 맞는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 굳이 수치화 안 하고 심플하게 보셔도 됩니다.
+
+정신력, 힘 같은 것은 위력의 이해를 돕기 위한 수치화일뿐이거든요!
+
+그냥 모든 이능과 육체적 활동의 위력이 네배가 되고, 효율은 두배가 된다,
+
+이를 수치로 변환하면 힘이 EX인 씨 서펜트의 힘이 EX++++++가 되는 것과 같으며,
+정신력이 EX인 오메가 초능력자의 정신력이 EX+++....(24)이 되는 것과 같은 &#x27;위력&#x27;을 발휘한다!
+
+굳이 따지면 실제 스탯이 상승하는 것은 아니라고 봐야죠. 위력이 그렇게 상승하는 것이니깐요!
+
+신력 극대화는 이런 느낌입니다. 원래 힘이 EX인 씨 서펜트가 신력 극대화를 사용하여 힘이 EX++++++(6)이 되었습니다.
+이때 해양합일의 효과로 힘이 네배 증가하는 것과 같은 위력을 보이니, 저기서 힘이 네배, EX++++++++++++(12)이라고 봐야죠.
+
+최종적인 위력이 증가하는 것이니, 스탯 강화나 증강을 계산하고 싶으시다면 최종 전력을 뽑아내신 후, 그 이후에 해양합일 효과를 적용하시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해양합일의 매커니즘과 위력 증강 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../힘/facts.html">힘</a>, <a href="../페리/facts.html">페리</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571152994" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571152994</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 페리는 오러 어빌리티가 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 증강입니다! 위력 X2~3배!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리의 오러 어빌리티에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

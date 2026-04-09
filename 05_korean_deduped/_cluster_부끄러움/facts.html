@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">부끄러움  ·  수치심  ·  수줍음  ·  부끄러운 것  ·  창피함</div>
+<div class="total">총 QnA 수: 41</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../반응/facts.html">반응</a>, <a href="../도망/facts.html">도망</a>, <a href="../황새/facts.html">황새</a>, <a href="../아기/facts.html">아기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579280250" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579280250</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크아악! 아냐가 부끄러워하는 반응 보고싶었는데!!! 이렇다가 손만 잡아도 부끄럽다고 도망가겠어!! 너 설마 아직도 황새가 아기 물어준다고 생각하니 아냐야!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>도망갑니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 부끄러워하는 반응에 대한 기대와 실망을 표현하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../흑역사/facts.html">흑역사</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../북한식 우상화/facts.html">북한식 우상화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584220909" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584220909</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어쨰서인가.... 흑역사를 좀 덜어줬을텐데!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 더 부끄럽다! 약간 북한식 우상화가 생각나는......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 반문 및 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../눈폭풍 베기/facts.html">눈폭풍 베기</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../뿔/facts.html">뿔</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584220909" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584220909</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 죽어라하고 눈폭풍 베기 날리는건 부끄러워서 인가요. 아니면 다른 이유에서인가요.
+
+2. 아일란의 뿔은 두개골과 연결되어있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그냥 날리는 거죠. 누가 내 머리카락을 핥고 있는데?
+
+2. 그렇다고 봐야 하겠네요....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 공격 이유와 뿔의 구조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../연애/facts.html">연애</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../만남/facts.html">만남</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584586996" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584586996</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 입맞춤 정도는 부끄러워 하면서 해줄까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 만나야 뭘 하든 하지 않을까요...? 이것도 연애 관계가 아니면 어림도 없을 것 같은데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐와의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../연애/facts.html">연애</a>, <a href="../관계/facts.html">관계</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../만남/facts.html">만남</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584586996" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584586996</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오 뭔가 알 것 같아! 확인!
+
+근데 입맞춤 정도는 부끄러워 하면서 해줄까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 만나야 뭘 하든 하지 않을까요...? 이것도 연애 관계가 아니면 어림도 없을 것 같은데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐와의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../DLC/facts.html">DLC</a>, <a href="../상식/facts.html">상식</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../아끼야아아악/facts.html">아끼야아아악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아냐는 DLC를 개방 안 하면 성적인걸 모르는 상태인데 작가가 자위 행위나 성행위 같은 성적 행위를 하면 그때 저게 뭐지 하다 아끼약 거리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 사실 그런 건 사생활 판정이라, 애초에 안 볼 겁니다! 길가를 걷다가 그러지는 않을 테니까.......그치만 아냐도 상식은 있습니다! NSFW 지식은 없지만, 나체나 생식기를 보면 부끄럽다는 것 정도는 알죠. 그러니까 아끼야아아아악 할 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 DLC를 개방하지 않았을 때 성적인 행위에 대한 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../백도/facts.html">백도</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../암컷/facts.html">암컷</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../반응/facts.html">반응</a>, <a href="../캐릭터 관계/facts.html">캐릭터 관계</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588903520" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588903520</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 침잠이는 암컷이고, 백도는 생각보다 반응이 크다?! 얘도 그냥 부끄러워할 줄 알았는데 그건 아닌가? 페리는 그냥 굳은 것 같은데… 아리스는 풋풋하네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221120sac2/7ae1b2409f8b05501cc528be05cf3f344bb591cc61d40a140f9985d2cea29599.png?expires=1777597200&amp;key=tyiyKsrEvLw4GXAQwYKkeQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기습 키스에 대한 캐릭터 반응에 대한 추가적인 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 폼/facts.html">드래곤 폼</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../관계/facts.html">관계</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../애정 표현/facts.html">애정 표현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602037526" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602037526</a></div>
+      <div class="meta-line">날짜: 2024년 10월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란 보고 결혼 이후에 드래곤 폼으로 변신하게 한뒤 아일란의 배위에서 자고 싶다고 하면 해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 뭐랄까......고양이를 배 위에서 재우는 느낌이겠네요.....웬만해서는 부끄러워하지 않을까.....물론 조르면 해줍니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과의 결혼 이후 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../맹신/facts.html">맹신</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../선함/facts.html">선함</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../호감/facts.html">호감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>맹신에 약화 하나 박고 대상을 아냐로 지정, 아냐의 선함과 자기를 항상 지켜보며 응원하고 있다는걸 한치의 의심도 없이 믿는다, 라고 하면 아냐는 부끄러워하면서도 좋아할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 그럴 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;맹신&#x27; 특성을 이용해 &#x27;아냐&#x27;에 대한 절대적 믿음을 가졌을 때 아냐의 반응에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../꿈/facts.html">꿈</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../에필로그/facts.html">에필로그</a>, <a href="../디저트 탐험/facts.html">디저트 탐험</a>, <a href="../반응/facts.html">반응</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../기쁨/facts.html">기쁨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_616917665" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_616917665</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 정신적 장점 꿈에서 어떤 꿈인지 지금 정하라 나와있던데, 이때 작가로서 에필로그를 끝맺고, 이데아에 아냐를 초대해 같이 디저트 탐을 하고싶다, 라고 했을 때 아냐의 반응!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.............부끄러워 하겠죠? 그러면서 기뻐하는 티가 나게 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가로서의 꿈을 통해 아냐를 초대하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624566602" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624566602</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>많이 부끄럽다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241201sac/3e39b77ddf1330a3df0722564b3e4fddbe683035be81d8745c5ea5df49c4dc7d.png?expires=1777597200&amp;key=YuJ7PB-GWvAgW9eDlzH9Eg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 *censoredUsername*의 반응에 *censoredUsername*이 이모티콘으로 응답했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../매력/facts.html">매력</a>, <a href="../매력 보정/facts.html">매력 보정</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631723649" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631723649</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 아냐 머리를 쓰담쓰담하며 볼따구를 쭙쭙 빨면 혼날까요?!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>여러가지 의미로, 폭발사산할 수는 있겠지만,
+일단 아냐 본인은 부끄러워하긴 해도 그리 싫어하진 않을 듯........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 볼따구를 만지는 것에 대한 질문에 이어진 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../언변/facts.html">언변</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../외모/facts.html">외모</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../말빨/facts.html">말빨</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636043321" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636043321</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란의 외모를 언변 개연성 찍은 말빨로 극찬하면 많이 부끄러워하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../정신 모랄빵/facts.html">정신 모랄빵</a>, <a href="../작가/facts.html">작가</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../하우우거리는/facts.html">하우우거리는</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638077227" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638077227</a></div>
+      <div class="meta-line">날짜: 2025년 01월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이나 페리가 정신 모랄빵나서 멍하니 바라보고, 작가가 부끄러워 하면서 &#x27;너무 그렇게 보지 말아주세요...&#x27; 하고 하우우거리는 상황이 가능하다는건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 걸요.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 아일란과 페리의 구체적인 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../헤일로/facts.html">헤일로</a>, <a href="../반응/facts.html">반응</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../분노/facts.html">분노</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654901288" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654901288</a></div>
+      <div class="meta-line">날짜: 2025년 02월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>헤일로를 만져진 천사는 보통 어떤 반응을 보일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>보통 두 가지가 아닐까요.....부끄러워하거나/화를 내는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 헤일로를 만졌을 때 천사의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../예민/facts.html">예민</a>, <a href="../헤일로/facts.html">헤일로</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../화냄/facts.html">화냄</a>, <a href="../성감대/facts.html">성감대</a>, <a href="../종교적 의미/facts.html">종교적 의미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654901288" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654901288</a></div>
+      <div class="meta-line">날짜: 2025년 02월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>헤일로를 만졌을때 부끄러움/ 화냄 이 두가지 반응이 나오는 이유가 무었인가요? 
+다짜고짜 손을 잡는 것 처럼 그냥 몸 일부를 함부로 만지니까 그런건가요 아니면 헤일로가 종교적으로 의미가 있어서, 성감대여서 등의 특별한 이유가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;예민&#x27;한 부위라서</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 헤일로를 만졌을 때 천사의 반응 이유에 대한 질문입니다. 앞선 질문에서 헤일로를 만졌을 때의 반응에 대한 답변을 이어받는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../작가/facts.html">작가</a>, <a href="../서술/facts.html">서술</a>, <a href="../자기 서술/facts.html">자기 서술</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656641139" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656641139</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 에이도스가 자기 서술을 전부 읽지는 못한다고 했는대 성장형 신으로 이데아에 내려온 에이도스가 작가의 서술 읽기 능력으로 자기 서술을 읽으면 얼마나 부끄러워 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전혀 안 부끄러워 할 거예요. 사실 얘 성격상 남한테 그걸 보여주는 것 자체에 수치심을 느낄 구석이 전혀 없기 때문.......그야말로 그럴 이유가 없기 때문이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스가 자기 서술을 읽을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../패션/facts.html">패션</a>, <a href="../따라하기/facts.html">따라하기</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693045502" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693045502</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아냐의 패션 일부를 따라해서 방울장식 달린 초커같은걸 차고다니면 아냐 부끄러워함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>왜 그런 걸 따라해....?
+같은 반응이긴 할 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 패션을 따라할 경우 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../애정행위/facts.html">애정행위</a>, <a href="../연인/facts.html">연인</a>, <a href="../거리/facts.html">거리</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../창피함/facts.html">창피함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698237637" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698237637</a></div>
+      <div class="meta-line">날짜: 2025년 05월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 연인이 된 이후의 아일란/페리/티아매트/프루에늄은, 사람들 있는 거리에서 껴안거나, 볼키스라거나, 입맞춤같은 애정행위에 대해서 어떻게 생각함?
+
+창피해서 안한다? 아니면 부끄럽긴 한데 좋다?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>반응은 스킵. 직접 상상해보는 걸로.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 연인 캐릭터들의 애정행위에 대한 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../승부속옷/facts.html">승부속옷</a>, <a href="../메이드복/facts.html">메이드복</a>, <a href="../알몸/facts.html">알몸</a>, <a href="../수건/facts.html">수건</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709677207" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709677207</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>프루에늄은 검고 반투명하고 구멍숭숭 뚫린 승부속옷 입을것같고
+
+아리스는 귀족이니까 메이드복같은거?
+
+아일란은... 얘는 진짜 모르겠다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란은 그냥 말없이 침대에 눕힌 다음에 씻고 나와서 알몸에 수건만 두른 채 엄청 부끄러워하면서 나올 겁니다
+헤으응 제일검 눈나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프루에늄과 아리스의 예상 이벤트에 대한 질문에 이어, 아일란이 어떤 야한 이벤트를 해줄지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../애정 표현/facts.html">애정 표현</a>, <a href="../반응/facts.html">반응</a>, <a href="../친밀도/facts.html">친밀도</a>, <a href="../스킨십/facts.html">스킨십</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../유혹/facts.html">유혹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709776751" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709776751</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란, 아벨, 아리스, 싱클레어, 로프트의 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란의 경우: 그만하라고 하다가 친밀한 관계라면 그냥 한숨 쉬면서 냅두기로 함........아마 뚱한 표정으로 들려 있지 않을지
+아벨의 경우: 애정 표현이라 좋아합니다. 순수하게 기뻐할듯
+아리스의 경우: 부끄러워하지만, 내심 좋아합니다. 스킨십이라 얼굴을 꽤나 붉힐듯.......
+싱클레어의 경우: 역시 이쪽도 좋아하겠지만, 이쪽은 이후엔 자기가 들어서 둥가둥가해주려고 할듯........
+로프트의 경우: &quot;와 이건 날 유혹하는 건가.....?&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비행기 놀이에 대한 다섯 캐릭터의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../자까/facts.html">자까</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../14서클/facts.html">14서클</a>, <a href="../추방마법/facts.html">추방마법</a>, <a href="../성향/facts.html">성향</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746947521" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746947521</a></div>
+      <div class="meta-line">날짜: 2025년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/cyoa/144419003 아냐는 이렇게 하면 어떤 반응일까요? 부끄러워할까요 아니면 14서클 추방마법이 나가나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 말이죠, 자까가 적당히 선한 성향이라면 아냐가 소리를 지르거나 화를 낼 수는 있어도 그 이상 뭔가를 하지는 못 합니다. 그런 성격이거든요.......그러니까 부끄러워서 죽으려고 한다는 거지...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 반응에 대한 질문입니다. 이전 글(https://arca.live/b/cyoa/144419003)에 대한 후속 질문으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../관계/facts.html">관계</a>, <a href="../친구/facts.html">친구</a>, <a href="../반응/facts.html">반응</a>, <a href="../패닉/facts.html">패닉</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760281062" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760281062</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>에이도스가 자기를 친구로 여기는걸 알게 된 아냐의 반응?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 일단 약간 패닉이 왔다가, 이후는 진짜? 이거 진짜에요? 하다가 다시 부끄러워하다가, 몇 시간 뒤에 진정하고 다시 올 겁니다. 그 이후는 좀 부끄러운 시간이 되겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스가 아냐를 친구로 생각한다는 사실을 아냐가 인지했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../기억/facts.html">기억</a>, <a href="../봉인/facts.html">봉인</a>, <a href="../불유쾌함/facts.html">불유쾌함</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762209552" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762209552</a></div>
+      <div class="meta-line">날짜: 2025년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 아냐에게 부탁해서 기억 몇개를 봉인하고 시작할 수도 있을까요?
+
+이유를 물으신다면, 스스로가 어떤 존재가 될 지 알고있다면, 그게 극도로 가변적이고 불확정인 미래라고 할지라도 좀 불유쾌할 것 같아서요. 그 외에 좀 부끄러운 이유들도 있고요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 됩니다. 근데 어떤 이유로......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억 봉인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../무표정/facts.html">무표정</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../횡설수설/facts.html">횡설수설</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769621482" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769621482</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>에이도스는 부끄러워할 때 좀 티나게 횡설수설 함? 아니면 무표정?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 비밀입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스의 감정 표현에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../작가/facts.html">작가</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../술주정/facts.html">술주정</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../수줍음/facts.html">수줍음</a>, <a href="../관계/facts.html">관계</a>, <a href="../인연/facts.html">인연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773363022" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773363022</a></div>
+      <div class="meta-line">날짜: 2025년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 어쩌다 마신 맥주 한 모금으로 만취해서 인연찍은 아일란에게 한잔 하자고 다가가서 승화제를 대접하고 승화한 아일란은, 다음날 뒤늦게 어제의 술주정에 매우 부끄러워하며 쭈뼛쭈뼛 수줍어하며 아일란을 피하는 작가를 어떻게 생각함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어제 뭔 일 있었던 건 아니겠지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 승화제를 대접한 후 작가의 행동에 대한 아일란의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../정신적 처녀/facts.html">정신적 처녀</a>, <a href="../성적인 기억/facts.html">성적인 기억</a>, <a href="../존재 밀도/facts.html">존재 밀도</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560704974" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560704974</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. NSFW 선택 이후의 아냐는 정신적으론 처녀가 아니게 되나요?
+
+본문에선 &quot;강한 정보엔 기억이 깃들어있고, 기억은 신체와 정신의 변화를 일으킵니다.&quot;
+&quot;아무래도 변화가 상당히 &#x27;성적인&#x27; 방향으로 나타났나 봅니다.&quot; 라고 적혀있는데, 
+
+그렇다면 아나는 무수한 타인의 성적인 기억과 경험들을 주입받은 건가요? 그럼 아냐는 이미
+무한에 가까운 성행위를 경험한 정신상태가 되는 건가요? 육체도 그러한 상태로 변하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨. 아냐는 해당 지식을 알게 된 것뿐, 딱히 이상해지는 건 아닙니다..........
+아냐 정도 되는 존재라면, 존재의 밀도가 아주 짙어서, 다른 외부의 요소로는 거의 변화가 일어나지 않거든요.
+그저 관련된 지식을 알게 되었고 이제 관련된 이야기를 들으면 엄청 부끄러워 하게 되는 것뿐입니다.
+
+근데 정신적 처녀는 대체 뭐죠.........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 선택 이후 아냐의 정신 상태 변화에 대한 질문입니다. 아냐가 타인의 성적인 기억을 주입받는지, 육체에도 변화가 생기는지에 대한 구체적인 질문을 포함합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../일기장/facts.html">일기장</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564797597" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564797597</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아이템에 목록에 있던 아일란의 일기장을 들키면 증오를 쫓는 수준의 아일란을 보게 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 부끄러워서 죽으려고 하는 아일란을 볼 수 있습니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../숭배/facts.html">숭배</a>, <a href="../종교/facts.html">종교</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567428339" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567428339</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐가 자신을 숭배하는 종교를 만든 플레이어를 보면 어떻게 생각하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아주 부끄러워 할 겁니다. 말리는 건 당연하고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../외형/facts.html">외형</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567428339" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567428339</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>외형도 아냐 닮게 만들었을떄!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아주 부끄러워 할 겁니다. 말리는 건 당연하고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐 닮은 외형의 광신도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../공모전/facts.html">공모전</a>, <a href="../수정/facts.html">수정</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568188750" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568188750</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 공모전 양식 틀리게 올린 걸 이제야 눈치채고 수정했는데 괜찮을까요.... 너무 부끄러워...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>공모전을 올려준 것만 해도 감사!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공모전 제출 양식 오류에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../키스/facts.html">키스</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../연애/facts.html">연애</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569207081" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569207081</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>으아아!
+이제 황새가 아기 대려다 주겠지?
+어 잘자라고 키스하나보네.
+하고있다가 갑자기 둘다 벗는걸 보고 어어? 쟤들 뭐하는거야?!
+하며 부끄러워하는 아냐는 못보는건가요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>키스하는 것만 봐도 &#x27;히에에엑&#x27; 같은 소리를 내면서 눈을 감아줄 테니 못 볼 거예요.........
+
+아냐의 그런 반응이 보고 싶다면, 타인과 연애하는 걸 보여주는 게 아니라,
+&#x27;아냐&#x27;랑 연애를 해야 할 겁니다. 바로 들어서......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가가 키스하는 장면을 보고 아냐가 부끄러워하는 반응을 보이는지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../수치심/facts.html">수치심</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../부탁권/facts.html">부탁권</a>, <a href="../사건/facts.html">사건</a>, <a href="../프리 티켓/facts.html">프리 티켓</a>, <a href="../아냥이/facts.html">아냥이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588470616" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588470616</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&quot;사건&quot;의 프리 티켓에서 창의력 대신 부탁권 1회 추가로 대체하는 것을 아냐에게 제의하면 받아줄까요?
+
+된다면 첫번째 부탁권으로 얼굴 보기 + 두번째 부탁권으로 아냐 아냥이 만들기를 동시에 해서 아냥이 수치심 폭증시켜보고 싶은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오........될지도? 설득시켜 보세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사건의 프리 티켓 관련 선택지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../수치심/facts.html">수치심</a>, <a href="../조건부 발동/facts.html">조건부 발동</a>, <a href="../조건부 해제/facts.html">조건부 해제</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../실례감/facts.html">실례감</a>, <a href="../인사/facts.html">인사</a>, <a href="../사과/facts.html">사과</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=4#c_599802632" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=4#c_599802632</a></div>
+      <div class="meta-line">날짜: 2024년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.사건의 지평선으로, &#x27;인사를 받아주지 않는 조건&#x27;으로 발동하고 &#x27;그것에 대해 진심으로 사과하는 것&#x27;으로 해제하는 조건을 만들 수 있을까요? 디버프는 엄청난 수치심이나 실례감 등이고요. 그리고 해제하는 조건은 넌지시 &#x27;인사를 받아주지 않는 것은 실례다&#x27;라는 식으로 알려줘야하는걸로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>개연성을 말해주셔야 판단할 수 있을 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;사건의 지평선&#x27; 디버프 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../수치심/facts.html">수치심</a>, <a href="../사진/facts.html">사진</a>, <a href="../원격/facts.html">원격</a>, <a href="../애정 표현/facts.html">애정 표현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605466521" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605466521</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 원격으로 스스로 볼 꼬집는 사진을 찍어서 받는건?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 해줄 수 있긴 한데.......상당한 수치심을 요하는 일이군요.......많이 수줍어할지도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐볼을 깨무는 것이 불가능하다는 답변에 대한 후속 질문입니다. 원격으로 볼을 꼬집는 사진을 받는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../수치심/facts.html">수치심</a>, <a href="../약화/facts.html">약화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란 은근 부끄러움 많이 타는것같은데, 개연성으로 따지면 수치심에 약화 두번 박은 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 그보단 이건 통계의 오류인데, 쵸붕이들이 가져오는 상황들이 다 너무나도 아끼야아아아아악!한 것이기 때문입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 &#x27;아일란&#x27;의 성격과 &#x27;수치심&#x27; 단점 약화의 상관관계에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../수치심/facts.html">수치심</a>, <a href="../약화/facts.html">약화</a>, <a href="../매력/facts.html">매력</a>, <a href="../감정/facts.html">감정</a>, <a href="../반응/facts.html">반응</a>, <a href="../얼굴 붉힘/facts.html">얼굴 붉힘</a>, <a href="../아와와/facts.html">아와와</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625613905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625613905</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수치심에 약화 하나 박으면 어느정도? 칭찬받으면 얼굴 빨개져서 아와와거리는 정도? 그것보단 심함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그것보단 심할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수치심에 약화 하나 박으면 어느 정도인지, 칭찬받으면 얼굴이 빨개져서 아와와거리는 정도인지, 그것보다 심한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../수치심/facts.html">수치심</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../향기/facts.html">향기</a>, <a href="../영구 보존/facts.html">영구 보존</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629113938" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629113938</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그래서 가능함?
+
+중요합니다
+
+아냐의 향기가 영구보존된 베개나 속옷이 필요하다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 뭐 못 들어 줄 수준은 아닌데, 수치심을 이겨낼 수 있을까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 옷이나 베개 등을 얻을 수 있는지에 대한 후속 질문입니다. 특히 향기가 남아있는 물건을 원하는 것으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../수치심/facts.html">수치심</a>, <a href="../약화/facts.html">약화</a>, <a href="../칭찬/facts.html">칭찬</a>, <a href="../감정/facts.html">감정</a>, <a href="../성격/facts.html">성격</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671568370" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671568370</a></div>
+      <div class="meta-line">날짜: 2025년 03월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 평소에는 안부끄러워 하지만, 칭찬에 약해서 칭찬받으면 어쩔 줄 몰라하려면, 수치심에 1약화? 2약화?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 두 개가 맞을 듯.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 성격 설정과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../산타복장/facts.html">산타복장</a>, <a href="../크리스마스/facts.html">크리스마스</a>, <a href="../수줍음/facts.html">수줍음</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../업데이트 일정/facts.html">업데이트 일정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631543566" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631543566</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 크리스마스 기념 산타복장 입고 메리크리스마스 외친 다음 수줍음에 도주하는 아냐아냐 기대해봐도 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아쉽게도 다음 기회에............쵸작자가 바빠서 그럴 여력이 없다............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리스마스 기념 아냐아냐 산타복장 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../약점/facts.html">약점</a>, <a href="../약점 파악/facts.html">약점 파악</a>, <a href="../대가/facts.html">대가</a>, <a href="../정보/facts.html">정보</a>, <a href="../부끄러운 것/facts.html">부끄러운 것</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_768116124" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_768116124</a></div>
+      <div class="meta-line">날짜: 2025년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그냥 저런 대답이 과연 &#x27;약점을 알려주는 대가&#x27;를 치뤘다고 볼 수 있는건가? 싶어서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그런 느낌? 음.....지금은 약하다는 게 약점이긴 한데, 그보단 더 자세하게 다 말하셔야 하는 게 맞죠. 밝히기엔 꺼려지는 뭐 부끄러운 것까지 다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 작가의 답변이 약점 공개의 대가로 충분한지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

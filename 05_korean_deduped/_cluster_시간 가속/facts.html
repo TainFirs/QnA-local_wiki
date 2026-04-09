@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">시간 가속  ·  시간가속</div>
+<div class="total">총 QnA 수: 29</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../정신력/facts.html">정신력</a>, <a href="../시간 역행/facts.html">시간 역행</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573239638" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573239638</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 현실왜곡계열로 일정 공간이나 자신의 시간을 역행하거나 가속할 경우 정신력 소모가 심할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 시간 역행이요? 오 그건 진짜 부담 심할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실 왜곡 계열 능력 사용 시 정신력 소모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../마력/facts.html">마력</a>, <a href="../시간 역행/facts.html">시간 역행</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../시간 감속/facts.html">시간 감속</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579083005" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579083005</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>시간 역행은 기본 공격으로 쓸 수 있는 수준이 아닙니다. 총알에 쓰기는 솔직히 매우 아깝죠.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>시간 정지나 가속/감속에 비한다면 역행은 몇십배는 어려울 테니 이를 유의해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 역행 능력의 활용 난이도에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../고정 캐스팅/facts.html">고정 캐스팅</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../절대 시간/facts.html">절대 시간</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580140492" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580140492</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>고정 캐스팅 스킵이 안 된다면, 오러 어빌리티 예시의 &#x27;추월&#x27;이나 시간 계통 초능력의 가속 등으로 고정 캐스팅에 걸리는 시간을 더 빨리 감을 수는 있나요? 고정 1분 걸리는 캐스팅을 시간 가속해서 자기 입장에선 1분 꼬박 캐스팅했지만 외부에서 볼 때는 1초 혹은 사실상 의지 즉발로 발동한다든가.
+아니면 고정 캐스팅은 그런 것도 불가능한 절대 시간으로만 세는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>절대 시간으로 봐야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 고정 캐스팅에 대한 시간 가속 능력의 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../고정 캐스팅/facts.html">고정 캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580327173" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580327173</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 자신에게 시간가속을 걸고 차원추방을 시전한다면 캐스팅 시간이 1분 걸렸지만 외부에서 봤을때는 1초만에 시전되었다는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 한 번 나온 질문인데, 고정 캐스팅은 절대 시간 고정입니다. 1분.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 상태에서의 마법 시전 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../가속 시간/facts.html">가속 시간</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../무리/facts.html">무리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580327173" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580327173</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 자신이 움직이는 시간의 흐름만 가속하여 자신의 1초가 1시간이 되는 능력입니다. 주변 세계는 여전히 원래의 속도로 흐르지만, 자신만 매우 빠른 속도로 움직이거나 사고할 수 있게 되는 것입니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>윗분이 설명하신 것처럼 절대 시간 1분.......
+
+또한 시간 가속을 60배로 하는 건 절대 무리입니다. 그거 들면 다 이기잔아...두배도 상당한 무리이니, 이걸 유의해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 능력의 세부적인 작동 방식과 밸런스에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../앱실론/facts.html">앱실론</a>, <a href="../시그마/facts.html">시그마</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583145003" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583145003</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 자기자신의 시간만 몇초에 한번 순간적으로 2배로 가속하는 초능력은 몇랭크 정도 되야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 시간? 속도가 아니라? 흠..............앱실론인데, 반동 감당하시려면 시그마.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 능력의 랭크에 대한 질문입니다. &#x27;시간&#x27;과 &#x27;속도&#x27;의 차이를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../영구적 힘의 상실/facts.html">영구적 힘의 상실</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607719251" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607719251</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 시간 정지, 시간 가속 등으로 0.01초만에 진명을 200번 정도 부르는 것도 영구적 힘의 상실로서 인정되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 어..............그건 좀;; 그런 멋 없는 일은 일어나지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진명 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../제약/facts.html">제약</a>, <a href="../가속 시간/facts.html">가속 시간</a>, <a href="../마력 스톡/facts.html">마력 스톡</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610437278" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610437278</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 시간 가속 오메가 랭크 초능력자가 정신 EX+12, 2차 각성, 제약이면 최대 위력으로 사용하면 자기 자신의 시간은 10배 이상 가속 가능할텐데 그럼 응시 기준 24시간 초능력 사용 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엥. 대체 왜 그렇게 되는 거죠?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 오메가 랭크 초능력의 사용 가능 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../회복력/facts.html">회복력</a>, <a href="../스스로 가속/facts.html">스스로 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610437278" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610437278</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>응시가 초능 출력의 10%까진 정신 회복력만으로 감당 가능하니 시간 가속으로 10배속하면 회복력으로 100% 풀파워 감당 가능할 줄 알았는데 불가능한가요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 그런 느낌이군요.
+
+하지만 그건 마치 물레가 돌아가는 힘으로 물레를 점차 빠르게 돌리겠다는 것과 같습니다.
+스스로를 가속하고 있는 게 스스로인 이상 소모가 없을 수는 없죠. 그것은 불가능한 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 초능력과 정신 회복력의 관계에 대한 질문입니다. 앞선 질문에서 시간 가속으로 인한 초능력 사용 가능 시간을 묻고, 그에 대한 *censoredUsername*의 답변에 이어서 질문하고 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../오버 클락 프로토콜/facts.html">오버 클락 프로토콜</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../생체 리듬 가속/facts.html">생체 리듬 가속</a>, <a href="../이능적 가속/facts.html">이능적 가속</a>, <a href="../정신력 소모/facts.html">정신력 소모</a>, <a href="../가속 융합/facts.html">가속 융합</a>, <a href="../육체적 가속/facts.html">육체적 가속</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../능력 시스템/facts.html">능력 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616655475" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616655475</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전에 초능력으로 &#x27;메인:현실 왜곡 계열:시간 가속
+
+부가:자기 증강 계열:생체 리듬 가속:오버 클락 프로토콜과 비슷한 방식으로 이능적 가속이 아닌 순수 육체적 가속에 가까움
+
+부가:초능 조율 계열:가속:생체 리듬 가속과 다르게 이능적인 가속&#x27;
+
+이렇게 신체적 가속 × 이능적 가속 × 시간 가속으로 3단 곱연산 가속하는 초능력이 가능하다고 하셨었는데 이 초능력을 만류로 한다면 3개가 분리되어 있어서 정신력도 생체 × 이능 × 시간 곱연산으로 소모될텐데 융합으로 1개로 합쳐버린다면 가속은 곱연산 정신력 소모는 정상이 될까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕아.........미안하지만 대체 무슨 말을 하는지 몰루겠다.......................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 조합 및 정신력 소모량에 대한 복잡한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신력 소모/facts.html">정신력 소모</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../생체 리듬 가속/facts.html">생체 리듬 가속</a>, <a href="../이능적 가속/facts.html">이능적 가속</a>, <a href="../초능력 조합/facts.html">초능력 조합</a>, <a href="../초능력 사용 한도/facts.html">초능력 사용 한도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616655475" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616655475</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 제가 생각했던건 생체 리듬 가속 × 이능적 가속을 이미 발동한 상태에서 추가로 시간 가속으로 4배 가속하면 앞선 2개의 가속도 4배로 정신력 소모가 가속될테니 융합으로 합치면 결과적으론 한 개의 초능력이니 정신력 소모 정상화가 가능하지 않을까 했습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노노. 그건 아닙니다. 제가 말했듯이 게임처럼 &#x27;초능력 한 개 -&gt; 소모값 1&#x27;이 아닌 것이에요.
+또한 이건 저번에 나온 말인데, 초능력으로 초능력의 사용 한도를 늘리는 건 안 됩니다.
+
+본인만 두 배 가속해서 하루에 초능력을 24시간 쓴다든지 등등.
+근데 사실 지금 말하신 거 이해 못 해서 일단 원리를 말하고 있는 거라 요지랑 다른 말 할 수도 있음.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 가속 시 정신력 소모량 증가에 대한 질문과 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../가속/facts.html">가속</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../생체 리듬 가속/facts.html">생체 리듬 가속</a>, <a href="../복합 능력/facts.html">복합 능력</a>, <a href="../능력 융합/facts.html">능력 융합</a>, <a href="../능력 조합/facts.html">능력 조합</a>, <a href="../소모량/facts.html">소모량</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../능력 설계/facts.html">능력 설계</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616655475" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616655475</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어... 제 질문 요지를 설명드리자면 대충
+
+자기 증강 계열:생체 리듬 가속 + 현실 왜곡 계열:시간 가속(2배)을 동시 사용.
+시간 가속으로인해 생체 리듬 가속이 2배 가속 -&gt; 생체 리듬 가속에 소모되는 정신력 2배 증가
+
+이런 식으로 시간 가속을 다른 가속과 같이 사용하면 다른 가속의 정신력 소모가 시간 가속한만큼 커진다고 생각해서 초능력을 만류로 여러개로 나뉜게 아니라 융합으로 1개로 만들면 위의 경우에도 1개의 초능력에서 비롯되었으니 다른 가속 능력과 시간 가속을 같이 사용했을 때 정신력 소모가 시간 가속 정도만큼 커지는 것을 방지하는게 가능한가하는 질문이었습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니까 복합 능력으로 인하여, 제곱으로 소모값이 는다는 것에 대한 걱정이군요!
+
+흠......사실 제곱으로 가속되는 거면, 당연히 제곱으로 소모값이 &#x27;나가야 하는&#x27; 것입니다.
+물론 말씀하신 방법으로 그 폭을 줄이는 건 가능하다고 하겠습니다만,
+그래도 1의 힘을 내려면 그 절반의 힘을 줘야 하는 것처럼.........
+
+일단 길게 설명해주셔서 감사합니다.....다만 그건 안 된다고 답변드릴게요!
+정확히는 반만 안 되는 걸로......소모가 줄기는 하는데, 아예 하나의 초능력처럼 작동할 수는 없다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 복합 능력 사용 시 정신력 소모량 증가에 대한 질문과 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617230187" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617230187</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>민첩 EX 설명에 &#x27;이제 네가 진지하게 임한다면, 남들의 1초는 너에겐 몇십 초가 넘어.&#x27;라는데 대충 어느정도인가요 ? 50 ~ 60초 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>100초!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 EX 능력으로 인한 시간 감각 변화 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신/facts.html">정신</a>, <a href="../물체 가속/facts.html">물체 가속</a>, <a href="../생명체 가속/facts.html">생명체 가속</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../신체 가속/facts.html">신체 가속</a>, <a href="../가속/facts.html">가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622347449" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622347449</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.근데 물체 가속이면 당연히 생명체도 가속 가능하죠 ? 
+
+2.정신 EX + 오메가가 시간 가속 초능력으로 신체만을 가속시키면 최대 몇 배속이 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇죠.
+
+2. 구체적인 수치는 머리속의 그림으로 느끼셔야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 물체 가속의 적용 범위와 시간 가속 초능력의 최대 배속에 대한 질문입니다. 앞선 질문에서 언급된 &#x27;정신 EX + 오메가&#x27;와 같은 구체적인 수치가 전제되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../자기 제어/facts.html">자기 제어</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../부작용/facts.html">부작용</a>, <a href="../독/facts.html">독</a>, <a href="../정령술/facts.html">정령술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623822935" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623822935</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2번은 별개. 쇼거스나 뱀파이어, 정령술 등으로 재생력을 확보하고 시간을 가속해서 회복한다고 치자구요. 원래 시간 조작 잘못해서 늙어죽거나, 타임 패러독스 걸리거나 등등 초능력의 부작용을 &#x27;자기 제어&#x27; 선택지가 막아주는데, 만약 독 때문에 피해를 입고 있는 상태에서 초능력으로 시간을 가속하면 피해를 한번에 몰아 받게 되잖아요. 피해 자체는 적이 남긴 독이나 침식 때문에 입는 건데 이것까지 초능력의 부작용으로 치고 막아주냐는 뜻.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아 그런 말이군요. 그렇다면야 아니죠. 시간은 예민한 물건이니 그 정도는 감안하시면서 사용해야 할 겁니다!
+그만큼 강력한 힘이기도 하고......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독이나 침식 피해를 입은 상태에서 시간 가속을 사용했을 때 피해가 몰아받는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../연구/facts.html">연구</a>, <a href="../집중/facts.html">집중</a>, <a href="../사고속도/facts.html">사고속도</a>, <a href="../이해력/facts.html">이해력</a>, <a href="../제자 보정/facts.html">제자 보정</a>, <a href="../태극지체 보정/facts.html">태극지체 보정</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631745066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631745066</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 민첩 Ex로 1초를 수십초로 느끼는 상태에서, 무아지경으로 극도로 집중, 사고속도 가속과 두뇌파로 머리회전을 더더욱 빠르게 하고, 이해력 증가로 연구효율 증가, 타고난 제자 보정과 태극지체 보정이 있다면... 혈마법 8서클까지 10년 안에 찍을 수 있겠는데?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10년 내내 한순간도 안 쉬고 그렇게 살 자신이 있나 쵸붕...........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 8서클 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마법 캐스팅/facts.html">마법 캐스팅</a>, <a href="../마법 시간/facts.html">마법 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666098440" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666098440</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>시간가속 초능력 같은 걸로 마법 캐스팅 시간을 획기적으로 줄일 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 물론 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간가속 초능력으로 마법 캐스팅 시간을 줄이는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../성장 가속/facts.html">성장 가속</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668685980" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668685980</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오메가급 초능력자 드래곤이 자신의 신체 시간만 가속시킨다면 드래곤 하트의 마력 스탯 증가 효과를 받을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 계속 유지하면 초능력을 정작 중요할 때 못 쓰는 느낌일 텐데.........약간 초능력을 바꾸죠? 그냥 시간 가속은 원체 강한 힘이라 그렇게 쓰시다 보면 영혼이 박살날 겁니다. 성장 가속 같은 초능력이라면 그게 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 초능력자 드래곤의 능력과 드래곤 하트 아이템 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../마력/facts.html">마력</a>, <a href="../시간 계열 마법/facts.html">시간 계열 마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법/facts.html">마법</a>, <a href="../시간 마법/facts.html">시간 마법</a>, <a href="../시간 회귀/facts.html">시간 회귀</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_702208884" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_702208884</a></div>
+      <div class="meta-line">날짜: 2025년 05월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 시간 계열 마법이 9서클 시간정지밖에 없는게 아쉬운데
+
+시간 관련 마법은 최소가 9서클일 정도로 격이 높음?
+
+짧은 시간으로나마 시간회귀라던가, 시전자의 육체에 한한 시간가속은 9서클? 아니면 그냥 불가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>시간은 아~주 강한 힘이기 때문에 한정적입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 계열 마법, 9서클 시간정지, 시간회귀, 시간가속에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../자기증강/facts.html">자기증강</a>, <a href="../사고속도/facts.html">사고속도</a>, <a href="../정신 수양/facts.html">정신 수양</a>, <a href="../EX급 민첩/facts.html">EX급 민첩</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../수련/facts.html">수련</a>, <a href="../마력 효율/facts.html">마력 효율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559545398" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559545398</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그럼 그냥 자기증강계 사고속도 증가로 자기사고속도를 최대로 가속한다면 몇 배까지 가능할까요? 1초 기준으로요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>집중을 계속 유지한다면 EX급 민첩만으로도 1초를 100초로 쓸 수 있습니다.
+
+자기증강 사고속도까지 더해진다면 1000초까지도 되겠죠!
+다만 이 상황에서는 정신 수양이 우선이지, 마력 효율이나 수련이 1000배는 안 될 겁니다. 애초에 현실 시간이 아주 느린 것이니깐요......
+
+그래도 큰 도움이 되겠죠! 제대로 수련만 한다면 남들보다 다섯배는 더 빠르게 강해질 수 있을걸요....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실 조작/facts.html">현실 조작</a>, <a href="../시간 조작/facts.html">시간 조작</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../능력 차이/facts.html">능력 차이</a>, <a href="../시간 감속/facts.html">시간 감속</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559728368" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559728368</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 저렇게 만들어진 현실 조작 초능력과 동급 수준의 초능력은 어느정도로 차이가 나나요 ? 예를 들어 현실 조작으로 시간을 조작했을 때 /시간 조작으로 시간을 조작했을 때</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 솔직히 밸런스에 맞게 하려면, 단순 위력은 크게 약할 겁니다. 본디 할 수 없는 고차원적인 응용을 이용해야겠죠. 시간 정지 같은 건 무리고, 감속이나 가속 정도밖에 못 하는 느낌이 아닐까요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 조작/facts.html">시간 조작</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../시간 감속/facts.html">시간 감속</a>, <a href="../2차각성/facts.html">2차각성</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../능력자/facts.html">능력자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정신 EX급, 오메가 랭크, 2차각성 현실 왜곡 계열 시간 조작 초능력자면 시간을 얼마나 정지시키고 가속, 감속할 수 있나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 딱히 별 걸 안 한다는 기준 하에서는 큰 무리 없이 감속을 자유롭게 다루겠죠. 정지도 그리 어렵지 않을 겁니다.
+다만 가속은 대상에 따라서 상당히 무리가 갈 수 있을 거예요. 특히 자신에게 건다면 더더욱 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 조작 능력의 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../고등 행위/facts.html">고등 행위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기자신 시간 가속이 정신에 무리가 가는 이유가 초능력은 정신력을 사용하는데 정신도 같이 가속되서 괴리감이 느껴져서 그런건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>시간을 혼자 더 끌어쓰는 일 자체가 굉장히 고등의 행위이기 때문입니다!
+
+특히 이걸 자신에게 섬세하게 적용하기란 아주 어려운 일이죠......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 자신에게 시간 가속을 하는 것이 정신에 무리가 가는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../괴리감/facts.html">괴리감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기자신 시간 가속이 정신에 무리가 가는 이유가 초능력은 정신력을 사용하는데 정신도 같이 가속되서 괴리감이 느껴져서 그런건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 물론 말씀하신 대로 정신과 시간의 괴리감도 원인입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 자신에게 시간 가속을 하는 것이 정신에 무리가 가는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../작가 권능/facts.html">작가 권능</a>, <a href="../쿨타임/facts.html">쿨타임</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566755052" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566755052</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐가 능력으로 넣어준 작가 권능의 쿨타임은 작가 자신의 시간을 기준으로 하나요 아니면 세계인 이데아의 시간을 기준으로 하나요?
+
+만약 작가 본인의 시간을 기준으로 한다면 초능력을 통해 자기 자신에게 흐르는 시간만 가속시켜서 쿨타임을 빨리 돌릴 수는 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이데아 기준입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억의 도서관 초능력 &#x27;작가 권능&#x27;의 쿨타임 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../무아신공/facts.html">무아신공</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../시간 가속/facts.html">시간 가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567028569" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567028569</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 조화심결을 통해 정령화로 무아신공을 펼치면 정령왕이 되는 시간을 가속시킬 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조화심결, 정령화, 무아신공, 정령왕의 시간 가속에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../시간가속/facts.html">시간가속</a>, <a href="../작가/facts.html">작가</a>, <a href="../사고속도/facts.html">사고속도</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710477612" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710477612</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 오러 어빌리티 시간가속으로 작가 개인의 시간만 가속해서 사고속도를 가속하면 초능력의 속도도 급속하게 빨라짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아닙니다. 해당 물건에 걸거나 해야 한다는 것이야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 속도와 시간 가속 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../시간가속/facts.html">시간가속</a>, <a href="../클락업/facts.html">클락업</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../자기한정/facts.html">자기한정</a>, <a href="../작가/facts.html">작가</a>, <a href="../조종/facts.html">조종</a>, <a href="../물체/facts.html">물체</a>, <a href="../효과/facts.html">효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710477612" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710477612</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠... 그럼 시간가속 클락업 어빌리티로, 그냥은 자기한정, 극점에 이르러 작가가 조종하거나 만진 물체에도 적용되는 클락업을 하면 이런 효과 낼 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>메이비?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 클락업 어빌리티의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../독존고검/facts.html">독존고검</a>, <a href="../시간가속/facts.html">시간가속</a>, <a href="../클락업/facts.html">클락업</a>, <a href="../오러/facts.html">오러</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../시간 능력/facts.html">시간 능력</a>, <a href="../기모으기/facts.html">기모으기</a>, <a href="../사고 속도/facts.html">사고 속도</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710549083" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710549083</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 시간가속 클락업 어빌리티는, 기모으는 시간이라거나 사고속도라던가 그런걸 늘이는 대신 오러 소모량이 격렬함?
+
+시간 능력은 너무 강한 능력이라 제한이 크다던데
+
+초능력에 기모아서 쎄게 치는 시간 줄이기라던가, 독존고검 여러바퀴 회전해서 파괴력 극도로 높이는 시간 줄인다던가에 쓰려 하는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 어빌리티의 오러 소모량과 파쇄 어빌리티의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">순수한 영혼  ·  영혼 순도  ·  영혼의 순도</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../계약/facts.html">계약</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../스포일러/facts.html">스포일러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573848555" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573848555</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 혹시 아무것도 고르지 않은 상태면 창의력과 창조력이 어느 정도인지 알 수 있음?
+아니면 포인트 얻는 선택지들. 
+500 포인트 추출
+포인트가 모자라 - 아냐의 보너스 15포
+개연성 고르기 전 아냐와의 계약 25포
+사탕으로 20포. 
+창조력은 인간 고르면 순수한 영혼에서 1. 이거 말고는 창조력은 없지? 기본으로 있는 것도 없고
+이거 말고 내가 놓친게 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1번은 단점이나 미션, 사건 제외하고 최대한 뽑을 수 있을 만큼 고르면 총 851 정도 나오고 필수로 골라야 하는 성별 선택지 고려하면 841~846 정도가 실수치야.
+계약에서 골라야 하는 미션이랑 사건들 생각하면 더 올라가고. 스포일러일 수 있긴 한데 놓친 것들 한 번 정리해봄?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창의력과 창조력의 초기값, 그리고 포인트 획득 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../블루 드래곤/facts.html">블루 드래곤</a>, <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../블랙 드래곤/facts.html">블랙 드래곤</a>, <a href="../화이트 드래곤/facts.html">화이트 드래곤</a>, <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584862635" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584862635</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 드래곤 블러드끼리 만나서 순수 드래곤이 탄생할 수 도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능성이 없지는 않습니다. 없는 거랑 같은 수준이라서 그렇지 뭐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 블러드의 번식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../블루 드래곤/facts.html">블루 드래곤</a>, <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../블랙 드래곤/facts.html">블랙 드래곤</a>, <a href="../화이트 드래곤/facts.html">화이트 드래곤</a>, <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584862635" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584862635</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-1. 순수 드래곤이 강할까요 드래곤 블러드로 태어나는 경우가 강할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>드블!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 순수 드래곤과 드래곤 블러드의 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../권능/facts.html">권능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588954519" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588954519</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>드래곤 로드 권능은 
+순수 골드드래곤만 받을수 있나요?
+아님 골드드래곤블러드나 세라프 같은애들이
+불가피하면 받을수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 순수한 골드 드래곤만이 받을 수 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 로드 권능의 수혜 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../각성/facts.html">각성</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../경지/facts.html">경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589654111" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589654111</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-2. 제로의 순수한 영혼과 개화가 높은 경지에 다다르기 쉬워진다고 하는데 운명급이나 그 이상의 경지에 도달하는데도 도움이될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>각성 자체에는 도움을 주지 않을 수 있는데, 그까지 도달하는 것에는 도움을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로의 순수한 영혼과 개화가 운명급 이상의 경지에 도달하는 데 도움이 되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600748473" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600748473</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이것이 인간종특 순수한 영혼의 힘인가..!
+인.간.승.리</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알 수 없음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 인간 유전자에 대한 *censoredUsername*의 긍정적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../약화/facts.html">약화</a>, <a href="../프라나/facts.html">프라나</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../해체음미/facts.html">해체음미</a>, <a href="../향상심/facts.html">향상심</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608698207" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608698207</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순수에 약화 한두개쯤 달아서 약화시키는게 좋겠네
+
+프라나나 도로시정도는 괜찮은데 그것보다 또라이같은건 좀...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 순수가 약화 두개기준
+부러운 능력보면 트집 잡아서 해체음미해서 자기몸파츠로 삼는게 약화 두개
+
+트집없어도 해체쇼하는게 약화 1개 같던데.
+순수로 향상심 지정되있을때 ㅇㅇ;;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 순수 능력의 약화에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../드워프/facts.html">드워프</a>, <a href="../인간/facts.html">인간</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../거인/facts.html">거인</a>, <a href="../환수/facts.html">환수</a>, <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../늑대/facts.html">늑대</a>, <a href="../말/facts.html">말</a>, <a href="../여우/facts.html">여우</a>, <a href="../호랑이/facts.html">호랑이</a>, <a href="../올빼미/facts.html">올빼미</a>, <a href="../독수리/facts.html">독수리</a>, <a href="../뱀/facts.html">뱀</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../지네/facts.html">지네</a>, <a href="../그외/facts.html">그외</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../듀라한/facts.html">듀라한</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../블루 드래곤/facts.html">블루 드래곤</a>, <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../블랙 드래곤/facts.html">블랙 드래곤</a>, <a href="../화이트 드래곤/facts.html">화이트 드래곤</a>, <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../유일한 존재/facts.html">유일한 존재</a>, <a href="../완전한 어빌리티/facts.html">완전한 어빌리티</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../베히모스/facts.html">베히모스</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../백호/facts.html">백호</a>, <a href="../바스테드/facts.html">바스테드</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../제로/facts.html">제로</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../구미호/facts.html">구미호</a>, <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../불칸/facts.html">불칸</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610788304" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610788304</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>//ac.namu.la/20241009sac/9cfe343f7a57651c72be84cfec5c137ece4175311c56c3611f75c2fe4fb828bc.png?expires=1777597200&amp;key=0rVC2OEUPi2SNaM5NKJBRQ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다면 이제 드워프입니다.(아님)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에 대한 추가적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../혐오/facts.html">혐오</a>, <a href="../인간/facts.html">인간</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../드워프/facts.html">드워프</a>, <a href="../천사/facts.html">천사</a>, <a href="../악마/facts.html">악마</a>, <a href="../환수/facts.html">환수</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../늑대/facts.html">늑대</a>, <a href="../말/facts.html">말</a>, <a href="../여우/facts.html">여우</a>, <a href="../호랑이/facts.html">호랑이</a>, <a href="../올빼미/facts.html">올빼미</a>, <a href="../독수리/facts.html">독수리</a>, <a href="../뱀/facts.html">뱀</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../지네/facts.html">지네</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../듀라한/facts.html">듀라한</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../유일한 존재/facts.html">유일한 존재</a>, <a href="../완전한 어빌리티/facts.html">완전한 어빌리티</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../베히모스/facts.html">베히모스</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../백호/facts.html">백호</a>, <a href="../바스테드/facts.html">바스테드</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../제로/facts.html">제로</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../구미호/facts.html">구미호</a>, <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../불칸/facts.html">불칸</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../반응/facts.html">반응</a>, <a href="../드래곤/facts.html">드래곤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614990271" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614990271</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 단점으로 혐오를 찍고 그 대상을 흑마탑으로 하면 사람들은 어떤 반응을 보이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 사람들이 어떤 반응을 보인다는 것은 무슨 말인지 몰루?겠다........
+그러니까 그런 쵸붕이를 본 사람들이 경악하는 그런 반응을 물어보는 것인가 휴먼?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 선택에 따른 NPC 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../착함/facts.html">착함</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621427988" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621427988</a></div>
+      <div class="meta-line">날짜: 2024년 12월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3) 아벨하고 세ㄱ계수는 잘 지낼 수 있을까요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그럼요. 아벨은 착하고 순수한 아이라, 종족 상관 없이 세계수가 싫어할 수가 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨과 세계수의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../마력/facts.html">마력</a>, <a href="../독자 효과/facts.html">독자 효과</a>, <a href="../세계관 인식/facts.html">세계관 인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 순수로 세상을 하나의 거대한 이야기로 인식하면 매 순간마다 최고의 독자 효과가 적용됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 그건 이해도가 더 높아질 게 없지 않나 싶은데...........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657488583" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657488583</a></div>
+      <div class="meta-line">날짜: 2025년 02월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순수까지 이거로 처리 가능하다니 럭키비키</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하죠. 순수를 섞어라 쵸붕</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 &#x27;광기&#x27;와 관련된 해결책에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../약화/facts.html">약화</a>, <a href="../설득/facts.html">설득</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../삶의 개연성/facts.html">삶의 개연성</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847587660" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847587660</a></div>
+      <div class="meta-line">날짜: 2026년 02월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 순수에 약화나 극복 박으면 삶 개연성 가진 쌍둥이가 쵸붕이를 설득할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화라면 여지가 있습니다. 뭐 시작 지점에서야 서로 반대의 길을 가는 것이지, 바뀌지 말라는 법은 또 없으니</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 순수, 약화, 극복 스킬을 사용하여 쌍둥이가 쵸붕이를 설득할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../유일한 존재/facts.html">유일한 존재</a>, <a href="../완전한 어빌리티/facts.html">완전한 어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709054037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709054037</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>간지나게 붙여보자면 순수의 신?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>끝마침</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정화의 신에 대한 간지나는 이름을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../의식 공유/facts.html">의식 공유</a>, <a href="../공감/facts.html">공감</a>, <a href="../설득/facts.html">설득</a>, <a href="../사고방식/facts.html">사고방식</a>, <a href="../이해불가능한 구조/facts.html">이해불가능한 구조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566321619" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566321619</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.순수는 말로 설득이 안된다고 했는데 의식 공유로 연결해서 공감을 다이렉트로 꽂아넣으면 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨. 사고방식 자체가 이해불가능한 구조인 것이라.....어떠한 방법으로든 이런 기괴한 사고방식이 알아들을 수 있는 관점으로 말하셔야 할 겁니다. 이게 힘들어서 불가능에 가까운 것이고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 순수 설득의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../단점/facts.html">단점</a>, <a href="../사고방식/facts.html">사고방식</a>, <a href="../싸이코패스/facts.html">싸이코패스</a>, <a href="../단점 우회/facts.html">단점 우회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566816527" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566816527</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 순수와 다른 단점을 같이 골랐을 때, 순수가 다른 단점에 영향을 끼쳐, 방향성을 바꿀 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 단점 그 자체에 영향을 주지는 않지만, 사고방식이 바뀌면 단점도 다르게 적용될 수밖에 없죠.
+다만 이걸로 사고방식이 뒤틀릴 수는 있지만, 아예 단점을 우회하는 것은 절대 불가능합니다.
+싸이코패스가 되어서 싸패 단점을 막 골라도 될 수는 있지만, 그렇다고 안 적용되지는 않는 것처럼요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 순수 능력과 다른 단점 선택의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../능력/facts.html">능력</a>, <a href="../정신적 장점/facts.html">정신적 장점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566816527" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566816527</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 순수가 정신적 장점으로도 활용될 수 있을까요? 예를 들어서 순수한 정신 상태기에 통하지 않는 기술이 있다거나, 타인에 의해 영향받지 않는 일종의 정신 강화치 역할을 한다거나요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨. 다만 순수하다면 확실히 사고 방식이 다르니, 일반적으로 보다 강한 정신을 가지지 않을까 싶네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 순수 능력의 정신적 장점 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../흑화전/facts.html">흑화전</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569762013" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569762013</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초대 루시퍼를 작가가 다시 부활 시킨다면 세상은 아직 희망을 가질만한 빛이 있다는걸 보여줘야 어린시절 수순성을 회복한다고 하셨는데
+과거 루시퍼의 성격은 어리광 피우는 아이정도였나요(흑화전)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그보다는 순수하고 밝은 아이입니다. 딱히 어리광은 피우지 않아요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초대 루시퍼의 성격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../이데아 인간/facts.html">이데아 인간</a>, <a href="../영혼 순도/facts.html">영혼 순도</a>, <a href="../자손/facts.html">자손</a>, <a href="../전이자/facts.html">전이자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601625048" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601625048</a></div>
+      <div class="meta-line">날짜: 2024년 10월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 인간 전이자와 이데아 인간 사이에 자손이 생기면 걘 이데아 일반인 인간 평균 영혼 순도보다 좀 낮나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 깊게 보면 그렇겠네요? 씁. 아니지...........이데아 태생이니 별 차이는 없을지도요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인간 전이자와 이데아 인간 사이의 자손의 영혼 순도에 대한 질문입니다. 앞선 질문에서 전이자의 영혼 순도에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../제로/facts.html">제로</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영혼의 순도/facts.html">영혼의 순도</a>, <a href="../아지다하카/facts.html">아지다하카</a>, <a href="../제노모프/facts.html">제노모프</a>, <a href="../인공 종족/facts.html">인공 종족</a>, <a href="../과학 이능/facts.html">과학 이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601625048" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601625048</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 인간종 설명에 &#x27;근원종의 본질을 그대로 타고 나서 영혼의 순도가 아주 높지.&#x27; 라고 되어있는데 이데아의 종족들은 다른차원의 같은 종족들과 &#x27;조상에 제로가 있다&#x27; 라는 점을 제외하면 완전히 같다고 하셨던거 같은데 이데아의 인간종은 좀 다른건가요?
+
+맞다면 이데아의 인간종은 다른 차원의 인간에 비해 영혼의 순도가 높아서 아지다하카 같은 영혼 포식자들한테 인기가 많은 느낌인가요? best! 이데아산 특산품-인간 영혼 ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 좀 다르다고 보시면 됩니다. 후자도 그렇지 않을까..........
+
+2. 옆집 종족이군요. 제노모프가 나을 겁니다. 제로는 성장이 용도가 아니었기 때문에......
+
+3. 인공 종족이다! 로프트가 설명 안 한 역사를 보자면, 단어의 유래가 되는 에이리언의 제노모프처럼 생물 무기로 사용되었던 적이 있습니다. 저걸 위해 창조된 종족인데, 과학 이능 섞어서 창조되었다고 보시면 됨.........뭐 이건 여담이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 인간종과 다른 차원의 인간종의 영혼 순도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

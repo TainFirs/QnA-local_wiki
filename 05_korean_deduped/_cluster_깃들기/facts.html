@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">깃들기  ·  깃들이기</div>
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../영속/facts.html">영속</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령/facts.html">정령</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../육신/facts.html">육신</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584229164" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584229164</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령술-깃들기로 정령을 물체에 깃들게 한 후 영속으로 영혼이 생기면 그 물체가 정령의 육신이 되게할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 참신한 생각이네요.......됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술, 아일란, 정령의 영혼과 관련된 다양한 질문들에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../반영구 지속/facts.html">반영구 지속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584229164" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584229164</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 정령술-깃들기는 한번 깃들게하면 따로 분리하거나 정령이 자의로 탈출하지 않으면 반영구 지속인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그렇다고 할 수 있겠네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령의 자아, 산성 정령의 존재 가능성, 정령술 깃들기의 지속성, 무공과 금속의 상성, 영속 영혼 정령의 배신 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령/facts.html">정령</a>, <a href="../물체/facts.html">물체</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587425059" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587425059</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 정령술-깃들기로 여러 정령을 한 물체에 집어넣을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 힘들고, 제한도 있지만 가능합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술-깃들이기의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../약속의 증표/facts.html">약속의 증표</a>, <a href="../깃들기/facts.html">깃들기</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../바람의 정령왕/facts.html">바람의 정령왕</a>, <a href="../부채/facts.html">부채</a>, <a href="../위력/facts.html">위력</a>, <a href="../스택 차감/facts.html">스택 차감</a>, <a href="../효력/facts.html">효력</a>, <a href="../자연 현상/facts.html">자연 현상</a>, <a href="../태풍/facts.html">태풍</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608286411" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608286411</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 약속의 증표 있음 깃들기 없이도 어딘가에 깃들어 달라 할 수 있나요?
+
+2. 그리고 약속의 증표로 정령왕을 깃들게 한 무기로 초월자랑 싸우면 스택 차감 되나요?
+2-1. 만약 그렇다면 상급 정령이면 괜찮을까요?
+
+3. 약속의 증표로 깃들게 한 정령왕은 효력 끝나기 전 까지 계속 유지되나요?
+
+4. 바람의 정령왕을 담은 부채면 휘두르는것 만으로  태풍을 만드는 정도일까요? 위력은 어느정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 핫하 그렇다.
+
+2. 정령왕이 전투에 도움을 준다면?
+2-1. 뭐가 괜찮다는 말인가!
+
+3. 약속은 열심히 지켜줄 것이다!
+
+4. 내가 알기로 태풍은 크기가 몇백km라고 하던데.......물론 바람의 정령왕이라면 가능하다.
+다만 이건 자연 현상을 다룰 수 있는 능력이 있어서 그렇고, 이걸 압축하고 막 그런 건 안 될 것이다.
+어쨌든 위력은 중위 초월자를 생각하면 간단하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 약속의 증표와 정령왕 깃들기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../의수/facts.html">의수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_780057731" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_780057731</a></div>
+      <div class="meta-line">날짜: 2025년 10월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 깃들기는 물건이나 장소 말고도 육체개조의 의수 같은곳에 깃들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;깃들기&#x27; 능력의 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../정령/facts.html">정령</a>, <a href="../유지/facts.html">유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_722152744" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_722152744</a></div>
+      <div class="meta-line">날짜: 2025년 06월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령을 깃들게 할때 깃든 정령도 직접 유지해야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 깃들기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../자연의 대리인/facts.html">자연의 대리인</a>, <a href="../엘리멘탈 버스트/facts.html">엘리멘탈 버스트</a>, <a href="../정령왕의 신궁/facts.html">정령왕의 신궁</a>, <a href="../깃들기/facts.html">깃들기</a>, <a href="../힘/facts.html">힘</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../정령 합일/facts.html">정령 합일</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령/facts.html">정령</a>, <a href="../하위 정령/facts.html">하위 정령</a>, <a href="../중위 정령/facts.html">중위 정령</a>, <a href="../어빌리티/facts.html">어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728712333" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728712333</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러 어빌리티:정령 합일
+오러에 여러 정령의 힘을 조화롭게 담을 수 있음.
+
+이런 어빌리티랑 정령술 자연의 대리인, 엘리멘탈 버스트로 정령왕의 신궁에다가 자아 없는 하위,중위 정령들을 열마리 정도 깃들기로 넣어두다보면 정령들이 합체해서 하나의 정령이 될 수도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 멜루.......흠. 글쎄요. 된다고 봐도 좋은데, 정령을 합치는 능력은 애매하네오. 안 된다고 보는 게 맞겠습니다. 그런 원소 자체가 없다에 가까워서</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 합일 어빌리티와 엘리멘탈 버스트, 정령왕의 신궁에 정령을 깃들이는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../무기/facts.html">무기</a>, <a href="../프나/facts.html">프나</a>, <a href="../밀비/facts.html">밀비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728792616" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728792616</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 깃들기는 정령술사의 몸이 아니라 무기에 써야한댔는데, 프나라는 어떤 무기를 사용함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 밀비</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프나라가 사용하는 무기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../깃들기/facts.html">깃들기</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령/facts.html">정령</a>, <a href="../반정령/facts.html">반정령</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../계약/facts.html">계약</a>, <a href="../공간 제어/facts.html">공간 제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746943142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746943142</a></div>
+      <div class="meta-line">날짜: 2025년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 동반자로 반정령이 된 작가나, 정령화가 절반정도 진행되어 반쯤 정령이 된 정령작가도
+
+다른 정령술사와 계약한다거나, 정령인 부분을 깃들기 해서 공간을 제어한다거나 하는게 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 진짜 정령만큼은 아닌데, 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 반정령 또는 정령화된 작가가 다른 정령술사와 계약하거나 공간을 제어하는 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../자연의 대리인/facts.html">자연의 대리인</a>, <a href="../깃들기/facts.html">깃들기</a>, <a href="../마력/facts.html">마력</a>, <a href="../원소융합/facts.html">원소융합</a>, <a href="../중급 정령/facts.html">중급 정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765498392" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765498392</a></div>
+      <div class="meta-line">날짜: 2025년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 자연의 대리인 선택지 고르면, 중급 정령까지는 계약 안하고도 깃들기라던가 원소융합이라던가 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하다고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 대리인 선택지와 정령 깃들기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../동반자/facts.html">동반자</a>, <a href="../깃들기/facts.html">깃들기</a>, <a href="../불괴의 영혼 무기/facts.html">불괴의 영혼 무기</a>, <a href="../정령/facts.html">정령</a>, <a href="../영혼 무기/facts.html">영혼 무기</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767250778" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767250778</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저와 같이 성장하는 불괴의 영혼 무기를 만드는 초능력을 가지고, 깃들기로 영혼 무기에 정령을 깃들게 하면 동반자(정령이 내 영혼에 깃들게 됨)와는 어떤 차이가 있을까요?
+
+근데 쓰고 보니까 그냥 동반자랑 낡헤검 고르는게 더 쌀 것 같긴기는 하네...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>선택지에 적힌 걸 기반으로 직접 생각해보면 된다는 거시야. 쵸붕이는 직접 상상해보고 모르겠는 걸 묻도록 하거라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 영혼 무기, 정령 깃들기, 동반자와의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../실력/facts.html">실력</a>, <a href="../정령/facts.html">정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772734904" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772734904</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 한가지 물건에 정령을 얼마나 깃들게 할 수 있는지는 실력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>13. 실력이긴 한데, 한계가 있죠 그래도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 물건에 정령을 깃들게 하는 능력의 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../마력/facts.html">마력</a>, <a href="../2위계 정령술/facts.html">2위계 정령술</a>, <a href="../정령/facts.html">정령</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../반영구적/facts.html">반영구적</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=5#c_567533427" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=5#c_567533427</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2위계 정령술의 깃들기는 반영구적인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>반영구적이지만 정령의 힘이 다한다면 자연스레 사라질 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2위계 정령술의 지속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../깃들이기/facts.html">깃들이기</a>, <a href="../무기/facts.html">무기</a>, <a href="../신체/facts.html">신체</a>, <a href="../마법/facts.html">마법</a>, <a href="../물리/facts.html">물리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587425059" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587425059</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저런 신체랑 이어진 형식의 무기에는 정령술-깃들기로 정령을 넣는건 힘들겠죠..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵죠! 신체로 칠 거면 정령 깃들이기가 안 되고, 무기로 치실 거면 물리 마법이 안 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체와 연결된 무기에 정령을 깃들이는 것에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

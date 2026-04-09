@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>식사</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>식사</h1>
+
+<div class="total">총 QnA 수: 21</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../식사/facts.html">식사</a>, <a href="../생존/facts.html">생존</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572177380" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572177380</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>언데드 중에 취향이나 가능 여부 말고, 생존에 식사가 필요한 종족은 뱀파이어 말고 또 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무조건 구울!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../듀라한/facts.html">듀라한</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../신진대사 효율화/facts.html">신진대사 효율화</a>, <a href="../식사/facts.html">식사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572177380" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572177380</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 구울 ㅎㅎ 신체가 있는 좀비, 듀라한, 페일 라이더는 식사가 가능은 한 건가요? 신진대사 효율화가 의미가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능은 합니다만, 사실 할 필요는 없죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울에 대한 답변 이후, 다른 언데드 종족의 식사 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../식사/facts.html">식사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573448030" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573448030</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.쇼거스도 식사가 필요한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 필요합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스의 생존 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../마력/facts.html">마력</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../식사/facts.html">식사</a>, <a href="../애도/facts.html">애도</a>, <a href="../마력 먹고 사나요/facts.html">마력 먹고 사나요</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575023837" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575023837</a></div>
+      <div class="meta-line">날짜: 2024년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.쇼거스는 식사가 필요하나요? 필요 없다면 대식가 찍을시 어떻게 되나요? 애도 마력 먹고 사나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 필요합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스의 생존 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../간G/facts.html">간G</a>, <a href="../간G폭풍/facts.html">간G폭풍</a>, <a href="../능력/facts.html">능력</a>, <a href="../행동/facts.html">행동</a>, <a href="../간지/facts.html">간지</a>, <a href="../개그/facts.html">개그</a>, <a href="../선글라스/facts.html">선글라스</a>, <a href="../밥/facts.html">밥</a>, <a href="../식사/facts.html">식사</a>, <a href="../터미네이터/facts.html">터미네이터</a>, <a href="../주윤발/facts.html">주윤발</a>, <a href="../킬빌/facts.html">킬빌</a>, <a href="../우마 서먼/facts.html">우마 서먼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586888810" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586888810</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>간G폭풍은 전혀 예외 없이 모든 행동이 최고의 간지를 자랑한다고 되어 있는데, 이 장점이 있을때 허접이나 부스스 단점으로 허접하거나 못생겨보이는 행동을 해도 이 경우엔 예외적으로 깨는 것처럼 보일까요?
+
+그리고 간G폭풍이 있다면 배고파서 배를 움켜 쥐어도, 밥 한끼 사달라고 해도, 수 많은 양의 식사를 먹어치워도 멋있게 보이는 건가요? 시점에따라선 개그물이 될지도...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 약간 깨겠네요 그런 순간에서는!
+
+2. 이제 이렇게 보이는 겁니다.
+평범하게 선글라스를 산다 -&gt; 터미네이터 아놀드 슈왈제네거가 거리를 활보한다.
+밥을 구걸한다 -&gt; 조직 간의 항쟁에서 쫓겨난 주윤발이 의지를 다지며 재기를 위해 체력을 회복한다.
+촌스러운 노란색 쫄쫄이 운동복을 입는다 -&gt; 킬빌1 마지막 일본 주점 싸움씬의 우마 서먼</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 간G폭풍 능력의 간지 효과와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../암부/facts.html">암부</a>, <a href="../제국/facts.html">제국</a>, <a href="../취향/facts.html">취향</a>, <a href="../페리의 이상형/facts.html">페리의 이상형</a>, <a href="../총기/facts.html">총기</a>, <a href="../여성/facts.html">여성</a>, <a href="../밤일/facts.html">밤일</a>, <a href="../낮일/facts.html">낮일</a>, <a href="../대기업 복지/facts.html">대기업 복지</a>, <a href="../식사/facts.html">식사</a>, <a href="../충성/facts.html">충성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601183719" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601183719</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 대기업 복지를 알아야…
++ 그럼 아일란과 1ㄷ1 식사 시간…?
+2+3) 앞으로 암부에 충성을 다하겠습니다. 덤으로 이쁜 페리까지 볼 수 있는데!!! 
+페리의 이상형은 어떻게 될까요? 
+요원이랑 안 어울리게 평범한 일상을 사는 사람?
+아니면 똑같은 총기 중독자?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 에이 그건 좀................개인 친분이 있지 않는 한 뭐..........
+
+2. 의외로 가장 정상적인 취향입니다.
+키워드를 뽑아 보자면 일단 1순위가 제국에 해가 되지 않을 것.......
+그리고 2순위부터는 일반적인 여성과 비슷하죠! 다만 밤일이든 낮일이든 너무 이기는 스타일은 취향이 아닙니다. 딱 동등하거나 아예 확 지는 그런 스타일이 성격상 맞지 않을까.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과의 식사, 페리의 이상형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../생명현상/facts.html">생명현상</a>, <a href="../배변/facts.html">배변</a>, <a href="../식사/facts.html">식사</a>, <a href="../수면/facts.html">수면</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556685740" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556685740</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.초월자가 되어도 기본적인 배변 활동, 식사, 수면은 해야 하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 생명현상은 장점으로 지울 수 있지만 초월자가 된다고 사라지지는 않습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자의 생존 활동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../식사/facts.html">식사</a>, <a href="../미각/facts.html">미각</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606649979" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606649979</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 페일라이더 정도 되면 일반적인 식사가 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>미각의 유무를 말하시는 거라면 그렇다고 하겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페일라이더의 식사 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../피/facts.html">피</a>, <a href="../식사/facts.html">식사</a>, <a href="../주식/facts.html">주식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 그렇다면 뱀파이어가 피를 먹는건 그냥 기호식품인 것인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 식사 대신 먹는 셈이니 그렇기도 하다만, 뱀파이어 입장에선 그쪽이 더 주식처럼 느껴질 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어의 식성과 피 섭취의 성격에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../식사/facts.html">식사</a>, <a href="../수면/facts.html">수면</a>, <a href="../점심/facts.html">점심</a>, <a href="../저녁/facts.html">저녁</a>, <a href="../굶음/facts.html">굶음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636007227" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636007227</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오늘 저녘 뭐먹을껀가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수면 시간 조절해야 해서 굶을 것......같은데.................?
+사실 점심도 못 먹음................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 저녁 식사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../도로도로시/facts.html">도로도로시</a>, <a href="../식사/facts.html">식사</a>, <a href="../살찌기/facts.html">살찌기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656622796" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656622796</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>도로도로시가 밥을 안 먹는 날은? 근데 살 찌긴 함…?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>없음......댇지일지도. 일단 살은 안 찌지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로도로시의 식습관과 체중에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../쵸챈/facts.html">쵸챈</a>, <a href="../감정 변화/facts.html">감정 변화</a>, <a href="../정상인/facts.html">정상인</a>, <a href="../식사/facts.html">식사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660812399" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660812399</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸챈을 보다보니 도로시가 그냥 먹는거 좋아하고 감정변화 적은 정상인으로 느껴지는데, 이에 대해 어떻게 생각함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸평을 생각한다면.....어쩌면 무리는 아닐지도 모르죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸챈의 도로시 캐릭터에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../식사/facts.html">식사</a>, <a href="../굶어죽음/facts.html">굶어죽음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_822130704" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_822130704</a></div>
+      <div class="meta-line">날짜: 2025년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 언데드는 기본적으로 마력 대신 식사로 살아갈 수 있나요? 아니라면 마력F- 굶어죽나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 되는 애가 있고, 안 되는 애가 있습니다. 일단 구울은 된다는 거임......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 생존 방식(마력 vs 식사)에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../단점/facts.html">단점</a>, <a href="../식사/facts.html">식사</a>, <a href="../움직임/facts.html">움직임</a>, <a href="../소음/facts.html">소음</a>, <a href="../쩝쩝충/facts.html">쩝쩝충</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708378193" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708378193</a></div>
+      <div class="meta-line">날짜: 2025년 05월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체적 단점에 시끄러워지는 단점은, 식사할 때도 포함?
+
+아니면 움직일 때만 적용?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아니 일단 쩝쩝충이 되진 않을 것임........으</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 단점인 &#x27;시끄러워지는&#x27; 단점이 식사할 때도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../식사/facts.html">식사</a>, <a href="../취미/facts.html">취미</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557469005" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557469005</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 체력 ex찍고 대식가 4번찍으면 평생 배부름 못느끼나요? 아니면 체력 ex찍었을때부터 식사는 취미의 영역이라서 자기 상상 나름대로인가요 후자면 체력 ex찍고 대식가 4번찍으면 차이가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>체력과 관계 없이 밥은 먹어야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력 EX와 대식가 스킬의 상호작용에 대한 질문입니다. 배부름을 느끼는지, 식사가 취미가 되는지, 그리고 스킬 투자 순서에 따른 차이가 있는지 문의합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../식사/facts.html">식사</a>, <a href="../동력/facts.html">동력</a>, <a href="../에너지/facts.html">에너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558387652" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558387652</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3) 안드로이드가 육체 개조로 식사를 동력으로 바꾸는거 찍고 대식가 찍으면 원래 식사량으로 소모 되는 에너지가 인간 성인 기준으로 4번 선택시 400 명분 식사량 에너지 맞죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그쯤 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안드로이드 식사 대체와 에너지 소모량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../감각/facts.html">감각</a>, <a href="../식사/facts.html">식사</a>, <a href="../고통/facts.html">고통</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558824483" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558824483</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.쇼거스는 식사가 필요한가요 ? 
+1-1.쇼거스는 고통을 느끼려 한다면 느낄 수는 있나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네.
+1-1. 음.......일단은 안 될 것 같습니다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스의 생리적 특징과 감각 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../랑/facts.html">랑</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../음식/facts.html">음식</a>, <a href="../취향/facts.html">취향</a>, <a href="../사탕/facts.html">사탕</a>, <a href="../따뜻한 음식/facts.html">따뜻한 음식</a>, <a href="../여고생/facts.html">여고생</a>, <a href="../전투 식량/facts.html">전투 식량</a>, <a href="../스테이크/facts.html">스테이크</a>, <a href="../와인/facts.html">와인</a>, <a href="../식사/facts.html">식사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561353005" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561353005</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>프루에늄, 싱클레어, 랑, 아일란, 증오
+이렇게 다섯 명 취향 정도만 함 들어보죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>프루에늄: 확고부동한 사탕 취향. 밥을 사탕으로 떼울 정도....
+싱클레어: 거칠게 살아서 가리지는 않음. 다만 따뜻한 음식을 좋아함.......현재는 입맛이고 뭐고 없을 테니 주의!
+랑: 여고생이 좋아할법한 모든 음식! 달달한 거나, 파스타, 마라탕(?) 등등!
+아일란: 전투 식량. 맨날 이것만 대충 씹어먹으면서 돌아다님........
+증오: 송아지 스테이크와 와인. 다만 조용한 식사 시간을 싫어해서 비명소리 같은 걸 틀어두고 밥을 먹음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 인물들의 음식 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../식사/facts.html">식사</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562278786" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562278786</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>체력 EX면 &#x27;어떤 일이라도 지치거나 휴식이 필요하지 않지.&#x27; 라는데 그럼 식사섭취도 필요 없는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 식사는 별개입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력 EX 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../식사/facts.html">식사</a>, <a href="../생존/facts.html">생존</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563612741" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563612741</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월자, 체력 EX 정도면 식사 안 하고 어느정도 버틸 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 안 죽는 것만 따지자면 몇십 년? 다만 며칠 내로 배가 고파질 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자의 체력과 식사 필요성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../마력/facts.html">마력</a>, <a href="../식사/facts.html">식사</a>, <a href="../원소/facts.html">원소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571200531" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571200531</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 정령화 상태에서는 자기 속성에 해당하는 원소를 먹어서 식사를 대신할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 음...........완전히 정령화한다면 식사가 필요 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령화 상태에서 자기 속성 원소를 섭취하여 식사를 대신할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

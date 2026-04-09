@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>조건문</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>조건문</h1>
+
+<div class="total">총 QnA 수: 8</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../결단력/facts.html">결단력</a>, <a href="../우유부단/facts.html">우유부단</a>, <a href="../무감정/facts.html">무감정</a>, <a href="../감정/facts.html">감정</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../스토리/facts.html">스토리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578760091" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578760091</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아파? &lt;&lt; 이거 있으면 숨겨진 개연성 - 삶 작동을 아예 안하겠죠? 공감이 우선인데 공감능력이 날아가버린거니까...
+
+2. 그리고 무감 &lt;&lt; 이거 1 약화걸면 감정을 약하게 느낄수 있나요?
+
+3. 결단력과 우유부단이 동시에 선택이 되는데, 만약 그렇게 된다면 어떤식으로 발현이 되는 식일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 맞습니다. 나중에 조건문을 갱신해서 같이 못 고르게 처리해둬야 하겠네요. 장단점이 하도 많아서 맨날 이래.....
+
+그렇습니다! 애초에 반쯤은 그러라고 만든 것. 무감정 극복 스토리! 최고잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 능력 &#x27;아파?&#x27;, &#x27;무감&#x27;, &#x27;결단력&#x27;, &#x27;우유부단&#x27;의 상호작용 및 조건문에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../DLC/facts.html">DLC</a>, <a href="../악용/facts.html">악용</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../정사/facts.html">정사</a>, <a href="../꼼수/facts.html">꼼수</a>, <a href="../우회/facts.html">우회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581390161" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581390161</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>DLC가 사용가능한 종족 또는 종족을 선택하지 않은 상태에서 DLC를 해금한 후에, 리빙 아머로 종족을 바꾸면, 리빙 아머로도 DLC를 사용할 수가 있었습니다.
+
+DLC의 종족별 특이점의 설명에 따르면 간단한 꼼수로는 우회할 수 없다는 설명이 있으니까, 밴시와 비슷한 취급으로 받아드려도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 그런 식으로 쵸아 내의 행을 열고 닫고, 조건문을 우회하는 식의 악용은 완전히 막기 어렵습니다.
+이론상 불가능은 아닌데, 제작 과정에서 제가 온갖 조건문을 다 외워가며 조건 불만족 시 메커니즘과 펑션을 사용해야 하죠.
+이러면 디자인도 상당히 망가지고요. 이거 해서 얻을 건 악용 제제뿐이기도 하고.............
+
+어차피 상상하는 CYOA에서 그런 식으로 악용한다는 건 제대로 쵸아를 즐기지 않는다는 거잖아요?
+그래서 정상 플레이에서 실수로 빠질 수 있는 부분을 제외하고는 딱히 막지 않았습니다.
+
+실제 정사에서 그런다면, 아냐에게 제지당한다고 봐주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: DLC 해금 및 리빙 아머 종족 변경을 통한 DLC 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../다가오지마/facts.html">다가오지마</a>, <a href="../수호자의 화살/facts.html">수호자의 화살</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../정령의 활/facts.html">정령의 활</a>, <a href="../버그/facts.html">버그</a>, <a href="../캐시 새로고침/facts.html">캐시 새로고침</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../수정/facts.html">수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_603986908" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_603986908</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 숨겨진 개연성 &#x27;다가오지마&#x27;를 개방하는 조건을 만족했는데도 다가오지마가 뜨지 않습니다.
+또한 &#x27;수호자의 화살&#x27;을 선택했는데 정령의 활시위가 나타나지 않습니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자의 경우, 확인해본 결과 딱히 문제는 보이지 않습니다. 캐시 새로고침해보세요.
+
+후자의 경우 알 수 없는 이유로 조건문이 공백이 되어 있는 것을 발견했습니다. 진짜 이상하네.....
+어쨌든 수정 완료.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../성격/facts.html">성격</a>, <a href="../능력/facts.html">능력</a>, <a href="../능력 상충/facts.html">능력 상충</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639389532" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639389532</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 정신적 장점과 단점은 충돌하는게 많은데 어느 수준의 창의력 차이가 나야 단점이 씹히는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 답변이 불가합니다. 기본적으로 서로 거울상처럼 상충되는 녀석들은 동시 선택 자체가 불가능하게 막혀 있는데, 완전 똑같이 반대인데 동시 선택이 가능하다? 하면 그건 제작자가 조건문을 잘못 걸어둔 거고......그건 아닌데 비슷해 보이는 건 플레이어의 생각과 이야기에 달린 부분. 또한 애초에 성격이라는 물건의 특성상 뭔가 하나가 무시되는 건 없습니다. 이것도 저것도 엄연히 존재하고, 이 둘의 상호작용과 결과적으로 이로 인해 어떤 성격이 되느냐가 중요한 거죠.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../조건문/facts.html">조건문</a>, <a href="../취급/facts.html">취급</a>, <a href="../단점/facts.html">단점</a>, <a href="../장점/facts.html">장점</a>, <a href="../합리적/facts.html">합리적</a>, <a href="../능력/facts.html">능력</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711842460" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711842460</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 싸워서 제압하는 것부터 중죄인데.........</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 싸워서 제압하는 것부터 중죄인데.........
+
+2. 흠 그랬나? 딱히 조건문을 건드리진 않았는데........취급하거나 그러지도 않았고 쵸아 내에서 짰다만.........그냥 그 부분은 무시하면 될듯합니다.
+
+2-2. 자기 표정 조절도 못 하면 단점이죠.
+2-3. 장점과 단점의 조합과 결과는 합리적이라면 마음대로
+
+3. 안 됩니다.
+
+4. 일부를 나눠주는 건 가능합니다.
+
+5. 일단 챙길 수 있는 한 최대한.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월영 악연 해결 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../음란도-/facts.html">음란도-</a>, <a href="../ICC PLUS/facts.html">ICC PLUS</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../버그/facts.html">버그</a>, <a href="../음란도/facts.html">음란도</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../구조 변경/facts.html">구조 변경</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../렉/facts.html">렉</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567804987" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567804987</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 원래는 B로 딱 올라갔을때 음란도- 먹이면 C로 돌아갔었는데 이번 업데이트 후부턴가? 음란도-를 선택해도 활성화는 되는데 포인트 차감은 안되고 효과 적용도 안됩니다.
+
+여기서 성적 선택지 몇개더 고르고 음란도-를 골라도 C로 내려가지 않을정도로 음란도가 올라간 상태에서 음란도-를 선택하면 포인트 차감도 정상적으로 되네요. 이상태에서 성적 선택지를 취소하면 다시 이상해지고
+
+결론은 버그였군요. 으아악</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 그러면 뻔하네요.
+버그가 아니라 ICC PLUS 업데이트 되면서 구조를 바꾸셨나 봅니다.........
+
+왜냐면 조건문이 엉켜서 잘못하면 렉이 걸릴 수도 있는 구조라.........
+제가 약간 구조를 바꿔두겠습니다. 오늘 업데이트 예정이거든요 어차피!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란도- 선택 시 음란도 감소가 정상적으로 작동하지 않는 문제에 대한 보고 및 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../선택지/facts.html">선택지</a>, <a href="../UI/facts.html">UI</a>, <a href="../여백/facts.html">여백</a>, <a href="../투명도/facts.html">투명도</a>, <a href="../필터/facts.html">필터</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../배열/facts.html">배열</a>, <a href="../로우/facts.html">로우</a>, <a href="../선택지 크기/facts.html">선택지 크기</a>, <a href="../텍스트 줄바꿈/facts.html">텍스트 줄바꿈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568067927" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568067927</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 row 사이 사이에 여백을 어떻게 만들었는지 여쭤볼 수 있을까요? 보이지 않는 선택지를 넣은것도 아닌것 같고...뭔가 놓친 부분이 있는거 같은데 음, 잘 모르겠네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 사이사이에 여백은.....
+
+필터에서 조건을 불만족 시 꺼지지 않게 만들어 줍니다.(hide choice completely 끄기) 
+동시에 불만족 선택지의 투명도(opacity)를 0%로 만들어주고요!
+또한 만족할 수 없는 조건문을 붙인 선택지를 만들어주고, 원하는 위치에 배열해주면 끝!
+
+선택지의 크기로 가로 배열을 조정하고,
+선택지의 텍스트를 그냥 엔터 쳐서 줄을 내려준다면 세로 길이를 조정할 수 있습니다!
+
+한 로우 안에서나, 여러 로우 사이에서나 다 쓸 수 있는 방법입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선택지 사이의 여백을 만드는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../잡초/facts.html">잡초</a>, <a href="../불굴/facts.html">불굴</a>, <a href="../지워지지 않는 선/facts.html">지워지지 않는 선</a>, <a href="../신념/facts.html">신념</a>, <a href="../구하라/facts.html">구하라</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../버그/facts.html">버그</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_568988647" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_568988647</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>??? 예전에 숨겨진 개연성 정리글에 잡초 조건을 보니까
+&#x27;잡초: 그래도 구하라, 불굴, 지워지지 않는 선, 신념&#x27; 이렇게 되어 있던데, 막상 쵸아 하면서 보니까 신념을 안 골라도 잡초가 뜨더라구요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몬가 모종의 이유로 조건문이 누락된 것 같습니다.......다음 업데이트 때 수정될 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;잡초&#x27; 조건에 &#x27;신념&#x27;이 없어도 발생하는 버그에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

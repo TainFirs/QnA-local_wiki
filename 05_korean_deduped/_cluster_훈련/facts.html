@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">훈련  ·  트레이닝</div>
+<div class="total">총 QnA 수: 29</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스텟/facts.html">스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573187596" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573187596</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>내구 스텟은 훈련으로 근육 조지고 재생하는 과정에서도 상승하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 능력치 상승 메커니즘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../환생/facts.html">환생</a>, <a href="../기억유지/facts.html">기억유지</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스탯 훈련/facts.html">스탯 훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=6#c_573264856" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=6#c_573264856</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기억유지 달고 환생해서 어릴때부터 훈련하면 15살 시점에서 초기스텟을 능가할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....확실히 그렇겠죠! 다만 0.000001 느는 것도 느는 것이니 그렇게 되는 것........15년 사이에 강화치가 붙을 정도로 스탯 훈련하기는 어려울 겁니다! 애초에 그게 막 느는 것도 아니고, 애가 훈련하기도 힘드니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억의 도서관 환생 시스템에서 기억유지 특성을 가지고 어릴 때부터 훈련했을 때 스탯 증가 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../초월-쵸붕이/facts.html">초월-쵸붕이</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../제국군/facts.html">제국군</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../마법시연/facts.html">마법시연</a>, <a href="../구속/facts.html">구속</a>, <a href="../공권력/facts.html">공권력</a>, <a href="../해명/facts.html">해명</a>, <a href="../사형/facts.html">사형</a>, <a href="../과실/facts.html">과실</a>, <a href="../내로남불/facts.html">내로남불</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573323462" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573323462</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월-쵸붕이가 재수 드럽게 없어서
+
+제국군 훈련이나 마탑 마법시연에 휘말려 피해를보고 항의했을때
+
+제국측이 왜 훈련/시연을 훔쳐보냐면서 구속하려들다가
+
+빡친 쵸붕이에게 병/신이 양산되면
+
+아일란이 칼부터 뽑을까?
+
+아니면 페리같은애들이 머리싸매고 수습하려고 들까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그걸 훔쳐보는 쵸붕이 과실 100% 아닐까요....? 나름 비전을 도강하다가 들킨 건데? 과실 100에 내로남불 무빙까지......이건 사형이네요. 드럽게 재수 없었다고 해도 해명도 안 하고 사람 죽이면 공권력 펀치 맞습니다. 해명을 적극적으로 해야죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자(쵸붕이)가 제국군 훈련이나 마탑 마법 시연에 휘말려 사고를 쳤을 때의 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../능력 훈련/facts.html">능력 훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574462704" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574462704</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력자들도 다른 이능처럼 훈련법이 있다고 본 것 같은데 어떤 식인가요? 정신적인 통제를 주로 하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정신적인 부분을 다루기도 하지만, 능력 훈련을 위주로 하기 때문에 생각보다는 평범한 훈련일 섭니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력자 훈련법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../훈련/facts.html">훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579478713" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579478713</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 귀신들린 플레이트가 리빙아머면 훈련시키셔 능력치를 상승시킬 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠...기본적으로 언데드는 능력 상승이 좀 더디죠. 쵸붕이는 소체가 최상이라 그런 제한은 없는데, 얘는 그냥 하급 언데드인데다가........불가능은 아닙니다 일단!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙아머와 언데드의 능력치 상승에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../교육/facts.html">교육</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../FM/facts.html">FM</a>, <a href="../헬조교/facts.html">헬조교</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../지식/facts.html">지식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579503821" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579503821</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 교육방식이 어떤가요?
+자상한가요? 아니면 fm식으로 혹독하게 몰아붙이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>FM씩 헬조교인데 경험치랑 본인 지식으로 어떻게 굴려야 안 죽고 잘 훈련되는지 알고 있는 도주 불가 지옥 교관 스타일.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 교육 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../훈련/facts.html">훈련</a>, <a href="../스파르타식 훈련/facts.html">스파르타식 훈련</a>, <a href="../자상한 훈련/facts.html">자상한 훈련</a>, <a href="../샷건/facts.html">샷건</a>, <a href="../연인/facts.html">연인</a>, <a href="../작가/facts.html">작가</a>, <a href="../실전/facts.html">실전</a>, <a href="../걱정/facts.html">걱정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587162288" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587162288</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 연인인 작가가 총 알려달라고 하면 스파르타식 훈련인가요 아니면 다칠까봐 걱정하면서 조심히 훈련하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 샷건을 들었으면 실전 스파르타, 아니면 자상하게!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 연인인 작가에게 총 훈련을 시키는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../단련/facts.html">단련</a>, <a href="../훈련/facts.html">훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587771078" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587771078</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이건 별개인데 정신은 초능력을 사용하는걸로 단련 될까요?
+극한까지 써야 제대로 단련될려나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순 사용으로도 단련이 되긴 할 텐데, 역시 최대 출력으로 고강도 훈련하듯이 써야 제대로 된 단련 효과가 나지 않을까 싶네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신 능력의 단련 방법에 대한 질문입니다. 앞선 질문에서 초능력에 대한 언급이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../제국 기사단/facts.html">제국 기사단</a>, <a href="../직업/facts.html">직업</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../예비군/facts.html">예비군</a>, <a href="../병행/facts.html">병행</a>, <a href="../훈련/facts.html">훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601400210" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601400210</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 제국 기사단에 현실의 투잡예비군이나 미군 예비역처럼 따로 본업 뛰고 남는 기간 동안 훈련받는 제도도 존재한다면 해결사 같은 다른 직업과 기사단 일을 병행하는 케이스도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있다고 보셔도 됩니다만, 그건 예비군이라 되는 게 아닌지.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 기사단의 활동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../시험/facts.html">시험</a>, <a href="../극한 상황/facts.html">극한 상황</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556640603" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556640603</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.페이즈에서 말하는 필요할 때라는게, 훈련이나 모종의 시험을 받는 와중에도 쓸 수 있는 건가요? ...아닌 것 같아서?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 해당 훈련이 좀 극한으로 간다면 될 겁니다. 상대에게 진짜 반죽을 정도로 얻어맞겠다 싶으면 적당히 맞았을 때쯤에 쓸 수 있을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페이즈의 &#x27;필요할 때&#x27; 사용 조건에 대한 질문입니다. 극한의 상황을 전제로 합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../공청석유/facts.html">공청석유</a>, <a href="../강화/facts.html">강화</a>, <a href="../초월/facts.html">초월</a>, <a href="../성장/facts.html">성장</a>, <a href="../도구/facts.html">도구</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../흡수 기간/facts.html">흡수 기간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 도구 &#x27;공청석유&#x27;로 강화할 신체 능력에 초월의 영역에 있는 &#x27;성장&#x27;을 두 번 적용하고 훈련하면 &#x27;공청석유&#x27;의 흡수 기간이 줄어들까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;공청석유&#x27;와 &#x27;성장&#x27; 능력 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../걸어다니는 병원/facts.html">걸어다니는 병원</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../지병/facts.html">지병</a>, <a href="../극복/facts.html">극복</a>, <a href="../동태눈/facts.html">동태눈</a>, <a href="../행복/facts.html">행복</a>, <a href="../성법/facts.html">성법</a>, <a href="../병균/facts.html">병균</a>, <a href="../바이러스/facts.html">바이러스</a>, <a href="../체질개선/facts.html">체질개선</a>, <a href="../치료/facts.html">치료</a>, <a href="../구원/facts.html">구원</a>, <a href="../서사/facts.html">서사</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능의 경지/facts.html">이능의 경지</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../감각 수련/facts.html">감각 수련</a>, <a href="../한계까지 혹사/facts.html">한계까지 혹사</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../회복/facts.html">회복</a>, <a href="../이상현상/facts.html">이상현상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611214191" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611214191</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 걸어다니는 병원의 경우 상시 성법 두르고 다니면서 주변의 병균이나 바이러스를 아예 없애면서 다니는 식의 우회가 가능한가요?
+
+걸어다니는 병원의 면역력 낮은것도 탈피를 찍었다면 수백년 단위로 보약 먹고 성법으로 치료하는 등 체질개선을 위한 노력을 기울인다면 극복이 가능한가요?
+
+걸어다니는 병원 텍스트에 구성요소 개연성인 지병이 악화됐다고 나오는데, 극복을 박으면 여전히 몇십년 동안 성법으로 치료하고 관리하고 해주하면 치료되나요? 아니면 악화된만큼 치료 기간이 늘어날까요?
+
+신체적 단점 동태눈이 좀 헷갈리는데, 진심으로 행복하거나구원받으면 눈이 계속 생기가 도는거에요, 아니면 일시적으로 생기 돌고 다시 동태눈인거에요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네 됩니다. 그것 자체가 노력의 일종이기도 하고........
+
+2. 충분히 그럴 수 있죠.
+
+3. 흠.......노노. 원래와 같을 것이다!
+
+4. 기본 동태눈인데, 서사에 따라 눈에 생기가 돌 수도 있는 것이죠.
+순간의 우회긴 한데, 이게 뚫렸다는 것 자체가 극복이나 탈피가 있다면 그 순간 단점이 사라질 정도의 그런....느낌이다!
+
+5. 네 됩니다.
+
+6. 그게 어떤 형태로 나타날지는 쵸붕의 몫입니다!
+
+7. 사실 대부분의 스탯은 이능의 경지 상승으로 비록되기 때문에, 정식 수련은 쉽지 않아요.
+그냥 해당 부분을 한계까지 혹사해야죠.......정신은 근데 딱 쉽지 않나? 정신적으로 성장하면 오르는 것이다! 감각은..........몰루!
+
+8. 한계까지 혹사하고 훈련하고 회복하고 반복해라!
+
+9. 그것도 정신력이긴 한데, 정신력의 일부에 가깝습니다.
+
+10. 핫하 몰라! 근데 감각 수련도 다 방법이 있긴 하죠.
+쉽게 말해서 이런 걸 하면 되지 않겠습니까? 눈을 가리고 대련한다든지.....청력에 집중하는 거죠.
+
+10. 하나는 나올 수 있을 듯.....좋은 걸로!
+
+11. 이건 무슨 질문인지 모르겠다 쵸붕.......
+
+12. 아뇨. 그냥 이상현상에 가깝습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 걸어다니는 병원, 동태눈, 스탯 수련 등 다양한 질문이 섞여 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘-A/facts.html">힘-A</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../검술/facts.html">검술</a>, <a href="../빙검술/facts.html">빙검술</a>, <a href="../스킬 습득/facts.html">스킬 습득</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817293261" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817293261</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 아일란은 위에 검술 다 배우기까지 어느정도 걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 글쎄오......아무리 아일란이라도 간단하게 배울 것들은 절대절대절대로 아니군아. 하나하나의 깊이나 특이성이 아일란의 빙검술과 비숫한 수준이라........그게 될지도 잘 몰루겠군아. 다 배운다의 기준이 현재 아일란이 자신의 검술에 통달한 정도라면, 웬만큼 많은 일이 있지 않고서야 어마어마한 시간이 걸릴 수밖에.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(3)에 대한 후속 질문으로, 아일란이 검술을 배우는 데 걸리는 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이능력/facts.html">이능력</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../이능 훈련/facts.html">이능 훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_855797546" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_855797546</a></div>
+      <div class="meta-line">날짜: 2026년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.해당 초능력으로 주위 이능력자들 신체와 정신등을 빨아먹든 동화 하든 이능 훈련에 도움 된까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 아니 그런 능력까지 있다고.....그건 정말로 밸런스 이슈라는 거시야
+초능력은 좀 건드려야 할 필요가 있군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 다른 이능력자에게 영향을 주는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../훈련/facts.html">훈련</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../훈련소/facts.html">훈련소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723899046" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723899046</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아카데미라기 보단 훈련소가 된다는 느낌이군아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 표현이 더 가깝긴 하겠네요.......학교에서 훈련소가 된다고 해야 하나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미의 성격 변화에 대한 질문입니다. 이전 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../원소조작/facts.html">원소조작</a>, <a href="../재능/facts.html">재능</a>, <a href="../훈련/facts.html">훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_729161957" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_729161957</a></div>
+      <div class="meta-line">날짜: 2025년 07월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 정령술사들이 원소조작으로 어떤 원소를 다루는가는 선천적인 재능으로 결정됨?
+
+아니면 다루고싶은 원소를 정하는 훈련법이 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>재능이야 선천적이지만, 뭘 배울지는 자신이 정하는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술사의 원소조작 재능과 훈련에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../컨디션/facts.html">컨디션</a>, <a href="../루틴/facts.html">루틴</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../스타일/facts.html">스타일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730200814" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730200814</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 컨디션 강제 회복을 위한 본인만의 특정 루틴을 매일같이 반복 숙달 및 훈련하는 것으로 &#x27;컨디션 타는 스타일&#x27; 최대한 좋은 쪽으로 치우치게 하는 것이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 시스템과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../집중 치료/facts.html">집중 치료</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../능력 습득/facts.html">능력 습득</a>, <a href="../정신질환/facts.html">정신질환</a>, <a href="../치유/facts.html">치유</a>, <a href="../자원/facts.html">자원</a>, <a href="../시간/facts.html">시간</a>, <a href="../인연 맺기/facts.html">인연 맺기</a>, <a href="../사건 해결/facts.html">사건 해결</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760285891" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760285891</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.빌드를 보면 정신적 단점으로 창의력을 땡기고 나중에 집중 치료로 없애버리겠다! 식의 빌드가 많은데, 사실 단점으로 생긴 정신질환 치료가 절대 쉽지 않을 것 같은데 해당 단점이 주는 창의력 만큼의 능력을 훈련으로 후천적으로 습득하는게 빠를까요, 아니면 정신 단점을 치유하는게 더 빠를까요? 
+
+물론 조합따라, 이야기따라 달라지긴 하겠지만 정신적 단점은 중첩될 수록 치유할 때 역시너지가 심각하기도 하고, 애초에 치유에 들어가는 자원과 시간이면 차라리 학습에 투자하면 성장도 그만큼 빠르게 땡기고도 겸사겸사 인연 맺기와 사건 해결도 할 수 있을 것 같아서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 순수 이야기의 문제네요. 둘 다 가능할 겁니다. 즉 쵸붕이가 생각하기 나름인 부분이니 전 알 수 없읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 단점을 활용한 빌드와 치료/훈련의 효율성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../경험/facts.html">경험</a>, <a href="../한계/facts.html">한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766103323" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766103323</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 초능력은 성장이 어떤식으로 이뤄지나요?
+효과도 개인마다 다르고, 발동방식도 다르고, 일정이상 쓰면 죽는게 확정적인데
+
+훈련 커리큘럼이나 방식이 있을수가 없는구조로 보이는데, 성장을 어떤식으로 하는 구조일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>각자마다 다르다는 게 기본 골자는 맞습니다. 하지만 뭐든지 자주, 많이 쓰고 경험할수록 강해지고 익숙해지는 건 세상 이치.......기본 중에 기본은 많이 쓰는 겁니다. 한계까지 몰아붙이는 것도 방법이 될 수 있죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 성장 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../미스틸테인/facts.html">미스틸테인</a>, <a href="../성장/facts.html">성장</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../F-/facts.html">F-</a>, <a href="../S/facts.html">S</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../이능 수련/facts.html">이능 수련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557941008" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557941008</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제로에 근,민,감,체,내 스탯 전부 f-로 한다면 S 까지 얼마나 걸릴까?
+거기에 미스틸테인 들고다니면 정상적용될까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>F-는 고정이라, 성장이 불가능합니다.
+
+그냥 F라면.....이건 어떤 일을 하냐에 따라 달라요. 온갖 아수라장은 다 거치면서, 많은 시간을 훈련이나 이능 수련에 투자하고,
+좋은 효율로 좋은 이능을 익힌다면 3~5년 내로도 가능할지 모르죠.
+
+미스틸테인은 F-라도 정상 적용 될 거예요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../실전 경험/facts.html">실전 경험</a>, <a href="../이능의 경지/facts.html">이능의 경지</a>, <a href="../F급/facts.html">F급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../벽/facts.html">벽</a>, <a href="../스탯 상승/facts.html">스탯 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558493487" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558493487</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이데아에 전생하고나서 오직 훈련만으로 F급에서 운명급 혹은 EX급 스텟을 달성할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>굳이 창의력으로 선택하지 않아도 가능하냐, 고 물으시는 거라면 됩니다.
+하지만 훈련만으로는 불가능할 거예요. EX급이든 S급이든, 하다 못 해 A급까지도 실전 경험이 없으면 힘들 테니깐요.
+보통 스탯은 훈련 + 이능의 경지가 오르며 같이 상승합니다. 어느 정도까지는 경지가 오른다고 쳐도, 일정 이상으로는
+벽에 막히게 되어버릴 겁니다. 이 벽을 뚫으려면 거의 필수적으로 실전 경험이 필요할 거고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 스탯 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../성장/facts.html">성장</a>, <a href="../로망/facts.html">로망</a>, <a href="../훈련/facts.html">훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560833005" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560833005</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전투에서 몇번 써보고 이후에 다른걸 모방한 후 나중에
+흠... 이렇게 하던거였나... 하고 슥슥 휘둘러 보더니 미숙하게나마 성공시키는 로망!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하지만 슥슥 휘두르는 것을 성공하기가 1년이 걸릴 겁니다......!
+1년 로망이 더 멋있으니까 악깡버!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기술 모방 후 오랜 시간이 지나 기억을 되살려 기술을 사용하려는 상황에 대한 로망과 그에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../영약/facts.html">영약</a>, <a href="../성장불가/facts.html">성장불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560959649" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560959649</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.단점 - 성장불가는 훈련으로만 성장이 불가능한건가요 ? 아니면 공청석유같은 영약으로도 불가능한건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>공청석유는 적용됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장불가 단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../결단력/facts.html">결단력</a>, <a href="../천사/facts.html">천사</a>, <a href="../신앙심/facts.html">신앙심</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../성격/facts.html">성격</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../성전/facts.html">성전</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../제자/facts.html">제자</a>, <a href="../게으름/facts.html">게으름</a>, <a href="../불경/facts.html">불경</a>, <a href="../죄업/facts.html">죄업</a>, <a href="../대혼돈 결전병기/facts.html">대혼돈 결전병기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561475600" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561475600</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>메타트론은 기본적으로 매사에 진중하고 망설임이 없는 성향입니다.
+이게 매정하다는 뜻은 아니지만, 이런 성격 때문에 거의 모든 일을 매우 간단명료하게 생각하죠.
+
+예를 들어,
+
+???: 서기관님! 구역 A에 갑자기 운석이 떨어져서 공들인 시설이 죄다 날아갔습니다! 
+
+-라는 보고를 받는다면 보통은 
+
+&#x27;아니 시펄 무슨 운석이 떨어지냐......이게 말이 돼? 아니 말이 되냐고......&#x27; 같은 반응을 보이겠죠. 
+
+
+반면에 메타트론은 이런 반응을 보일 겁니다.
+
+&quot;그런가요? 치우십시오.&quot;
+
+???: 운석이 떨어져서 건물이 다 부숴졌다고 하는데요.....?
+
+&quot;다시 지으면 되는 것 아니겠습니까?&quot;
+
+
+또한 이런 성향 때문인지, 결단력이 미쳐날뛰는 수준입니다.
+
+???: 서기관님! 지상에 파견된 천사가 흑마탑과 부딪혀 중상을 입었다고 합니다!
+
+&quot;그렇군요......그렇다면 흑마탑에 이 서신을 전해주십시오.&quot;
+
+???: 어떤 내용의 서신입니까 서기관님?
+
+서신에는 딱 한 문장만이 적혀 있다. &#x27;내일 성전을 선포하겠습니다.&#x27;
+
+&quot;하루 안에 보상하지 않으면 아버지의 이름으로 성전을 선포하겠다는 글을 적었습니다.
+그러니 전쟁을 준비해주십시오. 제가 지금 전사들을 집합시킬 테니 지상으로 강하 과정을......
+아, 대혼돈 결전병기도 꺼내십시오.&quot;
+
+
+이런 느낌이랄까요.
+
+또한 기본적으로 타인을 아주 높게 평가하는지라, 자신이 할 수 있는 일은 남도 할 수 있다고 생각합니다.
+
+
+???: 서기관님! 서기관님의 직속 제자분들이 또 도망쳤습니다! 도저히 훈련량을 따라갈 수가 없다고.....
+
+&quot;그렇군요......신앙심이 낮아진 것이 틀림없습니다.&quot;
+
+???: 예?
+
+&quot;분명히 할 수 있는 일을 하지 않는 것은 게으름이며, 이는 불경이지 않습니까? 
+불경은 또한 명백한 죄이니, 죄업을 쌓지 않도록 제가 직접 설득하겠습니다.&quot;
+
+???: .....혹시 어떤 훈련을 명하셨는지 여쭤봐도 되겠습니까?
+
+&quot;하루에 18시간만 검을 휘두르고, 남은 시간 동안에는 성경을 외우라 하였습니다.
+이대로 백오십 년만 더 단련한다면 분명히 아버지의 총애를 받는 대천사가 될 수 있을 겁니다.
+......하지만 중간에 수련을 그만두는 것은 틀림없는 불경이자, 이단행위입니다. 벌을 받아야 하겠군요.&quot;
+
+
+물론 가끔씩 이상해지는 거지, 평소에는 이런 인격자가 따로 없을 정도니 걱정하지 마세요!
+만일 친구 사이에서 더 친해질 수 있다면 보다 인간적인 모습도 많이 볼 수 있을 테고요.......</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......해당 텍스트를 그대로 쓸 수는 없지만, 반영하겠습니다! 의견 고마워요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*가 메타트론의 성격에 대한 추가적인 질문을 한 후, *censoredUsername*이 답변을 제공하고 추가적인 의견을 반영하겠다고 약속한 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../학과/facts.html">학과</a>, <a href="../커리큘럼/facts.html">커리큘럼</a>, <a href="../과제/facts.html">과제</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../레슨/facts.html">레슨</a>, <a href="../권위자/facts.html">권위자</a>, <a href="../학문/facts.html">학문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561526510" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561526510</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 학과의 경우 주로 어떤 과제가 나오고 커리큘럼이 개설 되어있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>과제는 크게 없을 겁니다. 학문이 아니니깐요.
+
+과제 대신 할당량으로 훈련이 있을 테고, 커리큘럼은 다양해서 자세히 말씀드리기가 어렵네요.
+
+일단 해당 분야의 권위자들이 우르르 몰려와서 학생 개개인의 눈높이에 맞춰 여러 레슨을 진행해줄 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미의 오러 및 무공 수련 학과의 과제와 커리큘럼에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../체형/facts.html">체형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563152980" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563152980</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>훈련으로 스텟을 올릴때 체형이 변하는걸 막는 수단같은게 존재하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>체형이 변하길 원하신다면 근육이 외적으로 쌓이겠지만, 원하지 않는다면 차이가 없을 겁니다. 마력의 힘이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 육성 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../성장물/facts.html">성장물</a>, <a href="../성장 보정/facts.html">성장 보정</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564108877" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564108877</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.장르 지정을 성장물로 했을 때 이벤트 제외하고 성장에 어느정도로 보정을 받나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 글쎄요.......그건 하기 나름입니다. 다만 순수 성장 자체는 절반의 절반 정도? 그냥 똑같이 훈련했는데 이보다 더 힘이 강해지면 이상하니깐요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장르를 성장물로 설정했을 때의 성장 보정 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../음식/facts.html">음식</a>, <a href="../취미/facts.html">취미</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../애정표현/facts.html">애정표현</a>, <a href="../성의/facts.html">성의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564813804" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564813804</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>싱클레어는 뭘 좋아해요? 음식이라던가... 취미라던가... 글 쓰는데 조금 막히네요...ㅎㅎ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.......싱클이는 거칠게 살아서 확 싫어하는 건 없습니다.
+
+다만 따듯하고 성의가 담긴 식사를 좋아할 겁니다. 진심이 담긴 애정표현도요.
+취미는......훈련입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 싱클레어의 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../수련/facts.html">수련</a>, <a href="../트레이닝/facts.html">트레이닝</a>, <a href="../그래비트 코핀/facts.html">그래비트 코핀</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX/facts.html">EX</a>, <a href="../가능성/facts.html">가능성</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>35. 아니면 잠재력 쌓고 초월자로서의 격이 오르면 자연스레 가능성이 생김?
+
+마법사 여러명이 그래비트 코핀으로 극한의 중력상태를 만들고
+
+그 안에서 평소에도 들기 힘든 운동 강도로 하드 트레이닝 하는, 그런 극한의 수련으로도 Ex 가능성 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>35-2. 당연히 이미 EX 해버린 스탯을 훈련하는 것도 어려울 뿐더러(안 된다는 게 아니라 느려지고 어려운 일이라는 뜻), 그냥 단순 수련만으로 S의 스탯을 EX를 만들기는 더더더더더욱 어려운 일인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수련을 통한 EX 스탯 달성 가능성에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

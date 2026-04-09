@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">원한  ·  원망</div>
+<div class="total">총 QnA 수: 12</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../환생의 고리/facts.html">환생의 고리</a>, <a href="../귀신/facts.html">귀신</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../원한/facts.html">원한</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../죽음/facts.html">죽음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572349690" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572349690</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 보통 죽으면 환생의 고리로 돌아가서 다시 태어나길 반복하는데 이런 귀신들의 경우는 단순히 원한 때문에 현세에 죽은 영혼채로 남아있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다! 사실 이런 영혼들도 그리 오래 버티지는 못 해요! 금방 돌아가게 된달까....
+그만큼 오래 버티는 혼들은 아주 위험하다는 뜻입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에서 죽은 후 환생하는 과정과 귀신들의 존재 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../침잠/facts.html">침잠</a>, <a href="../원한/facts.html">원한</a>, <a href="../마법 조커/facts.html">마법 조커</a>, <a href="../갱생/facts.html">갱생</a>, <a href="../세계관 개념/facts.html">세계관 개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_581902383" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_581902383</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 정말 터무니없는 가정인 건 알지만... 대충 삶이나 그런 비슷한 것들 이것저것 전부 가져다 원본 증오를 갱생시켰다고 가정할 때, 이 증오가 침잠되면 어떻게 될까...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠......................사실 해당 과정에서 이미 침잠을 해야 하는 게 아닌가 싶긴 한데.............마법 조커가 되지 않을까요?
+와이 쏘 씨리어스 이러면서 메테오 폴 막 떨구고 다니고........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원본 증오 갱생 후 침잠 시 마법 조커가 될 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../자괴감/facts.html">자괴감</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../원한/facts.html">원한</a>, <a href="../종족 인식/facts.html">종족 인식</a>, <a href="../플레이어 영향/facts.html">플레이어 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557322434" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557322434</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 선조의 원한으로 뱀파이어는 흑마법사에 대해 본능적인 혐오감을 가지고 있다는데 이건 플레이어도 마찬가지인가요? 만약 플레이어가 흑마법을 익히고 있으면 자괴감을 느끼나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 그건 종족의 인식일뿐입니다. 당연히 플레이어는 영향을 받지 않아요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 플레이어에게 흑마법에 대한 혐오감이 영향을 미치는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../종교/facts.html">종교</a>, <a href="../타천/facts.html">타천</a>, <a href="../신탁/facts.html">신탁</a>, <a href="../원한/facts.html">원한</a>, <a href="../소속원/facts.html">소속원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611084018" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611084018</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 그러면 해당 종교 소속원들에게 원한을 살 수도 있나요? 잘만 신탁 내려주던 신이 갑자기 아무런 말이 없어서 버림받았나 싶었는데 알고보니 왠 놈팽이가 신 타천시켜서 데리고 다니는거니까...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>말은 잘 할겁니다. 그리고 애초에 정 반대죠......신이랑 같이 다니는데 원망을 살 수가 있나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장형 신으로 타천한 신의 종교 소속원들의 반응에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../혼/facts.html">혼</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../생전 스탯/facts.html">생전 스탯</a>, <a href="../서클/facts.html">서클</a>, <a href="../원한/facts.html">원한</a>, <a href="../술자/facts.html">술자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660571869" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660571869</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 벤시 같은 영체 계열 언데드에 경우 스탯이 어떻게 되나요? 영혼으로 만드는데 생전 신체 스탯을 따르나요? 또 서클이나 이런것들은? 아님 원한 이런거에 따라 정해지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐에요 왜 3이 두 개야.......기묘하군.
+혼에 붙어올 스탯은 현상유지되는 쪽으로 붙어온다고 보시면 됩니다. 술자가 실력이 된다는 가정 하에요. 하지만 약한 혼은 오히려 좀 강해질 여지가 있을만 하긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시와 같은 영체 언데드의 스탯 결정 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../기연/facts.html">기연</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../환생/facts.html">환생</a>, <a href="../사후 세계/facts.html">사후 세계</a>, <a href="../영혼 소멸/facts.html">영혼 소멸</a>, <a href="../미련/facts.html">미련</a>, <a href="../원한/facts.html">원한</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_849341443" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_849341443</a></div>
+      <div class="meta-line">날짜: 2026년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 일반적으로 영혼이 완전 소멸하거나 환생한 경우는 보통 비율이 어느 정도 됨? 사후 경과 시간마다 다를 테니 대충 1년 5년 10년 정도로 나눠서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 시간이 오래될수록 급격히 영혼이 없어질 확률이 높아집니다. 하지만 특별한 원한이나 미련, 의지나 성격에 따라 달라질 수 있죠. 어쩌면 기연처럼 과거의 소원을 이루기 위해 남아 있는 천 년 전 초월자의 영혼을 찾을 수도 있는 거시야!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼 소멸/환생 비율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../부활/facts.html">부활</a>, <a href="../악령/facts.html">악령</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../원한/facts.html">원한</a>, <a href="../소재/facts.html">소재</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857516779" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857516779</a></div>
+      <div class="meta-line">날짜: 2026년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아니 의미없지 않아! 원한으로 부활한 악령 마스터! 얼마나 맛있는 소재인가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시를 악령 마스터로 활용하는 것에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../원한/facts.html">원한</a>, <a href="../강력한 언데드/facts.html">강력한 언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_859431908" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_859431908</a></div>
+      <div class="meta-line">날짜: 2026년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 벤시 등 영체 언데드들은 일반인이여도 아주 강렬한 원한을 지니면 강한 언데드가 나올 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할듯하군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변을 이어받아, 벤시와 같은 영체 언데드의 생성 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정화/facts.html">정화</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../성불/facts.html">성불</a>, <a href="../원한/facts.html">원한</a>, <a href="../방랑 영혼/facts.html">방랑 영혼</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../언데드 vs 원혼/facts.html">언데드 vs 원혼</a>, <a href="../성법/facts.html">성법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_753940986" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_753940986</a></div>
+      <div class="meta-line">날짜: 2025년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아...그럼 언데드는 죽으면 성불이 아니라 그냥 사라지나요? 성화가 아니라 원한을 청산해주는 걸로도 성불은 불가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 성불이랍니다. 음.......근데 성법이라면 좀 다르긴 하죠. 이 경우는 정화될 수도 있습니다. 아예 태우는 게 아니라 정화시키겠다고 작정하면 가능합니다. 바로 못 죽이고 제압해서 성불시킨다는 느낌으로 말이죠. 원한 청산이라면.....사실 언데드가 된 순간부턴 육체적으로도 묶이는 거라 원한 청산한다고 사라지진 않을 거예요. 그렇게 계속 사는 게 보통이 아닐지.........언데드가 아닌 그저 남아 있는 방랑 영혼 정도야 원한을 청산하면 깔끔하게 사라질 수 있고, 이 경우는 영혼도 딱히 망가지지 않겠지만요. 언데드랑 그냥 원혼은 엄연히 다르답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 이어서 언데드의 성불 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../화해/facts.html">화해</a>, <a href="../원한/facts.html">원한</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../작가/facts.html">작가</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567353151" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567353151</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어떤 방식을 써도 그 둘은 화해... 아니 증오하는것에서 벗어나는 것도 불가능한가요?  하다못해 작가 앞에서만이라도 안싸우는것도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수백 년 동안 싸운 원한은 그 정도로 깊죠. 사실 가장 이상적인 방법은 증오 침잠밖에 없을 정도로요.
+
+아일란의 입장에서만 봐도, 증오가 아일란의 절친한 친구를 죽이고 데스 나이트로 굴려먹거나,
+사담을 나눌 정도로 친하던 부하를 몇백 년 동안 몇백 번이나 핏물로 만들어 버리는 걸 봤는데........
+
+제 3자가 끼어들어서 이걸 화해시키겠다는 것 자체가 오만에 가깝다고 생각합니다. 때문에 저도 화해시키겠다는 생각은 한 적도 없고요......물론 불가능한 것은 아닐지 몰라요. &#x27;절대&#x27;는 없으니깐요. 그렇다고 이걸 화해시킬 방법이 있을까요? 전 아니라고 생각함.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 크슈아의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../바바 야가/facts.html">바바 야가</a>, <a href="../설득/facts.html">설득</a>, <a href="../성검/facts.html">성검</a>, <a href="../정화/facts.html">정화</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../원한/facts.html">원한</a>, <a href="../성불/facts.html">성불</a>, <a href="../마검/facts.html">마검</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569630021" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569630021</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>바바예가의 악령(?) 성불을 시켜주거나 뭐 그런게 가능한가요?? 정신력으로 찍어누르고 쓰는것도 좋지마는, 뭐 원한같은걸 풀어줄수 잇는 건지, 아님 그냥 이렇게 고정이 되버린건지 궁금해서용.  적어도 해방시켜주는건 안된다고 예전에 봤던거 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>바바 야가를 대로 정화하려면 가장 중요한 건 설득일 겁니다!
+세상은 네 생각만큼 고통스럽지 않다, 사람은 네 생각만큼 끔찍하지 않다, 라는 것을 어떻게든 설득시키면 될 겁니다.
+상처를 치료해주는 것과 같은 거죠! 성공한다면 바바 야가가 마검에서 성검이 되어줄 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바 야가의 악령 성불 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../랑/facts.html">랑</a>, <a href="../작가/facts.html">작가</a>, <a href="../은원/facts.html">은원</a>, <a href="../원망/facts.html">원망</a>, <a href="../감정/facts.html">감정</a>, <a href="../모순적인 감정/facts.html">모순적인 감정</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../부족/facts.html">부족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585522873" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585522873</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 1번의 일을 작가 집에 정착한 랑에게 말해주고 스스로 은원을 끊어보라고 하면 원망할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 원망이라기 보단......굉장히 모순적인 감정을 가지게 될 겁니다! 쵸붕이 말고 부족에게 말이죠. 싫으면서도 좋다? 같은.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가가 랑에게 부족과의 은원을 끊으라고 했을 때 랑이 느낄 감정에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

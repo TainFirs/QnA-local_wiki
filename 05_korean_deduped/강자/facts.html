@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>강자</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>강자</h1>
+
+<div class="total">총 QnA 수: 29</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../인과 조작/facts.html">인과 조작</a>, <a href="../능력 사용법/facts.html">능력 사용법</a>, <a href="../선언/facts.html">선언</a>, <a href="../예언/facts.html">예언</a>, <a href="../인공 행운/facts.html">인공 행운</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../강자/facts.html">강자</a>, <a href="../능력 보완/facts.html">능력 보완</a>, <a href="../능력 위력/facts.html">능력 위력</a>, <a href="../체급 차이/facts.html">체급 차이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571499286" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571499286</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 풀 초능력 빌드에 보조 능력 없이 주능력 특화 쭉 박아놓고 초월도 다 초능력에 때려박은 상태로, 능력 사용법 특화 박은 다음 사용법을 &#x27;선언&#x27;으로 지정해서 예언같은 거 박는 방식으로 지엽적이고 한정적인 행운 EX급 인공 재현 가능한가요?
+
+이제 예를 들어 적이름이 A면, 능력 키고 &quot;A는 앞으로 세 번의 공격 이후에 치명적인 빈틈을 드러내게 된다.&quot; 박으면 전투 중에 바람이라든지 전투 여파로 튄 흙먼지라던지 A가 발을 헛디딘다던지 해서 치명적 빈틈을 드러낸다는 예언이 실현되는 방식으로.
+여기에 막 A가 초월자 정도로 강한 녀석이라 그게 힘들면 &#x27;세 번의 공격&#x27;을 &#x27;열 번의 공격&#x27;이라는 식으로 늘려서 치명적 실수가 일어날 가능성 자체를 늘리는 것으로 강자들 한테도 예언이 먹히는 식으로 만들어서 제한적이지만 내가 원하는 방식으로 통제 가능한 인공 행운 발생 능력 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 예언이 아니라 인과 조작 능력이군요. 예언보다는 언령이라고 봐야 합니다.
+
+행운 EX급은 안 될 겁니다. 창의력으로만 비교해봐도, 체급 차이가 너무 커서 그게 되면 밸런스 문제!
+
+하지만 말하신 대로 인과를 조작하고 행동을 유도하는 것은 문제가 없습니다. 
+
+물론 이런 능력의 특성상, 상대의 격에 따라 효과가 달라질 겁니다. 
+세 번의 공격을 열 번의 공격으로 바꾸든 백 번의 공격으로 바꾸든, 일어나는 치명적 실수의 양은 똑같죠. 즉, 초능력으로 해야하는 현실 조작의 강도는 똑같습니다. 그러니 이 방식으로 초능력을 보완하거나 위력을 올릴 수는 없을 겁니다.
+
+일단 대답해드리자면, &#x27;행운 EX급&#x27;의 인공 행운 능력은 불가능합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 풀 초능력 빌드에서 인공 행운 능력 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../이계의 패왕/facts.html">이계의 패왕</a>, <a href="../강자/facts.html">강자</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571590942" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571590942</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 이계의 패왕은 어느 정도 수준의 강자였나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>운명급 바로 아래?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이계의 패왕의 강함에 대한 질문입니다. &#x27;운명급&#x27;이라는 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../심상/facts.html">심상</a>, <a href="../무술/facts.html">무술</a>, <a href="../기술/facts.html">기술</a>, <a href="../강자/facts.html">강자</a>, <a href="../3서클/facts.html">3서클</a>, <a href="../소드 마스터/facts.html">소드 마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583422795" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583422795</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 무공에서 심상없이 무술과 기술만 사용해도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>심상 없으면 속 빈 강정이랄까........닭강정인데 닭 없고, 양념 없고, 튀김만 있는 거랄까..........되는데, 의미가 없을 것 같네요. 물론 강자 기준! 3서클쯤 되는 전투에서야 무공은 무공이죠. 근데 상대가 소드 마스터쯤만 되도 그건 굉장히 약합니다. 물론 기술은 괜찮아요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공에서 심상 없이 무술과 기술만 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../포탈/facts.html">포탈</a>, <a href="../순간이동/facts.html">순간이동</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585668447" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585668447</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순간이동도 마력장 침투하면 상대와 같이 이동가능하다는데 강자에게는 순간이동이나 포탈도 비슷하게 쓰기 어렵겠네요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노노</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../포탈/facts.html">포탈</a>, <a href="../마력/facts.html">마력</a>, <a href="../순간이동/facts.html">순간이동</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../공간 이동/facts.html">공간 이동</a>, <a href="../강자/facts.html">강자</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585668447" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585668447</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순간이동도 마력장 침투하면 상대와 같이 이동가능하다는데 강자에게는 순간이동이나 포탈도 비슷하게 쓰기 어렵겠네요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>포탈은 상대를 던지는 게 아니라, 공간 두 개를 잇는 거라 될 겁니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../포탈/facts.html">포탈</a>, <a href="../마력/facts.html">마력</a>, <a href="../순간이동/facts.html">순간이동</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../강자/facts.html">강자</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585668447" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585668447</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순간이동도 마력장 침투하면 상대와 같이 이동가능하다는데 강자에게는 순간이동이나 포탈도 비슷하게 쓰기 어렵겠네요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대신 이런 포탈도 영향을 받긴 받으니, 그만큼 공을 들여야 한다는 뜻이죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../초차원 태블릿/facts.html">초차원 태블릿</a>, <a href="../초차원 커뮤니티/facts.html">초차원 커뮤니티</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초차원 태블릿이 접속할수있는 초차원 커뮤니티에는 운명급을 초월한 강자들도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잘 찾아보면 있을지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초차원 커뮤니티에 운명급을 초월한 강자가 존재하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../초차원 커뮤니티/facts.html">초차원 커뮤니티</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../초월 방법/facts.html">초월 방법</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초차원 커뮤니티에 있는 운명급을 초월한 강자들과 어느정도 친해지고 초월방법을 물으면 알려줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알려줘도 의미 없습니다! 초월부터는 스스로의 길을 개척해야 하거든요. 똑같은 길을 따라간다면 초월할 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초차원 커뮤니티 강자에게 초월 방법을 물어볼 경우에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../귀신들림/facts.html">귀신들림</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../불로/facts.html">불로</a>, <a href="../불사/facts.html">불사</a>, <a href="../체모 조절/facts.html">체모 조절</a>, <a href="../존재감 없음/facts.html">존재감 없음</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../여우창문/facts.html">여우창문</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../강자/facts.html">강자</a>, <a href="../은신/facts.html">은신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606446003" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606446003</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>귀신들림, 여우창문의 경우, 정신력이 높고 잠재력 높으면 그냥 귀신 보이고 끝나는건가요? 고작 귀신따위한테 빙의당하거나 질것같진 않은데
+
+페일라이더면 불로, 불사는 기본일테고, 기본적으로 시체라 털도 안날것같은데, 체모조절 안찍어도 처음 설정한 체모 그대로 유지되나요?
+
+강자라는 분위기가 드러나는 선택지와 존재감 없음같은 은신계열 단점을 같이 고르면 어떻게 되나요? 평소엔 존재도 눈치 못채다가 기척 내면 흠칫 하면서 언제 이렇게 가까이?! 같은게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇다고 보셔도 됩니다. 보이고 꼬이는 게 단점일뿐.........
+
+2. 그렇다고 보셔도 될듯. 그리고 언데드는 불사가 맞습니다. 이미 죽1었기 때문........
+
+3. 그게 일단 같이 못 고를걸요? 막아뒀는데.........정확히는 힘이 드러나는 선택지와 숨기는 선택지, 은신 선택지와 비은신 단점이 상충됨.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 능력치와 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../정신 붕괴 공격/facts.html">정신 붕괴 공격</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../강자/facts.html">강자</a>, <a href="../협동/facts.html">협동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632852316" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632852316</a></div>
+      <div class="meta-line">날짜: 2024년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤 설정글에선 강자가 &#x27;혼자&#x27; 가야 한다는 언급을 본 거 같은데
+정신적으로 강건해서 꽃무덤 3분 풀로 버틸 수 있는 강자만 가도 여럿이 가면 불리한가요?
+아일란과 도로시와 메타트론이 같이 들어간다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불리한 건 몰라도, 수가 많다고 정신 붕괴 공격이 약해지지는 않는다는 것만 아시면 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤에 강자가 여러 명 갈 경우의 효율성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../층/facts.html">층</a>, <a href="../타격팀/facts.html">타격팀</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_633147836" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_633147836</a></div>
+      <div class="meta-line">날짜: 2024년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 반대로 네크로폴리스는 얼마나 빡세게 조져놨길래
+
+탑 붕괴도 아니고 층 하나를 부수려고
+
+흰도가 흑도랑 멱살잡이하고 빠지는걸 전제로
+
+초월자를 포함한 타격팀을 박아서 층하나 부수는게 전공일정도로 빡셈?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 왜냐면 네크로폴리스에 증오를 제외한 다른 초월자도 있으니깐! 그 이하의 강자도 널렸고.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 방어 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../준초월자/facts.html">준초월자</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전력/facts.html">전력</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637286061" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637286061</a></div>
+      <div class="meta-line">날짜: 2025년 01월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>네버랜드는 준초월자중 유명한 편인가요?
+전력 다하면 하위 초월자 수준은 되니까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>따로 대중에게 자신을 드러내는 성격은 아니라 인기나 유명세가 있는 건 아니지만,
+사실상 엄청난 강자는 맞으니 널리 알려져 있다고 할 수 있겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드의 강함과 인지도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../선 성향/facts.html">선 성향</a>, <a href="../악 성향/facts.html">악 성향</a>, <a href="../해피엔딩/facts.html">해피엔딩</a>, <a href="../학살/facts.html">학살</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../지식인/facts.html">지식인</a>, <a href="../강자/facts.html">강자</a>, <a href="../재능/facts.html">재능</a>, <a href="../지식/facts.html">지식</a>, <a href="../기억 소거/facts.html">기억 소거</a>, <a href="../기억 보유/facts.html">기억 보유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656622187" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656622187</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 두번째 기회를 가진 선 성향 작가가 여러이유로 1회차는 망했다고 판단하고 악성향으로 돌변해서 이데아의 온갖 지식인과 강자를 마구잡이로 죽이고 피의 운명으로 재능과 지식을 잔뜩 빨아먹은 상태로 회귀해서 만들어낸 해피엔딩은 아냐가 싫어하는 이야기?
+학살했던 기록은 사라지는데 아냐는 다 알고있으니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기뻐할 이야기는 아니죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선 성향 작가가 악성향으로 돌변하여 회귀한 후 만들어낸 해피엔딩에 대한 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../시체/facts.html">시체</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../제국/facts.html">제국</a>, <a href="../강자/facts.html">강자</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_805984215" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_805984215</a></div>
+      <div class="meta-line">날짜: 2025년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 증오는 네크로맨시도 인보케이션 처럼 별관심 없나요? 증오면 맘만 먹음 초월급 시체도 구할 수 있을거 같은데. 아님 그 시간에 다른거 하는게 나아서? 그런짓함 강자들이 제국 편에 달라붙는다는 정치적 이유?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>관심 많죠. 주 이능인데</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 네크로맨시 활용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../강자/facts.html">강자</a>, <a href="../사냥/facts.html">사냥</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_805984215" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_805984215</a></div>
+      <div class="meta-line">날짜: 2025년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>18. 증오는 여태 왜 강자 사냥 안 했죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>했읍니다. 지금 안 하는 거죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 강자 사냥 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../페름/facts.html">페름</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../전투/facts.html">전투</a>, <a href="../능력/facts.html">능력</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825141904" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825141904</a></div>
+      <div class="meta-line">날짜: 2025년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.행운EX는 페름과 꽃무덤의 전투에서 어디까지 통용하나요?
+저번에 최상위 강자들 싸움에서는 행운EX가 거의 통용하지 않는다는 걸 본거 같아서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하나의 큰 수단이 될 순 있는데, 그 이상은 무리일 겁니다. 상대가 그 정도라면 냅다 싸운다는 가정 하엔 일반적으로 행운 EX만으론 잠시 시간이 끌릴 뿐 그 이상은 무리가 아닐까 싶군아. 근데 행운의 힘은 근본적으로 상대의 일을 계속 망가트린다는 느낌이라, 상대하긴 개같을 것.........단기간의 싸움이 아니라, 몇 년 단위로 길게 보면 잘 해결될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 EX 능력의 페름과 꽃무덤 전투에서의 활용도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../갑옷/facts.html">갑옷</a>, <a href="../강자/facts.html">강자</a>, <a href="../취향/facts.html">취향</a>, <a href="../방향성/facts.html">방향성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708093206" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708093206</a></div>
+      <div class="meta-line">날짜: 2025년 05월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아일란은 갑옷같은거 방해되서 안입는다던데, 이데아는 일정 이상의 강자는 갑옷같은거 안입음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 취향과 방향성의 문제.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 이데아 강자들의 갑옷 착용 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../그림자 망토/facts.html">그림자 망토</a>, <a href="../물리뎀 반감/facts.html">물리뎀 반감</a>, <a href="../방어구/facts.html">방어구</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페름/facts.html">페름</a>, <a href="../강자/facts.html">강자</a>, <a href="../물리 공격/facts.html">물리 공격</a>, <a href="../빙결 공격/facts.html">빙결 공격</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711277733" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711277733</a></div>
+      <div class="meta-line">날짜: 2025년 06월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 그림자 망토 이거 물리뎀 반감이면 6포 치곤 성능이 엄청 좋아보이는데, 사실 아일란이나 페름 등 최상위 이상 강자 상대론 별 의미가 없을까요? 설명만 보면 물리계한테 엄청 좋아보이는데 빙결 공격이야 따로 대응하고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 있습니다. 적용되요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 망토의 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../승화일란급/facts.html">승화일란급</a>, <a href="../7대괴이/facts.html">7대괴이</a>, <a href="../남극/facts.html">남극</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../강자/facts.html">강자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711277733" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711277733</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>답변 감사합니다. 근데 승화일란급 강자가 더 숨어있는 건가 ㄷㄷ 
+남극에 남극이 말고도 7대괴이 뺨치는 괴이가 있나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221208sac2/deddb085de32256880a9d19535ccf0f8cd57b0d00b616f0de695d667759d8330.png?expires=1777597200&amp;key=Th2IpzA2Klq7edr9T8IZ3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화일란급 강자의 존재와 남극이 외 다른 괴이에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../마왕/facts.html">마왕</a>, <a href="../전 서기관/facts.html">전 서기관</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../강자/facts.html">강자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726289160" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726289160</a></div>
+      <div class="meta-line">날짜: 2025년 06월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마왕이랑 전 서기관은 루시퍼나 승화일란보다 한끗발 밀리는거 아녔음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래도 목숨을 위협할 정도의 강자였다구?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에서 언급된 강자들의 상대적인 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../강자/facts.html">강자</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772820230" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772820230</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 아일란은 오러로 상위랬는데, 무공만 따지면 어느정도의 강자? 상위? 중위?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그것도 좀 정정해야 하겠구나......아일란은 무기술로는 이미 최고입니다. 무공은 최강은 아니지만, 그 아래는 된답니다. 이걸 다 합쳐서 가장 강한 초월자가 되었다고 보면 될듯</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 무공 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../하이엘프 프나라/facts.html">하이엘프 프나라</a>, <a href="../서기관 메타트론/facts.html">서기관 메타트론</a>, <a href="../0급 해결사 도로시/facts.html">0급 해결사 도로시</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../평판/facts.html">평판</a>, <a href="../강자/facts.html">강자</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558544580" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558544580</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 드래곤로드를 포함한 최상위 초월자급의 강자들은 이데아에서의 평판이 어떤가요? 증오랑 아일란의 평판은 대충 알만한데 나머지들은 어떤 취급일지 궁금하네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 증오=미친싸이코패스극악범죄자, 존재 자체가 거의 잔혹동화나 나폴리탄 괴담 수준....
+
+아일란=위대하고 자비로운 제국제일검. 한국인이 안중근 의사, 세종대왕, 페이커, 손흥민, 단군을 합친 위인을 보는 느낌.
+
+하이엘프 프나라=엘프 기믹이 덮어씌워져 있어서 신비로운 인상. 공식 미인이라 인기가 아주 많음. 실제 성격도 괜찮아서 평판도 나쁘지 않음. 다만 기괴할 정도로 싸움에 관한 소문이 전혀 없음
+
+서기관 메타트론=지상에는 면면을 아는 몇 강자나 권력자를 제외하고 이름조차 알려져 있지 않음. 맨날 천공섬에 틀어박혀 있어서 그럼......천공섬에서는 굉장히 유능한 지도자로 여겨지는 중. 이쪽도 세종대왕 느낌. 저 사람이라면 믿고 맡길 수 있다 정도.
+그러나 성격이 또라이라는 것은 모두가 인정하는 부분.
+
+0급 해결사 도로시=좀.....어디가 이상한 사람. 물론 겁나 쎄고 딱히 악행을 하고 다니지도 않지만, 대체 뭔 생각으로 사는지 종잡을 수가 없음..........그냥 뭘 해도 이상하지 않은 사람 취급을 받는 중.
+
+드래곤 로드= 허접한 금발 메스가키.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자들의 이데아 내 평판에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../운명/facts.html">운명</a>, <a href="../강자/facts.html">강자</a>, <a href="../미래/facts.html">미래</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563746164" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563746164</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아아아니 그럼 아냐는 미래의 운명급 강자의 가지를 꺾어오라고 시킨 겁니까??? 
+
+아냐 네이놈!! 드디어 본색을 드러내는구나! 세계수를 이용해 나를 제거할 속셈이지!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그치만 아냐 입장에서는 그냥 큰 나무고......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 세계수를 이용하여 제거될 것이라는 의심에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../초월/facts.html">초월</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../강자/facts.html">강자</a>, <a href="../능력/facts.html">능력</a>, <a href="../EX급 능력/facts.html">EX급 능력</a>, <a href="../정신력/facts.html">정신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564188574" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564188574</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력EX찍으면 아냐가 관심가지는 듯한? 반응이 있는데 이게 매력 EX기준이면 아냐급 강자에게도 영향을 조금이지만 준다고 볼수 있나요?? 
+만약 조금이나마 영향을 줄 수 있다면 초월 그 이상급 강자에게도 다른 EX급 능력이 통한다는 거로 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 영향이라고 보긴 좀 미약하죠.....
+
+좀 내려쳐서 그냥 어, 너 예쁘네? 수준입니다.....솔직히 저 정도의 존재라면 이쯤은 가볍게 무시할 수 있을 테고요.
+다만 정신력이 낮은 초월 미만의 존재에게는 아주 유효할 거예요.
+
+그리고 초월 이상에도 EX급 능력이 안 통하는 건 아닙니다.
+힘 EX로 계속 맞다 보면 똑같이 상처가 나는 것처럼요! 격이 달라서 사실상 힘든 것뿐이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 반응과 EX급 능력의 효과 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../정신/facts.html">정신</a>, <a href="../매력-B/facts.html">매력-B</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../인간/facts.html">인간</a>, <a href="../매력 조절/facts.html">매력 조절</a>, <a href="../강자/facts.html">강자</a>, <a href="../대화/facts.html">대화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565734582" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565734582</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 그정도면 일반인들, 게다가 어느정도의 강자라곤 해도 정신력이 낮은 인물들하곤 대화가 불가능할것 같은데 매력 조절 가능함...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>매력은 조절이 불가능.....그냥 가려야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 EX의 정도가 너무 강해서 대화가 불가능한 상황에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../나무꾼/facts.html">나무꾼</a>, <a href="../찢고 부수기/facts.html">찢고 부수기</a>, <a href="../도끼/facts.html">도끼</a>, <a href="../무기/facts.html">무기</a>, <a href="../둔기/facts.html">둔기</a>, <a href="../장병기/facts.html">장병기</a>, <a href="../강자/facts.html">강자</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../스타일/facts.html">스타일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=1#c_567682276" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=1#c_567682276</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오러에서 도끼는 검/장병기/둔기/원거리중 어느 쪽 무기에 해당되는지?
+둔기 쪽 무술인 &quot;나무꾼&quot;이나 &quot;찢고 부수기&quot;가 도끼 사용법에 해당 되는지?
+만약 그렇다면 도끼를 사용하는 강자/초월자는 얼마나 있는지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 스타일에 따라 둔기 또는 장병기가 가능. 다만 둔기에 어울린다고 생각.
+
+2. 나무꾼에 도끼가 포함되기는 하나 메인은 아니고, 찢고 부수기는...알기로 그냥 둔기일 것.....
+
+3. 의외로 많지만 초월자는 현재 열린 부분. 나올 확률이 있음!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 시스템 내 도끼의 무기 분류 및 관련 무술, 강자/초월자 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../강자/facts.html">강자</a>, <a href="../즉사/facts.html">즉사</a>, <a href="../육체/facts.html">육체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568838083" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568838083</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 타나토포비아는 마력의 소모량에 비례해 강해진다는데 어떤 방식으로 강해지는 건가요? 육체와 정신 중 하나가 강하다면 버틸 수 있다는 느낌의 언급이 있는데 이 기준치가 높아지는 느낌인가요? 만약 그렇다면 충분히 많은 양의 마력을 소모했다면 아일란등의 강자들도 여지없이 즉사시킬 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 맞습니다. &#x27;이론상&#x27; 가능합니다. 이론상. 어려울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 타나토포비아의 강화 방식과 아일란과 같은 강자에게 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../건국황제/facts.html">건국황제</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../포섭/facts.html">포섭</a>, <a href="../강자/facts.html">강자</a>, <a href="../클리어/facts.html">클리어</a>, <a href="../미션/facts.html">미션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570507617" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570507617</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 미션 중에 건국황제는 최상위 초월자급 강자들 중 한 명이라도 포섭해 내지 못하면 클리어가 많이 난감해질 것 같은데 최상위 초월자급 강자들 중에서 완전히 소속을 옮기게 할 수 있을 정도로 포섭이 가능한 친구가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠.............어, 없을 것 같은데요............다들 완성형 강자들이라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 건국황제 미션과 관련된 최상위 초월자급 강자 포섭 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../강자/facts.html">강자</a>, <a href="../완성형/facts.html">완성형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570507617" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570507617</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 조졌다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠.............어, 없을 것 같은데요............다들 완성형 강자들이라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

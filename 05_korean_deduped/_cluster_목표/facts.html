@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">목표  ·  목적</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../잡초/facts.html">잡초</a>, <a href="../민물 장어의 꿈/facts.html">민물 장어의 꿈</a>, <a href="../정신-F/facts.html">정신-F</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../불괴의 마응/facts.html">불괴의 마응</a>, <a href="../목표/facts.html">목표</a>, <a href="../능력 비교/facts.html">능력 비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582333885" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582333885</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신 F에 강철멘탈, 잡초, 민물 장어의 꿈, 불괴의 마응 등 다양한 정신적 장점이 있는것과 그냥 정신 EX는 이루고 싶은 어떤 구체적인 목표가 있다고 가정하면 어떤 차이가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 무조건 EX죠.
+
+.....그러나, 사람의 정신은 의외로 종잡을 수 없는 부분이 있습니다. 아주 짧은 단 한순간이라면........F로도 일순간이지만 EX를 넘어설 수 있을지 모르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신 능력치 F와 EX의 차이에 대한 질문입니다. 구체적인 목표가 있을 때의 차이를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../천마신교/facts.html">천마신교</a>, <a href="../게임 세계관/facts.html">게임 세계관</a>, <a href="../목표/facts.html">목표</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583291996" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583291996</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 여기 천마신교의 목표는 뭔가요...?
+점점 무서워진다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비밀입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천마신교의 목표에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../온건파/facts.html">온건파</a>, <a href="../급진파/facts.html">급진파</a>, <a href="../목표/facts.html">목표</a>, <a href="../미완성/facts.html">미완성</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583291996" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583291996</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>온건파나 급진파나 방향성만 다를뿐 전부 그 목표를 이루려고 하고있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비밀입니다! 왜냐면 아직 덜 만들어서 완전히 알려드릴 수 없거든요.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천마신교의 목표에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../정진하는 매일 미션/facts.html">정진하는 매일 미션</a>, <a href="../목표/facts.html">목표</a>, <a href="../단기 목표/facts.html">단기 목표</a>, <a href="../장기 목표/facts.html">장기 목표</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_556897333" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_556897333</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 정진하는 매일 미션은 인생의 목표같은 거창한게 아니라 단기간에 달성가능한 사소한 목표라도 상관없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단기간 목표는 안 됩니다. 좀 더 방대한 목표여야 할 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정진하는 매일 미션의 목표 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../음란도/facts.html">음란도</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../관계/facts.html">관계</a>, <a href="../목표/facts.html">목표</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../성적 콘텐츠/facts.html">성적 콘텐츠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_815567701" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_815567701</a></div>
+      <div class="meta-line">날짜: 2025년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.음란도가 SSS인데 서로가 서로를 사랑하여 지킨다는 목표는 어느정도 가질만한 삶을 방식인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 서로를 너무 사랑해서 매일 침대로 데려가요, 또는 너무 사랑하지만 □□는 이길 수 없어♡ 라든가 둘 중 하나로 갈 가능성이</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란도 SSS인 쌍둥이의 관계 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../목표/facts.html">목표</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../반응/facts.html">반응</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558770158" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558770158</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 세운 목표가 괴이가 되는 것이면 아냐의 반응은 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>죽어야 가능할 텐데요.......? 당연히 말릴 겁니다. 애초에 불가능한 것이니깐요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../목표/facts.html">목표</a>, <a href="../납득/facts.html">납득</a>, <a href="../응원/facts.html">응원</a>, <a href="../말림/facts.html">말림</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558770158" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558770158</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 괴이에 한없이 가까운 것이 되겠다는 목표를 세운다면요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떤 식으로 가까워진다는 것인지 물어볼 겁니다. 납득할 수 있다면 응원해주겠죠.....
+아마 무조건 말릴 테지만......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 괴이가 되는 목표를 세우는 것에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../2위계/facts.html">2위계</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../목표/facts.html">목표</a>, <a href="../확률/facts.html">확률</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562277615" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562277615</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 2위계를 목표로 해야겠다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그것도 한다고 되는 게 아님........
+
+솔직히 그게 될 확률이 얼마나 낮은데요........목표로 둔다고 다 되면 2위계 정령술사가 얼마나 많아야 함........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 1위계 마수화가 어렵다는 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../자살/facts.html">자살</a>, <a href="../공투/facts.html">공투</a>, <a href="../목표/facts.html">목표</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563371120" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563371120</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 괴이들처럼 모든 생명의 멸망과 최종적으로 자기 자신도 자살하는게 목적인 인물이
+충분히 강하다면 괴이들과 공투하는것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 얘네는 그런 거 없음.......바로 죽일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이와 자살을 목적으로 하는 강력한 인물의 공투 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../불사/facts.html">불사</a>, <a href="../무능력자/facts.html">무능력자</a>, <a href="../무한회귀/facts.html">무한회귀</a>, <a href="../저주/facts.html">저주</a>, <a href="../해피 엔딩/facts.html">해피 엔딩</a>, <a href="../목표/facts.html">목표</a>, <a href="../자연사/facts.html">자연사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=5#c_570983640" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=5#c_570983640</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무능력자(무공, 마법, 오러, 성범, 정령술 전부 사용 불가능) 한무회귀 빌드에오...
+무한회귀 자체도 주인공 굴리려고 준 저주 느낌이에오...
+어케 안될까요
+아니면 혹시 제한 없는 부활은 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.....혹시 목표가 모든 이의 해피 엔딩, 같은 것이라면 목표 이후 주인공이 400년 정도만 행복하게 살다 자연사해도 괜찮을까요? 불사가 필요 없냐는 뜻.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무능력자 한무회귀 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../나혼랩/facts.html">나혼랩</a>, <a href="../미션/facts.html">미션</a>, <a href="../목표/facts.html">목표</a>, <a href="../레벨업/facts.html">레벨업</a>, <a href="../소드마스터/facts.html">소드마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569376516" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569376516</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.미션 정진하는 매일의 목표는 어느정도 수준이야 하나요? 이거 다른 미션이랑 묶어서 목표를 정해도 되는 건가요?
+
+  예를 들어 나 혼자서만 레벨업이랑 묶어서 소드마스터 되는 걸 목표로 잡는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 됩니다만, 나혼랩의 목표가 보다 커져야 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;미션 정진&#x27;의 목표 수준과 다른 미션과의 연계 가능성에 대한 질문입니다. &#x27;나혼자 레벨업&#x27; 미션을 예시로 들었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../망명/facts.html">망명</a>, <a href="../소속/facts.html">소속</a>, <a href="../이해득실/facts.html">이해득실</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../신뢰/facts.html">신뢰</a>, <a href="../목적/facts.html">목적</a>, <a href="../성향/facts.html">성향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622908960" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622908960</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇게 악독한건 아닌데
+흑마법밖에 재능이 없다거나
+언데드라 자기 보신 목적으로
+들어가려는 경우</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 그 정도 되는 존재가 망명, 또는 소속을 신청한다면 흑마탑주가 나오겠죠.
+
+일단 이해득실부터 따져볼 텐데.........사실상 웬만한 조건을 다 허락해도 초월자 한 명의 여부가 하도 크다보니, 흑마탑 측에선 무조건 이득일 겁니다. 웬만해선.......그러니 이쪽의 이해득실보다는 쵸붕이의 이해득실에 관심을 가지겠네요.
+
+어떤 의도로 이러는지부터 알아야 할 테니.............그 과정에서 이 자식의 눈밖에 안 나고, 나름의? 신뢰를 얻어야 합니다. 확실한 목적이 있다든지 하는 식으로 말이죠. 성향은.......그리 중요치 않을 겁니다. 아일란 같은 스타일이거나, 이걸로 흑마탑의 일을 방해하지 않는 이상에야.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자가 흑마탑에 들어가려는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../흑마법 연구/facts.html">흑마법 연구</a>, <a href="../마법/facts.html">마법</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../교수/facts.html">교수</a>, <a href="../학자/facts.html">학자</a>, <a href="../목적/facts.html">목적</a>, <a href="../유의 대상/facts.html">유의 대상</a>, <a href="../동류/facts.html">동류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622908960" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622908960</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 맘편하게 흑마법 연구를 하고 싶다거나 하는건 어떤가요?
+흑마법 아카데미 교수되기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법을 궁구하는 학자의 기준으로써 그건 괜찮은 목적이죠.
+
+근데 사실 의심이야 뭘 하든 할 거라, 일단 감수하셔야 하긴 합니다.......
+
+대놓고 동류가 아닌 이상 유의 대상이 되는 건 피하기 어려울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법 연구를 목적으로 흑마탑에 들어가는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../피드백/facts.html">피드백</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../골렘/facts.html">골렘</a>, <a href="../소환/facts.html">소환</a>, <a href="../피그말리온/facts.html">피그말리온</a>, <a href="../관계/facts.html">관계</a>, <a href="../친목/facts.html">친목</a>, <a href="../목적/facts.html">목적</a>, <a href="../정사/facts.html">정사</a>, <a href="../CYOA/facts.html">CYOA</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557503216" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557503216</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피그말리온마냥 예쁘고 성능좋은 안드로이드나 골렘 만들고 아냐가 조종하게 만드는 식으로 간접적으로 소환 시킬 수 있나요?
+큰거 바라는거 아니고 그냥 같이 놀게요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐가 원치 않을 거예요. CYOA 시점에서야 작가가 이야기를 쓰기 전이니 열심히 도와주지만,
+정사가 시작된다면 다른 방식으로는 도와줘도, 본인이 직접 뭔가를 할 일은 절대 없을 겁니다.
+
+다만 아냐랑 친해진다면, 그냥 피드백에서 자주 만나시면 돼요! 그건 괜찮아 할 거예요. 물론 목적이 순수하게 노는 거여야 하겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 성격과 역할에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../체험/facts.html">체험</a>, <a href="../목적/facts.html">목적</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557503216" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557503216</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>물론 그거면 됩니다!
+그냥 이데아 들어와 보고 싶어하는 것 같고 포인트도 많이 주고 고마워서 그냥 체험시키면서 같이 노는게 목적이었으니 까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230404sac/93c481f2bff8874ee424947846ed2046d0540bd59ba5728d7dd888007bb1f7f7.png?expires=1777597200&amp;key=izSUKVTRl5DN-_YQMXRj7g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐에게 이데아를 체험시키는 것에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

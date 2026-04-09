@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">히든 스탯  ·  히든 스텟  ·  숨겨진 능력치  ·  숨겨진 스탯  ·  스탯 숨김</div>
+<div class="total">총 QnA 수: 41</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../마력/facts.html">마력</a>, <a href="../성장/facts.html">성장</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../EX+++/facts.html">EX+++</a>, <a href="../Net/facts.html">Net</a>, <a href="../연산력/facts.html">연산력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571920784" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571920784</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 운명급에 도달하면 매력이나 지능, 행운도 운명급으로 성장할 수 도 있는건가요?
+
+마법으로 운명급에 도달했더니 격이오르며 지능도 운명급이 된다거나
+
+Net이 지능 EX+++... 수준의 연산력을 가지고 있는거 보니 무리일려나
+
+아 그리고 Net은 지능 EX+++... 수준의 연산력을 가지고 있을 뿐이지 지능이 EX+++... 는 아닌건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.....히든 스탯은 성장 방법이 특이해서....일반적으로는 잘 몰루겠네요.....
+
+2. 아뇨! EX+++맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 스탯 성장 및 Net의 지능 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../잠재력 변환/facts.html">잠재력 변환</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력스텟/facts.html">매력스텟</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581691519" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581691519</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력스텟은 개방조건이 달성되면 스텟을 올리지 않아도 C랭크에 해당한다는 답변을 본적이 있는데 만약 매력스텟을 A까지 올리고 잠재력 변환을 적용하면 다른 스텟과는 다르게 C랭크부터 시작하게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 히든 스탯. 기본적으로 지능은 몰라도 매력 행운은 적용이 좀 덜 되긴 할 테니..........일단은?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 스탯의 랭크 및 잠재력 변환 적용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../스탯 하락/facts.html">스탯 하락</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556685740" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556685740</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.스탯들은 그냥 통틀어서 신체 능력이라고 되어 있던데 장점이나 단점의 신체 능력을 상승,하락시키는 것들은 모든 능력치에 적용되는건가요 ? 지능, 행운같은 특수 스텟 포함해서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 지능, 행운, 매력의 히든 스탯에 설명되어 있듯이, 다른 수단으로 강화치를 얻거나 단계를 상승시킬 수 없습니다.
+&#x27;신체 능력&#x27;이라고 적혀 있다면 아마 정신력과 마력을 제외한 다른 스탯이 강해지는 것일 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 시스템과 신체 능력 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../루나 스티그마/facts.html">루나 스티그마</a>, <a href="../행운/facts.html">행운</a>, <a href="../지능/facts.html">지능</a>, <a href="../매력/facts.html">매력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../힘/facts.html">힘</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../신체 강탈/facts.html">신체 강탈</a>, <a href="../이능/facts.html">이능</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 8서클 혈마법 &#x27;루나 스티그마&#x27;로 타인의 신체를 강탈한 경우, 상대의 이능, 신체 능력, 히든 스탯 등을 그대로 사용하고 시전자는 판단과 경험만 사용할 수 있는걸까?
+아니면 시전자의 이능, 일부 신체 능력, 히든 스탯 등도 사용 가능한걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신체 능력은 가능하고, 이능은 절반 정도가 가능하다. 상대에게 명령을 내려서 어느 정도는 마음대로 쓸 수 있기 때문!
+그치만 상대가 격렬하게 저항한다면 확실히 이능의 100%를 쓰는 것은 힘들 수도 있다. 그러니 상대를 적당히 회유하는 것이 좋겠지. 어차피 목숨줄을 잡고 있는 것은 쵸붕이니깐! 히든 스탯은 행운이나 지능이라면 적용되지 않고, 매력이라면 반감된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;루나 스티그마&#x27;로 신체 강탈 시 능력 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../수호자/facts.html">수호자</a>, <a href="../강화/facts.html">강화</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613945677" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613945677</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>히든 스탯은 강화치를 얻을 수도 붙일 수도 없다 적혀있는데 수호자 같은 모든 스탯을 올리는 선택지도 안돼나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯과 수호자 선택지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../히든 스탯/facts.html">히든 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634742104" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634742104</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아니, 그거 말고 내구+같은거...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>숨겨진 개연성의 히든 스탯이 아니었군아......
+
+15 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 &#x27;숨겨진 개연성&#x27; 스탯에 대한 추가 질문입니다. &#x27;내구+&#x27;와 같은 다른 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-B/facts.html">매력-B</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../행운/facts.html">행운</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 증강/facts.html">스탯 증강</a>, <a href="../히든 스탯/facts.html">히든 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637303234" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637303234</a></div>
+      <div class="meta-line">날짜: 2025년 01월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력스탯 증강도 기본스탯 증강 처럼
+1스탯 집중하면 10단계 일까요? 아님
+다른계산식이 적용되나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 핫하 히든 스탯은 다르게 봐야 한다......대략 강화치 다섯 개 정도로 하지........
+왜냐면 행운이 있어서 어쩔 수 없음......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 스탯 증강 단계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../매력/facts.html">매력</a>, <a href="../행운/facts.html">행운</a>, <a href="../2차각성/facts.html">2차각성</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../히든 스탯/facts.html">히든 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_652722810" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_652722810</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신 Ex+10, 2차각성이면, 매력 Ex에 강화치 몇개가 붙는 정도의 효과를 얻을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>과하게 구체적이군 쵸붕. 다만 초능력으로 인한 히든 스탯의 증가에 대한 질문은 이전에도 상당히 있었는데........일단 얽힌 게 맞긴 한데, 세 단계 이상이거나 이하로 봐야 하려나.....대략 그 사이로 잡아라 쵸붕. 행운 때문에 이슈가 생길 수 있긴 한데, 일단은 이렇게 가는 걸로.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신력과 2차각성이 매력 스탯에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../환생/facts.html">환생</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777601518" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777601518</a></div>
+      <div class="meta-line">날짜: 2025년 10월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>환생했을때 15살에 걸쳐 돌아오는건 히든 스탯도 마찬가지인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 어느 정도는 그런데, 얘네는 태어난 순간부터 다 0은 아니고 좀 남아 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 시스템에서 히든 스탯이 초기화되는 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777729071" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777729071</a></div>
+      <div class="meta-line">날짜: 2025년 10월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 지능도 강화치 3개당 2배 정도의 성능이 증가하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>히든 스탯은 좀 다릅니다. 6개당 두 배로 보면 되는데......사실 요건 굳이 따지지 않는 게 좋다는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 지능 능력 강화치와 성능 증가율에 대한 질문입니다. 앞선 질문에서 언급된 &#x27;지능&#x27;에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../지능/facts.html">지능</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../후천적 성장/facts.html">후천적 성장</a>, <a href="../스탯 상승/facts.html">스탯 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817316198" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817316198</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 후천적으로 매력이나 지능 같은 히든 스탯을 상승 시키는게 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 가능은 한데, 매우 어렵긴 하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯 후천적 상승 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_830764287" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_830764287</a></div>
+      <div class="meta-line">날짜: 2026년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 당연한 얘기지만 휴무일에 마력,정신,히든 스탯은 포함 안 되죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 맞워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 휴무일의 스탯 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../2인격/facts.html">2인격</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../주인/facts.html">주인</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_834484221" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_834484221</a></div>
+      <div class="meta-line">날짜: 2026년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 제 2인격의 스탯, 히든 스탯은 어떻게 되나요 주인을 좀 따라가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 히든 스탯은 없는 거야.....스탯은 글쎄요. 열린 부분이긴 합니다. 굳이 따라갈 것 같진 않구나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2인격의 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX/facts.html">EX</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../강화치/facts.html">강화치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848039698" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848039698</a></div>
+      <div class="meta-line">날짜: 2026년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 쌍둥이 계열 개연성으로 인해 반반으로 나눠진 Ex 스탯은 대략 어느 정도인가요?
+
+1-1. 만약 강화치까지 표기 된다면 히든 스탯일 경우에는 강화치를 뺀 상태로 보면 될까요?
+
+예시: S++ 정도일 경우 매력이나 지능은 S로.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 답할 필요가 없겠군아. 직접 상상해보는 게 나을 부분이랍니다. 확실한 건, 같이 힘을 쓰면 EX입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쌍둥이 캐릭터의 Ex 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../재능/facts.html">재능</a>, <a href="../개연성 설정/facts.html">개연성 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_851682659" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_851682659</a></div>
+      <div class="meta-line">날짜: 2026년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>개연성 설정에 따라서 제 2인격한테 히든 스탯이나 재능등을 주는것도 가능할까요 
+
+진짜 쌍둥이 관련 선택지는 없긴 한데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 되지 않을까 싶군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2인격 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../동력원/facts.html">동력원</a>, <a href="../EX/facts.html">EX</a>, <a href="../히든 스탯/facts.html">히든 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763722563" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763722563</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 동력원엔 히든 스탯과 달리 창조력으로 EX에 강화치를 달 수 없다는 말이 없는데 설마 강화치를 달 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아냐아냐입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동력원에 창조력으로 EX 강화치를 부여할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557427332" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557427332</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력 ex +5랑 행운 ex+5는 대충 어느정도의 위력이야?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>히든 스탯에는 선택 외에 다른 수단으로 단계를 올리거나 강화치를 붙이는 것이 불가능합니다!
+
+하지만 만일 가능하다고 친다면, 1번은 보자마자 뇌혈관 파열이 오거나,
+2번은 가만히 있어도 세계관 최강자가 되지 않을까요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력과 행운 스탯의 EX+5 강화에 대한 위력에 대한 질문입니다. &#x27;EX&#x27;와 &#x27;+5&#x27;는 게임 내 수치를 지칭합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../강화/facts.html">강화</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557427332" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557427332</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 강화가 40번까지 선택되길래. 대충 미친 제로들이 올스텟 + 히든 스텟하나 골라서 +5로 도배하란 의미인 줄 알았는데 아니었구나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>히든 스탯에는 선택 외에 다른 수단으로 단계를 올리거나 강화치를 붙이는 것이 불가능합니다!
+
+하지만 만일 가능하다고 친다면, 1번은 보자마자 뇌혈관 파열이 오거나,
+2번은 가만히 있어도 세계관 최강자가 되지 않을까요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 강화 시스템에 대한 오해를 풀고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../강화/facts.html">강화</a>, <a href="../성장/facts.html">성장</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../초월의 영역/facts.html">초월의 영역</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557793207" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557793207</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월의 영역파트에서 강화나 성장선택지로 히든스텟인 지능을 강화하거나 성장시킬수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>히든 스탯은 스탯탭에서 선택하는 것 외에, 어떤 방법으로도 강화하거나 한 단계 상승시킬 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 영역에서 히든 스탯인 지능을 강화하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../NET/facts.html">NET</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557793207" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557793207</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>NET이랑 동등한 지성으로 칭구되기는 힘들겠네요 크아악 도대체 얼마나 머리회전이 대단한거냐</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>히든 스탯은 스탯탭에서 선택하는 것 외에, 어떤 방법으로도 강화하거나 한 단계 상승시킬 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯 지능 강화 불가에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../저 너머를 향해/facts.html">저 너머를 향해</a>, <a href="../잠재력 변환/facts.html">잠재력 변환</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../히든 스탯/facts.html">히든 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558586643" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558586643</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저 너머를 향해는 3개가 한계인가요? 잠재력 변환은 10개까지 되는데 이거는 3개 이상이 안되네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 세 개가 한계입니다.
+
+2. 잠재력 변환이 10개까지 되는 건, 히든 스탯까지 적용을 포함시킨 결과입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;저 너머를 향해&#x27; 스킬의 최대 개수와 잠재력 변환의 최대 개수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../매력/facts.html">매력</a>, <a href="../행운/facts.html">행운</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../성장치/facts.html">성장치</a>, <a href="../스탯 성장/facts.html">스탯 성장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563073548" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563073548</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 히든 스탯을 개방 안 하고 성장치만 넣어서 나중에 더 올릴 수 있나요? 아니면 무조건 하나는 골라야 성장하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>히든 스탯에는 성장치를 부여할 수 없을 겁니다........애초에 지능이나 매력은 성장할 방법이 마땅치도 않고 행운은 뭐 어떻게 성장시켜야 하는지 감도 안 잡힌다는.........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../약화/facts.html">약화</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565302012" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565302012</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>히든 스탯은 강화치를 붙이는 게 불가능한데 약화는 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 약화....는 안 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯 강화와 약화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../듀라한/facts.html">듀라한</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../신체 강탈/facts.html">신체 강탈</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../CYOA 설명 참조/facts.html">CYOA 설명 참조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568018643" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568018643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 듀라한이 신체를 강탈하면 신체 능력치만 뺏을 수 있나요, 마력도 뺏어지나요? 정신과 히든 스탯은 안 될 것 같고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 적힌 대로 입니다. 자세히 적혀 있으니, CYOA내 설명을 참조해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 듀라한의 신체 강탈 능력에 대한 질문입니다. 듀라한이 신체를 강탈할 때 어떤 능력치가 뺏기는지에 대해 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../히든 스탯/facts.html">히든 스탯</a>, <a href="../강화치/facts.html">강화치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571056202" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571056202</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.지능 스탯에도 저 너머나 초월탭의 스탯 강화로 강화치가 박히나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 모든 히든 스탯에는 어떤 식으로도 강화치를 얻거나 단계를 상승할 수 없다고 명시되어 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 스탯에 스탯 강화가 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../제작자/facts.html">제작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571920784" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571920784</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오잉 히든 스텟도 성장 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>없지는 않을 겁니다! 근데 뭔지 제작자도 모름.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에서 언급된 히든 스탯의 성장 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-B/facts.html">지능-B</a>, <a href="../히든 스텟/facts.html">히든 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572323067" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572323067</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 주인공 선택하면 히든 스텟이 EX일 경우 어디까지 떨어지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 지능 제외 한 B까지 떨어지지 않을까 싶네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공의 히든 스텟 하락에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../성장 최대치/facts.html">성장 최대치</a>, <a href="../패치/facts.html">패치</a>, <a href="../히든 스텟/facts.html">히든 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582550810" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582550810</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 성장 최대치가 14개로 줄어든 이유는 히든 스텟은 적용이 안되도록 패치되었기 때문인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장 최대치 감소의 원인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력/facts.html">능력</a>, <a href="../스텟/facts.html">스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557239040" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557239040</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 히든 스텟 지식이였나 지혜였나..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지능을 얘기하시는 거라면, 상식적으로 이해하시면 됩니다.
+
+당연히 없는 것보다는 나을 거예요. 초능력에 따라서 있으나 없으나 일 수도 있고,
+지능이 있어야만 할 수 있는 초능력이라면 꼭 필요할 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;지능&#x27; 스탯이 초능력에 미치는 영향에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../히든 스텟/facts.html">히든 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613581042" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613581042</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 피의 운명을 통한 스텟 흡수로 히든 스텟도 흡수할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명과 히든 스텟 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../하프도마뱀/facts.html">하프도마뱀</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../상식/facts.html">상식</a>, <a href="../2D 인물/facts.html">2D 인물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628828705" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628828705</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 초월 하프도마뱀의 행운,매력같은 히든스텟이 궁금해졌다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2D 인물들은 예쁜 게 [상식]이잖아?
+
+그러니까 매력은 C......행운은....뭐 그냥 F가 아닐지. 일반적인 수준이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 하프도마뱀 캐릭터의 히든 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../매력/facts.html">매력</a>, <a href="../여의 분신/facts.html">여의 분신</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../EX/facts.html">EX</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../부담/facts.html">부담</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633270013" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633270013</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.여의 분신의 경우 지능, 매력같은 히든 스텟의 EX는 부담이 얼마나 가나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 초월급이니 초월적인 수준.....그러니까 초월자에게도 부담이 될 정도인 건 확실하죠! 그치만 단순 오메가 랭크의 초능력자일 때, 초능력이 없다면 부담이 확 주는 것도 사실입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여의 분신의 히든 스텟 EX에 대한 부담에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../고통의 생력/facts.html">고통의 생력</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../스텟/facts.html">스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638720850" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638720850</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>18. 고통의 생력으로 히든 스텟 낯춰놓기 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다. 특정 능력의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../진화/facts.html">진화</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../EX/facts.html">EX</a>, <a href="../A급/facts.html">A급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656622187" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656622187</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정령술-진화로 히든 스텟도 Ex찍기 가능한가요? 
+행운은 제외하고...
+1-1.EX가 안된다면 한 A급까지는 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단 얘는 예외.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술-진화 히든 스텟 Ex 찍기 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../스텟 공유/facts.html">스텟 공유</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727918900" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727918900</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 히든스텟 지능은 기반이 되는 개연성을 한쪽에 몰빵해도 두번째 &#x27;나&#x27;와 초기 스텟을 함께 공유하는거 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 그렇다고 봐도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯 지능과 두 번째 &#x27;나&#x27;의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX+/facts.html">EX+</a>, <a href="../히든 스텟/facts.html">히든 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762116457" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762116457</a></div>
+      <div class="meta-line">날짜: 2025년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 운명급 스탯의 설명이 필요해요. 특히 다른 스텟들은 EX+(200개)의 상위호환이라고 추측이라도 가능하지만 쵸아 내에 +가 붙으면 어떻게 되는지에 대한 설명이 없는 히든 스텟들은 특히나 추측조차 어렵습니다..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>틀렸다 쵸붕. 그것에 설명은 필요 없다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸아 게임 내 운명급 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../진 흑막/facts.html">진 흑막</a>, <a href="../히든 스텟/facts.html">히든 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_559878693" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_559878693</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진 흑막 설명문에 지능 관련 장점을 고르면 다 고르면 히든 스텟이 나온다고 하는데 빠짐없이 다 눌렀음에도 변화가 없습니다. 혹시 상세 조건 말씀해주실 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>https://arca.live/b/cyoa/111882099 ?
+
+이미 숨겨진 개연성 정리글이 있다는 사실!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진 흑막의 히든 스텟 획득 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../히든 스텟/facts.html">히든 스텟</a>, <a href="../주인공/facts.html">주인공</a>, <a href="../스텟 유지/facts.html">스텟 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563473691" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563473691</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 히든스텟은 &#x27;주인공&#x27;을 찍어도 그대로 유지되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 다만 히든이니 어느 정도는 유지될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯이 &#x27;주인공&#x27; 특성을 찍어도 유지되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../매력/facts.html">매력</a>, <a href="../숨겨진 능력치/facts.html">숨겨진 능력치</a>, <a href="../단점/facts.html">단점</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../ICC/facts.html">ICC</a>, <a href="../버그/facts.html">버그</a>, <a href="../빌드창/facts.html">빌드창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638862516" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638862516</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 숨특쪽에 지능이나 매력은 단점찍으면 사라지던데 정상적으로 적용이 되니깐 단점없음 조건을 빼거나 히든 스탯만 이라도 좀 바까주셈
+가끔 까먹고 찍다가 한참뒤에 알아서 빌드 업어짐</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 위와 같은 이유로 냅둔 것이긴 한데....흠. 사실 빌드창에서 보이니까 잘 확인하는 게 맞지 않을까.....그거 막으려면 또 건드려야 하는 게 생기고, 예전에 그런 거 막겠다고 이거저거 건드리다가 버그가 엄청 나서 다 갈아엎은 기억이..............물론 그때랑 ICC 실력이 많이 다르니까 이번에는 괜찮을 것 같긴 한데.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 특성(숨특)의 지능이나 매력 스탯과 관련된 버그 수정 요청에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../행운의 부적/facts.html">행운의 부적</a>, <a href="../마력/facts.html">마력</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../숨겨진 스탯/facts.html">숨겨진 스탯</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634742104" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634742104</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 스탯 강화치는 잠재력 15로 계산함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 거기에 강화치를 어떻게 붙였지.............? 초능력인가 행운의 부적인가 아니면 뭔가 다른 것인가.......
+뭐 숨겨진 개연성이니 통크게 20으로 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 스탯 강화치 계산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../내구/facts.html">내구</a>, <a href="../전투력 측정 불가/facts.html">전투력 측정 불가</a>, <a href="../스탯 숨김/facts.html">스탯 숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604295795" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604295795</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. &#x27;전투력 측정 불가&#x27;나 &#x27;2페이즈&#x27; &#x27;최종 페이즈&#x27;와 같은 신체적 장점이 있으면 전이자 신체검사에서 자신의 힘을 어느정도 숨길 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 됩니다. 다만 페이즈만 가능. 뭐 굳이 숨길 필요 없이 초월자 수준부터는 싹 다 검사 불능이 뜰 테니 굳이 요건 의식하지 않으셔도 될 것...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;전투력 측정 불가&#x27; 등의 신체적 장점과 힘 숨김에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

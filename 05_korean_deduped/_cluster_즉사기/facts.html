@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">즉사기  ·  즉사 효과  ·  즉살기</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../마력/facts.html">마력</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../페름/facts.html">페름</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571452214" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571452214</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와....차원 추방이 그정도였구나...순간적으로 동공지진남...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 사실상 추방 후 즉사기고.....물론 페름에겐 맞추기가 사실상 불가능하다고 보지만....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 차원 추방의 위험성에 대한 *censoredUsername*의 반응에 대한 *censoredUsername*의 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../증오/facts.html">증오</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../고정 캐스팅 시간/facts.html">고정 캐스팅 시간</a>, <a href="../주문/facts.html">주문</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../행동 제약/facts.html">행동 제약</a>, <a href="../타나토피아/facts.html">타나토피아</a>, <a href="../차원추방/facts.html">차원추방</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580225819" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580225819</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>타나토피아나 차원추방같이 고정캐스팅시간 있는주문들도 정신과 집중력으로 캐스팅하면서 다른행동하기 가능?
+즉사기 쓸것처럼 굴어서 상대행동 제약하기 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>웬만한 실력으로는 꿈도 못 꾸겠지만 불가능은 아닙니다.
+
+증오도 잘 못 하는 것이니 참조!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 고정 캐스팅 시간 주문과 다른 행동을 동시에 하는 것, 그리고 즉사기를 활용한 행동 제약 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../평온함/facts.html">평온함</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../별첨/facts.html">별첨</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../즉사기/facts.html">즉사기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588469781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588469781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 예전 qna에 한 질문의 연장 선상인대 서술개변+별첨+두번째 기회+평온함(행운EX 빨로 최대횟수 활용)+평화의 시대 조합으로 작정하고 행운을 백년치로 끌어모으면 남극이에게도 즉사기급 위력을 발휘할 수 있을까?
+
+예전조건은 서술개변+별첨+두번째기회+평온함으로 행운EX를 60년치 축적하면 최후의 한방이 될수있을거라고했는대
+이번껀 얼마만큼의 위력이 나올까...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 두 번째 기회, 별점, 서술 개변으로는 행운 축적을 할 특별한 수단이 없습니다! 그러나 백 년치의 행운이라면 아주 강한 힘이 될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합과 행운 축적량에 따른 남극이에게 가해지는 위력에 대한 질문입니다. 이전 QnA의 질문과 연관되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../마법/facts.html">마법</a>, <a href="../장단점/facts.html">장단점</a>, <a href="../깡화력/facts.html">깡화력</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../사기수급/facts.html">사기수급</a>, <a href="../마나절약/facts.html">마나절약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608692781" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608692781</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크로노스티어 계열 마법은 시체가 드는데 장단점이 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 깡화력,즉사기,디버프,무서움,사기수급(마나절약)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크로노스티어 계열 마법의 장단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../상하 반전/facts.html">상하 반전</a>, <a href="../검/facts.html">검</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../세계관 설정/facts.html">세계관 설정</a>, <a href="../전투 시스템/facts.html">전투 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세계+하늘+땅+혼돈+마라역천공+개파로 검에 닿는 모든것을 상하 반전시키는 무공을 만들 수 있을까요? 
+
+검과 검을 부딪히면 부딪힌 곳을 기점으로 상대의 자세가 상하반전되서 뒤집히고
+
+원거리 공격에 검을 부딪히면 상하반전되서 엉뚱한 방향으로 날아가는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 상하 반전? 글쎄요. 이것도 즉사기랑 똑같다고 보는데.......그냥 한대 치고 넘어진 상대 한대 치면 이기는 게 아닌..........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 깨달음과 무공을 조합해 &#x27;상하 반전&#x27; 효과를 내는 무공을 만드는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../흑마술/facts.html">흑마술</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626667161" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626667161</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 3초 디스인티그레이션 딸깍보다 5초 기모으는 1인기가 떨어지는건가... 역시 흑마술의 한계가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 3초 아닌데.......뭐 어쨌든 진짜 즉사기는 있으면 안 되기 때문에 흑마법 문제가 아니라 뭐든지 간에 안 됩니다.
+쵸아 내의 대인 공격 중 가장 강력한 수단이기 때문에 이건 흑마법이 약한 게 아니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마술 스킬 &#x27;증오의 디스인티그레이션&#x27;의 지속시간에 대한 논쟁입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../체급/facts.html">체급</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../솔격/facts.html">솔격</a>, <a href="../초컷/facts.html">초컷</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아무튼, 꽃무덤 자체체급만 보면 아일란이 전력투구하면 초컷도 낼만한 체급이고, 아일란은 첫 즉사기 웨이브는 버티고 싸울 수 있는거면, 노말일란도 꽃무덤 솔격 초컷 낼 수 있을것같음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 체급과 아일란의 초컷 가능성에 대한 요약 및 추가 질문을 위한 맥락입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../정신공격/facts.html">정신공격</a>, <a href="../체급/facts.html">체급</a>, <a href="../하위초월자/facts.html">하위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 노말일란은 승산 적고, 승화일란도 1분은 걸린다 하니, 꽃무덤한테 정신공격 웨이브랑 뇌 녹아내리는 시간제한 말고 또 뭐가 있나 싶어서 물어보는거
+
+꽃무덤의 체급은 아일란이 초컷낼 수 있누 하위초월자 정도인데, 즉사기 웨이브를 버틸 수 있는 노말일란이 왜 승산이 희미한지가 궁금함
+
+꽃무덤한테 뭐가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확인해보겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 추가적인 능력 및 노말 일란의 낮은 승산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a>, <a href="../액체화/facts.html">액체화</a>, <a href="../마력 전환/facts.html">마력 전환</a>, <a href="../마력 고갈/facts.html">마력 고갈</a>, <a href="../필드 조작/facts.html">필드 조작</a>, <a href="../전투 능력/facts.html">전투 능력</a>, <a href="../즉사기/facts.html">즉사기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_840018395" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_840018395</a></div>
+      <div class="meta-line">날짜: 2026년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.이런 초능력은 어떤가요?
+현실 왜곡 계열 액체화 
+자신으로부터 일정 범위 안의 대상을 물로 만드는 능력. 생명을 가지고 있고 마력이 많고 격이 높을 수록 더 오랜 시간이 걸린다.물로만 만들 뿐 딱히 이 초능력만으로는 물을 조종할 수 없다. 주로 사용하는 방식은 상대의 마력을 물로 만들어 이능 사용을 방해하거나 주변 지형을 물바다로 만들어 자신에게 유리한 필드를 만드는 것.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다. 흥미로운 초능력이네요. 거의 즉사기인걸. 근데 마력의 물질화? 흠터레스팅
+일단 이 부분의 효율이 낮고, 순식간에 마력이 물이 될 수는 없을 겁니다. 마력이라는 게 얼마나 막대한 에너지를 품고 있는데, 상대에 따라 마력을 물로 전환해서 고갈시키는 게 하루종일 걸릴 수도 있다는 거임..........뭐 가능은 하지만 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 새로운 초능력 &#x27;현실 왜곡 계열 액체화&#x27;에 대한 질문과, 그 능력의 효율성에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../마법/facts.html">마법</a>, <a href="../방무딜/facts.html">방무딜</a>, <a href="../도트딜/facts.html">도트딜</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../졸트라크/facts.html">졸트라크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842944651" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842944651</a></div>
+      <div class="meta-line">날짜: 2026년 01월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 졸트라크에서 따온 &#x27;괴이를 죽이는 마법&#x27; 만들 수 있나요? 대충 대 괴이용으로 특화되서 엄청 강화된 대신 일반적으로는 좀 약해진 빔 쏘는 형태의 디스인티그레이션 
+
+괴이 한정으로 붙는 옵션 :  존나 쎄짐 + 방무딜 +  방어 수단 관통 + 피격 당하면 그 부위부터 분해해버리기 시작, 피격 부위 남아있는 이상 무한 중첩, 유지되는 도트딜 (당연히 전부다 격에는 얄짤없음)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠 그건 힘들지 않을까나....그냥 즉사기 수준인걸</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이를 죽이는 마법 제작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../체급/facts.html">체급</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../재생능력/facts.html">재생능력</a>, <a href="../영혼공격/facts.html">영혼공격</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../Ex+/facts.html">Ex+</a>, <a href="../정신공격/facts.html">정신공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668647250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668647250</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 꽃무덤 자체체급은 가장 높은 스탯이 Ex+4, 정신공격 외에 이능 없어서, 이정도면 해봤자 하위, 많이 쳐줘도 중위 초월자급 같은데
+
+이정도면 아일란이 전력투구하면 초컷도 낼만한 체급이고, 아일란은 첫 즉사기 웨이브는 버티고 싸울 수 있는거면, 노말일란도 꽃무덤 솔격 초컷 낼 수 있을것같음
+
+그런데 노말일란은 승산 적고, 승화일란도 1분은 걸린다 하니
+
+꽃무덤의 체급은 아일란이 초컷낼 수 있는 하위초월자 정도인데, 즉사기 웨이브를 버틸 수 있는 노말일란이 왜 승산이 희미한지가 궁금함
+
+꽃무덤의 재생능력이 그정도로 뛰어남? 아니면 실시간으로 영혼공격 들어오는것 때문에 격통을 참으면서 싸워야해서?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 부분에 의문이 생길 수 있다고 판단하여 해당 부분이 바뀔 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 체급과 아일란과의 전투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../즉사기/facts.html">즉사기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767284467" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767284467</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 요르문간드가 즉사기에 당하면 어떻게 되나요? 잠시 쓰러졌다가 몸 성히 일어나나요? 아니면 심장이 하나 자동으로 터지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 전자입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드의 생존력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../드라큘라/facts.html">드라큘라</a>, <a href="../약점/facts.html">약점</a>, <a href="../치명타/facts.html">치명타</a>, <a href="../약화 물질/facts.html">약화 물질</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../혈형생물/facts.html">혈형생물</a>, <a href="../전투/facts.html">전투</a>, <a href="../즉사 효과/facts.html">즉사 효과</a>, <a href="../귀칼/facts.html">귀칼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767611067" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767611067</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혈형생물/드라큘라가 전투 중 약점을 스스로 부수고 재생하지 않는 것으로 치명타의 약화 물질이 약점에 접촉 시 즉사 효과를 우회할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 되는데, 스스로 빈사되고 계속 그 상태로 있는 거라 본말전도 같은걸.......뭐 귀칼 19화마냥 접촉 전에 약점을 흐트려트릴 순 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈형생물/드라큘라의 약점 파괴 및 치명타 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../영혼합일/facts.html">영혼합일</a>, <a href="../치명타/facts.html">치명타</a>, <a href="../즉사 효과/facts.html">즉사 효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_768386775" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_768386775</a></div>
+      <div class="meta-line">날짜: 2025년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 영혼합일 장점이 있을 때, 치명타의 즉사 효과는 영혼도 부서질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼합일 능력과 치명타 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../영감/facts.html">영감</a>, <a href="../무빙 메디테이션/facts.html">무빙 메디테이션</a>, <a href="../음악/facts.html">음악</a>, <a href="../전투 시스템/facts.html">전투 시스템</a>, <a href="../버프/facts.html">버프</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../침식형 초능력/facts.html">침식형 초능력</a>, <a href="../클라이막스/facts.html">클라이막스</a>, <a href="../연주/facts.html">연주</a>, <a href="../곡/facts.html">곡</a>, <a href="../전투 방식/facts.html">전투 방식</a>, <a href="../즉사 효과/facts.html">즉사 효과</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../몸/facts.html">몸</a>, <a href="../장송곡/facts.html">장송곡</a>, <a href="../마나 회복/facts.html">마나 회복</a>, <a href="../예술적 해석/facts.html">예술적 해석</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../치유술/facts.html">치유술</a>, <a href="../비현현 시스템/facts.html">비현현 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560532133" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560532133</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제가 준비 과정만 말해놓고 결과물에 대해선 설명을 안했군욥... 죄송합니다... 
+
+우선 제가 의도한 전투방식은 곡의 가락 하나하나를 이용하기 보다는 곡의 처음부터 끝까지가 하나의 공격 사이클이 되는 방식입니다
+
+일단 곡이 시작되면 성능이 미묘하거나 패널티가 있는 공격이나 버프들이 곡 연주중에 계속 중첩되면서 점점 효과를 발휘하게 됩니다
+
+곡의 클라이막스로 다다를수록 버프와 공격이 강화되고 단점들이 보완되어서 연주자가 의도한 효과를 내게되고 곡이 끝나며 얻은 버프나 기타 변화들은 사라지게 됩니다
+
+MMORPG 게임에서 흔히 보이는 버프 걸고 공격기 욱여넣고 다시 준비하는 사이클을 좀더 부드럽게 만드는 방식입니다
+
+곡의 전개 양상에 따라 원거리 위주의 전투방식에서 근거리로 전환 되기도 하고 싸우는 환경이 하기도 하며 곡을 연주하면서 계속 싸워나가게 될겁니다
+
+제가 원한건 어떤 강력한 능력을 마구 훔쳐와 사용하기 보다는 전투시에 이용할수 있는 단일로는 약한 수단을 최대한 많이 가지는거라 쵸작자님이 염려하시는 일은 일어나지 않을겁니다...
+
+가령 쵸작자님이 말씀하신 즉사효과를 위해서는 영혼과 몸을 분리하는 효과와 분리된 영혼과 몸이 다시 연결될수 없게 하는 효과등이 필요할것 같은데 
+
+저런 효과를 단일로 내는건 제 무공으로는 절대로 불가능하고 1시간 가까이되는 장송곡을 연주하면서 온갖 디버프를 대상이 알게모르게 덕지덕지 붙여서 결과적으로 완전한 죽음에 이르게 한다 정도가 될것같습니다
+
+단일로 강력한 효과를 내려고 할수록 곡의 클라이막스와 도입부의 효과 편차가 커져 무방비해지는 밑준비 시간이 늘어날겁니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니 일종의 침식형 초능력과 비슷한 원리인 것이군요.............
+
+우선 무공의 표현을 음으로 대체한다는 발상은 아주 훌륭합니다.
+확실히 음악만큼 심상과 대상을 표현하기에 좋은 방식이 없을 정도니깐요.
+
+말씀하신 &#x27;영감&#x27;을 사용하는 방식 또한 창의적입니다.
+영감을 모아 일시적으로 새로운 깨달음을 만들거나, 
+이런 영감을 통해 적재적소에 필요한 효과를 구현하는 것도 구현에 무리가 없을 테고요.
+
+곡을 완벽하게 연주했을 때의 버프량 증가나 연주에 실패했을 때의 캔슬도 말씀하신 것과 같이 구현될 수 있습니다.
+오히려 일장일단이 확실해서 이쪽에는 딱히 문제가 없는 것 같아요.
+
+
+다만 한 가지 문제가 되는 것은, &#x27;영감&#x27;을 획득하는 방법과 응용하는 방식입니다.
+
+영감을 &#x27;깨달음&#x27;의 하위 개념으로 이해한다 치고 보자면 영감을 얻기가 지나치게 간편할 수 있다는 생각이 드네요.
+물론 영감을 획득하는 방법을 자세히 설명하지는 않으셨지만,
+기본적으로 설명하신 문맥에 빗대어 보았을 때, 전투 중에도 영감처럼 얻고 쓸 수 있는 개념으로 여겨집니다.
+
+최소한 깨달음의 하위 개념이라면 이렇게 손쉽게 얻어져서는 안 되는 것이거든요.
+
+그러니 영감의 획득 방식을 이런 식으로 정하셨으면 좋겠습니다.
+
+1. 깨달음보다는 얻기 쉬운 작은 번뜩임에 해당됨.
+2. 깨달음처럼 거창하고 복잡한 고찰이 필요하지는 않지만, 그렇다고 막 얻을 수 있는 것은 아니다.
+3. 예를 들어, &#x27;인상 깊은 적&#x27;과의 전투에서 상대의 모습이나 인생관, 능력의 응용을 유심히 관찰한다면 영감 &#x27;하나&#x27;를 얻을 수 있다.
+평균적으로 하나이며, 강렬한 전투라면 두 개나 세 개. 간단하다면 아예 얻지 않을 수도 있다.
+4. 마치 손패를 수집하듯이 이렇게 영감을 수집하며, 이런 식으로 경험이 쌓일수록 다양하고 많은 영감을 얻게 된다.
+5. 충분한 영감을 수집한다면 본문의 설명처럼 복잡하고 상황에 맞는 운용도 가능해지게 된다.
+
+또한 제약이 하나 더 있었으면 좋겠습니다.
+&#x27;영감은 자신의 예술적인 해석이지, 능력의 복사는 아니다.&#x27;
+즉. 상대에게 깨달음을 얻고 깨달은 &#x27;원리&#x27;를 이용하는 거지, 복사가 아니다.
+
+증오의 마법에서 깨달음을 얻는다면 이와 관련된 응용이 가능한 것이지,
+특정한 마법의 효과를 그대로 복사해올 수는 없다-입니다.
+
+그러니 말씀하신 것처럼 치유술과 무빙 메디테이션을 합쳐서 그냥 마나 회복 기술을 만드는 것은 불가능합니다.
+......사실 이건 마나 회복 기술이 사기라서 불가능한 것이긴 하지만요. 이거랑 비슷한 기믹은 될지도요.
+
+
+
+
+위의 사항을 참조하신다면 빌드에 전혀 문제가 없는 것으로 보입니다!
+이런 참신한 질문은 언제든지 환영이죠.
+
+......그런데 이걸 비현현 속 시스템으로 구현할 수 있나요......?
+이런 참신한 아이디어까지는 염두에 두지 못 했는걸요................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공을 활용하는 음악가 빌드에 대한 질문과 *censoredUsername*의 답변입니다. 영감 시스템의 밸런스 및 구현 가능성에 대한 논의가 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../자아의 거울/facts.html">자아의 거울</a>, <a href="../즉살기/facts.html">즉살기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585418522" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585418522</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 혹시 자아의 거울 파편 남에게 꽂는거 가능....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉. 즉살기가 되버립니다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자아의 거울 파편을 다른 대상에게 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../자아의 거울 파편/facts.html">자아의 거울 파편</a>, <a href="../즉살기/facts.html">즉살기</a>, <a href="../페름/facts.html">페름</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585418522" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585418522</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니까 즉살기의 의미에서?
+페름에게 자아의 거울 파편 꽂아서 원콤낸다던지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자아의 거울 파편을 페름에게 사용하여 즉살하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../패치/facts.html">패치</a>, <a href="../즉살기/facts.html">즉살기</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602918099" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602918099</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐야 예전에는 됐는데 언제 잠수함 패치가...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생각해보니 즉살기로 쓰일 것 같아서 빌드 베기함......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 거울 파편의 즉사 효과 제거 이유에 대한 질문과 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

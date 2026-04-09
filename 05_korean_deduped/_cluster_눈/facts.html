@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">눈  ·  눈동자</div>
+<div class="total">총 QnA 수: 35</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../눈/facts.html">눈</a>, <a href="../자신감/facts.html">자신감</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571735457" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571735457</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>갑자기 자신이 없어졌다... 그런 의미에서 이데아에 혹시 남극말고 아냐의 눈이 닿지 않는 곳이 더 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아마도 없을 겁니다?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 차원의 아냐의 눈이 닿지 않는 다른 지역의 존재 여부에 대한 질문입니다. 앞선 질문에 대한 답변에 대한 불확실성을 표현하며 질문을 이어받았습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../눈/facts.html">눈</a>, <a href="../눈색/facts.html">눈색</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579572542" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579572542</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란의 눈색은 정확하게 무엇인가용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 회색처럼 보이는 흰색!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 눈 색깔에 대한 구체적인 질문입니다. 앞선 대화에서 아일란이 드래곤 혈통임에도 불구하고 희귀하게 인간쪽 유전자가 강하다는 답변이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../신체/facts.html">신체</a>, <a href="../손실/facts.html">손실</a>, <a href="../눈/facts.html">눈</a>, <a href="../감각왜곡/facts.html">감각왜곡</a>, <a href="../시력/facts.html">시력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581674909" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581674909</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 신체 손실로 눈 두개 버리고 감각왜곡-시력을 고를 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체 손실과 감각왜곡 능력 선택 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../죽은 시선/facts.html">죽은 시선</a>, <a href="../마력/facts.html">마력</a>, <a href="../감각/facts.html">감각</a>, <a href="../눈/facts.html">눈</a>, <a href="../죽은 눈/facts.html">죽은 눈</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586470734" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586470734</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>죽은 눈/죽은 시선은 눈이 여러개면 그 눈마다 전부 발동되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오......그럼요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 죽은 눈/죽은 시선 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../기능강화/facts.html">기능강화</a>, <a href="../신비살해 프로토콜/facts.html">신비살해 프로토콜</a>, <a href="../몸체/facts.html">몸체</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587631089" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587631089</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 오토마톤의 기능강화로 신비살해 프로토콜 같은 기능을 
+손바닥 말고 몸체나 눈에다가 박을수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어려울 겁니다! 발에 다는 건 몰라도요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤의 기능 강화와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../눈/facts.html">눈</a>, <a href="../눈의 성질/facts.html">눈의 성질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588387694" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588387694</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성질도 포악함 이런게 아니라 눈 그 자체인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다! 정확히는 눈이니까, 눈의 성질이죠. &#x27;차갑다&#x27;인 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 오러 성질에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력 보정/facts.html">매력 보정</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../얼굴/facts.html">얼굴</a>, <a href="../눈/facts.html">눈</a>, <a href="../일반인/facts.html">일반인</a>, <a href="../조형물/facts.html">조형물</a>, <a href="../예술 작품/facts.html">예술 작품</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588872933" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588872933</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 생각해보니 매력이 EX여도 천천히 적응시켜주면 아벨도 볼 수 있게 된다고 하셨는데, 그러면 얼굴을 완전히 드러내지 않고 눈만 가리고 입과 코만 드러내고 다니는 걸론 일반인을 죽이진 않을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 그건 진짜 유의미합니다. 일종의 조형물이나 예술 작품처럼 얼굴 전부를 봐야 매력 EX가 완성되거든요!
+하지만 여전히 시선은 아주 끌릴 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨이 매력 EX 캐릭터를 천천히 적응시켜서 볼 수 있게 되는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../마법/facts.html">마법</a>, <a href="../빙천수라마공/facts.html">빙천수라마공</a>, <a href="../눈/facts.html">눈</a>, <a href="../냉기 속성/facts.html">냉기 속성</a>, <a href="../장판 영역 전개/facts.html">장판 영역 전개</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589440542" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589440542</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 마법을 막으면서 눈, 냉기 속성 장판 영역 전개의 무공이 있음 배울라 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 빙천수라마공이 그쪽이라, 굳이?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 무공을 아일란에게 배우는 것에 대한 질문입니다. 빙천수라마공이 이미 존재한다는 전제가 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../소실-육체/facts.html">소실-육체</a>, <a href="../사지/facts.html">사지</a>, <a href="../눈/facts.html">눈</a>, <a href="../피부/facts.html">피부</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../시스템/facts.html">시스템</a>, <a href="../버그/facts.html">버그</a>, <a href="../수정/facts.html">수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556289411" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556289411</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>소실-육체는 사지, 양쪽 눈, 피부 이렇게 하면 7개가 최대 아님? 8개까지 선택되길래</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 아마 찐빠일 겁니다
+좀 있다 수정하겠습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소실-육체 능력 선택지 개수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../신체 소실/facts.html">신체 소실</a>, <a href="../눈/facts.html">눈</a>, <a href="../양눈/facts.html">양눈</a>, <a href="../한쪽 눈/facts.html">한쪽 눈</a>, <a href="../왼눈/facts.html">왼눈</a>, <a href="../오른눈/facts.html">오른눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606937146" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606937146</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체 소실로 양눈을 고르고 쌍둥이가 눈 하나씩 없는거 가능한가요? 한쪽은 왼눈, 한쪽은 오른눈으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체 소실로 양눈을 고르고 쌍둥이가 눈 하나씩 없는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../실눈 캐릭터/facts.html">실눈 캐릭터</a>, <a href="../진지/facts.html">진지</a>, <a href="../눈/facts.html">눈</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608898645" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608898645</a></div>
+      <div class="meta-line">날짜: 2024년 11월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 단점 실눈이어도 진지 할 때는 눈 뜨는 거 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 정말 필요할 때는 된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 외형적 특징(실눈)과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../심안/facts.html">심안</a>, <a href="../업경/facts.html">업경</a>, <a href="../무공/facts.html">무공</a>, <a href="../무공의 특전/facts.html">무공의 특전</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610242863" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610242863</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 감지를 선택한 상태로 업경도 선택하면 감지 특전에 통합되나요? 눈이 없어도 죄를 보는 것 자체는 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아, 눈에 이식해주는 거라 눈이 없으면 좀 그런데.............심안이 있으면 되는 걸로 하죠.
+무공의 특전 탭을 참조해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;감지&#x27; 능력과 &#x27;업경&#x27; 능력의 조합, 그리고 눈이 없는 상태에서의 능력 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../안구/facts.html">안구</a>, <a href="../기능 상실/facts.html">기능 상실</a>, <a href="../의안/facts.html">의안</a>, <a href="../신체 개조/facts.html">신체 개조</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612927852" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612927852</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 정령술 작가가 한쪽 눈 손실 상태에서, 기능 없이 그냥 형태만 있는 안구를 생성해서 눈구멍을 채울 수 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생성?은 몰루겠지만 의안을 끼우는 거라면 그건 가능할 수 있다.
+원래는 안 되는데 안구의 특성상 가능. 물론 그 어떠한 기능도 있을 수 없다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 작가의 눈 손실과 안구 생성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../능력/facts.html">능력</a>, <a href="../기능 상실/facts.html">기능 상실</a>, <a href="../신체/facts.html">신체</a>, <a href="../눈/facts.html">눈</a>, <a href="../사지/facts.html">사지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_619145119" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_619145119</a></div>
+      <div class="meta-line">날짜: 2024년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사지나 눈이나 그런거 하나 상실하는 단점은 꼭 그게 아예 사라져야 하나요? 아니면 기능만 절대 복구 안되는 거로도 괜찮나요?
+가령 한쪽 눈 상실은 안구 자체가 없는건 아니고 그쪽 눈이 뿌옇게 멀어 있다거나 그런건 가능하려나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화 하나만 쓰시면 OK.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력 상실 시 &#x27;완전 상실&#x27;과 &#x27;기능 상실&#x27;의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../화안금정/facts.html">화안금정</a>, <a href="../마력/facts.html">마력</a>, <a href="../천무지제/facts.html">천무지제</a>, <a href="../체질/facts.html">체질</a>, <a href="../외형/facts.html">외형</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637181670" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637181670</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화안금정은 가지고 있는 걸로 티가 나는 무언가가 존재하나요? 아니면 티는 안나고 본인만 아는 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이건 있다고 보는 게 맞습니다. 외형은 거의 자유라 따로 명시하지는 않았지만, 선명하게 빛나는 황금빛 눈이라든지.......
+
+2. 아, 이건 아닐 겁니다. 딱히 딱 보자마자, 어! 천무지제다! 할 수 있는 건 없음........아무래도 체질의 일부이다 보니........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정과 천무지체의 외형적 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../동태눈/facts.html">동태눈</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../눈/facts.html">눈</a>, <a href="../외형/facts.html">외형</a>, <a href="../능력 표현/facts.html">능력 표현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637181670" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637181670</a></div>
+      <div class="meta-line">날짜: 2025년 01월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.그럼 하얀색 눈에 동태눈 단점을 찍었을 경우 화안금정 효과가 돌 때만 황금빛 눈으로 변하는 느낌으로 표현해도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그럼요. 가능하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정 효과 발동 시 눈 색깔 변화에 대한 질문입니다. 앞선 답변에서 화안금정은 외형적으로 티가 난다는 내용이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650579169" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650579169</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 아, 눈에 대해서는...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 눈의 신체 대체 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../개성/facts.html">개성</a>, <a href="../육체소실/facts.html">육체소실</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_775384783" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_775384783</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 한쪽 눈을 감고 다니는건?
+
+어차피 육체소실 1약화로 눈 하나는 조지는데, 조진쪽 눈을 감고다니는거</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>눈이 없는데 그러는 순간 개성이 아니지.......제대로 된 걸 가져오거라....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체소실 약화로 눈을 잃은 후 눈을 감고 다니는 것을 개성으로 설정하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../화안금정/facts.html">화안금정</a>, <a href="../능력/facts.html">능력</a>, <a href="../효과/facts.html">효과</a>, <a href="../육체소실/facts.html">육체소실</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777782271" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777782271</a></div>
+      <div class="meta-line">날짜: 2025년 10월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 화안금정은, 육체소실로 눈 한쪽이 없으면 효과가 반토막남?
+
+아니면 한쪽 눈이 멀쩡하니 효과는 그대로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하나 있으면 충분합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../눈/facts.html">눈</a>, <a href="../외모/facts.html">외모</a>, <a href="../국룰/facts.html">국룰</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_778719418" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_778719418</a></div>
+      <div class="meta-line">날짜: 2025년 10월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시 뱀파이어는 눈이 빨간게 국룰이긴 하죠
+감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20211106s2/a855746c1f55793d36a320dd30e3f61b83bb0f573807e82ba65cc19719917f20.mp4?expires=1777597200&amp;key=yca0SwmTDY2aIZmqwNigpw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어의 붉은 눈에 대한 답변에 대한 감사 인사 및 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../능력/facts.html">능력</a>, <a href="../눈/facts.html">눈</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../스위치/facts.html">스위치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802129873" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802129873</a></div>
+      <div class="meta-line">날짜: 2025년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 그럼 눈을 매개로 하는 능력들은 하나만 찍어야함? 아니면 상황 따라 스위치?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 다쳤을 때를 묻는 게 아니었구나. 그 경우는 문제 없습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 마안을 여러 개 선택했을 때 발생하는 문제의 종류에 대한 уточнение입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../페널티/facts.html">페널티</a>, <a href="../의지/facts.html">의지</a>, <a href="../힘법사/facts.html">힘법사</a>, <a href="../초능/facts.html">초능</a>, <a href="../신체/facts.html">신체</a>, <a href="../눈/facts.html">눈</a>, <a href="../마법/facts.html">마법</a>, <a href="../최종보스전/facts.html">최종보스전</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../특성/facts.html">특성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847312714" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847312714</a></div>
+      <div class="meta-line">날짜: 2026년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 이거 힘법사 말고 초능 페널티 쪽으로 갔으면 신체적인 눈이어야 하겠죠? 마법적이라거나 그런 건 최종보스전에서 창조력 특성 의지가 켜지지 않는 이상 어렵고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘법사나 초능력 페널티로 눈으로 이능 사용 가능 여부에 대한 대화 중, 초능력 페널티 쪽으로 설정할 경우 신체적인 눈이어야 한다는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../기적/facts.html">기적</a>, <a href="../재료 변환/facts.html">재료 변환</a>, <a href="../성물/facts.html">성물</a>, <a href="../현인신 작가/facts.html">현인신 작가</a>, <a href="../눈/facts.html">눈</a>, <a href="../심장/facts.html">심장</a>, <a href="../보석/facts.html">보석</a>, <a href="../뼈/facts.html">뼈</a>, <a href="../검/facts.html">검</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670214142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670214142</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기적으로 재료의 형태를 바꿀 수도 있음? 성물에 쓰기 위해 현인신 작가의 눈이나 심장을 뽑고 기적으로 보석으로 만든다던가, 즉석에서 뽑아낸 뼈를 날카로운 검의 형태로 만든다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도는 가능할 겁니다. 얼마나 어떻게 변하게 만드느냐에 따라 좀 다를 것 같긴 하지만.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기적을 이용한 재료 변형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../눈/facts.html">눈</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673881582" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673881582</a></div>
+      <div class="meta-line">날짜: 2025년 03월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>히에엑.. 루시퍼쨩 눈이 주것서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250219sac/f1fa10eee7433cc5d8939cf26c167cbd4f05bf0416b257be60eaffdb115f1c00.png?expires=1777597200&amp;key=Ub6bCs9l0vdCOp_zDF3z9w</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼의 눈에 대한 엥삐의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../눈/facts.html">눈</a>, <a href="../과거/facts.html">과거</a>, <a href="../대답 거부/facts.html">대답 거부</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673973591" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673973591</a></div>
+      <div class="meta-line">날짜: 2025년 03월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>눈을 맞아본 곳이 이데아와 연관된 곳인지만 말해다오...
+근데 왠지 옛날의 아냐를 도와줬다는 누군가와 같이 눈을 맞아봤을 것 같구만...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음........대답 안 해줘야지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 눈의 깨달음 관련 질문입니다. 아냐가 과거에 눈을 맞아본 경험에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법진/facts.html">마법진</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../눈/facts.html">눈</a>, <a href="../빔/facts.html">빔</a>, <a href="../특전 이능 창조/facts.html">특전 이능 창조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714436876" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714436876</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 신체 설계에서 눈의 특이한 동공을 마법진의 형태로 만들고 태어날 때부터 눈에 동공의 형태로 새겨진 마법진으로 눈에서 빔을 쏘는 낭만 넘치는 마법 창조가 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 마법 창조는 특전 이능 창조가 아니에오..............? 눈을 기점으로 빔을 쏘는 마법은 되지만, 따로 마법진을 넣거나 하는 건 간지용이 아니라면 복잡해진다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 눈에 마법진을 새겨 빔을 쏘는 마법 창조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../업경/facts.html">업경</a>, <a href="../소실-육체/facts.html">소실-육체</a>, <a href="../약화/facts.html">약화</a>, <a href="../성법/facts.html">성법</a>, <a href="../시력/facts.html">시력</a>, <a href="../이식/facts.html">이식</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_740491198" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_740491198</a></div>
+      <div class="meta-line">날짜: 2025년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 성법의 업경을 골랐을 때 소실-육체 + 약화×2로 한쪽 눈의 시력만 없앴다고 한다면 시력 없는 쪽에 업경을 이식해도 문제가 없을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 네 괜찮아요. 사실 그냥 실명된 눈에 넣어도 정상 작동할 테니 그게 더 멋있지 않을까....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 업경 이식과 시력 상실에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../예언자/facts.html">예언자</a>, <a href="../눈/facts.html">눈</a>, <a href="../보라색/facts.html">보라색</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../미래시/facts.html">미래시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752075508" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752075508</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 눈 - 보라색 골랐을때 아냐가 언급하는 예언자는 누구인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일반적으로 해석해보자면 아냐가 이때까지 지켜봐온 수많은 이야기 중에 보라색 눈을 한 예언자는 수없이 나왔었겠죠? 그 중 인상 깊은 아이가 한 명 정도는 있었을 테고.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 언급하는 예언자에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../드래곤 브레스/facts.html">드래곤 브레스</a>, <a href="../능력/facts.html">능력</a>, <a href="../간지/facts.html">간지</a>, <a href="../눈/facts.html">눈</a>, <a href="../브레스/facts.html">브레스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764523338" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764523338</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 간지폭풍으로 드래곤 브레스를 입이 아니라 눈으로 쏘는 것도 가능할까요?
+
+솔직히 인간형태에서 브레스 쏘는건 뭔가 멋이 안살아서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 에.....그게 더 이상한데.......뭐 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 브레스를 눈으로 쏘는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../힘/facts.html">힘</a>, <a href="../뼈/facts.html">뼈</a>, <a href="../피부/facts.html">피부</a>, <a href="../눈/facts.html">눈</a>, <a href="../슈퍼맨/facts.html">슈퍼맨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_768676659" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_768676659</a></div>
+      <div class="meta-line">날짜: 2025년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 내구가 S라면, 피부든 눈이든 뼈든 동일한 강도를 가짐? 아니면 그래도 뼈가 피부나 눈보다는 단단함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 당연히 뼈가 눈보단 단단합니다. 슈퍼맨 마냥 눈으로 총알 튕겨내기는 가능할 수 있긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 내구도 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../종장의 마침표/facts.html">종장의 마침표</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../눈/facts.html">눈</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565454174" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565454174</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>종장의 마침표의 이미지가 눈인 이유가 있구나..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220808sac2/1bcea84dec5cb7d7f0889f1a4f0ff21cd9c4b1b40351f95945f2fd37a69152a9.mp4?expires=1777597200&amp;key=9r6JsR0Lr1OwsTbJUgFomw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종장의 마침표 이미지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../눈/facts.html">눈</a>, <a href="../의안/facts.html">의안</a>, <a href="../시각/facts.html">시각</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567245611" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567245611</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 만일 눈을 강화하는 방식이라면 의안 같은거에도 적용이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일단 물리적 안구와는 큰 관계가 없습니다. 시각에 의존하긴 하지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 업경 이식이 눈 강화 방식일 경우 의안 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../소실 육체/facts.html">소실 육체</a>, <a href="../사이클롭스/facts.html">사이클롭스</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569594644" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569594644</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>소실 육체로 한쪽 눈을 골랐을 때 눈2개 중 하나가 없어지는 게 아니라 원래부터 1개인 사이클롭스로 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상관 없습니다만......약간 크리피하네요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소실 육체 능력 선택에 따른 신체 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../빛마법/facts.html">빛마법</a>, <a href="../할카스/facts.html">할카스</a>, <a href="../테러/facts.html">테러</a>, <a href="../마법 적용/facts.html">마법 적용</a>, <a href="../눈/facts.html">눈</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569620507" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569620507</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>빛마법을 정교하게 한 사람의 눈에만 적용되도록 해서 할카스 테러 가능하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220825sac2/58f851e6aff0cc194e4665b2a2ce34f6bc34ffe02cebe78f93a1e62a6407936f.jpg?expires=1777597200&amp;key=EVBbHqHV0jSdE1-kRT0Lkw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 할카스 테러의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../눈동자/facts.html">눈동자</a>, <a href="../별모양 눈동자/facts.html">별모양 눈동자</a>, <a href="../최애의 아이/facts.html">최애의 아이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566363852" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566363852</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.이데아에 특이한 동공의 최애의 아이 같은 별모양 눈동자를 가진 사람이 있긴하나요? 
+
+  실제로 최애의 아이같은 눈동자를 달고 다니면 다른 사람들 반응이 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 적긴 하나 분명히 있습니다! 그냥 화려한 사람이네....정도일 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관에서 특이한 눈동자에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">하위초월자  ·  상위초월자  ·  하위초월  ·  하위 초월  ·  하위급 초월자</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../육체파/facts.html">육체파</a>, <a href="../마법파/facts.html">마법파</a>, <a href="../스탯-EX/facts.html">스탯-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572231360" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572231360</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하위초월자 평균 스탯이 어느정도인가요? 육체파 마법파로 구분한다면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이능에 맞는 EX 스탯 두 개 정도! 강화치는 한두 개 붙을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하위 초월자의 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../초장거리 사격/facts.html">초장거리 사격</a>, <a href="../EX스텟/facts.html">EX스텟</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../사격/facts.html">사격</a>, <a href="../사격 가능 거리/facts.html">사격 가능 거리</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../하위초월자/facts.html">하위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_577010132" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_577010132</a></div>
+      <div class="meta-line">날짜: 2024년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. EX스텟이 강화치 3개에 2배 정도 강해진다는데 그러면 감각도 강화치 3개 있으면 초장거리 사격의 사격 가능 거리도 2배 증가하나요? https://arca.live/b/cyoa/115111820 맞으면 감각 EX+17인 이 빌드는 하위초월자인데도 전세계를 저격가능한 뭔가 이상한 빌드가 되어서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 감각은 지각 능력입니다. 이건 넓이로 보셔야 하는데....지름이 두배가 되면 지각 면적은 제곱으로 늘잖아요? 그러니 강화치 세 개마다 두배 늘지는 않죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: EX 스텟과 감각 강화치에 따른 초장거리 사격 가능 거리 증가 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../이즐티/facts.html">이즐티</a>, <a href="../가호/facts.html">가호</a>, <a href="../공물/facts.html">공물</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../부산물/facts.html">부산물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615965924" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615965924</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 하위초월자 수백명도 힘으론 최상위에 비할 수 없는건가.......
+
+2. 그렇다면 이즐티의 가호를 얻기 위한 공물의 최저한도는 어느정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 적어도 신단수의 부산물을 한껏 주는 정도는 되어야 할 것 같군요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이즐티의 가호를 얻기 위한 공물에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../홍해/facts.html">홍해</a>, <a href="../평온함/facts.html">평온함</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../신성마법사/facts.html">신성마법사</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../승화용언/facts.html">승화용언</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제국/facts.html">제국</a>, <a href="../헌혈/facts.html">헌혈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113674" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113674</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 하위초월자가 골드 드래곤블러드이자 8~9서클 신성마법사여서 승화용언으로 홍해 켜고 싸우면 같이 싸우는 게 유리할까요? 아일란과 교섭해서 제국의 힘으로 평온함 10년 동안 헌혈을 좀 많이 받는다는 전제로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런다면 도움이 맞다! 하지만 큰 도움이 될 수 있을지는 미지수. 순수하게 역량에 달린 문제.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 특정 하위 초월자의 능력과 지원 조건에 따른 아일란 전투의 유리함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../정신공격/facts.html">정신공격</a>, <a href="../체급/facts.html">체급</a>, <a href="../하위초월자/facts.html">하위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 노말일란은 승산 적고, 승화일란도 1분은 걸린다 하니, 꽃무덤한테 정신공격 웨이브랑 뇌 녹아내리는 시간제한 말고 또 뭐가 있나 싶어서 물어보는거
+
+꽃무덤의 체급은 아일란이 초컷낼 수 있누 하위초월자 정도인데, 즉사기 웨이브를 버틸 수 있는 노말일란이 왜 승산이 희미한지가 궁금함
+
+꽃무덤한테 뭐가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확인해보겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 추가적인 능력 및 노말 일란의 낮은 승산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../상위초월자/facts.html">상위초월자</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_667186782" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_667186782</a></div>
+      <div class="meta-line">날짜: 2025년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서술개변으로 빈사상태로 만든 아일란이나 증오를 죽이려면, 서술개변 제외하고 최소컷이 하위초월자임, 상위초월자임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 정할 필요 없는 부분. 이야기에 달렸다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이나 증오를 죽이기 위한 최소 전투력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../천외천/facts.html">천외천</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_810521077" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_810521077</a></div>
+      <div class="meta-line">날짜: 2025년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하위초월자만 해도 천외천의 현인신이라 하던데, 그게 100명 모여도 이기는 아황 쌉간지네...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 아일란 이길 것 같지는 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하급 초월자 100명의 전투력에 대한 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../카를/facts.html">카를</a>, <a href="../악연/facts.html">악연</a>, <a href="../쌍무결/facts.html">쌍무결</a>, <a href="../작가/facts.html">작가</a>, <a href="../하위초월자/facts.html">하위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_677298244" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_677298244</a></div>
+      <div class="meta-line">날짜: 2025년 03월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>카를 악연에 도망지라 하는데, 쌍무결이여도 하위초월자를 기본으로 챙기는 작가한테 왜 도망치라 하는거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그냥 표현이다 쵸붕.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카를 악연에 도망치라는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../그랜드마스터/facts.html">그랜드마스터</a>, <a href="../신력/facts.html">신력</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../최상위초월자/facts.html">최상위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_684243817" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_684243817</a></div>
+      <div class="meta-line">날짜: 2025년 04월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 하위초월자 그랜드마스터와 최상위초월자 그랜드마스터의 신력 극대화는 어떤 차이가 있음? 양쪽 다 3단계 증가인데 차이가 있나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 차이가 있다고 보는 게 맞으나, 쵸붕이 기준으로는 별 신경 안 써도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 그랜드마스터의 신력 극대화 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../내구/facts.html">내구</a>, <a href="../힘/facts.html">힘</a>, <a href="../타격/facts.html">타격</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../최상위/facts.html">최상위</a>, <a href="../하위초월자/facts.html">하위초월자</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../직격타/facts.html">직격타</a>, <a href="../물몸 마법사/facts.html">물몸 마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696977263" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696977263</a></div>
+      <div class="meta-line">날짜: 2025년 05월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 하위초월자의 초월기를 직격타로 맞으면 최상위도 위험함?
+
+아니면 그냥 배 벅벅 긁으면서 맞아줘도 괜찮음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>최상위 초월자가 물몸 마법사라면......? 아니라면, 타격은 있어도 죽기까지 하려나 싶군.
+근데 그렇게 간단하게 볼 건 아니지만!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하위 초월자의 초월기 공격에 대한 최상위 초월자의 피해 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../잠재포인트/facts.html">잠재포인트</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../상위초월자/facts.html">상위초월자</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../듀얼 초월/facts.html">듀얼 초월</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 특성/facts.html">마법 특성</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../제작형 언데드/facts.html">제작형 언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625350327" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625350327</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 증오와 아일란의 잠재포인트차이는 무려 90p로, 상위초월자와 최상위 초월자만큼의 격차가 존재하는데, 둘은 호각을 겨루지 않습니까?
+
+이는 아일란이 무공+오러 듀얼 초월이라서 포인트만큼의 힘을 못낸다고 봐야할까요? 아니면 증오의 잠재포인트가 마법특성상, 뻥튀기되는 점수를 토막쳐서 정상화시켰기에 낮게 나온결과일뿐, 점수대비 굉장히 강한것이라 보는게 옳을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 마법의 특성이죠. 준비하는 만큼 전력이 늘어나는 겁니다. 스크롤이나 제작형 언데드 등이 이에 해당........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 아일란의 잠재포인트 차이와 전투력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../인형술/facts.html">인형술</a>, <a href="../인형 조작/facts.html">인형 조작</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../인형 성능/facts.html">인형 성능</a>, <a href="../증오의 시체/facts.html">증오의 시체</a>, <a href="../최상위/facts.html">최상위</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../상위초월자/facts.html">상위초월자</a>, <a href="../창의력 뻥튀기/facts.html">창의력 뻥튀기</a>, <a href="../알잘딱깔센/facts.html">알잘딱깔센</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_682275986" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_682275986</a></div>
+      <div class="meta-line">날짜: 2025년 04월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 초능력으로 이런 인형술 가능?
+
+초능 조율 - 인형 조작
+
+조종하는 인형의 컨셉에 맞춘 능력을 강화하여 사용
+
+평범한 마네킹이라도 하나만 조종한다면 상위초월자의 위력, 여러개의 인형을 조종할 수록 위력 저하
+
+조종하는 인형의 성능에 따라 전투력 증가
+
+인형 성능만으로 준초월이라면 최상위
+
+증오의 시체를 인형으로 개조해서 손에 넣는다면 세계최강
+
+가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단점이 없는 것 같은데.....게다가 준초월 인형 하나가 있다면 최상위??? 이건 파격 세일이잔아.....씁. 안 돼. 알잘딱깔센으로 조정해라 쵸붕! 초능력 하나로 그게 되면 너무 심한 창의력 뻥튀기지.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 인형술이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../잠재력/facts.html">잠재력</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../상위초월자/facts.html">상위초월자</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_702208884" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_702208884</a></div>
+      <div class="meta-line">날짜: 2025년 05월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 최상위 초월자가 잠재력 1800부터인데
+
+잠재력 1799의 상위초월자와 1800 최상위 초월자는, 1차이가 은근 큼?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하기에 따라서 다르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자와 상위 초월자의 잠재력 차이 1에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../인구/facts.html">인구</a>, <a href="../신도/facts.html">신도</a>, <a href="../상위초월자/facts.html">상위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722757661" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722757661</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아, 참고로 저번질문에서는 이데아 전체인구인 120억을 신도로 만들면 상위초월자 하나 분량의 힘이라고 했던걸로 기억함....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다면 대략 그쯤으로 보는 게 맞겠군아....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에서 언급된 이데아 전체 인구 120억 명을 신도로 만들었을 때의 힘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../하위초월/facts.html">하위초월</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../친분/facts.html">친분</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725827673" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725827673</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와 댓글이 사천개....
+총탑주는 평범한 하위초월 9서클 마법사 작가를 아카데미 입학생으로 만났을 때 일단 비명을 지른 다음 뭔가 마법적인 이야기를 나누며 친분을 다지고 싶어하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 비명을 지르고, 침착하게 숨을 고르다가 잠시 비명을 더 지릅니다. 그 다음에야.....괜찮은 놈이다 싶으면 일단 친분을 다져야.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 하위초월 9서클 마법사 작가를 만났을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../저 너머의 가능성/facts.html">저 너머의 가능성</a>, <a href="../무결단/facts.html">무결단</a>, <a href="../하위초월/facts.html">하위초월</a>, <a href="../최상위 초월/facts.html">최상위 초월</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../영혼 손상/facts.html">영혼 손상</a>, <a href="../반동/facts.html">반동</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766107717" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766107717</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저 너머의 가능성은, 무결단 하위초월이여도 불러오기하는 빌드가 최상위 초월이면 전투한정 최상위 전투력으로 싸울 수 있음?
+
+아니면 메인 빌드가 하위초월이면 저 너머의 가능성으로 불러온 빌드가 너무 강할 때 지속시간이 형편없이 짧아지거나 그 반동으로 영혼에 손상이 가거나 할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241101sac/bda26532bd35d82a4ae01440a6460314ae240ac0ea27a39d2bed3dd193fd35be.png?expires=1777597200&amp;key=6TYtJ0d54cw0xldhw3RoKQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 저 너머의 가능성 능력과 빌드 간의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../하위 초월/facts.html">하위 초월</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../이능력자/facts.html">이능력자</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../승산/facts.html">승산</a>, <a href="../전투력/facts.html">전투력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857989707" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857989707</a></div>
+      <div class="meta-line">날짜: 2026년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 잠재력 800대의 준초월 다중 이능력자와 하위 초월자가 싸운다면 초월자도 방심하면 당할 수 있는 수준의 싸움인가요? 초월자 쪽의 승산이 압도적일까요? 뭐 이렇게 수치가 구체적이지 않더라도 동급의 잠재력을 지닌 준초월자와 하위 초월자 간 차이가 어느정도인지 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 승산은 없다고 보면 됩니다. 만일 반대의 일이 일어난다면 그야말로 어마어마한 이변이자 기적의 수준이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 준초월자와 하위 초월자의 전투력 차이에 대한 질문입니다. 잠재력 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../전력/facts.html">전력</a>, <a href="../준초월자/facts.html">준초월자</a>, <a href="../하위급 초월자/facts.html">하위급 초월자</a>, <a href="../머릿수/facts.html">머릿수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_570055230" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_570055230</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>소드 마스터, 8서클 마법사와 같은 준초월자 전력으로 하위급 초월자를 상대하려면 머릿수가 얼마나 필요한가요?
+단, 오랫동안 함께해온 해결사 팀이라는 가정 하에서!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........서른? 마흔?.....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 준초월자급 전력으로 하위급 초월자를 상대하기 위한 필요 인원수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

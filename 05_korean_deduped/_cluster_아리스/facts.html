@@ -1,0 +1,2477 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">아리스  ·  아리스 성격</div>
+<div class="total">총 QnA 수: 110</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../입학/facts.html">입학</a>, <a href="../소드 마스터/facts.html">소드 마스터</a>, <a href="../530기/facts.html">530기</a>, <a href="../531기/facts.html">531기</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../인연/facts.html">인연</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571476992" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571476992</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 저번에 13살에 소드 마스터를 달면 14살에도 입학이 가능하다고 하셨는데 그럼 그 따 입학하면 531기가 아닌 530기에 입학하는 건가요? 인연 만날 때 뭔가 요상해지는 상황이 나오는거 같아서... 아리스라던지 아리스라던지 아리스가 말이죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 13살에 소드 마스터를 달성했을 때의 입학 기수 관련 질문입니다. 앞선 대화에서 13살에 소드 마스터를 달성하면 14살에도 입학이 가능하다는 답변이 있었던 것으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../그랜드마스터/facts.html">그랜드마스터</a>, <a href="../3서클/facts.html">3서클</a>, <a href="../오러서클/facts.html">오러서클</a>, <a href="../마법방해/facts.html">마법방해</a>, <a href="../수련/facts.html">수련</a>, <a href="../마법/facts.html">마법</a>, <a href="../법사/facts.html">법사</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571559040" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571559040</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 그리고 맨땅에서 3서클까지 도달은 오러서클(마법방해) 없는 그랜드마스터 기준으로 학교다니거나, 스승을 두는 수준이 아니라,
+
+따로 시간빼서 배우거나 훈련하지않고,
+짬짬히 책읽거나 연습하고, 지인 7~8서클 법사들 조언 조금 듣는정도로 도전해볼만한 난이도일까요?
+
+아님 아리스보면 3서클도 나름 개어려운건데, 그랜드마스터라고 너무 꺼드럭댄걸까요,,,?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........아무래도 남는 시간 빼서 달성할만한 난이도는 아닌듯.....?
+
+그랜드 마스터라고 해도 마법이랑은 아무 관련 없고......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 랑의 학비에 대한 질문에 대한 답변 이후, 3서클 도달 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../등급/facts.html">등급</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../8등급/facts.html">8등급</a>, <a href="../변장/facts.html">변장</a>, <a href="../가명/facts.html">가명</a>, <a href="../목소리 변조/facts.html">목소리 변조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571728716" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571728716</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.아리스가 해결사로도 등급이 높지는 안다고 했는데 몇등급이고 몰래 활동해서 가명이나 변장했다면 어떤식으로 변장했을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 8등급 정도일 겁니다! 변장은 신분만 안 들키게 가면과 목소리 변조를 하는 정도....아는 사람은 딱 보면 알아챌 수 있달까요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 해결사 등급과 변장 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../1등급/facts.html">1등급</a>, <a href="../승급/facts.html">승급</a>, <a href="../외모/facts.html">외모</a>, <a href="../백발/facts.html">백발</a>, <a href="../교수님/facts.html">교수님</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571728716" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571728716</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스는 1등급 승급한거였군요
+피부도 하얗고 백발에 교수님들도 알면서 모른척해주는게 아닐까 싶어지네요ㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스는 1등급 승급한거였군요
+피부도 하얗고 백발에 교수님들도 알면서 모른척해주는게 아닐까 싶어지네요ㅋㅋ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 1등급 승급에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../서클/facts.html">서클</a>, <a href="../등급/facts.html">등급</a>, <a href="../9등급/facts.html">9등급</a>, <a href="../4서클/facts.html">4서클</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573276085" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573276085</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사의 최우선 의무는 괴이 토벌이다-&gt;괴이의 스펙은 편차가 크나 평균 5서클 마법사 수준이다.
+그리고 해결사의 무력은 등급이 올라갈수록 급격히 올라가니, 반대로 내려갈수록 급격히 완만해진다 가정하면...
+
+9등급은 한 3~4서클 정도 마법사 정도여야지 할 수 있을만하다고 예측을 했는데 쵸작자님 생각은 어떠십니까.
+마침 해결사 활동중인 4서클 법사 아리스도 높은 등급은 아니라던데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 헌터 시절 이야기! 해결사가 된 지금은 꼭 괴이 토벌만이 의뢰는 아니니, 그냥 2서클 마법사도 해결사가 될 수 있을 겁니다. 이게 딱 9급이 아닐까 싶군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사의 능력 수준과 등급에 대한 이전 대화에 이어서, 9급 해결사의 능력 수준에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../복수/facts.html">복수</a>, <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../사위/facts.html">사위</a>, <a href="../츤데레/facts.html">츤데레</a>, <a href="../첫째 딸/facts.html">첫째 딸</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579438937" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579438937</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>파르도 후작은 사위에 대한 평가가 박한데
+만약 첫쨰 딸이나 아리스와 연관된 사건에 휘말려서 작가가 처참하게 죽으면 복수해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후작은 눈이 높은 거지, 한번 가족으로 받아들이면 정이 엄청난 츤데레가 될 겁니다!
+
+아마 눈이 돌아가지 않을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작과 사위 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../징벌/facts.html">징벌</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../후작/facts.html">후작</a>, <a href="../영혼의 듀오/facts.html">영혼의 듀오</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581445059" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581445059</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이제 아리스까지 포함되었다면 후작과 영혼의 듀오로써 작가가 징벌되는 결말이 나오는겁니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 후작의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../스킨십/facts.html">스킨십</a>, <a href="../연애/facts.html">연애</a>, <a href="../작가/facts.html">작가</a>, <a href="../아리스 성격/facts.html">아리스 성격</a>, <a href="../페리 성격/facts.html">페리 성격</a>, <a href="../아일란 성격/facts.html">아일란 성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582082739" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582082739</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스가 작가와 연애를 하게 된다면 스킨십은 어디까지 허용하나요(더불어 페리와 아일란도)?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스는.........잘못 홀리면 간이고 쓸개고 다 빼주는 스타일입니다. 아마 부끄러워 하면서도 크게 가리지는 않겠네요.
+
+페리는 칼 같은 편. 연애 진도에 따라 허용해줄 겁니다!
+
+아일란은 요 사이라고 할 수 있는데, 기본적으로 진도에 따라 허용하나, 일단 잠시나마 당황시킨다면 일시적으로 기습 키갈 해도 부끄러워 하면서 용서해줄만한 그런 느낌..........그리고 한 번이 어렵지 두 번은 쉽다고 하니 이런 방식으로 스킨십 자체가 어려울 것 같지는 않네요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스, 페리, 아일란과 작가의 연애 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../매혹적인/facts.html">매혹적인</a>, <a href="../간G/facts.html">간G</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../연애 진도/facts.html">연애 진도</a>, <a href="../스킨십/facts.html">스킨십</a>, <a href="../딸바보/facts.html">딸바보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582082739" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582082739</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그정도면 아리스는 아버지가 딸바보인게 인정할 수 밖에 없겠군요.
+웬 시커먼 놈이 순진한 딸 꼬셔서 이렇게 저렇게 해버릴수도 있으니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스는.........잘못 홀리면 간이고 쓸개고 다 빼주는 스타일입니다. 아마 부끄러워 하면서도 크게 가리지는 않겠네요.
+
+페리는 칼 같은 편. 연애 진도에 따라 허용해줄 겁니다!
+
+아일란은 요 사이라고 할 수 있는데, 기본적으로 진도에 따라 허용하나, 일단 잠시나마 당황시킨다면 일시적으로 기습 키갈 해도 부끄러워 하면서 용서해줄만한 그런 느낌..........그리고 한 번이 어렵지 두 번은 쉽다고 하니 이런 방식으로 스킨십 자체가 어려울 것 같지는 않네요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 작가의 관계에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../기면증/facts.html">기면증</a>, <a href="../작가/facts.html">작가</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582990626" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582990626</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란과 페리, 아리스의 경우 기면증으로 쥐도 새도 모르게 졸거나 잠자고 있는 작가를 보면 어떤 반응을 보이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 가짜 사나이랑 이근이 생각나네요. &#x27;이 새끼 뭐야?&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란, 페리, 아리스가 작가가 잠자는 것을 보았을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../마법/facts.html">마법</a>, <a href="../저등급 의뢰/facts.html">저등급 의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582990626" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582990626</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 아리스의 경우 해결사로 실전 연습하는데 주로 어떤 의뢰를 받아서 처리하고 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐든 마법을 사용할 수 있는 의뢰 위주로! 물론 저등급 의뢰만 받습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 해결사로 활동할 때 받는 의뢰에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../해결사 의뢰/facts.html">해결사 의뢰</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../수도/facts.html">수도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585522873" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585522873</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아리스의 해결사 의뢰의 경우 대다수 수도에서 일어나는 의뢰에 국한되어있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그렇습니다! 멀리 못 나가다보니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 아리스의 해결사 의뢰 활동 범위에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아청법/facts.html">아청법</a>, <a href="../작가/facts.html">작가</a>, <a href="../어린이 외형/facts.html">어린이 외형</a>, <a href="../헬파이어/facts.html">헬파이어</a>, <a href="../사위/facts.html">사위</a>, <a href="../며느리/facts.html">며느리</a>, <a href="../전력/facts.html">전력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585855862" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585855862</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.파르도 후작은 아리스랑 사랑에 빠진 작가가 어린이 외형이라도 헬파이어부터 날리고 볼까요?
+나는 사위나 며느리가 초등학생일지라도 전력을 다한다 느낌으로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 씁. 그건 좀.................아니, 애초에 그건 아청법 위반이잔아...? 바로 딸 잡아다가 훈육합니다. 어딜 애를 건드리냐면서........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작과 아리스의 관계, 그리고 작가의 외형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../취미/facts.html">취미</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../사진/facts.html">사진</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586058246" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586058246</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>파르도 후작의 취미 같은 게 있을까요? 낚시하러 가는 거라던가? 만화나 애니를 본다거나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아리스 사진 돌려보기.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작의 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../취미/facts.html">취미</a>, <a href="../여행/facts.html">여행</a>, <a href="../일탈/facts.html">일탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586058246" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586058246</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스의 취미가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 여행! 뭐든 좋으니 일탈.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../관계/facts.html">관계</a>, <a href="../점수 따기/facts.html">점수 따기</a>, <a href="../선물 공세/facts.html">선물 공세</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586058246" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586058246</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸붕이가 파르도 후작의 점수를 따기 위해서 할만한 방법은 뭐가 있을까요? 후작이라 웬만한 선물 공세는 안 먹힐 것 같은데?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아리스한테 잘 대해주시면 됩니다. 이게 직빵.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸붕이가 파르도 후작의 호감을 얻는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../미인/facts.html">미인</a>, <a href="../후작/facts.html">후작</a>, <a href="../후작 부인/facts.html">후작 부인</a>, <a href="../외모/facts.html">외모</a>, <a href="../능력/facts.html">능력</a>, <a href="../성격/facts.html">성격</a>, <a href="../통찰력/facts.html">통찰력</a>, <a href="../모계 유전/facts.html">모계 유전</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586058246" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586058246</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마지막으로 후작님 아내는 어떤 분이신가요? 직업, 외모, 능력, 그외 성격이나 기타 등등 알려주세요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 직업은....일단은 후작 부인이죠! 몸이 허약한 편이라 바깥 일은 안 합니다! 외모는 당연히 미인.......크게 이능 적성이 있지는 않지만, 통찰력이 아주 뛰어납니다. 후작도 은근히 자주 아내와 이런저런 정세에 대해 상담하죠. 성격은 넉살 좋고 유들유들한 스타일! 참고로 아리스는 모계 유전자를 정말 강하게 받았습니다. 후작은 흑발이라는 거........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작의 아내에 대한 상세 정보 요청입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../힘숨찐/facts.html">힘숨찐</a>, <a href="../소드마스터/facts.html">소드마스터</a>, <a href="../8서클 마법사/facts.html">8서클 마법사</a>, <a href="../반응/facts.html">반응</a>, <a href="../작가/facts.html">작가</a>, <a href="../친밀도/facts.html">친밀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586132315" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586132315</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아리스의 경우 친하게 지내던 작가가 힘숨찐인것을 알게된 경우(알고보니 소드마스터 혹은 8서클 마법사 등)인거 알게되면 어찌 반응하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 야인마 너 날 속인 거야! 내 마음을 가지고 놀다니 책임져!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 작가의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../관계/facts.html">관계</a>, <a href="../친밀도/facts.html">친밀도</a>, <a href="../이성/facts.html">이성</a>, <a href="../헤벌레/facts.html">헤벌레</a>, <a href="../들러붙기/facts.html">들러붙기</a>, <a href="../스타일/facts.html">스타일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586132315" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586132315</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아리스는 저러면서 친하게 지내던 친구내지 이성으로 넘어가는 쪽이면 결국 헤벌레하면서 들러 붙나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그런 스타일이 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 행동 패턴에 대한 후속 질문입니다. 이전 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../엘프/facts.html">엘프</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../후작/facts.html">후작</a>, <a href="../후작 부인/facts.html">후작 부인</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../속도위반/facts.html">속도위반</a>, <a href="../가족 관계/facts.html">가족 관계</a>, <a href="../후작가의 정원/facts.html">후작가의 정원</a>, <a href="../취미/facts.html">취미</a>, <a href="../성격/facts.html">성격</a>, <a href="../속도위반 방지/facts.html">속도위반 방지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586208088" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586208088</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스네 가족 구성원이 어떻게 될까요?
+
+후작님 마법은 독학이신가요? 아니면 아카데미 출신?
+아카데미 출신이면 아내 분은 아카데미에서 만나신 건가요?
+
+후작님 부인에 대해서 더 알려주세요. 취미나 아리스가 데려온 쵸붕이를 봤을 때 생각이나 기타 등 등… 알려줄 수 있는 거는 다 알고 싶습니다!
+
+쵸붕이와 아리스가 속도위반하면 후작님한테 죽겠죠…? 부인 분이 그걸 막아주고…?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 정확합니다. 어떻게 알았지.........? 아카데미아에서 만난 사이랍니다.
+
+후작은 정통 후작가 직계고, 후작 부인은 순혈 엘프 유학생입니다!
+취미는 꽃 키우기. 그래서 후작가의 정원은 되게 예뻐요. 그나마 몸 안 쓰는 취미라 대부분 여기서 시간을 보내죠.
+아리스가 남친이라고 데려온다면, 일단은 좋아합니다! 웬만해서는 호의적으로 볼 거예요!
+되게 사근사근하고 상냥한 스타일이라..................근데 속도 위반? 요건 좀 맞아야 하는 사안이 아닐까.......따끔하게 혼날 겁니다. 좀 많이 장황하게..............물론 혼낸 이후 후작을 막아주긴 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 후작가의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../관계/facts.html">관계</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../살해/facts.html">살해</a>, <a href="../동거/facts.html">동거</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586208088" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586208088</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사실 아리스하고 사귀면 쵸붕이를 반 죽이려는 이유가 결혼하지 말라고 살려주는 것이 아닐까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220923sac2/c354ed6211235f44427a6f020eb4d25cfeea4337c1b56a1e63f5ea8944d7e96a.png?expires=1777597200&amp;key=wQgyQjWTsyVpy7zfTQ86vQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 쵸붕이의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../엘프/facts.html">엘프</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../종족/facts.html">종족</a>, <a href="../후작/facts.html">후작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586208088" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586208088</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 아리스는 3/4 엘프인 건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노노. 후작도 순혈 엘프입니다. 물론 완전 순혈은 아닌데, 거의 엘프라고 해야하나? 어쨌든 그런 느낌........아리스는 그냥 엘프라고 보는 게 맞습니다! 그래서 종족 설명도 그냥 엘프라고만 되어 있죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 종족 구성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../가문/facts.html">가문</a>, <a href="../딸/facts.html">딸</a>, <a href="../언니/facts.html">언니</a>, <a href="../후작/facts.html">후작</a>, <a href="../승계/facts.html">승계</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586208088" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586208088</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 그리고 아리스가 둘째 딸이라고 되어있는데 첫째는 지금 어디서 무엇을 하고 있는지 그리고 어떤 사람인지도 알 수 있을까요? 그 외에 아리스에게 다른 동생이나 언니나 오빠가 있나요? 있다면 그들의 취미나 관심사 같은 것도 알려줄 수 있으면 알려주세요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딸만 둘인 집입니다! 그래서 극성인 것이죠!
+
+이게 저번에 대답했던 것 같은데........아리스의 언니는 아리스와 다르게 꽤나 성숙한 체형입니다. -빵-이라는 거죠. 성격은 아마 마망 스타일........현재는 가문의 일을 배우고 있을 겁니다! 아리스가 승계 받을 스타일은 아니라, 장녀가 차후 후작이 되어야 할 테니깐 말이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 자매에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../마법 집안/facts.html">마법 집안</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586208088" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586208088</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 언니는 마법 집안인데 마법에 재능이 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>재능이 없지는 않습니다! 많지도 않을 뿐......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 언니의 마법 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../후작/facts.html">후작</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../고위 마법사/facts.html">고위 마법사</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력/facts.html">능력</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586547827" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586547827</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>귾대,, 후작이면 아리스를 흑마탑의 고위 마법사로 만들어버려도 딸을 위해 제국과 맞서 싸워줄까요?
+
+초월자한테도 전투거는거보면 ㄹㅇ 깡은 미쳤는데 흠 ㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스가 그럴 인물은 아니라고 생각합니다만.............잘 모르겠네요. 그건........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 후작의 행동에 대한 가설적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a>, <a href="../연애/facts.html">연애</a>, <a href="../화상/facts.html">화상</a>, <a href="../흉터/facts.html">흉터</a>, <a href="../순애/facts.html">순애</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586623789" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586623789</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 친해지다 못해 연애 단계로 넘어간 아리스가 작가가 잠시 탈의 중일떄 작가의 상체 대다수가 화상과 흉터로 뒤덮여 있으면 기겁하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놀라긴 해도, -순애-할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 작가의 관계 발전 및 작가의 외모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../엘프/facts.html">엘프</a>, <a href="../무의식적 유혹/facts.html">무의식적 유혹</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../천산가/facts.html">천산가</a>, <a href="../작가/facts.html">작가</a>, <a href="../시선/facts.html">시선</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586623789" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586623789</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천산가... 생각해보니 아리스도 엘프인데 작가가 무의식적 유혹 찍힌 상태면 얼마나 그렇고 그런 시선으로 보나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>언젠가 덮쳐질지도.............?
+
+젠장 니가 잘못한 거야! 나날히 )!&amp;$*#*)지기나 하고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 작가에게 느끼는 시선에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../TS침잠이/facts.html">TS침잠이</a>, <a href="../백도/facts.html">백도</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../키스/facts.html">키스</a>, <a href="../연인/facts.html">연인</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588903520" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588903520</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>연인인 작가가 기습 키스 시 반응
+TS침잠이, 백도, 페리, 아리스</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;헤으응......&quot;
+
+&quot;히익!&quot;
+
+&quot;.......(받아준다)&quot;
+
+&quot;....!.........!............(받아는 주는데, 진짜 어색하고 부끄러워하고 미숙함)&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 연인인 작가의 기습 키스에 대한 각 캐릭터의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../백도/facts.html">백도</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../암컷/facts.html">암컷</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../반응/facts.html">반응</a>, <a href="../캐릭터 관계/facts.html">캐릭터 관계</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588903520" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588903520</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 침잠이는 암컷이고, 백도는 생각보다 반응이 크다?! 얘도 그냥 부끄러워할 줄 알았는데 그건 아닌가? 페리는 그냥 굳은 것 같은데… 아리스는 풋풋하네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221120sac2/7ae1b2409f8b05501cc528be05cf3f344bb591cc61d40a140f9985d2cea29599.png?expires=1777597200&amp;key=tyiyKsrEvLw4GXAQwYKkeQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기습 키스에 대한 캐릭터 반응에 대한 추가적인 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../명경지수/facts.html">명경지수</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../쾌검/facts.html">쾌검</a>, <a href="../오러/facts.html">오러</a>, <a href="../검술/facts.html">검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601046173" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601046173</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아리스의 경우 쾌검 쪽으로 가면 고점을 탈수 있다고 하셨던것 같은데 그나마 오러쪽 검술 나온것 중에서는 명경지수가 알맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇겠네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 쾌검과 명경지수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../서대륙/facts.html">서대륙</a>, <a href="../거인의 땅/facts.html">거인의 땅</a>, <a href="../잊혀진 황금시대 유적/facts.html">잊혀진 황금시대 유적</a>, <a href="../마법 현상/facts.html">마법 현상</a>, <a href="../자연/facts.html">자연</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601046173" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601046173</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 작가가 아리스랑 비밀로 하고 서대륙 거인의 땅에 가면 아리스는 가장 먼저 보고 싶어하거나 하고 싶어하는 건 뭔가요(잊혀진 황금시대 유적 탐사 or 서대륙에서 일어나는 마법 현상 관측)?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아무래도 성격상 그냥 자연을 보는 걸 좋아하겠네요! 원체 예쁜 곳이다 보니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 서대륙에 가면 무엇을 하고 싶어할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../네버렌드/facts.html">네버렌드</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../작가/facts.html">작가</a>, <a href="../애인/facts.html">애인</a>, <a href="../밤/facts.html">밤</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601629006" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601629006</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.페리.아리스.아일란.침잠이.네버렌드가 각자 작가와 애인이되어 밤을 보내다 좋은게 좋은거라며 에이도스가 난입한다면 각자 어떤 반응일지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 다 &quot;저 새끼 뭐야!?&quot; 같은 반응이 아닐지..............이건 상식적으로 이해할 수가 없잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 등장인물이 작가와 관계를 맺고 있는 상황에서 에이도스가 난입할 경우의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../능력/facts.html">능력</a>, <a href="../돈/facts.html">돈</a>, <a href="../장학생/facts.html">장학생</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_556897333" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_556897333</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 문라이트 아카데미에 입학하려면 어느정도의 능력이나 돈이 필요하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>인연탭의 아리스를 본다면 알겠지만, 작가 기준 별 힘이 없는 수준입니다. 장학생으로 들어가면 돈은 없어도 돼요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 입학 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../후각부인/facts.html">후각부인</a>, <a href="../후작/facts.html">후작</a>, <a href="../고백/facts.html">고백</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603837664" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603837664</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아리스의 부모인 후각부인과 후작은 누가 먼저 고백했나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 당근빠따 후작 부인........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스 부모의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../인연캐/facts.html">인연캐</a>, <a href="../흑도마뱀/facts.html">흑도마뱀</a>, <a href="../백도마뱀/facts.html">백도마뱀</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../싱클/facts.html">싱클</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../선물/facts.html">선물</a>, <a href="../호감도/facts.html">호감도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606172145" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606172145</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인연캐들이 가장 좋아할만한 선물은 뭘까요?
+침잠이 / 흑도마뱀 / 백도마뱀 / 페리 / 아리스 / 싱클이 / 아벨</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>각각 다음과 같지 않을까........
+
+마음이 담긴 선물 / ㅈ까 네게 그딴 건 필요 없다 버러지야 / 먹을 것 위주면 좋을 듯....... / 상하지 않고 오래 보관할 수 있는 것. 꽃보단 도자기 같은 / 발렌타인 초콜릿? / &#x27;당신이 주는 건 뭐든 좋아요..........&#x27; / 선물 받아본 적이 없어서 이쪽도 뭐든 기뻐한다</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../우울/facts.html">우울</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../교수진/facts.html">교수진</a>, <a href="../또래/facts.html">또래</a>, <a href="../선배/facts.html">선배</a>, <a href="../인기/facts.html">인기</a>, <a href="../짝사랑/facts.html">짝사랑</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../성격/facts.html">성격</a>, <a href="../애정/facts.html">애정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아카데미 내에서 아리스에 대한 평가는 어떤편인가요?
+- 교수진 쪽에서
+- 또래 사이에서
+- 선배 사이에서
+
+아리스는 아카데미에서 인기가 많은 편인가요? 남 몰래 아리스를 좋아하는 애들도 많은가요? 쵸붕이를 꼬시기 위해서 아리스가 이런 아이들을 이용해 질투심을 유발할 수도 있겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1.적힌 그대로 보시면 되는데, 일단 예쁘죠? 가문도 좋죠? 성격은........커엽잔아! 그래서 또래나 선배 사이에선 인기가 많아요. 짝사랑하는 남자애도 있음......교수진 입장에선 아직은 평범한? 학생입니다.
+
+2. 인기 많다! 다만 아리스는 그러다가 작은 사고치고 본인이 우울해할 스타일......혼자 의기소침해 있는 아리스를 쵸붕이가 달래준다면 애정이 급격하게 1000% 상승할 스타일...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 아카데미 내 평판에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../소꿉친구/facts.html">소꿉친구</a>, <a href="../호감도/facts.html">호감도</a>, <a href="../경계도/facts.html">경계도</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../자취방/facts.html">자취방</a>, <a href="../남녀 관계/facts.html">남녀 관계</a>, <a href="../반응/facts.html">반응</a>, <a href="../에바/facts.html">에바</a>, <a href="../전두엽/facts.html">전두엽</a>, <a href="../소뇌/facts.html">소뇌</a>, <a href="../해마/facts.html">해마</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전에 소꿉친구로 시작해서 지내면 파르도 후작의 경계도나 호감도도 많이 올라간다고 했는데, 만약 아리스가 어느 날, 남자인 쵸붕이의 자취방에서 자고 온다고 하면 파르도 후작의 반응은 어떨까요? 그래도 오래전부터 봤고 믿을만한 녀석이니 그냥 보내주나요? 아니면 그냥 길길이 날뛰면서 “어딜 다 큰 여자가 남자랑 단 둘이 자!!!” 하면서 화를 낼까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 씁. &quot;에바인데&quot; &quot;에바&quot; &quot;에바임&quot;
+전두엽, 소뇌, 해마의 삼진 에바로 기각되었습니다. 어딜 다 큰 남자랑-</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 쵸붕이의 관계에 대한 파르도 후작의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../아벨/facts.html">아벨</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아벨은 아리스를 잘 따를까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그럴 수 있죠! 충분히</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨과 아리스의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인기/facts.html">인기</a>, <a href="../짝사랑/facts.html">짝사랑</a>, <a href="../외모/facts.html">외모</a>, <a href="../가문/facts.html">가문</a>, <a href="../성격/facts.html">성격</a>, <a href="../학생/facts.html">학생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스는 친해지고 싶은 사람이 있으면 어떻게 다가갈까요?
+그럼 호감이 있는 상대를 유혹할 때는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1.적힌 그대로 보시면 되는데, 일단 예쁘죠? 가문도 좋죠? 성격은........커엽잔아! 그래서 또래나 선배 사이에선 인기가 많아요. 짝사랑하는 남자애도 있음......교수진 입장에선 아직은 평범한? 학생입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 다가가는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../아벨/facts.html">아벨</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../데이트/facts.html">데이트</a>, <a href="../가족 여행/facts.html">가족 여행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9) 아벨과 함께하는 아리스와의 더블? 데이트 각자의 반응은 어떠련지.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 둘 다 데이트라고 생각 안 할 테니까 가족 여행일듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨, 아리스와 함께하는 데이트에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../켄/facts.html">켄</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../지부/facts.html">지부</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11) 아리스는 켄 아저씨를 따로 알고 있을까요? 그래도 해결사 신분이 있기는 한데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 모를 겁니다! 켄은 수도가 아니라 다른 곳 지부라........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 켄의 관계에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../검술/facts.html">검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12) 아리스가 오러 쪽으로 밀고 가면 아일란 쪽에서 관심을 보일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>12. 그 정도로 검술을 연마한다면 가능성이야 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 아일란의 관계에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../초월/facts.html">초월</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../부탑주/facts.html">부탑주</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610267949" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610267949</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>네크로폴리스에 초월자는 증오와 부탑주 둘인가요?
+
+싱클레어, 클라우디아, 아리스는 작가가 제대로 키우면 초월자 도달에 어느정도 걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 핫하 비밀이다!
+
+3. 싱클싱클이는 이미 직후에 있는 아이입니다. 그러니 하기에 달렸고.....초월은 장담할 수 있는 부분이 아니니, 상상에 맡기죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 초월자 수와 특정 캐릭터의 초월자 도달 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../약점/facts.html">약점</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../실버/facts.html">실버</a>, <a href="../페리/facts.html">페리</a>, <a href="../월영/facts.html">월영</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../인연/facts.html">인연</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../살해/facts.html">살해</a>, <a href="../납치/facts.html">납치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스, 실버, 페리, 월영, 아일란 등 인연 찍은 캐릭터들에게 아벨이 작가의 약점이니 지켜달라고 부탁하면 전력을 다해 아벨을 지켜주면서 증오에게 살해당하거나 납치당해서 언데드가 될 확률을 최대한 줄일 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 유감스럽게도 저 아이들의 의지는 충만할 수 있는데, 상대가 상대인지라 그건 장담을 못 할 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연 캐릭터들의 도움으로 &#x27;아벨&#x27;의 생존 확률을 높일 수 있는지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../주인님 미션/facts.html">주인님 미션</a>, <a href="../목줄/facts.html">목줄</a>, <a href="../관계/facts.html">관계</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612916468" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612916468</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이미 사귀는 상태의 아리스에게 NSFW의 주인님 미션으로 받은 목줄을 주면 좀 쉽게쉽게 설렁설렁 넘어갈 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221125sac2/f2306008a40fc4cf705cca8ce2aef42a672a54fd8d3ca23768976ced71b89b2c.png?expires=1777597200&amp;key=o9a7af4Wox7MXXKciTBqGQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스에게 목줄을 주는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../유혹/facts.html">유혹</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612916468" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612916468</a></div>
+      <div class="meta-line">날짜: 2024년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가: 누나를 믿었는데! 아리스 누나를 믿었는데!
+
+하면... 이제 돌아올수 없게 되겠군요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하지만 네가 먼저 유혹한 거야 쵸붕!!!!!!!!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스에게 목줄을 준 후의 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../홀리/facts.html">홀리</a>, <a href="../목줄/facts.html">목줄</a>, <a href="../여왕과 종마 플레이/facts.html">여왕과 종마 플레이</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612916468" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612916468</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>홀리...... 페리에게 목줄주는 경우의 수만큼은 피해야하겠구나....
+아리스가 저정도면 페리면 목줄 쥐고 여왕과 종마 플레이가 될테니....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/5a/5a971f2e3ff58d295c3052ef86fa84714a74a137fed8fd8f7b53be13169b05ca.mp4?expires=1777597200&amp;key=OzB54oEHGrGzFQpLoyhzVA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리에게 목줄을 주는 것에 대한 우려와 아리스와 페리의 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../부친/facts.html">부친</a>, <a href="../사위/facts.html">사위</a>, <a href="../남극/facts.html">남극</a>, <a href="../약속/facts.html">약속</a>, <a href="../남자/facts.html">남자</a>, <a href="../인정/facts.html">인정</a>, <a href="../가족 관계/facts.html">가족 관계</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613919775" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613919775</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 쪽 부친의 경우 아리스랑 사귀는 알고 용케 어찌저찌해서 어느정도 인정을 했는데 사위 될 놈이 &quot;일생 일대의 약속과 남자가 되어 돌아오겠습니다.&quot;라고 말하면서 남극 간다고 하면 어떻게 하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 아버지와 사위 될 사람의 관계, 그리고 사위 될 사람이 남극에 간다는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../랑/facts.html">랑</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../인연캐/facts.html">인연캐</a>, <a href="../플러팅/facts.html">플러팅</a>, <a href="../고백/facts.html">고백</a>, <a href="../관계성/facts.html">관계성</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../대화/facts.html">대화</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631401545" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631401545</a></div>
+      <div class="meta-line">날짜: 2024년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이랑 페리는 사석에서도 친한가요?
+
+인연캐들은 작가한테 반하면 어떤 식으로 플러팅하나요?
+
+랑, 루루, 아리스, 싱클레어, 아일란, 페리, 카를 순으로 부탁드립니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 나름 친숙하고, 익숙한 걸로 따지면 서로 한참 익숙하죠.
+
+2. 플러팅이라...............그러니까 고백 멘트군!
+선택적으로 몇명만 보도록 하자!
+
+
+랑: ...........사랑해요.(숨을 크게 들이쉰 이후에, 눈을 마주치지 못하고 떨리는 목소리로. 장소는 아마도 조용한 숲속.)
+
+아리스: 아,아,아,아,안너,녕????
+그, 그게 있잖아...! 사실 너한테 하,하,하,하고 싶은 말이.........? 있?는데....!?
+(거의 봇치 수준으로 부끄러워하며. 그대로 냅둔다면 2분 정도는 알아서 횡설수설하다가 충동적으로 좋아한다고 말한 이후에 도망가버릴듯..........역시 장소는 방과후 학교 뒷편!)
+
+싱클레어: 좋아해..........널. 정말로. 좋아하게 되었어.(작가를 흔들림 없는 눈빛으로 바라보며. 장소는 어디든지 단둘밖에 없는 곳.)
+
+페리: 우리 사귈래요? 제가 당신을 조금, 좋아하게 된 것 같은데.
+이런 기회는 흔치 않은데 말이죠.......설마 날 걷어찰 생각은 아니겠지?(망설임 없이, 직진으로 들이받으며.....소심한 작가라면 압도되서 끌려다닐지도.......? 배경은 둘밖에 남지 않은 바나, 은은한 조명이 새어들어오는 야밤의 테라스가 아닐지.)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연 캐릭터들의 플러팅 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../로드/facts.html">로드</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../속옷/facts.html">속옷</a>, <a href="../속옷 종류/facts.html">속옷 종류</a>, <a href="../속옷 색깔/facts.html">속옷 색깔</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632295973" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632295973</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아일란, 페리, 로드, 아리스, 아냐, 에이도스가 주로 입는 속옷색깔이랑 좋아하는 속옷 종류 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그게 무슨 소리니.................갈!!!!!!!!!!
+난 속옷 종류는 뭐가 있는지도 몰라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 등장인물들의 속옷에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../랑/facts.html">랑</a>, <a href="../실버/facts.html">실버</a>, <a href="../신혼생활/facts.html">신혼생활</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632673694" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632673694</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아일란, 페리, 아리스, 랑, 실버 각각의 신혼생활 아침풍경이 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......딱 셋만 대답해주겠다! 누구를 물어보겠나 쵸붕!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 등장인물들의 신혼생활에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../애정표현/facts.html">애정표현</a>, <a href="../스킨십/facts.html">스킨십</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632673694" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632673694</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 페리, 아일란, 아리스</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 아일란: 제일 정석적인 분위기. 하지만 애정표현을 상당히 부끄러워할듯.......손만 잡아도 조금 허둥지둥할지도?
+페리: 왠지 모르겠지만 쵸붕이가 먼저 일어나서 아침을 해줘야 할 것 같다. 그리고 페리가 몰래 슥 다가와서 얼굴을 잡고 키스를 갈겨버리는..........
+아리스: 늘상 헤헤거리는 표정을 짓고다니다가 쵸붕이를 볼 때마다 스킨십을 조르지 않을까.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란, 페리, 아리스의 신혼 아침 풍경에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../아리스의 언니/facts.html">아리스의 언니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113176" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113176</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스의 언니도 문 라이트 아카데미를 다니나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음......이건 예전에 나왔던 질문인데 답이 기억이 안 나네...........아. 하지만 현재로는 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 언니가 문 라이트 아카데미에 다니는지에 대한 질문입니다. 과거에 논의되었던 질문이지만 현재는 다니지 않는다고 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../눈빛/facts.html">눈빛</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../랑/facts.html">랑</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../실버/facts.html">실버</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../얀데레/facts.html">얀데레</a>, <a href="../애정/facts.html">애정</a>, <a href="../주도권/facts.html">주도권</a>, <a href="../하와와/facts.html">하와와</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659762233" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659762233</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 연인이 된 후, 사랑해x4의 거대한 애정을 신체적 장점 눈빛으로 고스란히 담아 하트눈 띄우고 바라봤을 때
+
+랑, 싱클레어, 아리스, 실버, 아일란, 페리, 프루에늄의 반응이 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......그건 얀데레군............일단 대부분의 경우는 주도권이 쵸붕이에게 가게 되겠네요. 완벽하게 받기 어려운 정도일 테니.........
+
+하지만 똑같이 얀데레끼가 있으면 잠시 당황하다가도 금새 익숙해져서 똑같이 그런 눈으로 바라볼 수 있을지도.......? 그게 누군지는 잘 알 것이다 쵸붕.
+
+아리스는 늘 그렇듯이 완전히 하와와 상태일 테고, 아일란도 의외로 이런 부분에선 약하긴 하죠. 실버는.......아리스랑 비슷하려나.
+페리는 그나마 낫긴 한데, 주도권은 쵸붕이한테 주게 될 것 같네요. 청장님은.........글쎄요. 아직은 몰라도 된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸붕과 연인이 된 후, 애정 표현에 대한 각 캐릭터의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../재능/facts.html">재능</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법/facts.html">마법</a>, <a href="../재능 비율/facts.html">재능 비율</a>, <a href="../마법 초월/facts.html">마법 초월</a>, <a href="../오러 초월/facts.html">오러 초월</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666915575" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666915575</a></div>
+      <div class="meta-line">날짜: 2025년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저번에 아리스의 재능 비율은 오러:마법=50:50 으로 둘이 비슷하셨었는데 
+다른 qna에서는 아리스가 오러 초월은 몰라도 마법 초월에는 부정적으로 대답하셔서 살짝 애매해져서 그런데 여전히 아리스의 재능은 마법,오러 반반인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조금 더 자세히 설명하자면, 그 둘을 반반으로 써야지 제대로 개화할 수 있는 재능. 이라고 보는 게 맞겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 오러와 마법 재능 비율에 대한 질문입니다. 이전 답변과의 차이점에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../에테르/facts.html">에테르</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법/facts.html">마법</a>, <a href="../하이브리드/facts.html">하이브리드</a>, <a href="../적성/facts.html">적성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779837864" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779837864</a></div>
+      <div class="meta-line">날짜: 2025년 10월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아리스는 마법엔 재능없는데 오러 마법을 동시에 파면 초월가능성 있다는 것이 어떤식인지 궁금합니다. 아직은 서클 낮아서 에테르(5서클에 배움) 못 배우지 않나요? 아니면 마법은 곁다리, 오러 초월에 적성이 있는 식인지... 아리스가 성장했을때의 느낌이 궁금해용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 에테르는 사용하지 않읍니다. 진짜 둘 다 극성으로 같이 쓰되, 서로 융합하지 않고 섞는 것이 포인트랄까.
+예컨데 하이브리드죠. 퓨전 융합체가 아니라......즉 둘 모두에 적성이 있다고 보는 게 맞습니다. 어디에 치우지진 않워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 마법과 오러 수련, 그리고 초월 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../순애/facts.html">순애</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_781342943" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_781342943</a></div>
+      <div class="meta-line">날짜: 2025년 10월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 아리스</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>순애입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 성적 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../특이 체질/facts.html">특이 체질</a>, <a href="../듀얼코어/facts.html">듀얼코어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_781931002" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_781931002</a></div>
+      <div class="meta-line">날짜: 2025년 10월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스처럼 &#x27;반드시 듀얼코어 돌려야 성장함&#x27; 케이스가 흔한가요? 아니면 특이체질인 건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>매우 특이 체질이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스라는 특정 캐릭터의 성장 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../순애조교/facts.html">순애조교</a>, <a href="../마조/facts.html">마조</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../성경험/facts.html">성경험</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787388234" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787388234</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아리스는 아직 초월 안했고, 정신력 낮고, 성경험도 없는데, 그럼 어떻게 잘 순애조교하면 마조로 만들 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그건 직접 상상해보도록.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스를 마조로 만드는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787488991" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787488991</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>클라우디아와 아리스는 서로 잘 지낼 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 클라우디아 성격상 문제 없을 것..</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아와 아리스의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../친밀도/facts.html">친밀도</a>, <a href="../누나/facts.html">누나</a>, <a href="../애/facts.html">애</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787488991" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787488991</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스쪽이 더 궁금한 거시다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>처음엔 좀 까칠할지라도, 이쪽도 아직은 애인지라 금방 친해지고 편하게 대할 것 같네요. 나름 누나라고 막 이것저것 해주겠다고 하다가 허접한 모습 보여주는 쪽으로 흘러갈 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 성격 및 클라우디아와의 관계에 대한 질문입니다. 앞선 질문에서 클라우디아와의 관계에 대한 답변이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-62">
+    <div class="pair-header">
+      <span class="pair-num">QnA 62</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../세계여행/facts.html">세계여행</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../방학/facts.html">방학</a>, <a href="../작가 행동/facts.html">작가 행동</a>, <a href="../연재/facts.html">연재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_818638240" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_818638240</a></div>
+      <div class="meta-line">날짜: 2025년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 앗 이런 사고의 허점이...지능 - 작가 행동을 하고 말았다....눈치.................
+이러면 세계여행 같은 건 평화시대라도 평범하게 아카데미 방학때 오고 그러겠네요
+
+와근데 아카데미 방학에 아벨 랑 잘하면 아리스 선배님까지 데리고 세계일주 1달 못 참겠는걸 크르르르를ㄹ
+
+2. 오오 그런 기능도 된다니 이것도 굉장히 유용할 것 같군아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>연재해!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨과 아리스 선배의 세계일주에 대한 이야기 연재 요청.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-63">
+    <div class="pair-header">
+      <span class="pair-num">QnA 63</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../적성/facts.html">적성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_820053559" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_820053559</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아리스 뱀파이어로 만듬 혈마법 적성 높을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 혈마법과는 딱히 맞지 않을 것 같네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스를 뱀파이어로 만들었을 때 혈마법 적성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-64">
+    <div class="pair-header">
+      <span class="pair-num">QnA 64</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../랑도/facts.html">랑도</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../고난/facts.html">고난</a>, <a href="../자까/facts.html">자까</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821779787" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821779787</a></div>
+      <div class="meta-line">날짜: 2025년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 행운 EX면 정말 아~~무것도 안해도 아벨이 안죽고 랑도 안 붙잡히고 클라우디아랑 아리스도 포기안하고 그럴 수 있을까요? 
+
+빌드가 시작하자마자 한 2년 쳐박혀서 단점 극복하고 단련하고 해야할수도 있어서....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 가능하다는 거임.....원한다면 고난이 애매하게 해결되서, 나중에 나타난 자까가 구해주는 것도 그대로 할 수 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 EX 능력의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-65">
+    <div class="pair-header">
+      <span class="pair-num">QnA 65</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../블루 아카이브/facts.html">블루 아카이브</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../케이/facts.html">케이</a>, <a href="../AI/facts.html">AI</a>, <a href="../세계 멸망/facts.html">세계 멸망</a>, <a href="../에드워드/facts.html">에드워드</a>, <a href="../유실 기술/facts.html">유실 기술</a>, <a href="../자아 백업칩/facts.html">자아 백업칩</a>, <a href="../데몬 코어/facts.html">데몬 코어</a>, <a href="../인격/facts.html">인격</a>, <a href="../인격 갱생/facts.html">인격 갱생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_854424724" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_854424724</a></div>
+      <div class="meta-line">날짜: 2026년 02월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 뭔가 블루 아카이브의 아리스랑 케이 관계 같은 느낌으로 
+
+본인은 인간(내지는 세계)의 멸망을 바라지 않지만 몸을 공유하는 다른 인격 ai는 자신이 개발된 목적에 따라 세계를 멸망시키도록 이끌려 하는 걸 만들어 보고 싶은데... 이거 에드워드 씨 약화 2 + 극복 정도면 될까요?
+
+나중에 두 번째 인격 갱생시킬 것까지 감안하면?
+
+1-2. 위의 질문이 가능하다고 할 때 유실 기술의 자아 백업칩? 그거 이용해서 두 번째 인격만 백업하고 새로운 몸체 쥐여줄 수 있을까요?
+
+2. 황금기 말기의 사람들운 루시퍼가 완전히 죽은 걸로 생각했었나요? 데몬 코어까지 박살난 채로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 된다는 거시야
+1-2. 된다는 거시야잇
+
+2. 그럼요. 일단 목격자도 많았을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인격 분리 및 백업, 루시퍼의 죽음에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-66">
+    <div class="pair-header">
+      <span class="pair-num">QnA 66</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../성장/facts.html">성장</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../재능 보기/facts.html">재능 보기</a>, <a href="../감정안/facts.html">감정안</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862253542" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862253542</a></div>
+      <div class="meta-line">날짜: 2026년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오메가급 초능력으로 타인의 재능을 보는 초능력도 만들 수 있나요?
+아리스나 클라우디아처럼 초월에 이를 인재인지, 어떤 이능에 재능을 지녔고, 어떤 방식으로 성장해야 효과적인지 볼 수 있는 감정안 같은 능력이도 초능 조율 계열로 만들 수 있을지 궁금해졌어오</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흥미로운 초능이구나
+된다는 거시야...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 초능력의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-67">
+    <div class="pair-header">
+      <span class="pair-num">QnA 67</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인연 캐릭터/facts.html">인연 캐릭터</a>, <a href="../머리 세 개/facts.html">머리 세 개</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668725265" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668725265</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 머리가 세개라는 아리스 언니도 인연캐 예정 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무 무슨...........그게 무슨 소리니..................?
+........아. 그러니까 진짜 머리가 세 개가 아니군아. 깜짝아.....아직은 없워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스 언니가 인연 캐릭터로 등장할 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-68">
+    <div class="pair-header">
+      <span class="pair-num">QnA 68</span>
+      <div class="tags">태그: <a href="../하렘/facts.html">하렘</a>, <a href="../매력/facts.html">매력</a>, <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a>, <a href="../덮치기/facts.html">덮치기</a>, <a href="../딸/facts.html">딸</a>, <a href="../도둑/facts.html">도둑</a>, <a href="../생사결/facts.html">생사결</a>, <a href="../취향/facts.html">취향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668725265" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668725265</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 파르도 후작은, 아리스와 아리스 언니가 하렘 만든 작가의 연인들이 됐는데, 맺어진 계기가 둘이 작가를 덮쳐서 맺어진거면, 딸 둘이나 데려간 도둑놈인데 그 계기가 자기 딸들이 덮친거면 어떻게 반응함? 생사결 신청?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 음.........당황이죠. 얘가 그렇게 매력이 있나??? 요즘 애들 취향이 이래??? 같은 느낌에 가까울듯.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작의 반응에 대한 질문입니다. 아리스와 아리스 언니가 작가와 맺어진 계기에 대한 가정을 포함합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-69">
+    <div class="pair-header">
+      <span class="pair-num">QnA 69</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../전직/facts.html">전직</a>, <a href="../검/facts.html">검</a>, <a href="../한손검/facts.html">한손검</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_672677164" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_672677164</a></div>
+      <div class="meta-line">날짜: 2025년 03월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아리스는 마검사의 재능이 있다 하였는데, 마검사 전직 시 아리스가 사용하는 검의 종류는 무엇인가요? 그리고 어떤 오러 어빌리티를 개화하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 한손검일 겁니다. 어빌리티는.....사실 아직은 열려 있다고 봐도 좋아요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 전직에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-70">
+    <div class="pair-header">
+      <span class="pair-num">QnA 70</span>
+      <div class="tags">태그: <a href="../하렘/facts.html">하렘</a>, <a href="../질투/facts.html">질투</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../독점욕/facts.html">독점욕</a>, <a href="../애정표현/facts.html">애정표현</a>, <a href="../반응/facts.html">반응</a>, <a href="../사랑/facts.html">사랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686953781" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686953781</a></div>
+      <div class="meta-line">날짜: 2025년 04월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아리스는 작가가 하렘을 만들어서 삐져도 애정표현하면 바로 풀려버리고 헤실헤실 웃는다고 했었는데
+
+만약 아일란, 페리, 티아매트, 프루에늄, 싱클레어가 작가의 하렘연인이 된다면 각각 삐지거나 질투하거나 독점욕을 어떻게 드러낼지, 작가가 식은땀 흘리면서 열심히 풀어주려 노력하면 어떻게 반응할지, 삐진 상황에서 진심을 가득 담아 사랑한다고 하면 어떻게 반응할지 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 반응에 대해서는 말했으니 현재는 넘기는 걸로...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 하렘 연인들에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-71">
+    <div class="pair-header">
+      <span class="pair-num">QnA 71</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../야한 이벤트/facts.html">야한 이벤트</a>, <a href="../승부복/facts.html">승부복</a>, <a href="../마이크로 비키니/facts.html">마이크로 비키니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709677207" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709677207</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란/페리/프루에늄/티아매트/아리스는, 작가의 생일같은 특별한 날 뭔가 야한 이벤트를 한다면
+
+각각 어떤 이벤트를 해줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 또한 현재 시점에선 상상하기 나름이 아닐까 싶음..................
+
+일단 저어는 승부복을 입는 게 떠오르네오. 일단 티아메트는 마이크로 비키니가 어울릴 것 같군아......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW SSS 찍은 작가와 연인이 되고, 자기 연인이 엄청나게 야한걸 좋아하는 변태라는걸 알고있을 때, 각 캐릭터가 어떤 이벤트를 해줄지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-72">
+    <div class="pair-header">
+      <span class="pair-num">QnA 72</span>
+      <div class="tags">태그: <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../승부속옷/facts.html">승부속옷</a>, <a href="../메이드복/facts.html">메이드복</a>, <a href="../알몸/facts.html">알몸</a>, <a href="../수건/facts.html">수건</a>, <a href="../부끄러움/facts.html">부끄러움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709677207" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709677207</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>프루에늄은 검고 반투명하고 구멍숭숭 뚫린 승부속옷 입을것같고
+
+아리스는 귀족이니까 메이드복같은거?
+
+아일란은... 얘는 진짜 모르겠다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란은 그냥 말없이 침대에 눕힌 다음에 씻고 나와서 알몸에 수건만 두른 채 엄청 부끄러워하면서 나올 겁니다
+헤으응 제일검 눈나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프루에늄과 아리스의 예상 이벤트에 대한 질문에 이어, 아일란이 어떤 야한 이벤트를 해줄지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-73">
+    <div class="pair-header">
+      <span class="pair-num">QnA 73</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../애정 표현/facts.html">애정 표현</a>, <a href="../반응/facts.html">반응</a>, <a href="../친밀도/facts.html">친밀도</a>, <a href="../스킨십/facts.html">스킨십</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../유혹/facts.html">유혹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709776751" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709776751</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란, 아벨, 아리스, 싱클레어, 로프트의 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란의 경우: 그만하라고 하다가 친밀한 관계라면 그냥 한숨 쉬면서 냅두기로 함........아마 뚱한 표정으로 들려 있지 않을지
+아벨의 경우: 애정 표현이라 좋아합니다. 순수하게 기뻐할듯
+아리스의 경우: 부끄러워하지만, 내심 좋아합니다. 스킨십이라 얼굴을 꽤나 붉힐듯.......
+싱클레어의 경우: 역시 이쪽도 좋아하겠지만, 이쪽은 이후엔 자기가 들어서 둥가둥가해주려고 할듯........
+로프트의 경우: &quot;와 이건 날 유혹하는 건가.....?&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비행기 놀이에 대한 다섯 캐릭터의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-74">
+    <div class="pair-header">
+      <span class="pair-num">QnA 74</span>
+      <div class="tags">태그: <a href="../후작/facts.html">후작</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../장녀/facts.html">장녀</a>, <a href="../고위직/facts.html">고위직</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711913037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711913037</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>후작님의 최애 따님은. 아리스 / 장녀</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자기 일을 하긴 하죠.......마법 부분 총괄급으로 고위직이고...........근데 잡혀사는 건 맞다..............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 후작의 딸에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-75">
+    <div class="pair-header">
+      <span class="pair-num">QnA 75</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../음식/facts.html">음식</a>, <a href="../선호/facts.html">선호</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711913037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711913037</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 선호하는 음식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이것도 1번인가 2번에 답한 적이 있는데 기억이 안 나잔아...
+요건 직접 가서 보시는 게 오류 안 날듯</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 좋아하는 음식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-76">
+    <div class="pair-header">
+      <span class="pair-num">QnA 76</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../순애물/facts.html">순애물</a>, <a href="../쵸전생/facts.html">쵸전생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711913037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711913037</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전 왜 이렇게 아리스라는 캐릭터가 좋을까요… 당신이 책임져.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스가 좋다니 쵸전생해서 순애물이나 찍어오거라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스라는 캐릭터에 대한 애정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-77">
+    <div class="pair-header">
+      <span class="pair-num">QnA 77</span>
+      <div class="tags">태그: <a href="../후작/facts.html">후작</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../평가/facts.html">평가</a>, <a href="../소꿉친구/facts.html">소꿉친구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711913037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711913037</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>후작은 아리스와 결혼 후에도 쵸붕이에 대한 평가가 박할지…? 물론 소꿉친구 출신이면 다르겠지만…?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>결혼하면 오히려 몹쓸놈 취급하면서도 잘 해줄 겁니다.
+아리스 잘 지켜주면 평가 수직 상승</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와의 결혼 후 후작의 태도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-78">
+    <div class="pair-header">
+      <span class="pair-num">QnA 78</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../감자튀김/facts.html">감자튀김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711913037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711913037</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스&lt;&lt; 감튀좋아한대요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스가 좋아한대요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 좋아하는 음식에 대한 정보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-79">
+    <div class="pair-header">
+      <span class="pair-num">QnA 79</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../비현현 세계관/facts.html">비현현 세계관</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법/facts.html">마법</a>, <a href="../재능/facts.html">재능</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723586810" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723586810</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3 아리스는 마법 재능은 애매하지만 마검사로서는 초월의 문을 두들길 정도인데, 비현현 세계관에서 초월은 단일 이능으로만 가능하잖아요?
+
+그렇다면 사실상 오러 위주 소드마스터로 초월 직전까지 가서 마법은 보조용인건지, 아니면 무언가 오러의 재능이 시너지?로 마법 재능도 상승시키는 건지 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 둘 모두 같이 쓴다는 느낌일 텐데, 초월은 단일 이능으로만 가능하지 않습니다. 아일란만 봐도 무공과 무술 모두 초월에 닿아 있는걸? 대신 그만큼 단일 이능 하나의 깊이는 얕긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 마검사 능력과 초월 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-80">
+    <div class="pair-header">
+      <span class="pair-num">QnA 80</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 성장/facts.html">마법 성장</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_724208669" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_724208669</a></div>
+      <div class="meta-line">날짜: 2025년 06월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아리스가 마법이 3서클에서 막혀서 성장을 못하고 있는데, 오러 익혔다고 마법까지 더 성장이 가능해지는 이유는 무엇때문?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그야 아리스에게 어울리는 길은 마검사니까!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 마법 성장 정체와 오러 습득의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-81">
+    <div class="pair-header">
+      <span class="pair-num">QnA 81</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../할머니/facts.html">할머니</a>, <a href="../할아버지/facts.html">할아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_747509705" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_747509705</a></div>
+      <div class="meta-line">날짜: 2025년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스네 할머니 할아버지는 엘븐하임에 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>열려 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 조부모님에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-82">
+    <div class="pair-header">
+      <span class="pair-num">QnA 82</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인물/facts.html">인물</a>, <a href="../QnA/facts.html">QnA</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_757425653" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_757425653</a></div>
+      <div class="meta-line">날짜: 2025년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3) 아리스 누나는 뭐하는 사람인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1/2/3. 사실 여기까진 거진 열려 있다고 봐도 좋답니다. 기본적인 정보는 QnA 1~3을 찾으면 나올 테지만, 이 외엔 지금 답한다 해도 나중에 설정 변경이 생길 가능성이 높네오.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스 누나의 정체에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-83">
+    <div class="pair-header">
+      <span class="pair-num">QnA 83</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../기억 보존/facts.html">기억 보존</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법/facts.html">마법</a>, <a href="../그랜드마스터/facts.html">그랜드마스터</a>, <a href="../9서클 마검사/facts.html">9서클 마검사</a>, <a href="../환생/facts.html">환생</a>, <a href="../조기 입학/facts.html">조기 입학</a>, <a href="../530기/facts.html">530기</a>, <a href="../531기/facts.html">531기</a>, <a href="../미션 클리어/facts.html">미션 클리어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758030531" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758030531</a></div>
+      <div class="meta-line">날짜: 2025년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스가 오러와 마법을 같이 쓰는 빌드를 타면 초월의 가능성이 있다고 하는데
+이게 오러로 그랜드마스터를 찍는 것? 아니면 근접전에 특화된 9서클 마검사 루트를 타는 것?
+설마 그마9서클 이중초월은 아닐테고.....
+그리고 환생하고 기억보존-조기입학으로 531기가 아니라 530기로 입학해서 아리스와 동급생이 되어도 미션 클리어로 쳐줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 둘 중 하나입니다.
+
+2. 사실 그 정도야 상관은 없워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 빌드업과 입학 시기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-84">
+    <div class="pair-header">
+      <span class="pair-num">QnA 84</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../조화/facts.html">조화</a>, <a href="../템포/facts.html">템포</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758119567" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758119567</a></div>
+      <div class="meta-line">날짜: 2025년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스는 오러 어빌리티를 각성한다면 어떤 어빌리티가 발현됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 역시나 열려 있는 부분이지만......만약 상상해본다면 글쎄. &#x27;융합&#x27;? &#x27;조화&#x27; 같은 것일 수도 있고......어쩌면 &#x27;템포&#x27; 같은 것일지도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 오러 어빌리티 각성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-85">
+    <div class="pair-header">
+      <span class="pair-num">QnA 85</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../오러/facts.html">오러</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758399327" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758399327</a></div>
+      <div class="meta-line">날짜: 2025년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스는 마검사의 재능이 있는데
+
+마법 쪽의 재능이 더 큼? 아니면 오러 쪽의 재능이 더 큼?
+
+비슷비슷함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 굳이 구분할 필요가 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 재능(마법 vs 오러)에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-86">
+    <div class="pair-header">
+      <span class="pair-num">QnA 86</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인연/facts.html">인연</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../후작가/facts.html">후작가</a>, <a href="../이중 신분/facts.html">이중 신분</a>, <a href="../불법/facts.html">불법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766568652" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766568652</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 아리스 인연을 보다 깨달은 건데, 아카데미 재학 중에 해결사 활동을 하는 것도 공식적으로 가능하고 권장되는 일인가요?
+아니면 조급해진 아리스가 후작가 힘이나 돈으로 후려치기로 몰래 이중신분으로 활동하는 것인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후작가한테도 비밀로 하고 있는 것이랍니다. 불법이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 활동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-87">
+    <div class="pair-header">
+      <span class="pair-num">QnA 87</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인연/facts.html">인연</a>, <a href="../파르도 후작가/facts.html">파르도 후작가</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../서클/facts.html">서클</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557477405" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557477405</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 인연에서 언급된 파르도 후작가가 마법 명문가라고 적혀있는데 그럼 후작이나 가문 내 최강의 마법사는 몇서클쯤 되나요?
+혹시 20명의 초월자들 중 한사람?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아닙니다. 8서클 마법사가 있어서 그래요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작가의 마법사 서클에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-88">
+    <div class="pair-header">
+      <span class="pair-num">QnA 88</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../교육/facts.html">교육</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558643525" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558643525</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 생사경과 세계의 깨달음을 찍고 난 다음에 인연탭에 있는 아리스를 교육한다면 최저 및 최고점이 어디인지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아리스는 오러쪽이라.......무공이 아닙니다. 아마 큰 의미가 없지 않을까 싶습니다............
+오러 기준으로 말씀드리자면, 아리스의 잠재력은 마스터 상위급 정도고, 실전 경험과 여러 기연, 노력이 더해지면 초월의 문을 두드려볼만 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생사경과 세계의 깨달음 이후 아리스의 교육 가능성과 잠재력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-89">
+    <div class="pair-header">
+      <span class="pair-num">QnA 89</span>
+      <div class="tags">태그: <a href="../세계의 깨달음/facts.html">세계의 깨달음</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../논검/facts.html">논검</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558643525" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558643525</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 세계의 깨달음을 가진 상태에서 아일란과 논검이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 논검만 따진다면 안 될 것도 없지만, 아리스가 뭘 할 수나 있을지......그냥 1초만에 나가떨어지지 않을까요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계의 깨달음 상태에서 아리스와 아일란의 논검 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-90">
+    <div class="pair-header">
+      <span class="pair-num">QnA 90</span>
+      <div class="tags">태그: <a href="../아일렌/facts.html">아일렌</a>, <a href="../월영/facts.html">월영</a>, <a href="../랑/facts.html">랑</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../이상형/facts.html">이상형</a>, <a href="../인연/facts.html">인연</a>, <a href="../관계/facts.html">관계</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../성향/facts.html">성향</a>, <a href="../외모/facts.html">외모</a>, <a href="../공략 난이도/facts.html">공략 난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563771001" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563771001</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일렌의 경우 외모보다는 성향을 이상형으로 본다고 했는데 인연탭에 언급된 월영, 랑, 싱클레어, 아리스의 경우 이상형이 어찌 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 월영: 자신을 신분이 아닌 그대로 바라봐주는 자상한 스타일.
+
+랑: 이쪽은 기본적으로 외로운 + 친인들에게 모두 버림받았기 때문에 정을 주고 잘 대해준다면 공략 난이도 최하.....
+
+싱클레어: 그런 거 눈에 안 들어옴. 원래도 연애에 관심 X였음......
+
+아리스: 얘는 단짝 친구한테 사랑에 빠질 상입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일렌의 이상형에 대한 질문에 이어, 다른 인연 캐릭터들의 이상형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-91">
+    <div class="pair-header">
+      <span class="pair-num">QnA 91</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../마법 경지/facts.html">마법 경지</a>, <a href="../실전/facts.html">실전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563823267" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563823267</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스의 경우 설명문에서 몰래 해결사 활동을 한다고 나와있는데 마법 경지를 높이기 위한 실전인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 해결사 활동 동기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-92">
+    <div class="pair-header">
+      <span class="pair-num">QnA 92</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../성장/facts.html">성장</a>, <a href="../이능/facts.html">이능</a>, <a href="../마력 사용 비율/facts.html">마력 사용 비율</a>, <a href="../이데아 주민/facts.html">이데아 주민</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../적성/facts.html">적성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_565010404" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_565010404</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 여러 이능을 다룰 때는 마력의 사용 비율을 정하고 시작한다고 했는데 그럼 다른 이데아 주민은 이능마다 사용 가능한 마력 종류가 날 때부터 정해져 있는 건가요?
+그렇다면 아리스가 마검사에 적성이 있는 것도 어느 정도 연관이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨! 성장 과정에서 확립되어 오는 겁니다. 쵸붕이는 몸을 만드는 중이니까 예외적으로 비율을 만드는 것이고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능과 마력 사용 비율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-93">
+    <div class="pair-header">
+      <span class="pair-num">QnA 93</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../성장/facts.html">성장</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../마법/facts.html">마법</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../능력/facts.html">능력</a>, <a href="../진심/facts.html">진심</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565072482" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565072482</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스가 마법을 쭉 밀고나간다면 어느수준에서 정체되나요?
+
+아리스 본인은 마법을 좋아하고 마법사로 대성하는것에 진심인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 지금도 막혔고, 뚫는다고 해도 7서클에서 막힐 겁니다.
+
+진심이지만 이는 기대에 부응하고, 강해지기 위한 수단으로써입니다.
+물론 마법에 대한 애정도 있지만요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-94">
+    <div class="pair-header">
+      <span class="pair-num">QnA 94</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../열정/facts.html">열정</a>, <a href="../마력/facts.html">마력</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../마법/facts.html">마법</a>, <a href="../가문/facts.html">가문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565072482" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565072482</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 도와준다면 초월에 이를 가능성도 있을까요?
+
+가문의 기대나 이런 외적인 요소를 제외한다면 아리스의 마법에 대한 열정은 어느정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 순수 마법으로요....? 가능성은 존재하죠....뭐.
+
+2. 아. 딱히 외압이나 눈치 때문에 그러는 게 아니라. 순수한 본인의 의지에 가깝습니다.
+열정은 아주 높죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 마법 성장 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-95">
+    <div class="pair-header">
+      <span class="pair-num">QnA 95</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../교육 천재/facts.html">교육 천재</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../성장 가능성/facts.html">성장 가능성</a>, <a href="../빈유/facts.html">빈유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565072482" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565072482</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9서클 초월에 이른 작가가 교육 천재를 달고 붙어도 가망이 없나요?
+
+그리고 아리스가 빈유?인걸로 알고있는데 언니처럼 성장할 가능성은 0인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가망이라기 보다는 그냥 초월이라는 것 자체가 아주 아주 아주 힘들어서 그렇습니다.
+가능성이 없는 것은 아니지만 아주 어려울 거라는 거죠. 어떤 이야기를 상상하냐에 따라 될 수도 안 될 수도 있다는 뜻입니다.
+
+2. 아하.........그거야 뭐. 아직 20살이니까 더 성장할 수도 있죠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 초월 가능성과 외형 변화 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-96">
+    <div class="pair-header">
+      <span class="pair-num">QnA 96</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a>, <a href="../연애감정/facts.html">연애감정</a>, <a href="../샷건/facts.html">샷건</a>, <a href="../마법 샷건/facts.html">마법 샷건</a>, <a href="../딸바보/facts.html">딸바보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565072482" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565072482</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스가 작가에게 연애감정 가지게 되면 딸바보인 어느분께서 샷건들고 찾아오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 마법 샷건을 들고 찾아옵니다. 입에 하나, 양손에 두 개 해서 삼도류로.......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-97">
+    <div class="pair-header">
+      <span class="pair-num">QnA 97</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a>, <a href="../감정/facts.html">감정</a>, <a href="../딸/facts.html">딸</a>, <a href="../화/facts.html">화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565072482" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565072482</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어...작가는 아리스한테 아무런 감정이 없는데도요?
+
+아니지 오히려 그러면 내 딸이 어디가 부족해서? 하고 화내려나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확하네요. 그냥 닥치고 죄송하다고 하는 게 살길이랍니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가와 아리스의 관계에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-98">
+    <div class="pair-header">
+      <span class="pair-num">QnA 98</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../화계/facts.html">화계</a>, <a href="../수계/facts.html">수계</a>, <a href="../4서클/facts.html">4서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565072482" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565072482</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 그럼 자기 아버지 따라서 화계나 수계 4서클인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 마법 숙련도에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-99">
+    <div class="pair-header">
+      <span class="pair-num">QnA 99</span>
+      <div class="tags">태그: <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../유하연/facts.html">유하연</a>, <a href="../루루/facts.html">루루</a>, <a href="../실버/facts.html">실버</a>, <a href="../켄/facts.html">켄</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../카를/facts.html">카를</a>, <a href="../나니아/facts.html">나니아</a>, <a href="../월영/facts.html">월영</a>, <a href="../네버랜드 가주/facts.html">네버랜드 가주</a>, <a href="../요리/facts.html">요리</a>, <a href="../취향/facts.html">취향</a>, <a href="../음식/facts.html">음식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565215593" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565215593</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>클라우디아, 유하연, 루루, 실버, 켄, 아리스, 카를, 나니아, 월영, 네버랜드 가주(이쪽은 피같긴 한데)는 선호하는 요리 취향이 무엇인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>클라우디아- 갓 만든 빵.
+하연이- 훈제 오리
+루루- 샐러드!
+실버- 초콜릿
+아리스- 감자튀김
+켄- 호박 파이
+카를- 치킨
+나니아- 호밀빵
+월영- 녹차
+네버랜드- 푸딩
+입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 캐릭터들의 음식 취향을 묻는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-100">
+    <div class="pair-header">
+      <span class="pair-num">QnA 100</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../감자튀김/facts.html">감자튀김</a>, <a href="../과거/facts.html">과거</a>, <a href="../음식/facts.html">음식</a>, <a href="../기원/facts.html">기원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566980643" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566980643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스가 좋아하는 음식에 감자튀김이라고 했는데 무슨 사연이 있는건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어릴 적에 그런 일이 있었습니다. 맨날 &#x27;귀족적&#x27;인 음식만 먹다가, 밖에 있는 패스트 푸드점에 파는 갓튀긴 감자튀김을 먹었는데.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 음식 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-101">
+    <div class="pair-header">
+      <span class="pair-num">QnA 101</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../530기/facts.html">530기</a>, <a href="../531기/facts.html">531기</a>, <a href="../월반/facts.html">월반</a>, <a href="../오타/facts.html">오타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566980643" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566980643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 쵸아에서 아리스는 아카데미아 530기 입학생으로 되어있는데 미션을 보면 작가는 531기 입학인 것은 오타 같은건 아니죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 센빠이입니다! 근데 뭐.......어차피 아리스는 1년 월반한 친구라, 동갑일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 학년 설정에 대한 질문입니다. 게임 내 설정 오류 가능성에 대한 질문.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-102">
+    <div class="pair-header">
+      <span class="pair-num">QnA 102</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 비율/facts.html">마법 비율</a>, <a href="../오러 비율/facts.html">오러 비율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_566992057" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_566992057</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 설명문에 보면 오러와 마법을 병행하는 것에 재능이 있다고 나오는데 이때 마법과 오러 비율이 몇대 몇인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5:5!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-103">
+    <div class="pair-header">
+      <span class="pair-num">QnA 103</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../소드마스터/facts.html">소드마스터</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567169419" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567169419</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 질문으로 아리스가 오러를 동시 병행한다면 비율이 5:5라고 하셨었는데 각각 5서클 마법사와 소드마스터 경지인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨.....소드 마스터와 동급인 마법사는 7~8서클입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 오러를 동시 병행할 때 마법사 서클과 소드마스터 경지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-104">
+    <div class="pair-header">
+      <span class="pair-num">QnA 104</span>
+      <div class="tags">태그: <a href="../차이/facts.html">차이</a>, <a href="../후작/facts.html">후작</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../경계/facts.html">경계</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568296261" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568296261</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 후작님은 쵸붕이가 여캐여도 경계하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇다면야 오히려 잘 대해줄듯......&#x27;우리 아리스 친구니? 어 그래그래 어서 들어와! 차라도 줄까?&#x27;라면서요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-105">
+    <div class="pair-header">
+      <span class="pair-num">QnA 105</span>
+      <div class="tags">태그: <a href="../파르도 후작가/facts.html">파르도 후작가</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../호감도/facts.html">호감도</a>, <a href="../사위/facts.html">사위</a>, <a href="../빈사/facts.html">빈사</a>, <a href="../대사/facts.html">대사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568298394" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568298394</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>파르도 후작가에 대한 질문인데 사위로 들어온 작가 쵸붕이가 아리스 지키다가 거의 빈사 상태에 빠지면, 호감 점수 얼마나 높아지나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약간 이런 대사를 치실 것 같습니다.
+&#x27;빌어먹을 놈. 제법 남자다운 상판떼기를 하는군.&#x27;
+
+그리고 호감 점수가 +25000점?</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-106">
+    <div class="pair-header">
+      <span class="pair-num">QnA 106</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../성격/facts.html">성격</a>, <a href="../바람둥이/facts.html">바람둥이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568585734" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568585734</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>실수로 제가 아리스를 뺴먹었구먼요
+아리스는 어떻습니까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아리스: 못된 바람둥이! 최악이야! 라고 하지만 결국 사랑한다면 자기가 헤롱거리는 성격이 됨</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 아리스를 빠뜨린 것에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-107">
+    <div class="pair-header">
+      <span class="pair-num">QnA 107</span>
+      <div class="tags">태그: <a href="../파르도 가/facts.html">파르도 가</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../4대원소 마법/facts.html">4대원소 마법</a>, <a href="../주문 목록/facts.html">주문 목록</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568982888" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568982888</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>파르도 가의 경우 4대원소 마법이 전공이라고 하셨는데 아리스의 경우는 주문 목록에 뭐가 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비슷합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 가의 마법 전공에 대한 질문에 이어, 아리스의 주문 목록에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-108">
+    <div class="pair-header">
+      <span class="pair-num">QnA 108</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../경호/facts.html">경호</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569029973" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569029973</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스의 경우 외출이나 하교시에 경호가 붙어 다니나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230511sac/70c905bb9d02a83d9808c4895e8b5927584ceb3253759e020cd86582874b568e.mp4?expires=1777597200&amp;key=WHj86E-ZWQbiit32BW2cTQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 안전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-109">
+    <div class="pair-header">
+      <span class="pair-num">QnA 109</span>
+      <div class="tags">태그: <a href="../월반/facts.html">월반</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569487306" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569487306</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음. 아리스하고는 학년이 다른데 엮이기가 힘들겠네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>월반 하시면 됩니다! 그게 재밌는 부분이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 학년이 다른 주인공이 엮이는 것에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-110">
+    <div class="pair-header">
+      <span class="pair-num">QnA 110</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../오러/facts.html">오러</a>, <a href="../파르도 후작가/facts.html">파르도 후작가</a>, <a href="../경지/facts.html">경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569915670" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569915670</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>파르도 후작가 식구들은 아리스가 오러를 익혀도 오히려 좋아한다고 하셨었는데 경지 정체에 대해서도 별말 안하는 쪽인가요?
+그냥 아리스 혼자서만 고민하는 편인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>경지 정체....가 뭔가요? 일단 당연히 조언도 해줍니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 오러 습득과 경지 정체에 대한 파르도 후작가의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

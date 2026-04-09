@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>생명체</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>생명체</h1>
+
+<div class="total">총 QnA 수: 34</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../빛이 있으라/facts.html">빛이 있으라</a>, <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../기적/facts.html">기적</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581006909" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581006909</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 설명이 부족했네요. 서술 개변과 빛이 함께하는 기적으로 몸을 견딜 수 있게 한다고 가정했을 때, 빛이 있으라가 괴이나 생명체를 상대로 어느정도 수준선까지인지 알고싶었습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 그거 대단하죠. 대상이 괴이라면 화염 방사기를 솜에 쏘는 그런 느낌일지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;빛이 있으라&#x27; 능력의 괴이나 생명체에 대한 위력에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../데몬 코어/facts.html">데몬 코어</a>, <a href="../마나/facts.html">마나</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../침식/facts.html">침식</a>, <a href="../알/facts.html">알</a>, <a href="../에이리언/facts.html">에이리언</a>, <a href="../죽음/facts.html">죽음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581006909" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581006909</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.데몬 코어를 살아있는 생명체에게 박은 상태로 마나를 주입시키면, 대상에게 영향이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 그냥 데몬 코어가 알로 변할 겁니다. 딱히 대상의 몸이 침식 당하고 그렇지는 않고, 그냥 에이리언마냥 상대가 죽고 말 것 같은데............이거 외에는 놀랍게도 아무 일도 일어나지 않았다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;데몬 코어&#x27;를 생명체에 이식하고 마나를 주입했을 때의 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../카데바/facts.html">카데바</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../일체화/facts.html">일체화</a>, <a href="../거대 시체/facts.html">거대 시체</a>, <a href="../기생충/facts.html">기생충</a>, <a href="../육신 통제/facts.html">육신 통제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584862635" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584862635</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 정령술의 개조나 흑마법을 이용해서 흑마탑과 생명체를 일체화 할 수 있을까요? 카데바로 거대 시체를 건물에 엮어주고, 기생충 같은 생명체로 그 육신을 통제하는 방식으로.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순히 그렇게 한다면, 그냥 거대한 시체 탑을 만든 거지, 일체화는 아닌 느낌......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑과 생명체를 일체화하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../상처/facts.html">상처</a>, <a href="../섭취/facts.html">섭취</a>, <a href="../부위 절단/facts.html">부위 절단</a>, <a href="../심연의 아가리/facts.html">심연의 아가리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584991602" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584991602</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 생명체에 상처를 냈을 경우, 생명체에 입힌 상처를 본인이 &#x27;먹은 것&#x27;으로 취급하는 오러 어빌리티를 만들어도 되나요? 또한 생명체의 완전히 부위를 잘라내었을 때 그 부위를 본인이 &#x27;먹은 것&#x27;으로 취급해도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 네 됩니다. 실제로 입으로 들어가는 거면 되지 않을까요? 검격에 검은 그림자가 일렁이는데, 이게 진짜 입으로 통하는 거죠. 심연의 아가리 이런 느낌......멋있잔아!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 제작에 대한 질문입니다. &#x27;먹는 것&#x27;으로 취급하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../행성/facts.html">행성</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../이데야/facts.html">이데야</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600158751" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600158751</a></div>
+      <div class="meta-line">날짜: 2024년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.이데야밖의 행성에는 생명체가있나오?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그런 건 없다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데야 외부 행성의 생명체 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../공생고리/facts.html">공생고리</a>, <a href="../부활/facts.html">부활</a>, <a href="../격/facts.html">격</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604126116" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604126116</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 공생고리의 &#x27;격을 감당할 수 있는 생명체&#x27;의 격은 어느 정도인가요? 작가가 초월자라면 초월격의 생명체 없이는 부활이 불가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그렇습니다. 동격의 생물체가 하나 있거나, 최소한 그보다 약간 낮은 격의 생명체가 많이 있어야 함.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공생고리의 격과 부활 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../복속/facts.html">복속</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 부여/facts.html">능력 부여</a>, <a href="../능력 공유/facts.html">능력 공유</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616716238" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616716238</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸아내에서는 없긴 한데 정령술로 시전자의 능력을 부여하는 게 아니라 복속시킨 생명체의 능력을 가져오거나 공유받는 것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸아 내에 없으면 열이면 다섯 이상은 안 된다는 뜻이다 휴먼! 특히 없는 이능은 더더욱.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸아 세계관의 이능력 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../유실기술/facts.html">유실기술</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../기계몸/facts.html">기계몸</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_619753595" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_619753595</a></div>
+      <div class="meta-line">날짜: 2024년 11월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오토마톤 육체개조 유실기술에 기계몸을 생명체 취급해준느게 있는데
+이거 자기 자신한테 정령술도 적용 가능합니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤 육체개조 유실기술과 정령술 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623793680" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623793680</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 세계수의 껍질은 개조의 대상이 될 수 있는 생명체에 해당하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 생명체가 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수의 껍질이 개조 가능한 생명체인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633271300" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633271300</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령왕은 정신 스탯 몇 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>괴이와 비슷하게 정신 스탯이 없다고 보시면 됩니다. 애초에 일반적인 생명체와는 궤가 다르니 말이죠. 다만 괴이와 그 맥락까지 같은 것은 아니랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕의 정신 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../자아/facts.html">자아</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636835946" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636835946</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 괴이가 언데드도 살아있는 생명들이랑
+똑같이 취급하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 얘네 입장에선 좀 덜 밉긴 할 텐데, 결론적으로는 비슷하게 볼 수도 있습니다. 그러니까 자아가 있는 언데드라면.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이가 언데드를 어떻게 취급하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../처형/facts.html">처형</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능 불안정/facts.html">이능 불안정</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../인명피해/facts.html">인명피해</a>, <a href="../능력/facts.html">능력</a>, <a href="../완전한 제압/facts.html">완전한 제압</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649759494" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649759494</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이능 불안정 단점이 처형을 이용해 우회하는건 올바른 접근법이라 하셨는데 그럼 처형의 대상(완벽한 완전한 제압의 대상)을 모든 생명체로 지정하면 인명피해는 안낼 수 있는겁니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>범위 내의 모든 생명체를 처형의 대상으로 지정할 수 있는 압도적인 능력이 있고, 이능 불안정으로 이능이 캔슬되지 않는 식이라면 충분히</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 불안정 능력의 활용과 처형 능력의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../은총/facts.html">은총</a>, <a href="../그림자 분신술/facts.html">그림자 분신술</a>, <a href="../마수화/facts.html">마수화</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../열화이능/facts.html">열화이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651719682" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651719682</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.그림자에 제2인격 찍어서 생명체로 만들고 은총으로 열화이능부여하고 그림자 분신술까지 찍으면 열화이능+@로 가산되서 더쌔지나요? 예)그림자 생물에 열화마수화부여하고 그림자분신으로 마수화 2번하기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 핫하 그건 동물 생명체 판정이 아니다. 인격체임.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자에 제2인격을 부여하고 은총과 그림자 분신술을 함께 사용했을 때의 효과에 대한 질문입니다. &#x27;열화이능&#x27;과 &#x27;마수화&#x27; 등의 용어가 사용되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../투사/facts.html">투사</a>, <a href="../은총/facts.html">은총</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../이능 부여/facts.html">이능 부여</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651719682" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651719682</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.그림자에 제2인격찍으면 생명체 취급이라고했는데
+투사로 그림자를 2개로 쪼개면 각각 다른생명체 취급인가요?
+은총으로 각각 다른 이능부여가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 핫하 당연히 아니지.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자를 쪼개서 각각 다른 생명체로 취급할 수 있는지, 그리고 은총을 부여할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 정령술로 만든 생명체가 생성하는 마력을 공유 가능했던가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에이 따로 능력이 없으면 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 생명체 마력 공유 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../복속/facts.html">복속</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../군체의식/facts.html">군체의식</a>, <a href="../스타크래프트/facts.html">스타크래프트</a>, <a href="../저그/facts.html">저그</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../군채의식/facts.html">군채의식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776263460" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776263460</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. [작가 -----&gt; 정령술로 복속시킨 생명체들의 군채의식] 이런 식으로 스타크래프의 저그에 가까운 군체의식을 형성 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되죠. 그걸 상정했습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가가 정령술로 복속시킨 생명체들의 군체의식 형성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../대라멸공/facts.html">대라멸공</a>, <a href="../인간형/facts.html">인간형</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_808701044" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_808701044</a></div>
+      <div class="meta-line">날짜: 2025년 11월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 무공 대라멸공이 사람을 죽이는데 특화되어있는데 인간형이 아닌 생명체를 죽일때도 쓸만한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무래도 전문 분야는 아닌 거시야....그치만 충분히 쓸만할 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername* 님이 질문한 무공 대라멸공의 활용 범위에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../고위 언데드/facts.html">고위 언데드</a>, <a href="../재료/facts.html">재료</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../시체/facts.html">시체</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../격/facts.html">격</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821189331" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821189331</a></div>
+      <div class="meta-line">날짜: 2025년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 고위 언데드의 재료는 대충 어떤 것들인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 제일 직관적으로는....상응하는 격과 능력을 가진 생명체의 시체. 이게 제일 중요하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 고위 언데드 제작에 필요한 재료에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 잠깐.........이게 뭐야? 1년 반 동안 신체 능력이라고 써놓은 걸 모르고 있었잔아?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../스탯 올리기/facts.html">스탯 올리기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 잠깐잠깐 이거 이때까지 완전히 반대로 답하고 있었잔아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단....쵸붕이 말 대로 안 되는 게 맞군아 젠장 이걸 내가 써놓고 까먹었다고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../리빙 데드/facts.html">리빙 데드</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../즉사/facts.html">즉사</a>, <a href="../내성/facts.html">내성</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848039698" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848039698</a></div>
+      <div class="meta-line">날짜: 2026년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 리빙 데드는 괴이들도 언데드화 시킬 수 있나요?
+
+2-1. 없다면 즉사 정도는 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠 힘들지 않으려나
+2-1. 생명체에 비해서 내성이 강하긴 할 텐데, 죽긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙 데드의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../생명공학/facts.html">생명공학</a>, <a href="../이능/facts.html">이능</a>, <a href="../유전자/facts.html">유전자</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_722152744" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_722152744</a></div>
+      <div class="meta-line">날짜: 2025년 06월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 이데아의 생명공학은 어느정도로 발전했나요? 생명공학만으로 이능 초입 정도로 통상적인 기계 수준으로 강한 생명체를 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>여긴 이능으로 소통하는 쪽이라, 쵸붕이가 생각하는 유전자나 그런 쪽의 조작은 완전 관심 없어할 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 생명공학 수준과 이능과의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../분신술/facts.html">분신술</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../복속된 생명체/facts.html">복속된 생명체</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752075508" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752075508</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초능력이 분신술이라면 이 분신들이 복속된 생명체에 해당되는게 가능한가요? 정령술 공생고리 기준이 복속된 생명체라길래</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....아뇨 생명체 자체가 아니죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 분신술 초능력의 분신이 정령술 공생고리의 &#x27;복속된 생명체&#x27; 기준에 부합하는지 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285620</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 청개구리는 생명체인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 반 정도는....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리의 정체에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414866" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414866</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q. 청개구리는 생명체인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>A. 반 정도는....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리의 생명체 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561953365" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561953365</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마력을 올리수록 자연의 힘의 생산량도 느나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇겠죠!
+다만 생명체가 부족한 곳이라면 여전히 자연의 힘이 쪼들릴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력과 자연의 힘 생산량 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../복속/facts.html">복속</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562714735" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562714735</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술의 강화나 증강은 본인에게도 사용 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨! 복속 중인 생명체, 또는 제어 중인 생명체에게만 사용할 수 있습니다. 같은 맥락으로 사람에게 쓰는 것도 불가능함....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 강화/증강 능력 사용 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../자유의지/facts.html">자유의지</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../판정/facts.html">판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564735341" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564735341</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월기로 정령술의 &#x27;제어&#x27;를 아무 생명체한테나 사용할수 있게함 (단 이렇게 사용한 제어는 생명체의 자유의지를 제약 불가능, 즉 제어 당하는 판정만 부여)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1/2/3. 안 됩니다. 초월기에 관한 판정은 https://arca.live/b/cyoa/112304199 이쪽을 참조해주세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../공생고리/facts.html">공생고리</a>, <a href="../정령/facts.html">정령</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566651475" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566651475</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 정령도 공생고리의 생명체로 치나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230511sac/70c905bb9d02a83d9808c4895e8b5927584ceb3253759e020cd86582874b568e.mp4?expires=1777597200&amp;key=WHj86E-ZWQbiit32BW2cTQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 &#x27;정령&#x27;이 게임 내 특정 분류(공생고리의 생명체)에 포함되는지 묻는 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../강화/facts.html">강화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../유전/facts.html">유전</a>, <a href="../정령사/facts.html">정령사</a>, <a href="../사망/facts.html">사망</a>, <a href="../후유효과/facts.html">후유효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=1#c_566726764" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=1#c_566726764</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술로 개조/강화된 생명체들끼리 자식을 낳으면 자식한테도 그 힘이 전해지나요? 강화해준 정령사가 죽은 뒤에도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>유전은 될 수 있으나, 정령사가 죽으면 천천히 흐릿해질 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술로 강화된 생명체의 유전 및 정령사 사망 후 힘의 지속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../제물/facts.html">제물</a>, <a href="../현현/facts.html">현현</a>, <a href="../동의/facts.html">동의</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../강제/facts.html">강제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567466125" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567466125</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 현현으로 제물을 생명체로 바칠 수 있는 것 같은데 이 경우 제물의 동의가 필요한 건가요? 예시에 세계수를 제물로 바친다길래요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 생물을 바친다면 당연히 동의가 필요합니다만, 특수한 방법을 쓴다면 강제로 바칠 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현현을 통한 제물 바치기에 대한 질문입니다. 세계수를 제물로 바치는 예시가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../식물가/facts.html">식물가</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../4위계/facts.html">4위계</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../동물/facts.html">동물</a>, <a href="../효율/facts.html">효율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569042765" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569042765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술 4위계 흡수의 범위는 어느정도인가요? 정확히는 해당되는 &#x27;생명체&#x27;의 범위는 지성체에 한정된걸까요? 아니면 지성없는 동물이나 식물등 살아있고 생명력을 가졌다면 전부 해당되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.....기본적으로는 동물이나 사람 등에 해당합니다. 식물에도 사용이 가능하지만 동물에 비한다면 효율이 좋지 않을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 흡수 능력의 대상 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../엘릭서/facts.html">엘릭서</a>, <a href="../개조/facts.html">개조</a>, <a href="../마력/facts.html">마력</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570707588" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570707588</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>연금술과 여러가지 조합으로 개조 끝에 피대신 엘릭서가 흐르는 존재로 거듭나는건 불가능한것이로군요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불가능하지 않지만, 매우 어렵습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘릭서와 혈액을 융합하여 새로운 존재를 만드는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

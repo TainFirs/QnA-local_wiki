@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>원리</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>원리</h1>
+
+<div class="total">총 QnA 수: 24</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../능력/facts.html">능력</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571927561" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571927561</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자신이 소유한 날붙이에 닿은걸 마치 단분자 커터에 당한거 마냥 절단한다 같은 능력은 현실왜곡 일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원리가 뭔지에 따라 다릅니다! 그냥 물리력이라면 초능 조율, 뭔가 개념적인 거라면 현실 왜곡!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력의 원리에 따른 계열 분류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../무공/facts.html">무공</a>, <a href="../역천/facts.html">역천</a>, <a href="../영역/facts.html">영역</a>, <a href="../현실개변/facts.html">현실개변</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a>, <a href="../구조/facts.html">구조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581515927" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581515927</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초능력의 현실개변이나 초능조율과 무공의 마라역천공을 같이 융합해서 역천의 효과가 담긴 나만의 영역을 만들 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력의 원리와 한계, 구조가 명확하다면 안 될 것도 없죠. 그러나 그냥 &#x27;이 초능력은 무공을 영역으로 바꿔줌! 그리고 영역 내에선 ~~~~&#x27; 막 이런 건 안 됩니다. 초능력은 무공 케이스가 아니거든요. 즉, 무공을 쓰는 것을 전제로 하는 초능력은 어렵다는 점.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 마라역천공의 융합 가능성에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../강신/facts.html">강신</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../자아 이식/facts.html">자아 이식</a>, <a href="../마법/facts.html">마법</a>, <a href="../허용/facts.html">허용</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a>, <a href="../대가/facts.html">대가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583595108" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583595108</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법창조로 강신을 개조해서 대상이 허락하면 대상에게 자신의 자아를 이식하는 마법을 만들 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 자아 이식? 그건 아주 까다로운 부분인데 말이죠.............확실한 건, 고작 타인이 &#x27;허용한다&#x27;라는 것만으로는 안 됩니다. 원리, 한계, 대가가 명확해야 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조를 통한 자아 이식 마법의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../힘/facts.html">힘</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 정지 영역/facts.html">시간 정지 영역</a>, <a href="../물리적 충돌/facts.html">물리적 충돌</a>, <a href="../공간 정지/facts.html">공간 정지</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605011992" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605011992</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 시간정지 초능력으로 일정범위만 구형으로 정지시켰을때
+외부의 공격이나 사람이 시간정지 영역에 접촉하면 어떤 반응이 일어날까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1번인데, 강한 물리력이 있다면 몸이 쑥 밀리며 들어갈 겁니다. 그 이후엔 2번이 되는 것............
+
+2. 딱히 안 될 이유는 없지 않을까 싶군요.
+
+3. 공간도 정지하는 게 맞습니다.
+
+4. 그건 아예 말이 안 되는 원리다! 평생 시간 정지장 안에서 동면하는 게 아니라면야 가능할 리가......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 능력에 대한 다양한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../동면/facts.html">동면</a>, <a href="../공간 정지/facts.html">공간 정지</a>, <a href="../물리력/facts.html">물리력</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605011992" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605011992</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 공기등이 정지되어 움직이지 않기 때문에 안으로 들어가지 못한다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1번인데, 강한 물리력이 있다면 몸이 쑥 밀리며 들어갈 겁니다. 그 이후엔 2번이 되는 것............
+
+2. 딱히 안 될 이유는 없지 않을까 싶군요.
+
+3. 공간도 정지하는 게 맞습니다.
+
+4. 그건 아예 말이 안 되는 원리다! 평생 시간 정지장 안에서 동면하는 게 아니라면야 가능할 리가......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 능력에 대한 다양한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../동면/facts.html">동면</a>, <a href="../물리력/facts.html">물리력</a>, <a href="../공간 정지/facts.html">공간 정지</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605011992" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605011992</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 들어갈순 있지만 들어간 부분의 시간이 정지해 움직일수 없다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1번인데, 강한 물리력이 있다면 몸이 쑥 밀리며 들어갈 겁니다. 그 이후엔 2번이 되는 것............
+
+2. 딱히 안 될 이유는 없지 않을까 싶군요.
+
+3. 공간도 정지하는 게 맞습니다.
+
+4. 그건 아예 말이 안 되는 원리다! 평생 시간 정지장 안에서 동면하는 게 아니라면야 가능할 리가......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 능력에 대한 다양한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../공간 절단/facts.html">공간 절단</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력 판정/facts.html">능력 판정</a>, <a href="../물리력/facts.html">물리력</a>, <a href="../공간 정지/facts.html">공간 정지</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605011992" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605011992</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 시간정지된 영역에서 공간절단 같은 능력은 어떻게 판정될까요?
+아얘 발동을 안하나요? 아님 시간정지 됬어도 공간은 잘려서 정지가 끝나면 반영되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1번인데, 강한 물리력이 있다면 몸이 쑥 밀리며 들어갈 겁니다. 그 이후엔 2번이 되는 것............
+
+2. 딱히 안 될 이유는 없지 않을까 싶군요.
+
+3. 공간도 정지하는 게 맞습니다.
+
+4. 그건 아예 말이 안 되는 원리다! 평생 시간 정지장 안에서 동면하는 게 아니라면야 가능할 리가......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 능력에 대한 다양한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../능력/facts.html">능력</a>, <a href="../불노불사/facts.html">불노불사</a>, <a href="../노화/facts.html">노화</a>, <a href="../원리/facts.html">원리</a>, <a href="../공간 정지/facts.html">공간 정지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605011992" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605011992</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 시간정지 능력자가 패시브로 자신의 시간을 정지시켜서 노화하지 않고 살아가는게 가능할까요?
+일종의 유사 불노불사</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1번인데, 강한 물리력이 있다면 몸이 쑥 밀리며 들어갈 겁니다. 그 이후엔 2번이 되는 것............
+
+2. 딱히 안 될 이유는 없지 않을까 싶군요.
+
+3. 공간도 정지하는 게 맞습니다.
+
+4. 그건 아예 말이 안 되는 원리다! 평생 시간 정지장 안에서 동면하는 게 아니라면야 가능할 리가......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 능력에 대한 다양한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../인챈팅/facts.html">인챈팅</a>, <a href="../마법/facts.html">마법</a>, <a href="../폭발/facts.html">폭발</a>, <a href="../무기/facts.html">무기</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634905553" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634905553</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인챈팅 매직 원리는 어떤식? 익스플로전 인챈트하면 휘두를때마다 소규모 폭발구체 발사하는식? 아니면 마법의 위력에 맞는 불만 나가다 사라지는식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 둘 다 아닙니다. 휘두르면 무기가 터질 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인챈팅 매직의 원리에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법/facts.html">마법</a>, <a href="../이동/facts.html">이동</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635947905" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635947905</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마탄 같이 마나를 그대로 이용하는 마법은 단순 이동과는 다른 원리를 가진거라고 보면 될까용?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 구조가 단순할 뿐 제가 설명한 원리대로 구성됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마탄과 같은 마법이 단순 이동과 다른 원리를 가지는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../저장/facts.html">저장</a>, <a href="../시간 조작/facts.html">시간 조작</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../즉발 시전/facts.html">즉발 시전</a>, <a href="../원리/facts.html">원리</a>, <a href="../시간 역행/facts.html">시간 역행</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819976336" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819976336</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 초능력이 가능할까요? [저장] : 지금 자신의 순간을 저장해뒀다가 필요할 때 꺼내쓴다. 초월마법을 캐스팅 완료한 후 저장해뒀다가 즉발로 쏜다던가.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력은 가능한데, 좀 더 정확히 구현해야 할 겁니다. 정확히 무엇까지 저장될 수 있는가, 상태는 어떻게 반영되는가? 순간의 행동이나 버프/디버프 등은? 원리는 시간 역행인가 현실 왜곡인가? 등등등.
+어쨌든 초월 마법을 즉발로 쓰는 건 안 되겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 초능력 &#x27;저장&#x27;의 구현 가능성에 대한 질문입니다. 초월마법 즉발 시전 가능성에 대한 내용도 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../자아/facts.html">자아</a>, <a href="../원리/facts.html">원리</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725162033" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725162033</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어째서 자아를 유지할 수 있는것인가에 대한 원리를 밝혀내는게 가능할지 그런거</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 그거시야....아마 어려울듯</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자아를 유지할 수 있는 좀비 작가의 원리 연구의 어려움에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../원리/facts.html">원리</a>, <a href="../모름/facts.html">모름</a>, <a href="../열려 있지만 펼쳐보기/facts.html">열려 있지만 펼쳐보기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766722896" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766722896</a></div>
+      <div class="meta-line">날짜: 2025년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어 이게 왜 여기에</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>굳이 옮기는 건 커찮으니까 그냥 답하자면, 뭐......있을 수 있지 않을까요? 원리를 몰루라서 대략 열려 있지만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문이 게시판 위치에 대한 의문을 제기하며, *censoredUsername*은 질문을 옮기지 않고 답변하는 것을 선택했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../정신/facts.html">정신</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 한계/facts.html">능력 한계</a>, <a href="../외부 조작/facts.html">외부 조작</a>, <a href="../원리/facts.html">원리</a>, <a href="../타인 적용/facts.html">타인 적용</a>, <a href="../구체적인 능력/facts.html">구체적인 능력</a>, <a href="../능력 적용 대상/facts.html">능력 적용 대상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557523903" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557523903</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그럼 외부, 정신이나 인식을 포함한 내부 등을 포함한 말 그대로 상상할수 있는건 대부분 가능한정도로 할수는 없는건가요? 가능하다면 어느정도는 되야 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 모든 대상에게 그게 되면 사기죠. 초능력에 명시되어 있듯이 원리나 한계는 존재해야 정상입니다.
+
+외부 조작 계열의 단점이 타인에게 적용이 약해진다고도 적혀 있으니 해당 설명문을 참조하시면 이해할 수 있을 거예요.
+
+또한 어떤 초능력인지 구체적으로 정해져 있다면 &#x27;어느 정도가 가능하냐&#x27;는 답변이 힘들어요.....
+어떤 초능력이 어떤 대상에게 어떻게 적용되는지도 모르는걸요.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실 왜곡 능력의 가능 범위에 대한 후속 질문입니다. &#x27;모든 대상에게 가능한 정도&#x27;에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실 조작/facts.html">현실 조작</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a>, <a href="../위력/facts.html">위력</a>, <a href="../만류/facts.html">만류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559728368" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559728368</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위 답변에 &#x27;범위를 좁히고 융합을 사용하시거나, 위력을 크게 낮추고 만류를 붙이는 게 맞다고 봅니다.&#x27;라고 하셨는데 섞어가지고 위력을 낮추고 융합을 사용해서 현실 조작 구현해도 되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 그렇다면 결론적으로 어떤 원리와 한계의 초능력을 구현하고 싶으신가요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>위력을 낮추고 융합을 사용하여 현실 조작 능력을 구현하는 방법에 관한 대화.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../오메가급/facts.html">오메가급</a>, <a href="../능력자/facts.html">능력자</a>, <a href="../카타나가타리/facts.html">카타나가타리</a>, <a href="../나나미/facts.html">나나미</a>, <a href="../견계고/facts.html">견계고</a>, <a href="../복사/facts.html">복사</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559841367" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559841367</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>랭크 오메가급 능력자면 카타나가타리의 나나미의 견계고 같은 보고 배끼기 습득가능할까요? 초월급은 복사 못할거 같긴 한데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....일단 그게 뭔지 몰라서 해당 것과 비교는 안 되지만, 복사 정도는 초능력으로 가능합니다.
+
+다시 말하지만, 초능력은 &#x27;원리&#x27;와 &#x27;한계&#x27;만 명확하다면 제한이 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 초월급 초능력으로 자기강화에 대한 질문에 대한 답변 이후, 특정 능력 습득 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../성장 가속/facts.html">성장 가속</a>, <a href="../영성개화/facts.html">영성개화</a>, <a href="../능력/facts.html">능력</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a>, <a href="../부가 효과/facts.html">부가 효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561916939" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561916939</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>모든 스탯/이능 성장 가속 초능력 계열/능력?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영성개화- 같은 것. 원리/한계 명확하면 부가 효과 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 모든 스탯과 이능의 성장을 가속하는 초능력을 설정하기 위한 계열과 능력 추천에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../2차원/facts.html">2차원</a>, <a href="../4차원/facts.html">4차원</a>, <a href="../3차원/facts.html">3차원</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562450928" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562450928</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 사각형 반지가 2차원에 진입하게 되는 물건인데 초능력으로 반지없이 2차원이나 4차원에 진입하고 3차원에 영향을 주는 능력을 만들수 있울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네! 원리와 한계만 명확하다면 초능력은 자유입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력을 이용한 차원 진입 능력 구현 가능성에 대한 질문입니다. &#x27;사각형 반지&#x27;라는 특정 아이템이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../치환/facts.html">치환</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562535929" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562535929</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>상대의 지능을 힘스텟으로 치환하는 초능력 어떻습니까 근데 이제 내 지능도 힘 되는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 원리와 한계만 명확하다면 초능력에 제한은 없습니다!
+
+2. 절댓값입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../한계/facts.html">한계</a>, <a href="../원리/facts.html">원리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564123520" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564123520</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아이고 시상에나. 이걸 늘릴 방법은 없나열? 혹은 한정적으로 극복한다던가.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로는 없습니다! 뭐 초능력이 특별하다면 모를까........다만 초능력에는 항상 원리와 한계가 있어야 하니 명심하세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 범위 확장에 대한 질문입니다. 앞선 답변에서 범위가 자신 중심으로 반경 내에 영향을 미친다는 답변을 받은 후, 범위를 늘릴 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../개성/facts.html">개성</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../이능/facts.html">이능</a>, <a href="../추적자/facts.html">추적자</a>, <a href="../이공간/facts.html">이공간</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a>, <a href="../마블/facts.html">마블</a>, <a href="../나히아/facts.html">나히아</a>, <a href="../능력 시스템/facts.html">능력 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564175957" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564175957</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사실 이공간이란게 &#x27;다른 사람에게는 일절 피해를 주지 않으면서 추적자만 배제할 방법&#x27;으로 최고라고 생각해서 그렇게 한거란 말입죠? 그걸 다른 방법으로... 아예 추적자 이외에는 그 공격을 인식조차 못하고 피해를 받지도 않게 만들면 좀 나으려나요? 직접 쓰는 초능력도 심플하게... 에너지탄 같은거로만 바꾸고. 염동력은 뭘 집어 던지려고 해도 추적자 이외를 건드리게 되니까...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 저기 있는 것들을 다 할 수 있다는 것 자체가 문제입니다.
+
+초능력에서 가장 중요한 것은 원리와 한계입니다.
+
+염동력- 원리: 물리력을 발사하거나 조종한다. 한계: 이 이외에 아무 것도 못함
+
+그냥 물리력을 다루는 염동력조차 한계가 명확합니다.
+근데 말하신 온갖 걸 다 할 수 있는데 한계가 있나요? 추적하는 대상에게만 발동된다?
+말이 저렇지 그냥 적대적인 대상에게 쓸 수 있는 것 아닙니까.........
+
+말씀하신 초능력은 원리와 한계를 찾을 수가 없습니다.
+한계는 몰라도, 적어도 원리는 찾을 수 없는 게 확실합니다.
+무엇보다 초능력 하나가 저걸 다 할 수 있다는 것도 아주 큰 문제고요.
+
+초능력은 그냥 마블의 플레시, 나히아의 개성 정도로 인지하셔야 합니다. 커스텀 &#x27;이능&#x27;이 아니구요.
+이건 새로 이능을 만든 수준이잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;블랙 커튼&#x27; 초능력의 이공간 설정과 공격 방식의 수정 제안에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../자기증강/facts.html">자기증강</a>, <a href="../내구 강화/facts.html">내구 강화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../데미지 최소화/facts.html">데미지 최소화</a>, <a href="../발뒤꿈치 공격/facts.html">발뒤꿈치 공격</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564264293" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564264293</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기증강 계열인데 사건의 지평선으로 발뒤꿈치 공격하기 전에는 모든 데미지를 최소화 한다 이런거 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 흠.......자기 증강 계열에 내구 강화- 이런 거라면 되죠. 물론 초능력에는 원리와 한계가 명확해야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 초능력 조합과 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../인지/facts.html">인지</a>, <a href="../기억/facts.html">기억</a>, <a href="../원리/facts.html">원리</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564431971" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564431971</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 기존에는 &#x27;지정한 무언가를 떠올리려 하면 이능으로 그 생각을 지운다&#x27;는 원리였는데, 이걸 &#x27;특정 존재에 인지 불가능하거나 떠올리기 어려워지는 등의 성질을 덧씌운다&#x27;는 식으로 하면 더.. 뭐랄까 더 말이 되려나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 둘 다 괜찮습니다! 원리와 한계만 명확하다면 제한이 없습니다! 근데 후자가 더 멋있지 않나.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 원리 변경에 대한 질문입니다. 기존 원리와 변경될 원리를 비교하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../원리/facts.html">원리</a>, <a href="../한계/facts.html">한계</a>, <a href="../화염 속성/facts.html">화염 속성</a>, <a href="../열 속성/facts.html">열 속성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564463194" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564463194</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 초능력 자체가 비물질적인, 영적인 것을 태우는 불꽃이어야 하고 거기에 추가적으로 화염 속성이나 열 속성을 더해 이 초능력을 강화하는 방식이어야 할까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>방향성은 그게 맞습니다!
+
+그리고 초능력에는 원리와 한계를 꼭 부여하셔야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 속성의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

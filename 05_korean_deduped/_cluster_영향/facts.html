@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">영향  ·  영향력</div>
+<div class="total">총 QnA 수: 40</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../혼신의 일격/facts.html">혼신의 일격</a>, <a href="../로드/facts.html">로드</a>, <a href="../평행세계/facts.html">평행세계</a>, <a href="../영향/facts.html">영향</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../탈진/facts.html">탈진</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572950069" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572950069</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.아 2번은 어차피 불러온 가능성은 어차피 평행세계라 자기 세계의 자신에게는 영향 없고 로드한 쪽도 로드 해제하면 영향 안받을테니 리스크 있는 기술들도 마음껏 써주면서 싸워줄까 하는 질문이었습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 로드한 쪽은 영향 그대로 받습니다! 몸이며 다른 걸 다 빌려주는데, 정신력은 몰라도 혼신의 일격쓰면 탈진하겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;저 너머의 가능성&#x27;을 활용한 전투 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../백지화/facts.html">백지화</a>, <a href="../시간/facts.html">시간</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579578024" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579578024</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오우 뭐야. 백지화된거 시간지나면 돌아오는 거였군요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨아뇨. 돌아오지는 않아요! 그냥 저 정도의 시간 동안 영향을 받아야 백지화의 티가 난다는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼원일기공의 백지화 효과가 영구적인지 일시적인지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../불가해/facts.html">불가해</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../영향/facts.html">영향</a>, <a href="../설정/facts.html">설정</a>, <a href="../특정 종류/facts.html">특정 종류</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583531350" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583531350</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초능력 - 불가해로 &#x27;영향을 줄 수 없는 것에 영향을 준다&#x27; 설정하면 특정한 것 단 한 종류만 지정 가능인 건가요? 아니면 뭉뚱그려서 전부 다?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;불가해&#x27; 초능력의 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../육아/facts.html">육아</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../정신병/facts.html">정신병</a>, <a href="../가족/facts.html">가족</a>, <a href="../부모/facts.html">부모</a>, <a href="../자식/facts.html">자식</a>, <a href="../영향/facts.html">영향</a>, <a href="../서사/facts.html">서사</a>, <a href="../인성/facts.html">인성</a>, <a href="../바른 아이/facts.html">바른 아이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588222772" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588222772</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 고민인게
+육아&lt;&lt; 쉬운일이 아닌데
+
+용돈주고 집사주고 머 그런건 ok...
+귾대 정신병 앓는 쵸붕이가 좋은 가족이 된다? 흚,,,
+
+해는 안끼치더라도 막 긍정적 영향을 못주면 엇나갈까봐 걱정된달가,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>바른 아이니까 걱정 마세요.
+
+뭐 대놓고 괴롭히실 건 아니지 않습니까......막 때린다거나? 이상한 이유로 괴롭히거나 뭔가를 막 강요하고? 짜증이나 분노를 이유 없이 표출해서 정서를 망친다거나?
+
+이런 것만 아니면 뭐.........흔히 나오는 서사처럼, 부모는 악인이거나 존경받을만하지 않더라도, 자식은 그런 부모한테도 뭔가를 배운다고..........부모가 그나마 자신이 아는 선에서 최선만 다해도 좋게 큰다는 것......
+그리고 부모도 자식한데 배운다지 않습니까! 오히려 좋은 영향이 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨을 입양하지 않고 키울 때, 부모가 악영향을 주지 않는다면 아이가 바르게 자랄 수 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../전지적 독자 시점/facts.html">전지적 독자 시점</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../모티브/facts.html">모티브</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615865796" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615865796</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 괴이의 모티브가 전지적 독자 시점의 이계의 신격인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 나름 신기한 부분인데.........본인은 전독시를 아주 재밌게 읽었습니다만,
+모티프를 따온 존재는 없답니다.
+
+근데 구조가 비슷해 보이는 건 맞음......잠재적으로 영향을 받았을 가능성 99%</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가? (추가 질문)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가? (추가 질문)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가? (추가 질문)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가? (추가 질문)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가? (추가 질문)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../초월적인 존재/facts.html">초월적인 존재</a>, <a href="../영향/facts.html">영향</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 초월적인 존재는 신체적인 것과 정신적인 것 모두에 영향을 미치는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 네, 둘 다 영향을 줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월적 존재의 영향 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../규칙/facts.html">규칙</a>, <a href="../충동/facts.html">충동</a>, <a href="../행동/facts.html">행동</a>, <a href="../영향/facts.html">영향</a>, <a href="../3-1/facts.html">3-1</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627923985" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627923985</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1해서는 안 되는 일의 단점은 규칙을 어기는 충동은 어느 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 여러 방면으로 영향을 끼칠 겁니다. 그러니 종합적으로는 행동이 이쪽으로 쏠리거나, 되게 해보고 싶을 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;해서는 안 되는 일&#x27; 능력의 규칙 위반 충동의 정도에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../바바야가/facts.html">바바야가</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../성격/facts.html">성격</a>, <a href="../영향/facts.html">영향</a>, <a href="../정신파괴/facts.html">정신파괴</a>, <a href="../마검/facts.html">마검</a>, <a href="../여자아이/facts.html">여자아이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_656369093" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_656369093</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 바바야가랑 아벨이랑 오랜시간 붙혀놓으면 성격적으로 누가 더 영향을 받게 될까요?
+
+정신파괴는 못 시킨다는 가정하에</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>객관적으로 어린 여자아이랑 사람 정신 정도는 쉽게 망가트리는 마검을 붙여둔다고 보면, 어떻게 생각해도 여자아이 쪽이 미치는 게 먼저겠습니다만.......왠지 완전 반대일 것 같이 느껴지네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바야가와 아벨이 오랜 시간 함께 있을 때 누가 더 영향을 받을지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../배려심/facts.html">배려심</a>, <a href="../순수/facts.html">순수</a>, <a href="../정신/facts.html">정신</a>, <a href="../무공/facts.html">무공</a>, <a href="../인격/facts.html">인격</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../문제점/facts.html">문제점</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774603775" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774603775</a></div>
+      <div class="meta-line">날짜: 2025년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 배려심 + 광기 + 순수로, 자신의 취향의 음식/놀이/NSFW보다 타인이 좋아하는 음식/놀이/NSFW를 하는것에 더 큰 만족감을 느끼는 광기는, 무공에 뭔가 방해될 요소가 있을지?
+
+나 자신을 알라로 자신이 무엇을 좋아하는지는 확실히 알지만, 타인을 배려함으로서 얻는 만족감이 극대화되는 광기라, 정공 익히는데 문제없을거라 생각했는데... 쵸작자 의견은 어떨지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 뭐가 되었든 단순하게 문제가 없다고 볼 수는 절대 없죠. 아예 사고 방식 자체가 달라지는 건데 아무 문제도 생기지 않을 리가.....게다가 그건 아예 인격이 뒤틀렸다 할 수 있기 때문에 뭐가 되었든 변화는 생길 수밖에 없읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 정신적 단점에 대한 질문에 이어, 특정 광기 성향이 무공 수련에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../대수림/facts.html">대수림</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_780615737" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_780615737</a></div>
+      <div class="meta-line">날짜: 2025년 10월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그럼 대수림에 자리잡는게 아니라, 세계수가 아직 영향을 미치지 않는 다른 곳에 신단수를 심고 돌봐줘야 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 같이 오래 있으면 문제지 몇십 년 정도는 괜찮지 않으려나 싶구나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신단수의 이식 및 독립에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../불속성/facts.html">불속성</a>, <a href="../영향/facts.html">영향</a>, <a href="../의도/facts.html">의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801477009" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801477009</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이런 문답이 있었는데, 이건 불속성이 추가될지 안될지를 사용자 마음대로 조절 가능하다는 의미? 영향이 있다는게 어떤 의미?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕이의 의도를 벗어난 영향이 있을 수도 있다는 뜻이다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 불속성 추가 여부의 조절 가능성과 &#x27;영향&#x27;의 의미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../페로몬/facts.html">페로몬</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../한 지붕 아래/facts.html">한 지붕 아래</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_815517444" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_815517444</a></div>
+      <div class="meta-line">날짜: 2025년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 페로몬 찍으면 혹시 아벨도 한 지붕 아래 살면 영향을 받음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아벨은......영향이 적긴 할 텐데, 안 받지는 않을 것 같구나......우우 페도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페로몬 기술이 캐릭터 &#x27;아벨&#x27;에게 미치는 영향에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../개성/facts.html">개성</a>, <a href="../진화/facts.html">진화</a>, <a href="../성격/facts.html">성격</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 발현/facts.html">능력 발현</a>, <a href="../케바케/facts.html">케바케</a>, <a href="../영향/facts.html">영향</a>, <a href="../자까/facts.html">자까</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829597445" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829597445</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 어떤 성격이 어떤 초능력이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그건 쵸붕아, 정말로 이야기하기 나름입니다. 그건 어떤 환경에 원시 세포를 떨구면 어떤 생물 계통으로 진화하냐고 묻는 것과 같지........너무 광대하고 긴 이야기며, 케바케라 설명도 어렵습니다. 제가 할 수 있는 건 이 성격에 이 초능력이 합리적인 발현이냐, 또는 이 성격이면 이런 식으로 진화할 수도 있는가? 반대로 초능력에 영향을 받아 감정이 이렇게 될 수 있나? 정도를 얘기하는 것이네오. 물론 자까의 초능력의 유무와 능력에 성격 제한이 있는 건 아닙니다. 영향을 줄 것은 분명하지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 성격이 어떤 초능력으로 발현되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../목줄/facts.html">목줄</a>, <a href="../영향/facts.html">영향</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_841656081" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_841656081</a></div>
+      <div class="meta-line">날짜: 2026년 01월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 진짜 쌍둥이 챙기고 둘 중 한명이 다른사람에게 목줄을 채워진다고 할 때 목줄이 채워지지 않은 다른 쌍둥이도 같은 영향을 받을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조금은 그러지 않으려나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쌍둥이 중 한 명이 목줄을 찼을 때 다른 쌍둥이에게 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../필멸자/facts.html">필멸자</a>, <a href="../약화/facts.html">약화</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../수명/facts.html">수명</a>, <a href="../쟁취 시간/facts.html">쟁취 시간</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709085801" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709085801</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자 상태에서 가장 밝게 타오르는 불꽃을 고르면 잠재력이 운명급이 되고, 노력을 통해 그 잠재력을 어렵지 않게 쟁취할 수 있다고 되어 있는데 이 구성 요건 중 필멸자에 약화를 박아서 수명을 늘리면 혹시 쟁취하는 시간도 비례해서 길어져버릴까요?
+아니면 약화에 쓴 포인트가 있으니까 쟁취시간은 그대로, 수명만 연장?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>극복이 아닌 이상 좋은 영향도 다소 줄어들 겁니다.....만, 필멸자는 하위 단점인 셈이니.......영향이 있긴 한데, 수명 늘어나는 것에 비하면 적을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 상태의 잠재력 획득 및 수명 연장에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../악마/facts.html">악마</a>, <a href="../타르타로스/facts.html">타르타로스</a>, <a href="../천공섬/facts.html">천공섬</a>, <a href="../멘탈/facts.html">멘탈</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759755367" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759755367</a></div>
+      <div class="meta-line">날짜: 2025년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 천공섬에 악마가 가면 영 좋지 않은 일이 일어날거라는데, 타르타로스에 천사가 가면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 영 좋지 않은 일이 일어나는데, 이쪽은 멘탈적으로 더 좋지 않습니다. 온갖 사건에 휘말려서 하루에 안심하고 쉴 수 있는 시간이 0초에 수렴하게 될 가능성이 크거든.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천공섬과 타르타로스에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../자까라/facts.html">자까라</a>, <a href="../먹기/facts.html">먹기</a>, <a href="../도박/facts.html">도박</a>, <a href="../위험/facts.html">위험</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759831028" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759831028</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭔가 먹기 전 잘못될수도 있다는 걸 아는데 다짐하고 도박하는 그런 느낌이라...
+이녀석 설마 자기가 먹어버린</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잘못 안 되고 좋은 영향만 있으니 걱정말도록......먹었을 때 잘못되는 건 자까랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화제를 먹기 전의 심리 상태와 관련된 질문입니다. 승화제를 먹었을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../무리/facts.html">무리</a>, <a href="../신체/facts.html">신체</a>, <a href="../영향/facts.html">영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.2번은 정신쪽에만 무리가 가는건가요 ? 신체쪽은 크게 무리없고 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇죠. 다만 무리가 과중되면 몸에도 영향이 갈 겁니다. 애초에 정신이 무리하면 몸도 말을 안 들을 테고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 시 정신과 신체에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../혈통의 힘/facts.html">혈통의 힘</a>, <a href="../힘/facts.html">힘</a>, <a href="../입양/facts.html">입양</a>, <a href="../영향/facts.html">영향</a>, <a href="../양부모/facts.html">양부모</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565346703" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565346703</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.쇼거스라 입양인데 혈통의 힘 고르면 어떻게 되나요 ? 태어난지 얼마 안된 쇼거스라 가까운 사람의 영성에 영향을 받았다 이런 식인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....양부모님에게 이능을 보고 배웠다, 이런 게 아닐까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스 설정과 혈통의 힘 선택지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신 공격/facts.html">정신 공격</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../에드워드씨/facts.html">에드워드씨</a>, <a href="../영향/facts.html">영향</a>, <a href="../친구/facts.html">친구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567804344" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567804344</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤의 정신 공격은 수호천사나 에드워드씨 나만 보이는 친구 같은 것들도 영향을 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인이 타격을 받으면, 이 친구들도 괴로워할 겁니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../신도/facts.html">신도</a>, <a href="../영향력/facts.html">영향력</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../유물/facts.html">유물</a>, <a href="../경전/facts.html">경전</a>, <a href="../활동/facts.html">활동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=5#c_587809009" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=5#c_587809009</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신도를 모두 잃고 영향력을 상실하거나 잠든 상태의 신도 그 신과 연관된 유물이나 경전 같은 걸 발견하고 신앙하면 다시 활동할 수 있게 되건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 &#x27;신이 신도를 모두 잃으면 잠들거나 영향을 끼칠 수 없게 된다&#x27;는 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../카를/facts.html">카를</a>, <a href="../나니아/facts.html">나니아</a>, <a href="../월영/facts.html">월영</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../준초월급/facts.html">준초월급</a>, <a href="../전투/facts.html">전투</a>, <a href="../협력/facts.html">협력</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600167329" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600167329</a></div>
+      <div class="meta-line">날짜: 2024년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 동급의 중위~하위 초월자 2명이 싸우는 상황에서 카를, 나니아, 월영, 예전 싱클레어 같은 준초월급이 한 쪽을 도우면 결정적인 영향이 될 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 동급의 행동에 방해를 할 수 있을 정도라면 중요한 영향을 줄 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 간의 전투에 준초월급 인물의 개입이 미치는 영향에 대한 질문입니다. &#x27;동급&#x27;과 &#x27;준초월급&#x27;이라는 표현이 사용되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../메가코프/facts.html">메가코프</a>, <a href="../영향력/facts.html">영향력</a>, <a href="../국가/facts.html">국가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606260753" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606260753</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 메가코프들의 영향력은 어느 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>웬만한 국가 하나 정도는 될지도 모릅니다?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메가코프의 영향력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령/facts.html">정령</a>, <a href="../영속 계약/facts.html">영속 계약</a>, <a href="../작가 권능/facts.html">작가 권능</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621458518" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621458518</a></div>
+      <div class="meta-line">날짜: 2024년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령과 영속 계약을 맺을 수 있어.
+영속 계약은 일종의 추가 계약이라 보면 돼.
+딱 세 정령과 유지할 수 있으며,
+한번 계약을 맺는다면 물릴 수 없어.
+영속된 정령은 너와 계속 함께하며,
+
+&quot;네 영향을 받아 천천히 강해지게 될 거야.&quot;
+
+한계가 없어서 정말 오랜 시간이 지난다면
+정령왕 급의 개체가 되는 것도 무리가 아니야.
+물론 몇만년은 넘게 걸리지만....뭐 어때!
+마침 네가 작가의 권능을 제대로 다루는 데에
+그쯤 걸리지 않을까? 사이좋게 지내면 되겠네!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그런 &#x27;저절로&#x27;요.
+그렇다면야 맞긴 한데, &#x27;네 영향을 받아&#x27;이기 때문에 쌍둥이의 경우는 둘 다 반반이지 않습니까?
+그래서 효과가 많이 떨어질 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령과 영속 계약, 그리고 쌍둥이의 성장 가능성에 대한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../매력 보정/facts.html">매력 보정</a>, <a href="../깔맞춤/facts.html">깔맞춤</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../매혹적인/facts.html">매혹적인</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../반투명/facts.html">반투명</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631756534" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631756534</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력 Ex는 얼굴뿐 아니라 목소리, 몸매까지 아름답게 만들어준다고 들었는데
+
+그러면 가면무도 + 깔맞춤으로 반투명한 면사로 얼굴 가리고 있어도, 반투명하게 보이는 실루엣, 몸매, 목소리만으로 S 이상 Ex 미만의 영향력이 발휘될 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 오히려 그 정도는 되죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 Ex의 효과와 가면무도, 깔맞춤 효과의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../괴이대침공/facts.html">괴이대침공</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../클라우디아나 싱클레어/facts.html">클라우디아나 싱클레어</a>, <a href="../켄 초월/facts.html">켄 초월</a>, <a href="../황금기 유적/facts.html">황금기 유적</a>, <a href="../이데아 기술/facts.html">이데아 기술</a>, <a href="../준비 과정/facts.html">준비 과정</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664150289" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664150289</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 S면 괴이대침공의 발생시기나 남극이의 행보에 영향은 못줘도, 그 준비과정에 영향 줘서 그 사이에 우연과 기연이 겹쳐서 시작 전력, 클라우디아나 싱클레어나 켄 초월, 황금기 유적 연구 및 이데아 기술 발전같은 준비과정에는 영향 미쳐서, 결과적으로 행운 S의 효과를 톡톡히 보는거 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 물론 그건 당연한 것이다. 물어볼 것조차 없다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 S가 괴이대침공 준비 과정에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../세계수/facts.html">세계수</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../대수림 대륙/facts.html">대수림 대륙</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../테라포밍/facts.html">테라포밍</a>, <a href="../행성/facts.html">행성</a>, <a href="../영향력/facts.html">영향력</a>, <a href="../힘들어서/facts.html">힘들어서</a>, <a href="../만들기 편한 방식/facts.html">만들기 편한 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_780615737" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_780615737</a></div>
+      <div class="meta-line">날짜: 2025년 10월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 세계수가 운명급 되면 대수림 대륙 단위로 확장될까요?
+
+그리고 세계수가 운명급되서 행성 전체에 영향력을 행사하게 됨 신단수는 어떻게 되나요? 세계수가 딴 행성 하나 테라포밍해서 건내주나요? 아님 운명급되면 같이 있어도 악영향이 없거나 운명급이여도 행성 내에서 거리가 있는 정도면 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 행성입니다. 이쯤 되면 같이 있다고 문제가 생기진 않겠구나.....
+
+2. 그거 만들 때 힘들어서 만들기 편한 방식으로 만들었거든.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수와 신단수의 성장 및 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../힘/facts.html">힘</a>, <a href="../오러/facts.html">오러</a>, <a href="../성법/facts.html">성법</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../치유/facts.html">치유</a>, <a href="../버프/facts.html">버프</a>, <a href="../전투/facts.html">전투</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../영향력/facts.html">영향력</a>, <a href="../격/facts.html">격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806271293" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806271293</a></div>
+      <div class="meta-line">날짜: 2025년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오러 1000 창의력은 다 무기술에, 성법 1000 창의력 중 500은 치유와 버프, 500은 직접 전투에 두른 빌드들이 있다면, 힘 싸움은 전자가 강하고 당연히 보조는 후자가 강하고, 정면으로 붙으면 후자가 밀리거나 수세를 유지하는 느낌이 되어야 할 거십니다. 오러 1000 창의력을 무기술에, 성법 1000 창의력을 1000다 공격에 둘렀다면 둘 다 정면 전투는 비슷해야 하는 거시고.....그리고 전체적인 영향력이나 격은 동일해야 하는 거십니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러 1000 창의력은 다 무기술에, 성법 1000 창의력 중 500은 치유와 버프, 500은 직접 전투에 두른 빌드들이 있다면, 힘 싸움은 전자가 강하고 당연히 보조는 후자가 강하고, 정면으로 붙으면 후자가 밀리거나 수세를 유지하는 느낌이 되어야 할 거십니다. 오러 1000 창의력을 무기술에, 성법 1000 창의력을 1000다 공격에 둘렀다면 둘 다 정면 전투는 비슷해야 하는 거시고.....그리고 전체적인 영향력이나 격은 동일해야 하는 거십니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 성법의 창의력 투자 방식에 따른 전투력 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../건국황제/facts.html">건국황제</a>, <a href="../조직/facts.html">조직</a>, <a href="../제국/facts.html">제국</a>, <a href="../규모/facts.html">규모</a>, <a href="../무력/facts.html">무력</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_831926648" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_831926648</a></div>
+      <div class="meta-line">날짜: 2026년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. &#x27;일단은&#x27; 그냥 조직을 표방하고 있는데, 규모도, 무력도, 영향력도 제국보다 세지면 그 경우에도 건국황제 달성 될까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 나라와 아예 똑같은 수준이면 Ok....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조직 규모와 힘이 제국보다 강할 경우 건국황제 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../성법/facts.html">성법</a>, <a href="../신자/facts.html">신자</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../초인/facts.html">초인</a>, <a href="../격/facts.html">격</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_836238842" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_836238842</a></div>
+      <div class="meta-line">날짜: 2026년 01월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 성법의 성장형 신이나 커스텀 신들은 신자의 수 뿐 만 아니라 격에도 영향을 받나요? 예를 들어 초월자 신자 한 명이 초인 신자 100명 쯤의 영향을 줄 수 있다거나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그럴 겁니다. 초월자면 더더욱 영향이 크죠. 적어도 일반 신도 십 만 이상 충분히 되지 않을까 싶은데...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신자의 격이 신에게 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../종속/facts.html">종속</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770426876" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770426876</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 종속이 안된다고해도 어느정도 영향력은 끼칠 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨 가능할 것 같네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더 뱀파이어가 초월자를 종속시킬 수 있는지에 대한 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../영향력/facts.html">영향력</a>, <a href="../반경/facts.html">반경</a>, <a href="../영역/facts.html">영역</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564123520" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564123520</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.자신을 중심으로 해당 반경 내에 영향을 미칠 수 있다.
+
+2.해당 영역 정도의 넓이에 한번에 영향을 미칠 수 있으며, 그 영역이 자신으로부터 떨어져있을 수도 있다.
+
+중에 어느쪽인가열?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1번입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력자의 &#x27;범위&#x27;에 대한 질문입니다. 범위가 자신 중심으로 반경 내에 영향을 미치는 것인지, 떨어진 영역에 영향을 미치는 것인지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../피드백/facts.html">피드백</a>, <a href="../상태창/facts.html">상태창</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../퀘스트/facts.html">퀘스트</a>, <a href="../반응/facts.html">반응</a>, <a href="../대화/facts.html">대화</a>, <a href="../접촉 회피/facts.html">접촉 회피</a>, <a href="../영향력/facts.html">영향력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564292612" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564292612</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단점 - 맹신의 대상을 아냐의 피드백 혹은 상태창 - 퀘스트로 고른다면 아냐는 어떻게 반응하나요?
+
+슬퍼하면서 대화나 상태창 개입 자체를 삼가려들까요? 아니면 화내면서 적극적으로 작가의 정신머리를 고치려고 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;뭐.......? 하지마! 그러라고 만든 거 아니야!&quot;
+
+적극적으로 밀어붙이면 부끄러워 하면서 넘어가 줄 겁니다. 물론 이걸 본인이 써먹을 일은 없겠죠.
+
+이게 뭘 의미하냐? -&gt; 아냐가 의도적으로 쵸붕이와의 대화나 접촉을 피하려고 할 겁니다. 영향 주기 싫어서요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 맹신의 대상 퀘스트 선택 시 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../카미무스비교/facts.html">카미무스비교</a>, <a href="../동대륙/facts.html">동대륙</a>, <a href="../섬나라/facts.html">섬나라</a>, <a href="../성녀/facts.html">성녀</a>, <a href="../영향력/facts.html">영향력</a>, <a href="../공모전/facts.html">공모전</a>, <a href="../캐릭터/facts.html">캐릭터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=1#c_567601392" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=1#c_567601392</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>카미무스비교는 동대륙 섬나라에서만 유행하나요? 공모전 캐릭 준비 중인데, 해당 교단의 성녀 정도면 어느정도 영향력이 있을지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>동영국에서만 유명한 신입니다! 성녀라면.....일단 공인 성녀기만 해도 어디 가서 대우는 무조건 받을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카미무스비교의 영향력 범위와 성녀의 위상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

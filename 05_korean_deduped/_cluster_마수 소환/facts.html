@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">마수 소환  ·  마수소환</div>
+<div class="total">총 QnA 수: 17</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마법/facts.html">마법</a>, <a href="../마도 공학/facts.html">마도 공학</a>, <a href="../공학/facts.html">공학</a>, <a href="../장비/facts.html">장비</a>, <a href="../계약/facts.html">계약</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../이능/facts.html">이능</a>, <a href="../작가 능력/facts.html">작가 능력</a>, <a href="../기술/facts.html">기술</a>, <a href="../역량/facts.html">역량</a>, <a href="../제어 실패/facts.html">제어 실패</a>, <a href="../외부 마력/facts.html">외부 마력</a>, <a href="../물리력/facts.html">물리력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584919962" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584919962</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여신전생 비슷하게 인보케이션 마법 중 계약이나 마수 소환 등을 기계를 통해 대신하는 장비를 만들 수 있을까요? 세세한 절차를 생략하게 해주는 대신 계약자의 역량에 따라서 제어에 실패할 수도 있는 정도로요.
+
+흑마법을 못 쓰는 사람도 충분히 사용할 수 있게 하거나 조금 욕심부리면 소환 장치에 외부 마력을 비축해 놓는 식으로, 마력이 없는 대신 이능 사용을 소환한 존재에게 맡겨서 본인은 물리력으로만 싸운다거나 하는 정도까지도 가능할지 물어보고 싶습니다.
+
+공학은 천재~신재 정도로, 마도 공학은 신재를 찍고 인보케이션 지식도 상당한 작가라면 만들 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되는데, 그걸 만드시려면 일단 많은 기술과 시간 + 애초에 만드는 사람이 인보케이션에 통달하셔야 할 겁니다.
+
+그리고 죽은 마나 써야 하니, 외부 베터리처럼 있어야 하고.........그리고 마력이 없는 대신 물리력으로 싸운다는 건 무슨 소리인지 몰루겠네요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 마법을 기계로 대체하는 장비 제작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마법진/facts.html">마법진</a>, <a href="../마수/facts.html">마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../마법/facts.html">마법</a>, <a href="../강한 마법사/facts.html">강한 마법사</a>, <a href="../하급 마수/facts.html">하급 마수</a>, <a href="../길들임/facts.html">길들임</a>, <a href="../효율/facts.html">효율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 마수 소환이 오래 걸리나요? 아님 강한 마법사는 쏟아내듯 소환 가능한가요? 마법진은 싹싹 마법으로 그리면서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 강한 마수라면 오래 걸리지만, 하급 마수 정도는 많이 소환할 수 있습니다! 하지만 특성상 모두 길들여야 하기 때문에, 쏟아내는 건 효율이 좋지 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 소환에 걸리는 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../인성/facts.html">인성</a>, <a href="../증오급/facts.html">증오급</a>, <a href="../마수 소환/facts.html">마수 소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801614235" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801614235</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 인보케이션의 초월급 마수 소환할때 운이 진짜 나쁘면 승화일란이나 루시퍼급의 괴물인데 인성은 증오급인 초월급 마수가 소환될 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엄 그렇지 말란 법은 없는데 일단은 신경 안 써도 될 것 같구나.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 시 인성 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../낭만의 격앙 라잔/facts.html">낭만의 격앙 라잔</a>, <a href="../이블죠/facts.html">이블죠</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../페름급 스펙/facts.html">페름급 스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801614235" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801614235</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 초월급 마수의 소환에는 어느정도의 시간과 마력이 필요함? 설마 소환되는 대상도 랜덤인데 마력도 메테오폴급으로 들고 캐스팅도 오래걸리는 함정 9서클 마법은 아니라고 믿어 낭만의 격앙 라잔 소환 미친 이블죠 소환 페름급 스펙의 마허라 소환 못참는다고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떨지 잘 생각해보도록! 이럴 땐 적당히 열려두는 거시...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../마법/facts.html">마법</a>, <a href="../단점/facts.html">단점</a>, <a href="../위험성/facts.html">위험성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806701879" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806701879</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 마수 소환의 단점이 위험성 말고 뭐죠? 설명만 보면 뭔가 너무 좋아 보여서 놓친게 있나 싶습니다. 뭔가 이것저것 많을거 같긴 한데. 다 뇌피셜이라.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>난사할 정도로 간단한 마법은 아니라구?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 소환의 단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../마수 성향/facts.html">마수 성향</a>, <a href="../마수 통제/facts.html">마수 통제</a>, <a href="../마수/facts.html">마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827141097" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827141097</a></div>
+      <div class="meta-line">날짜: 2025년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-1. 서술 개변으로 초월급 마수 소환 중 소환되는 마수의 성향을 선으로 고정하거나 강함을 통제 가능한 수준만 나오게 하는 거 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵죠. 열린 부분입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 8번 질문에 대한 후속 질문으로, 초월급 마수 소환의 성향과 강함 통제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../잠재 포인트/facts.html">잠재 포인트</a>, <a href="../소환술사/facts.html">소환술사</a>, <a href="../잠재포/facts.html">잠재포</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829593736" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829593736</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 문득 생각난 건데 네크로멘시, 인보케이션 마수 소환, 정령술 정령 계약+테이밍 계열만 찍어서 본인이 직접 싸우는 능력이 없다면
+얘는 창의력은 최상위 이상으로 썼어도 초반에는 준초월 최상위에게도 따잇당할 것 같다는 거시에요.
+
+잠재 포인트는 2.0에서 개편 예정이라 알고 있긴 한데 소환술사 계열은 사실 상 잠재포를 따지기 어렵지 않나 싶네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 당연한 부분이군아.......
+
+잠재포는 때문에 꽤나 대략적인 수치랍니다. 느낌만 전달하는 쪽이 알맞지 않나 싶군아.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 빌드의 초반 전투 능력과 잠재 포인트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수/facts.html">마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../이계/facts.html">이계</a>, <a href="../메커니즘/facts.html">메커니즘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712787901" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712787901</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 인보케이션의 마수 소환은 랜덤인지 아니면 마법사 본인이 이계의 수많은 마수들 중에서 자신이 원하는 마수를 찾아서 데려오고 마수도 마법사가 자신을 이데아로 데려오는걸 동의해야 가능한지 마수 소환의 메커니즘이 정확히 어떤지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그게 아직은 열린 부분이라.......자유롭게 상상하시면 됩니다만, 원하는 걸 찾는 느낌은 적답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 소환의 메커니즘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../계약/facts.html">계약</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../랜덤 매칭/facts.html">랜덤 매칭</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../작가/facts.html">작가</a>, <a href="../공모전/facts.html">공모전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760409944" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760409944</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 인보케이션의 계약 관련된 기본 지식이 아닌 나머지 계약: 누구누구 같은 건 사실상 많이 찍으면 같은 계파 숙련도가 늘어나는 인보케이션 마법이라기 보단 아냐가 구해다 준 얻기 힘든 특정 인물 전화번호부에 가까운 이미지인가요?
+그렇다면 사실상 작가나 공모전 유진처럼 특별한 인연이 없는 평범한 인보케이션은 거의 랜덤 매칭이랑 마수 소환 뿐인 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그쪽이긴 합니다. 조금 밸류가 약해보이는 감이 없잖아 있죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 계약 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../마수 성향/facts.html">마수 성향</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../2.0 설정/facts.html">2.0 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765241149" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765241149</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인보케이션의 마수 소환이 불발되는 경우가 있나요? 쵸아 내 텍스트엔 그런 말이 없는 듯한데... 소환된 마수가 말을 듣거나, 친화적일 것이란 보장이 없다는 말은 있으나, 소환을 갈겨도 노쇼하는 경우가 대부분인가요? 증오가 초월급 마수 사역을 못한게 그 이유라고 하시는 듯하여, 제가 제대로 이해한게 맞는지... 만약 그렇다면 &#x27;초월급 마수소환&#x27; 이라는 초월마법을 갈겼는데 십수년 동안 한번 발동 성공 + 소환된 마수 성향은 순 랜덤 이라는 어지러운 성능인건지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생각해보니 마법 한 번으로 초월급의 존재를 뽑아내면 이데아의 초월자가 40명이 안 될 텐데 이게 밸붕이 아닌가 생각이. 그냥 싹 갈아엎어버려야겠어......쨌든 그건 뭐 2.0의 설정으로 봐도 됩니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../휴거/facts.html">휴거</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../상류층/facts.html">상류층</a>, <a href="../신도/facts.html">신도</a>, <a href="../천국/facts.html">천국</a>, <a href="../혜택/facts.html">혜택</a>, <a href="../인신공양/facts.html">인신공양</a>, <a href="../부활각/facts.html">부활각</a>, <a href="../이적/facts.html">이적</a>, <a href="../초환 마법/facts.html">초환 마법</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../크툴루/facts.html">크툴루</a>, <a href="../미혹/facts.html">미혹</a>, <a href="../광신/facts.html">광신</a>, <a href="../점조직/facts.html">점조직</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566399316" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566399316</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영생교 관련해서 궁금한게 있습니다. 신도 수 대부분이 상류층이라는데 단순히 휴거 후 천국갈 수 있다는 주장만으로 상류층 대부분이 믿는지, 아니면 그 외에도 다른 혜택으로 신도를 꼬드기는지 궁금합니다.
+
+영생교의 운영방식은 어떻고 전력은 얼마나 되는지 궁금합니다. 주는 창의력을 볼때 선악대전이나 페름부활과 같은 난이도처럼 보이는 데, 정작 영생교의 전력은 그에 못미치는것 같아서 그렇습니다.
+
+저들이 펼치는 이적같은게 있나요? 병자를 고치거나, 죽은 사람을 살리거나 하는 눈속임 같은것 말입니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사이비에 이유가 어디 있겠습니다. 달콤한 속삭임이나 심리 상황에 맞는 몇마디로 꼬드겨진 거죠. 미혹이 광신이 되는 건 순식간이잖아요? 상류층에도 기가 허하거나 이런 것에 의존하는 사람은 있기 마련이니깐요.
+
+2. 점조직 형식인데, 얘네가 암덩이마냥 여러 곳에 퍼져서 계속 인신공양을 하거나 부활각을 잽니다. 아주 피곤한 것이죠.
+이적은 인보케이션이라 초환 마법으로 마수도 소환하고, 크툴루식으로 이런저런 기적을 일으킬 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영생교의 신도 확보 방식, 운영 방식, 전력, 그리고 이적에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../마력/facts.html">마력</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수소환/facts.html">마수소환</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../랜덤성/facts.html">랜덤성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589136550" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589136550</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>+인보케이션의 마수소환과 정령술로 하는 강화가 조합이 좋을까요? 아니면 역시 흑마법의 산물이라 어쩔수없을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 조합이 나쁘지는 않은데, 마수에 따라 안 먹힐 때가 많아서 랜덤성이 다소 강합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션과 정령술 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수소환/facts.html">마수소환</a>, <a href="../소환/facts.html">소환</a>, <a href="../성공률/facts.html">성공률</a>, <a href="../비초월급/facts.html">비초월급</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802634529" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802634529</a></div>
+      <div class="meta-line">날짜: 2025년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 인보케이션 마수소환은, 하급~최상급까지는 비초월급이니까 딱히 이성같은거 없는 짐승? 얘네들은 그냥 소환진 그리고 마법 시전하면 100% 소환 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐입니다. 만, 성공률은 엄청 높긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 마수소환의 성공률 및 마수들의 지성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수소환/facts.html">마수소환</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../강의/facts.html">강의</a>, <a href="../범죄학/facts.html">범죄학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828268833" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828268833</a></div>
+      <div class="meta-line">날짜: 2026년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 어떻게든 사회에 선함을 증명한 9서클 네크로맨시, 인보케이션(마수소환 한정), 정령술 찍은 초월자가 아카데미아에 강의 열면 뭔가 재밌는 풍경이 펼쳐질 것 같군여.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 정말 재밌는 광경이지.......마치 교도소 모범수가 학생한테 범죄학을 설명하는 그런</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합을 가진 초월자가 아카데미아에서 강의할 때 예상되는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전투 능력/facts.html">전투 능력</a>, <a href="../지휘력/facts.html">지휘력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../마수소환/facts.html">마수소환</a>, <a href="../인보케이션/facts.html">인보케이션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862505396" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862505396</a></div>
+      <div class="meta-line">날짜: 2026년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 본신의 전투 능력은 고위 초인 ~ 준초월자 수준이지만 세계에 하나 있을까 말까한 지휘력 + 정령술의 정령 계약과 테이밍, 네크로맨시, 인보케이션의 마수소환을 초월의 영역까지 찍은 초월자도 제대로 된 초월자 대우를 받을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 당연하죠. 애초에 초월자는 어떤 수식언을 붙여도 그냥 초월자라고? 현인신 그 자체인 거시야...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 능력을 가진 초월자의 대우에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../마수소환/facts.html">마수소환</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../소환수/facts.html">소환수</a>, <a href="../지휘/facts.html">지휘</a>, <a href="../이능 적성/facts.html">이능 적성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_864652730" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_864652730</a></div>
+      <div class="meta-line">날짜: 2026년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 이능 선택지는 고를 수록 이능 적성도 같이 늘어나는 구조인 걸로 기억하는데 테이밍 계통 정령술과 정령 계약 계열 정령술, 마수소환 인보케이션, 네크로맨시를 많이 고르면 해당 분야에 속하는 소환수?들을 지휘하는 재능에도 보정이 붙나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지휘는 다른 거시야. 명령을 내려서 통솔하는 것과 결론적으로 좋은 전략을 짜내는 건 다르다는 거시야....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>질문은 특정 이능을 많이 선택했을 때 소환수 지휘 재능에 보정이 있는지에 대한 것입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../오러 엣지/facts.html">오러 엣지</a>, <a href="../참격/facts.html">참격</a>, <a href="../성검/facts.html">성검</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러블레이드/facts.html">오러블레이드</a>, <a href="../마수소환/facts.html">마수소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764587419" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764587419</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1은 마수소환이 사라지는?
+2&lt;&lt; 제 질문은 오러블레이드 있으면 오러 엣지 없어두 되냐는것…</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 핫하 그건 나중에 알아보도록
+
+2. 적어도 참격 관련 오러 선택지를 찍으시면 검으로 날리는 참격에 한해선 필요 없워요. 이게 이름이 기억이.....뭐였더라.....성검이었나? 아니 이건 늘리는 건데.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 질문입니다. 마수 소환 스킬의 변경 가능성과 오러 블레이드/오러 엣지 스킬의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

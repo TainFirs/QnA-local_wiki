@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>필터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>필터</h1>
+
+<div class="total">총 QnA 수: 6</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../필터/facts.html">필터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588211286" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588211286</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쓰는 건 내 마력이라도 필터는 남의 거니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쓰는 건 내 마력이라도 필터는 남의 거니까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 작동 방식에 대한 추가적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../기억 보존/facts.html">기억 보존</a>, <a href="../가면 무도/facts.html">가면 무도</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../환생/facts.html">환생</a>, <a href="../능력 개화/facts.html">능력 개화</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../필터/facts.html">필터</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../아이템 선택/facts.html">아이템 선택</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557581322" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557581322</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 매력 EX로 환생하면 난리날거 같은데, 기억 보존을 해도 능력이 15년에 걸쳐 돌아오니까 숨기기 힘들거 같음. 이걸 어떻게 할 수 있을까요? 아냐한테 부탁해서 15살 되기 전까지 필터를 씌워달라고 한다던가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그것이 매력 EX의 운명! 다만 이렇게 생각하시면 되죠. 환생 시, 선택한 아이템은 개연성에 따라 얻게 됩니다.
+그러니 너무 아이가 예뻐서 어릴 때부터 부모가 쓰게 했다, 라는 느낌으로 &#x27;가면 무도&#x27;를 선택하신다면, 낭만도 개연성도 모두 잡을 수 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 EX 능력 환생 후 능력 숨김에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../10억년 작가/facts.html">10억년 작가</a>, <a href="../작가/facts.html">작가</a>, <a href="../필터/facts.html">필터</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627144533" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627144533</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10억년 작가 정도면 필터 없이 아냐 마주하고도 아무렇지도 않고, 도서관 한쪽 벽 투쾅 하면서 들어오는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241203sac/44973689e0a4f2ebbdec96dd8b24c3acdf23474aafbec67f8ba0950bc0e2bb5c.png?expires=1777597200&amp;key=DMEiICi98iTxOuGmca0H0g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 10억년 작가의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../쵸챈/facts.html">쵸챈</a>, <a href="../필터/facts.html">필터</a>, <a href="../납치/facts.html">납치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_638001134" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_638001134</a></div>
+      <div class="meta-line">날짜: 2025년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.크읏....! 에이도스한테 강제로 입혀져서 부끄러워 하는 아냐가  보고 싶군아.....빨리 수상할정도로 돈이 많은 쵸붕이가 납치해주길 바란다....
+
+2.뭔가 쵸챈에서 묘사되는거랑 다르게 본편 증오는 날붙이를 볼때 느껴지는 위험한 느낌이 느껴져서 좋음... 조낸 뭔가뭔가임....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>와 정말 흔치 않은 노 음해 필터 증오를 볼 수 있으시군요..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 본편 증오와 쵸챈 증오에 대한 *censoredUsername*의 비교.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../바닐라/facts.html">바닐라</a>, <a href="../크슈아/facts.html">크슈아</a>, <a href="../쵸챈/facts.html">쵸챈</a>, <a href="../세계관 투탑/facts.html">세계관 투탑</a>, <a href="../능력/facts.html">능력</a>, <a href="../전투/facts.html">전투</a>, <a href="../필터/facts.html">필터</a>, <a href="../음해/facts.html">음해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_638001134" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_638001134</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>본편 증오: 얼굴 보자마자 ㅈ됐다는게 느껴짐, 내가 뭐라고 하던지 말던지 ㅈ도 신경 안쓰고 능글맞게 목 따버림, 세계관 투탑중 하나로써 가슴이 웅장해지는 전투를 보여줌
+
+쵸챈 증오: 쵸붕이 밑에 깔려서 울부짖기 위해 태어난 존재, 쵸붕이가 좀만 뭐라해도 긁혀서 찌질하게 부들댐, 아일란한테 쨉도 안되는놈이 괜히 깝쳤다가 패가망신함...
+
+난 크슈아 아니고 바닐라 증오가 좋다고요.... 우리 증오 버프좀....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>와 정말 흔치 않은 노 음해 필터 증오를 볼 수 있으시군요..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 본편 증오와 쵸챈 증오의 차이점에 대한 *censoredUsername*의 상세 설명.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../선택지/facts.html">선택지</a>, <a href="../UI/facts.html">UI</a>, <a href="../여백/facts.html">여백</a>, <a href="../투명도/facts.html">투명도</a>, <a href="../필터/facts.html">필터</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../배열/facts.html">배열</a>, <a href="../로우/facts.html">로우</a>, <a href="../선택지 크기/facts.html">선택지 크기</a>, <a href="../텍스트 줄바꿈/facts.html">텍스트 줄바꿈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568067927" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568067927</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 row 사이 사이에 여백을 어떻게 만들었는지 여쭤볼 수 있을까요? 보이지 않는 선택지를 넣은것도 아닌것 같고...뭔가 놓친 부분이 있는거 같은데 음, 잘 모르겠네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 사이사이에 여백은.....
+
+필터에서 조건을 불만족 시 꺼지지 않게 만들어 줍니다.(hide choice completely 끄기) 
+동시에 불만족 선택지의 투명도(opacity)를 0%로 만들어주고요!
+또한 만족할 수 없는 조건문을 붙인 선택지를 만들어주고, 원하는 위치에 배열해주면 끝!
+
+선택지의 크기로 가로 배열을 조정하고,
+선택지의 텍스트를 그냥 엔터 쳐서 줄을 내려준다면 세로 길이를 조정할 수 있습니다!
+
+한 로우 안에서나, 여러 로우 사이에서나 다 쓸 수 있는 방법입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선택지 사이의 여백을 만드는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

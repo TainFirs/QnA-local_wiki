@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">성능  ·  공연</div>
+<div class="total">총 QnA 수: 32</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../성능/facts.html">성능</a>, <a href="../기관/facts.html">기관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576281512" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576281512</a></div>
+      <div class="meta-line">날짜: 2024년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>약화 1개가 성능없이 기관만 남는거일거에요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화 하나만 박으신다면 문제 X!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;약화&#x27; 효과를 1개 적용했을 때의 성능에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오버 클락 프로토콜/facts.html">오버 클락 프로토콜</a>, <a href="../강화/facts.html">강화</a>, <a href="../초월강화/facts.html">초월강화</a>, <a href="../기체/facts.html">기체</a>, <a href="../성능/facts.html">성능</a>, <a href="../무리/facts.html">무리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578590200" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578590200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>21. 초월강화 오버 클락 프로토콜...이거 강화해도 성능만 올라가는 거면 
+기체에 가해지는 무리도 증가하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무리는 증가하지 않습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../조교기계/facts.html">조교기계</a>, <a href="../저항 방지/facts.html">저항 방지</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_556996009" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_556996009</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 조교기계는 어느정도의 성능인가요?
+정신 EX이라도 조교할 수 있나요?
+그리고 저항방지 기능은 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 저항 방지 기능은 없습니다. 조교 기계의 성능은 최고입니다. 그냥 모든 방면에서 극한이예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조교 기계의 성능과 저항 방지 기능 유무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../패널티/facts.html">패널티</a>, <a href="../컨셉/facts.html">컨셉</a>, <a href="../부작용/facts.html">부작용</a>, <a href="../성능/facts.html">성능</a>, <a href="../간지/facts.html">간지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605630435" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605630435</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 초능력 패널티를 고르고 그 패널티로 지불하는 것과 별개로 성능과 무관하게 컨셉을 위해서 뭔가 부작용이 있다는 것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 자유롭게.........컨셉이나 간지는 매우 널널하답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 패널티의 부작용 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초월강화/facts.html">초월강화</a>, <a href="../이성로직/facts.html">이성로직</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612671501" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612671501</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 초월강화 이성로직이면 어느정도의 성능일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>강화가 어느만큼 되는질 수치적으로 정해둔 건 아니지만, 웬만한 숨겨진 개연성보다 좀 낮거나, 비슷한 정도의 성능은 되겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월강화 이성로직의 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../아공간 마도구/facts.html">아공간 마도구</a>, <a href="../도구탭/facts.html">도구탭</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625591772" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625591772</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 판매하는 아공간 마도구는 도구탭 인벤토리에 비해 성능이 안좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>많이 안 좋습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에서 판매하는 아공간 마도구의 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../만병지왕/facts.html">만병지왕</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../무기/facts.html">무기</a>, <a href="../창/facts.html">창</a>, <a href="../검/facts.html">검</a>, <a href="../설정/facts.html">설정</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625709918" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625709918</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>바바야가 어떻게 창으로 못만드나... 설정이랑 성능은 참 맘에 드는데 무기 형태가 좀 아쉬워...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 어허. 어딜 검애호파들이 뒤집어질 그런 소리를!
+자고로 만병지왕은 검이건만......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바야가의 무기 형태에 대한 질문입니다. 검을 선호하는 입장에서 창으로 만들 수 있는지에 대한 의견을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../포션/facts.html">포션</a>, <a href="../상급 포션/facts.html">상급 포션</a>, <a href="../성법/facts.html">성법</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../성능/facts.html">성능</a>, <a href="../가격/facts.html">가격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_626131099" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_626131099</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 상급 포션 재료가 겁나 비싸다는데
+
+포션 가격은 그것보다 훨씬 비쌈?
+
+성법 초월자가 만드는 상급포션은 준초월 성법사가 만드는것보다 성능이 좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 포션의 가격과 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../종교인/facts.html">종교인</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../신앙심/facts.html">신앙심</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../타천신/facts.html">타천신</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../진신/facts.html">진신</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a>, <a href="../신도/facts.html">신도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626295722" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626295722</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신적 장점 종교인의 성능은 어느정도?
+
+타천신 에이도스 진신으로 인정받기를 5년 컷도 가능할 정도임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 대략 열 명을 믿게 할 수 있으면 백 명도 믿게 할 수 있고,
+백 명을 믿게 할 수 있다면 천 명도 믿게 할 수 있지 않겠어요 쵸붕쿤?
+
+뭐 몇억 년 단위로 걸린다는 건 너무 크게 보는 거라 몇년을 예시로 든 거지,
+딱히 몇년만에 할 수 있다!, 를 장담하는 건 못 하지만 말이죠.
+
+2. 적어도 그건 절대 아닙니다. 장점 하나로 그런 게 간단히 이뤄질 리가.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아디마 진신 인정받는 것에 대한 질문에 대한 답변입니다. 5년 안에 인정받을 수 있는지에 대한 질문도 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../전투 재능/facts.html">전투 재능</a>, <a href="../재능/facts.html">재능</a>, <a href="../초월자간 전투/facts.html">초월자간 전투</a>, <a href="../성능/facts.html">성능</a>, <a href="../가격/facts.html">가격</a>, <a href="../필수 재능/facts.html">필수 재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629378512" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629378512</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 전투 재능이 초월자간 전투에 큰 의미는 없다고 하는데 가격이 25창의력인 이유는 무엇인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>필수적이지 않을 정도로 큰 의미가 없는 거지, 여전히 강한 재능인 건 사실입니다.
+그리고 그게 성능 대비 너무 저렴하다면 다 전투 재능을 골라서 필수 재능이 되버린달까.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;전투 재능&#x27;의 가격과 효용성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마탄/facts.html">마탄</a>, <a href="../트라이던트/facts.html">트라이던트</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636434355" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636434355</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 마탄 고점 개떡상했잔아!! 트라이던트한테 따이는 범부가 아니게 된다고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마탄은 실제로 성능이 좋은 게 맞습니다. 제작자가 이미지를 이상한 걸로 주워와서 약해보일 뿐........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마탄의 성능에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../부착형 드론/facts.html">부착형 드론</a>, <a href="../기능 강화/facts.html">기능 강화</a>, <a href="../성능/facts.html">성능</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 부착형 드론 기능 강화 정도면 어느정도의 성능이 적당할까요? 감이 잘 안 잡혀서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음......핫하 오히려 내가 정하기는 더 어렵다. 쵸붕이가 원하는 걸 생각해봐라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 부착형 드론 기능 강화의 적정 성능 수치에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655577089" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655577089</a></div>
+      <div class="meta-line">날짜: 2025년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 성능이 과하지 않다면 문제 없읍니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 성능이 과하지 않다면 문제 없읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티로 망령 사역 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../개조/facts.html">개조</a>, <a href="../스캐너/facts.html">스캐너</a>, <a href="../NET-Armor/facts.html">NET-Armor</a>, <a href="../본체/facts.html">본체</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_658168835" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_658168835</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 안드로이드 개조에 있는 스캐너와 같은 기능은 본체에 주고, Net-armor는 전투용 기능만 넣으면 성능 더 좋아짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 1. 성능이 좋아지는 건 맞을 텐데, 본체가 그만큼 약해지니까 +-=0이 아닐까..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안드로이드 개조 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../성능/facts.html">성능</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776291001" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776291001</a></div>
+      <div class="meta-line">날짜: 2025년 10월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 나만 보이는 친구로 분산해서 받는것보다 효과 좋잖아... 역시 아냐, 성능 확실하구만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250329sac/d2440aceae0f2aff5d9334be838e8a4a2125c5db79186f0db75bb486189f752d.mp4?expires=1777597200&amp;key=hKLr-WKhJ1N8bciiXniiNQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(6-2)에 대한 답변입니다. 답변이 이모티콘입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../효과/facts.html">효과</a>, <a href="../성능/facts.html">성능</a>, <a href="../깨달음/facts.html">깨달음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777695517" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777695517</a></div>
+      <div class="meta-line">날짜: 2025년 10월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭔가 무공이 깨달음만 잘 조합한다면 어떤 효과도 만들어낼수 있고, 다른 이능을 흉내내는것도 가능하지만 그만큼 어중하다는 느낌이 드는데 무공이 만들어낸 효과가 다른 이능 효과만큼의 성능이 나올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그닥 어중간하지 아늠........개쎄다는 거시다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 잠재력과 다른 이능과의 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782278495" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782278495</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그렇게 봐도 된다는건, 진짜 이정도 성능? 아니면 미묘하게 다른데 대충 비슷하다는 의미?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 답변 그대로 봐라 쵸붕아 뭘 이런 걸 되묻느냐......일루와잇</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하렘 성능에 대한 답변의 정확한 의미를 묻는 질문입니다. 앞선 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../전투신재/facts.html">전투신재</a>, <a href="../전투천재/facts.html">전투천재</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787537469" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787537469</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 전투신재가 자신이 가진 패 100% 활용에, 상대의 공격 최대한의 효율로 파훼 가능이랬는데
+
+전투천재는 어느정도 성능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정의하지 않는다 직접 상상해라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투신재와 전투천재의 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../깨달음-심도/facts.html">깨달음-심도</a>, <a href="../심상/facts.html">심상</a>, <a href="../득도/facts.html">득도</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_845512517" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_845512517</a></div>
+      <div class="meta-line">날짜: 2026년 02월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 심상을 여러 개 찍고 그 중 하나에 깨달음-심도를 찍고 나서 득도를 하는 것과 심도 없이 득도를 하는 것에 차이가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 차이가 있냐 묻는다면 이야기 나름.....성능을 묻는다면 그런 건 정해져 있지 않다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 득도 방식에 따른 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../완드/facts.html">완드</a>, <a href="../개조/facts.html">개조</a>, <a href="../마법봉/facts.html">마법봉</a>, <a href="../계승/facts.html">계승</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678859857" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678859857</a></div>
+      <div class="meta-line">날짜: 2025년 04월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 마법봉을 다른 완드에 계승시키거나 마법봉 자체를 개조시켜 완드로써의 성능을 높이는 것은 불가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법봉의 계승 및 개조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_694423570" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_694423570</a></div>
+      <div class="meta-line">날짜: 2025년 05월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만일 가능하다면 그것의 성능은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어.......뭐 안 될 건 없지만.....굳이...........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자아의 거울 파편으로 자야의 거울을 만들 수 있는지에 대한 질문에 이은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../그림자 망토/facts.html">그림자 망토</a>, <a href="../물리뎀 반감/facts.html">물리뎀 반감</a>, <a href="../방어구/facts.html">방어구</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페름/facts.html">페름</a>, <a href="../강자/facts.html">강자</a>, <a href="../물리 공격/facts.html">물리 공격</a>, <a href="../빙결 공격/facts.html">빙결 공격</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711277733" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711277733</a></div>
+      <div class="meta-line">날짜: 2025년 06월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 그림자 망토 이거 물리뎀 반감이면 6포 치곤 성능이 엄청 좋아보이는데, 사실 아일란이나 페름 등 최상위 이상 강자 상대론 별 의미가 없을까요? 설명만 보면 물리계한테 엄청 좋아보이는데 빙결 공격이야 따로 대응하고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 있습니다. 적용되요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 망토의 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../상담/facts.html">상담</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723687325" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723687325</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 숨겨진 개연성 삶과 상담 신재 중 어느게 더 성능이 좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 그냥 열린 걸로 하지......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성, 삶, 상담 신재의 성능 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../심상/facts.html">심상</a>, <a href="../무공/facts.html">무공</a>, <a href="../효율/facts.html">효율</a>, <a href="../성능/facts.html">성능</a>, <a href="../포인트/facts.html">포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725963500" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725963500</a></div>
+      <div class="meta-line">날짜: 2025년 06월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 효율이 없다는건 가진 심상으로 추가적인 성능 향상을 끌어내지 못하고 딱 무공만큼의 성능만 낸다고 봐도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 사실 효율이 없다는 게 아니라 효율이 마이너스입니다.......투자한 포인트에 비해 많이 약할 거임....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 효율에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../초월/facts.html">초월</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../영차원이동/facts.html">영차원이동</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../성능/facts.html">성능</a>, <a href="../이동/facts.html">이동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_737572310" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_737572310</a></div>
+      <div class="meta-line">날짜: 2025년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그림자비술 영차원이동은 둘다 B만되도 몇KM가 &#x27;쉬울거&#x27;라고 하는데, 그럼 둘다 EX+5 정도면 이데아 어디의 그림자든 이동할 수 있는 수준 아닌가요...? 단순 순간이동 차단으로도 안 막히고... 초월안된다 뿐이지 성능이 굉장했네요 그림자비술</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 아니에요. 생각보다 훨씬 이데아는 넓다구.......그리고 범위는 반지름만 느는 게 아니라 면적 기준으로 보는 게 더 정확하니 생각만큼 그렇게 확확 늘지도 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자비술의 이동 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../보구/facts.html">보구</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../성능/facts.html">성능</a>, <a href="../밸런스/facts.html">밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743529098" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743529098</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 보구로, 발동하면 시간이 지남에 따라 조금씩 거대화, 약 2시간이 지나면 베히모스급으로 거대화하고, 그에 비례해 힘과 내구에 강화치가 다섯개 정도 붙는 보구를 연금술로 만들 수 있음? 아니면 성능이 과함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 과합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보구 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../드론/facts.html">드론</a>, <a href="../드론+드론/facts.html">드론+드론</a>, <a href="../드론 무기/facts.html">드론 무기</a>, <a href="../드론 강화/facts.html">드론 강화</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762379597" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762379597</a></div>
+      <div class="meta-line">날짜: 2025년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 드론은 드론+드론에 달 무기 가격에 드론과 달 무기 강화까지 어마어마하게 먹는데 좋은(강화한) 드론에 달면 강화가 있음 좋지만 없어도 어느정도 성능이 좋아질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 강화된 드론에 무기를 장착했을 때의 성능 향상 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../재료/facts.html">재료</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559545398" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559545398</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>네크로맨시 전부 찍은 초월자가 대충 만든 언데드는 원본의 어느정도의 성능을 내나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>100%도 가능하죠! 물론 재료나 준비가 엄청 힘들겠지만요.............</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../감정 폭류/facts.html">감정 폭류</a>, <a href="../성능/facts.html">성능</a>, <a href="../출력/facts.html">출력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_559924509" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_559924509</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 감정 폭류로 얼만큼 성능을 끌어올릴 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 일시적으로 출력이 절반은 오를 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 번호 항목으로 이루어진 질문 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../증오 사체/facts.html">증오 사체</a>, <a href="../대퇴골/facts.html">대퇴골</a>, <a href="../갈비뼈/facts.html">갈비뼈</a>, <a href="../성능/facts.html">성능</a>, <a href="../아이템 제작/facts.html">아이템 제작</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570707588" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570707588</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각해보니 증오 사체에서 새로 뽑을수 있으니까 대퇴골급 사이즈나 갈비뼈 사이즈로 성능만 비슷하게 하나 새로 만드는 것도 방법이겠네요. 감사합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230315sac/f8665171a5bef9226f0db74b149e87cbe4a6e01e474e3980d436566d37929ccf.png?expires=1777597200&amp;key=Z4hHdWN563HXPv7x6Di2jg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 검은 상아를 새로 제작하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../매력-S/facts.html">매력-S</a>, <a href="../치유의 광휘/facts.html">치유의 광휘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../아이돌/facts.html">아이돌</a>, <a href="../공연/facts.html">공연</a>, <a href="../영구적 손상/facts.html">영구적 손상</a>, <a href="../최대 체력/facts.html">최대 체력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588011998" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588011998</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. https://arca.live/b/cyoa/117112435 이 링크처럼 매력EX지만 작은 용기로 정신력 회복 시켜주면서 현인신이라 자기 마음대로 만든 찬트로 치유의 광휘 쓰면서 아이돌 공연 같은 거 하면 일반인들 대상으로 공연해도 영구적 손상은 안입힐 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이게 그거네요. 고문하고 치료하고.......최대 체력이 10인 친구들은, 10000 대미지를 받으면 즉사하듯이 어려울 겁니다! 그걸 원하신다면 매력 S가 적절할 것.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 링크의 설정과 관련된 질문으로, 매력 EX와 작은 용기를 활용한 치유 능력 사용 시 일반인에게 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../재능/facts.html">재능</a>, <a href="../음악/facts.html">음악</a>, <a href="../공연/facts.html">공연</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 증가/facts.html">스탯 증가</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649037066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649037066</a></div>
+      <div class="meta-line">날짜: 2025년 02월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 재능 찍으면 해당 재능 분야에서 스탯증가 되는거로 알고 있는데 매력s 쵸붕이가 음악 관련 재능들 신재까지 다 찍으면 공연할 때 매력보정걸리거나 마이클 잭슨처럼 팬들 우르르 기절하고 그러나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5-1. 충분히 그렇다고 봐도 된답니다. 다들 기절하고도 남겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 S 쵸붕이가 음악 관련 재능을 모두 찍으면 공연 시 팬들이 기절하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

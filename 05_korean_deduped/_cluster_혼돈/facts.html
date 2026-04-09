@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">혼돈  ·  혼란</div>
+<div class="total">총 QnA 수: 36</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../카운터/facts.html">카운터</a>, <a href="../해체/facts.html">해체</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../성법/facts.html">성법</a>, <a href="../흡성대법/facts.html">흡성대법</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576648524" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576648524</a></div>
+      <div class="meta-line">날짜: 2024년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어느정도 깊은 깨달음과 높은 마력스탯을 기반으로 한다면, 초월급 성법도 해체하고 흡수하는 식으로 카운터 칠수 있을까요?
+
+성법이 혼돈특공은 있지만, 혼돈내성은 크게 없는듯하여(흑마법에 대한 내성은 있지만...)
+흡성대법으로 먼저 성법에 변질을 줘서 그 성질을 흩는것이 가능한가 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.....그건 아주 쉽지 않겠네요. 불가능은 아닙니다! 그러나 약간 단검을 들고 검 든 사람이랑 &#x27;누가 더 완벽한 검술을 펼치는지 대결이다!&#x27;라는 느낌.......성법은 원체 이쪽 특화라 쉽지 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼원일기공으로 성법을 해체하고 흡수하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../성향/facts.html">성향</a>, <a href="../성향반전/facts.html">성향반전</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../질서/facts.html">질서</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576648524" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576648524</a></div>
+      <div class="meta-line">날짜: 2024년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 마라역천공으로 혼돈에 속한이가 질서성향과 같은 성질을 띄게만드는, 성향반전과 같은것이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마라역천공으로 혼돈에 속한 이가 질서 성향과 같은 성질을 띄게 만드는 성향 반전이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582881305" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582881305</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아 혹시 못보신듯 하여, 다시 여쭙는데, 세라프의 언데드(사실은 혼돈) 특공은 최종적으로 2배인건가요? 아니면 4배인건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본 두 배에, 마력이 높다면 네 배죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프의 언데드 특공 배율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../하얀그림자-티페리트/facts.html">하얀그림자-티페리트</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../신성/facts.html">신성</a>, <a href="../사이한 에너지/facts.html">사이한 에너지</a>, <a href="../흑마법/facts.html">흑마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582905225" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582905225</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 하얀그림자-티페리트에서 그림자랑 신성이 섞인 혼돈의 힘은 신성이자 사이한 에너지라는 데 티페리트만 사이한 이유가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 사이가 아니라 혼돈이라고 했을 겁니다! 여기서 혼돈은 빛과 어둠이 섞였다는 뜻이죠.
+흑마법의 그 사이가 아닙니다! 멀쩡한 이능이에요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하얀그림자-티페리트의 힘의 구성에 대한 질문입니다. 앞선 대화에서 언급된 &#x27;사이한&#x27;과 &#x27;혼돈&#x27;의 의미를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../빛/facts.html">빛</a>, <a href="../양의심공/facts.html">양의심공</a>, <a href="../사각형 반지/facts.html">사각형 반지</a>, <a href="../아케론/facts.html">아케론</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../어둠/facts.html">어둠</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../영차원/facts.html">영차원</a>, <a href="../평면차원/facts.html">평면차원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582905225" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582905225</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 조화심결로 빛과 어둠과 혼돈의 심득을 담은 양의심공-티페리트면 개쩔긴 하겠군요...
+
+그림자비술의 영차원이나 사각형 반지의 평면차원은 아케론이랑 다르게 물건 담는 아공간으로서의 활용은 못하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조화심결을 이용한 양의심공-티페리트의 가능성과 그림자비술의 영차원, 사각형 반지의 평면차원의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../빛/facts.html">빛</a>, <a href="../양의심공/facts.html">양의심공</a>, <a href="../마력/facts.html">마력</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../어둠/facts.html">어둠</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../심득/facts.html">심득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582905225" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582905225</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위에 나온 조화심결로 빛과 어둠과 혼돈의 심득을 담은 양의심공-티페리트 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에................흠...................맞추기는 어려운데, 한 번 맞춘다면 강할 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조화심결을 이용한 양의심공-티페리트의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../신/facts.html">신</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../심상/facts.html">심상</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../베타급 초능력/facts.html">베타급 초능력</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../성법/facts.html">성법</a>, <a href="../태고회귀주의/facts.html">태고회귀주의</a>, <a href="../무공/facts.html">무공</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../생사경/facts.html">생사경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588629232" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588629232</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 2.0 이 나오고... 사건과 인연, 단점에서 보다많은 포인트를 땡길수있다면 태극지체랑 베타급 초능력정도 더 집고싶군요...
+
+
+그런데 모든 심상을 가질경우, 그 심상들을 자신이 중점으로 둔 심상 밑에 흡수시키는게 가능할까요?
+
+막 길게 설명하는게 좀 거시기하긴하지만, 이런식으로요
+
+혼원일기공(혼돈베이스)과 흑룡멸천(빛..어둠... 혼돈의 짭페리트) 마라역천 모두 혼돈의 심상 베이스에, 혼돈심상은 성법에서 말하는 빛이 있으라 이전의 혼돈의 세계. 태초의 순수한 힘쪽으로 설정.
+세계의 깨달음으로 신에의해 빛과 어둠이 나뉘기전, 혼돈의 힘뿐이던 세계를 설정하고, 모든심상을 모아서(가지고는 있는겁니다) 삼라만상을 태고의 혼돈으로 되돌린다는 식으로 혼돈계통의 파워를 올리는게 가능할까요?
+
+마라역천으로 귾대 신&lt;&lt;&lt; 혼돈원툴시대에 있던 넘인대... 걔도 나처럼 혼돈타입 아닒...? 해서 혼돈에 속하는 자신도 신과 비슷한 신성획득으로 성법약점 돌파...
+
+대충 이런 느낌 이랄까...
+심상이 대충 태고회귀주의? 블랙홀같은 느낌으로... 합쳐질수있나 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 놓쳤네.......
+
+오. 저는 좋은 방향성이라고 생각하는걸요? 어찌보면 세계의 깨달음을 잘 활용하는 방법이기도 하고요...........충분히 가능할만합니다. 근데, 이거 난이도가 장난 아니겠네요......이런 무공이라면 대성했을 때 진짜 생사경에 도달할지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 흡수 및 혼돈 기반 무공에 대한 질문입니다. 앞선 대화에서 심상과 혼돈의 힘에 대한 설정이 논의되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../혼돈/facts.html">혼돈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603501484" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603501484</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혼돈이아니었단말인가,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>혼돈도 있다고 보시면 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마라역천공의 깨달음에 혼돈의 이치가 포함되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../성검기/facts.html">성검기</a>, <a href="../이능/facts.html">이능</a>, <a href="../신성/facts.html">신성</a>, <a href="../에너지원/facts.html">에너지원</a>, <a href="../질서/facts.html">질서</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../악신/facts.html">악신</a>, <a href="../신도/facts.html">신도</a>, <a href="../이능의 성질/facts.html">이능의 성질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604973635" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604973635</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이론상 침잠으로 사용하는 이능의 성질까지 반전시켜버릴 수 있나요?
+예를들어 이능 자체는 세계의 법칙이니 바꿀 순 없지만 몸에 쌓인 신성(에너지원)의 성질이 질서가 아니라 혼돈? 같은걸로 반전된다던가
+
+이렇게 되면 신성의 질서 성질이 반전되었기 때문에 신성을 둘러 사용하는 성검기 같은 기술을 똑같이 사용하면 혼돈기 같은게 펼쳐진다거나 에너지원의 성질 변화로 인한 이능 사용 결과가 다르게 나오는식!
+
+예로든건 이미 악신의 신도 같은것들이 그렇게 사용할 수 도 있는건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 에이. 그건 아닐 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 성질 반전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../혼돈/facts.html">혼돈</a>, <a href="../농사/facts.html">농사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608815372" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608815372</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이게 뭐라 했더라......혼돈에 뭔가 많이 추천한 적이 있는데........농사였나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이게 뭐라 했더라......혼돈에 뭔가 많이 추천한 적이 있는데........농사였나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑룡멸천신공과 잘 어울리는 심상에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../역천/facts.html">역천</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../하늘/facts.html">하늘</a>, <a href="../땅/facts.html">땅</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../선악/facts.html">선악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608815372" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608815372</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역천의 깨달음이 하늘, 땅, 혼돈, 선악의 5개라고 했는데, 땅은 하늘 얽힘인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 바위일 겁니다 아마!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 역천의 깨달음 중 &#x27;땅&#x27;이 &#x27;하늘 얽힘&#x27;인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../하늘의 깨달음/facts.html">하늘의 깨달음</a>, <a href="../바위의 깨달음/facts.html">바위의 깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../천지인/facts.html">천지인</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../질서/facts.html">질서</a>, <a href="../선과악/facts.html">선과악</a>, <a href="../원인과 결과/facts.html">원인과 결과</a>, <a href="../표현의 자유/facts.html">표현의 자유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609988464" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609988464</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 근데 따로따로 쓴다기 보다
+일단 하늘의 깨달음과 바위의 깨달음으로 땅과 하늘을 만들고
+
+중간에 인간들이 웃고 울며 계절이 지나가고 물이 흐르며 빛과 어둠
+혼돈과 질서 선과악 원인과 결과가 회전하는
+
+천-지-인으로 세상을 표현해서
+
+그걸 세계의 깨달음으로 담아내어 진정 자신의 마음으로 이루어진
+세상을 자신의 무공에 담아내는 그런 운용법을 생각했는데
+무작정 중첩하는것보단 좋은 방법일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 그럼요. 애초에 그런 것에 구애받으면 진짜 무공을 펼칠 수 없을지도 모르는 것이다!
+표현의 자유(진짜임)을 보장하는 무공.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진 삼재검법 운용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../흑룡멸천신공/facts.html">흑룡멸천신공</a>, <a href="../심상/facts.html">심상</a>, <a href="../얽힘/facts.html">얽힘</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../땅/facts.html">땅</a>, <a href="../혼돈/facts.html">혼돈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마라역천공 심상으로 하늘+바위(땅)+선+악+혼돈
+
+흑룡멸천신공 심상으로 바위(땅)+노동+혼돈
+
+를 한다고 했을 때
+
+마라역천공의 땅의 심상과 흑룡멸천신공의 땅의 심상, 혼돈의 심상은 하나의 심상이 여러 무공에 동시에 적용된다 봐야할까요, 아니면 각각 다른 무공이니 땅과 혼돈에 하나씩 얽힘의 심상을 찍어야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 다른 깨달음을 가진다면 얽힘으로 다른 깨달음이 있어야 하겠죠?
+예를 들어 대지를 이루는 바위로써의 심상으로 마라역천공을,
+불변하며 모든 것을 깨부수는 바위로써의 심상으로 흑룡멸천신공을 짠다면 이는 엄연히 다른 깨달음인 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서로 다른 무공에서 동일한 심상(땅, 혼돈 등)을 사용할 때, 이를 하나의 심상으로 볼지 각각 별개로 처리해야 하는지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../초고속 돌진기/facts.html">초고속 돌진기</a>, <a href="../경신법/facts.html">경신법</a>, <a href="../제운종/facts.html">제운종</a>, <a href="../폭포/facts.html">폭포</a>, <a href="../흐름/facts.html">흐름</a>, <a href="../고통/facts.html">고통</a>, <a href="../땅/facts.html">땅</a>, <a href="../노동/facts.html">노동</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../조합/facts.html">조합</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>경신법이 제운종 밖에 없어서 아쉬운데, 폭포(흐름)+고통+(땅+노동+혼돈)으로 폭포를 거슬러 오르는 듯한 기세로 파괴적으로 돌진하는 초고속 돌진기를 만들어도 될까요? 독고지아도 흥미로워할 개쩌는 무공을 만들고 싶었지만, 단순하게 강한 무공보다는 그래도 조합이 더 중요할것 같아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그것은 쵸붕이의 자유!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 심상을 조합해 새로운 초고속 돌진 무공을 만드는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../신성/facts.html">신성</a>, <a href="../성법/facts.html">성법</a>, <a href="../질서/facts.html">질서</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../왜곡/facts.html">왜곡</a>, <a href="../신성 속성/facts.html">신성 속성</a>, <a href="../무공/facts.html">무공</a>, <a href="../생사경/facts.html">생사경</a>, <a href="../만류귀종/facts.html">만류귀종</a>, <a href="../신성 수준/facts.html">신성 수준</a>, <a href="../격/facts.html">격</a>, <a href="../암흑 성법/facts.html">암흑 성법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_613095679" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_613095679</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>엩 어째서? 성법은 질서속성인 이상, 그 반대되는 성향의 신은 좀 그런 느낌 아닎가요?
+
+설마 암흑성법의 예고인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>암흑 성법이라니 이 무슨 무서운 성법이니.............
+
+일단 쵸붕이의 질문은 성법의 성질이 질서의 왜곡을 강화하는 것이 가능한가요?
+가 아니라 혼돈의 신이나 왜곡의 신....그러니까 저 두 개념을 담당하는 신이 있을 수 있냐 물은 것이라 그렇다고 한 것이다!
+
+그리고 이런 신들이 있다면 왜곡이라는 현상 자체를 다루는 것에 가깝지, 신성의 성질을 아예 바꾸는 것은 아닐 것이다! 신의 격이 중요한 문제이긴 하지만.............
+
+마지막으로 이건 만류귀종 같은 문제인데, 무공도 생사경에 이른다면 마공과 정공의 의미가 사라지는 것과 같이,
+신성도 일정 이상의 수준에 다다른다면 질서를 스스로 창조하는 경지에 다다를 수도 있는 것이다!
+특히 엄청난 위계의 신이라면 일반적인 인간의 시선의 질서에는 얽매이지 않겠지! 그런 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼돈의 신이나 왜곡의 신의 존재 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../내성/facts.html">내성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_778325277" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_778325277</a></div>
+      <div class="meta-line">날짜: 2025년 10월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 루시퍼의 하얀 그림자 설명보면 &#x27;영혼이 혼돈에 물들어 모든 종류의 간섭에 내성을 얻게 돼&#x27; 라고 되있는데 그렇다면 혼돈판정인 언데드나 괴이등도 그런가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아냐아냐</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼의 하얀 그림자의 혼돈 내성 효과가 언데드나 괴이에게도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../장르지정_심영물/facts.html">장르지정:심영물</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../세계 개변/facts.html">세계 개변</a>, <a href="../이야기 전개/facts.html">이야기 전개</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../개판/facts.html">개판</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673607523" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673607523</a></div>
+      <div class="meta-line">날짜: 2025년 03월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 장르지정:심영물은 어떻게 되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그거....뭔지 몰루겠다.........
+
+2. 음...이건 애초에 적당한 수준의 보정이라고 보는 게 맞습니다. 세계 개변이라고 생각하신다면 완전 오판.
+이야기 전개에 영향을 주는 정도로만 보는 게 좋죠. 그러니 그 경우는, 오히려 별 일이 일어나지 않는다고 보는 게 맞을 듯.....
+왜냐면 해당 장르의 사건이 일어나는 것 자체가 너무 큰 개변이 될 정도로.....해당 세계관은 혼돈 개판이기 때문에..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 UBW를 재현했을 때 재현 가능한 무기 수준에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../악/facts.html">악</a>, <a href="../악업/facts.html">악업</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../무질서/facts.html">무질서</a>, <a href="../판정/facts.html">판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678254967" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678254967</a></div>
+      <div class="meta-line">날짜: 2025년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>괴이들은 악으로 판정? 아니면 인간이 아닌 짐승이 짐승을 죽였을 뿐 악은 아님?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 악업을 저지르거나, 저지르려고 하면 악인데, 얘네는 탄생하자마자 사람 죽이려고 하니까 악도 맞고, 무질서인 혼돈도 맞읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이의 속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../빛/facts.html">빛</a>, <a href="../구현/facts.html">구현</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../어둠/facts.html">어둠</a>, <a href="../부가속성/facts.html">부가속성</a>, <a href="../위력/facts.html">위력</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727555511" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727555511</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하얀 그림자의 티페리트처럼 혼돈의 힘을 쓴다 같은 항목을 잠깐 봤는데 그러면 초능력을 고르고 부가속성을 2번까지 택할 때 빛과 어둠을 택해서 혼돈의 힘을 만들어 사용한다 같은것도 가능한가요? 그러면 어느정도의 위력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 흠. 좀 다르긴 한데, 초능력이니까 그냥 쵸붕이가 위력부터 제한을 다 정하는 게 맞습니다. 딱히 초능력으로 구현할만한 것도 아니고요. 진짜 티페레트는 하얀 그림자 비술에서 하는 걸로......초능력으로 구현할 거면 그냥 비슷하지만 다른 새걸 만드시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 부가속성 선택, 그리고 티페리트와 유사한 혼돈의 힘 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../신성/facts.html">신성</a>, <a href="../무효화/facts.html">무효화</a>, <a href="../종족/facts.html">종족</a>, <a href="../초신성/facts.html">초신성</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../전투 능력/facts.html">전투 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_738142261" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_738142261</a></div>
+      <div class="meta-line">날짜: 2025년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세라프는 진짜 많이 의외네요, 신성으로 무효화하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>종족 자체가 신성 덩어리라 혼돈에 반하니까, 전투 능력이 0이라도 초신성에 의해 부정적인 영향이 사라진다는 게 맞겠군요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 종족의 특징과 초신성의 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../체내 신전/facts.html">체내 신전</a>, <a href="../질서/facts.html">질서</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../방해/facts.html">방해</a>, <a href="../반감/facts.html">반감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773784206" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773784206</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 체내 신전에서 완전히 질서의 체제에 속하게 될 거야, 하얀 그림자에서 영혼 자체가 혼돈의 속성에 물들어 라는 서술이 있습니다. 둘 다 찍으면 서로 상충되어 위력이나 효과가 줄어드나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 체내 신전이면 그림자 비술도 방해되고, 반감되는 게 맞읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체내 신전과 하얀 그림자 선택의 상충 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../삶/facts.html">삶</a>, <a href="../초월/facts.html">초월</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../무공/facts.html">무공</a>, <a href="../마공/facts.html">마공</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../이능/facts.html">이능</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../능력/facts.html">능력</a>, <a href="../초월기/facts.html">초월기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561172270" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561172270</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월급 뱀파이어의 피의 운명에 무공 - 마공에서 혼돈, 삶, 죽음의 심상을 초월까지 고르고 조화심결과 혼원일기공을 사용한다면 타인의 이능과 마력을 강탈하는 능력을 극대화한 초월기 같은거도 만들 수 있을까요?
+
+가능하다면 타인을 죽이고 흡수했을때 어느정도의 능력을 빼았을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 완전은 아니더라도 흡수 자체는 안 될 게 없는 것 같네요.
+
+일단 대부분은 빼먹을 수 있지 않나.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 뱀파이어의 능력 조합 및 능력 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../신성/facts.html">신성</a>, <a href="../괴이 생성/facts.html">괴이 생성</a>, <a href="../사이한/facts.html">사이한</a>, <a href="../혼돈/facts.html">혼돈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563842921" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563842921</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 괴이들이 신성이 짙게 깃든 땅을 싫어한다고 나와있는데 괴이 생성에 신성과 관련된 비화가 있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 일단 존재부터가 사이한 혼돈의 존재 아닐까요? 그냥 사이라서 그런 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 질문을 묶어서 번호 목록으로 질문한 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../부정/facts.html">부정</a>, <a href="../사악의 체취/facts.html">사악의 체취</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../속성/facts.html">속성</a>, <a href="../무질서/facts.html">무질서</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../신성/facts.html">신성</a>, <a href="../감시 대상/facts.html">감시 대상</a>, <a href="../속성 부여/facts.html">속성 부여</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564463194" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564463194</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초능력에 부정(不淨) 속성을 2중첩시키고 단점으로 사악의 체취도 풍기면 감시 대상이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>부정 속성은 또 뭔가요......? 속성 부여는 아무 키워드나 붙이는 게 아니라 속성 같은 걸 넣는 겁니다만..........
+차라리 질서에 반하는 &#x27;무질서&#x27;나 &#x27;혼돈&#x27;을 붙여주세요. 이건 그나마 실존하는 속성이니까....아마 될 겁니다. 의도와는 다르지만요.
+대신 이걸 붙이면 신성에 꽤나 취약해질 겁니다! 감시 대상은 안 되어도 알아볼 수 있는 사람에게 경계 대상은 되겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 속성 부여와 그에 따른 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../부정/facts.html">부정</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../신성/facts.html">신성</a>, <a href="../속성/facts.html">속성</a>, <a href="../이름/facts.html">이름</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564463194" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564463194</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 3. 부정은 불결하고 불길한 것이라는 의미인데 이것도 애매한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 같은 포지션인 혼돈이 있어서 애매합니다.......무엇보다 원래 그런 속성을 가지려면 신성에 약해져야 하는데 부정은 아예 다른 거라 좀 그렇습니다...............혼돈이랑 효과가 똑같다면 이름을 부정으로 하는 건 상관이 없지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 부정 속성의 의미와 혼돈 속성과의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../하얀 그림자/facts.html">하얀 그림자</a>, <a href="../혼돈 내성/facts.html">혼돈 내성</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../혼돈 에너지/facts.html">혼돈 에너지</a>, <a href="../사이함/facts.html">사이함</a>, <a href="../신성/facts.html">신성</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../외차원/facts.html">외차원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565468823" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565468823</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 혼돈에 대해 더 자세히 알려주실 수 있나요?
+
+혼돈 에너지, 혼돈 내성, 하얀그림자에 혼돈 속성
+티페리트의 설명엔 혼돈 = 신성이자 사이한 에너지? 등등 이것도 수수께끼의 힘인것인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 하얀 그림자 비술의 혼돈은 빛과 어둠이 내재된 상태를 표현한 말입니다.
+입자와 반입자의 쌍소멸을 생각하시면 됨........
+
+이게 이게 단어 혼용이라 헷갈릴 수 있는데, 사이함을 뜻하는 &#x27;혼돈&#x27;과는 다른 뜻이니 안심하세요!
+
+인보케이션의 혼돈은 외차원의 존재를 대략적으로 칭한 것이고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼돈 에너지, 혼돈 내성, 하얀 그림자에 혼돈 속성 등 혼돈의 다양한 측면에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../속성/facts.html">속성</a>, <a href="../저항속성/facts.html">저항속성</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../물리력/facts.html">물리력</a>, <a href="../무속성/facts.html">무속성</a>, <a href="../인과 조정능력/facts.html">인과 조정능력</a>, <a href="../별속성/facts.html">별속성</a>, <a href="../화수목금토/facts.html">화수목금토</a>, <a href="../오행/facts.html">오행</a>, <a href="../질서/facts.html">질서</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../이계 에너지/facts.html">이계 에너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567195793" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567195793</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 속성 관련 질문이용. 장점 상처 헤집기에 저항속성, 초능력에 물리력 무속성/인과 조정능력이 별속성이 있는데 이것 외에도 &#x27;일반적이지 않은&#x27;(화수목금토 신성 악타입같은) 속성이 있습니카?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱히요? 아, 화수목금토의 오행이나 질서, 혼돈은 당연히 있습니다. 요건 오히려 일반적인 케이스.......
+
+2. 그냥 이계의 에너지에 익숙하다는 것....별 능력 없습니다.
+
+3. 비슷합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 속성 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../초월마법/facts.html">초월마법</a>, <a href="../차원추방/facts.html">차원추방</a>, <a href="../허수공간/facts.html">허수공간</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567195793" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567195793</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월마법 차원추방에 허수공간?이란 게 언급되던데 비슷한 속성같은 게 아닌 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그게 &#x27;혼돈&#x27;이라는 키워드가 많이 나와서 혼동인데.......다 다른 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마법 차원추방과 허수공간이 속성인지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../심상/facts.html">심상</a>, <a href="../질서/facts.html">질서</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568582095" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568582095</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 이참에 심상에 질서 추가 어떠실까요? 혼돈도 있는데 혼돈의 반대인 질서도 있어야 될거 같습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상에 &#x27;질서&#x27; 속성을 추가하는 것에 대한 제안에 대한 답변입니다. 앞선 대화에서 &#x27;혼돈&#x27; 속성이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../하얀 그림자/facts.html">하얀 그림자</a>, <a href="../하얀 그림자 비술/facts.html">하얀 그림자 비술</a>, <a href="../비술/facts.html">비술</a>, <a href="../부과효과/facts.html">부과효과</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../혼돈/facts.html">혼돈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569077878" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569077878</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 하얀 그림자 비술의 하얀 그림자는 그냥 그림자를 하얀 그림자로 만들어 주는거 이게 끝이죠? 영혼이 혼돈에 물든다든가 부과효과를 포함해서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하얀 그림자 비술의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../흑마법-인보케이션/facts.html">흑마법-인보케이션</a>, <a href="../사기/facts.html">사기</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../성법/facts.html">성법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570628881" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570628881</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 흑마법-인보케이션은 다른 흑마법이랑은 달리
+사기가 아니라 이계의기운인 혼돈을 쓰는데
+사기나 혼돈이나 다똑같은 흑마나라서 성법이나 정령술쓰면 터짐?
+태극지체를 찍어야만 하는것인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일반 흑마법과 똑같습니다. 애초에 사기 그대로 씀......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법-인보케이션의 속성과 성법, 정령술과의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../대화/facts.html">대화</a>, <a href="../감정/facts.html">감정</a>, <a href="../불안/facts.html">불안</a>, <a href="../혼란/facts.html">혼란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581390161" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581390161</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>죄송합니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에. 아니아니........아니야! 뭐라 한 거 아니야......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 사과에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../혼란/facts.html">혼란</a>, <a href="../감정/facts.html">감정</a>, <a href="../표현/facts.html">표현</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582275839" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582275839</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대체... 얼마나 혼란스러우면....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230705sac/2c7383d07093920550fbcf284343c50350b2b4935a1d9eb16d3c830f101a85d9.png?expires=1777597200&amp;key=OwrPtS0ZIVsd40EJChmCVA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼의 혼란스러운 심정에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../Ts침잠크슈아/facts.html">Ts침잠크슈아</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../로드/facts.html">로드</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../젖달라고 하다/facts.html">젖달라고 하다</a>, <a href="../친밀도/facts.html">친밀도</a>, <a href="../충격/facts.html">충격</a>, <a href="../혼란/facts.html">혼란</a>, <a href="../경악/facts.html">경악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588837612" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588837612</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q. Ts침잠크슈아, 아일란, 로드, 세계수랑 친해지고 젖달라고 해보았다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>A. &quot;네,네? 그,그런..............정말로 그걸 원하시는 건가요............?&quot;
+
+&quot;목을 잘라달라고?&quot;
+
+&quot;무뭐머ㅜ머ㅜ머ㅜ머ㅜ뭐뭄무머무머ㅜ머뭐무머머ㅓ뭣!?!?!!??&quot;
+
+&quot;.............................&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 등장인물들과의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../[그는 남자였다.]/facts.html">[그는 남자였다.]</a>, <a href="../카를/facts.html">카를</a>, <a href="../성별 정체성/facts.html">성별 정체성</a>, <a href="../혼란/facts.html">혼란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_864293194" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_864293194</a></div>
+      <div class="meta-line">날짜: 2026년 03월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 눈나라니 카를은 남자구나!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어째서......이걸 헷갈리다니 피곤한가보군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카를의 성별에 대한 혼동에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../게임 세계관/facts.html">게임 세계관</a>, <a href="../혼란/facts.html">혼란</a>, <a href="../깽판/facts.html">깽판</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563414277" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563414277</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 네크로폴리스는 금역이나 남극을 건드려서 세상을 혼란스럽게 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그냥 지가 깽판칠 겁니다. 그걸 더 좋아할 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스가 금역이나 남극을 건드려 세상을 혼란스럽게 할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

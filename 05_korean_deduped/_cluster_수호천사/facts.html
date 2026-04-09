@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">수호천사  ·  수호 천사</div>
+<div class="total">총 QnA 수: 33</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../신성 특전/facts.html">신성 특전</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../종언의 눈동자/facts.html">종언의 눈동자</a>, <a href="../세계관 개념/facts.html">세계관 개념</a>, <a href="../인물 묘사/facts.html">인물 묘사</a>, <a href="../감정/facts.html">감정</a>, <a href="../자기 혐오/facts.html">자기 혐오</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=6#c_579000009" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=6#c_579000009</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 신성 특전의 수호천사들은 신에 따라 각각 외적, 분위기적 특색이 있을까요? 있다면 종언의 눈동자의 수호천사는 어떤 인상인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 종언의 눈동자는 너무 다르잔아...
+어쨌든 종장의 마침표의 천사는......그냥 무감정하고 자기 혐오에 약간 빠져 있는 친구가 아닐까 싶네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성 특전 수호천사의 특징과 종언의 눈동자 수호천사의 인상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../천사/facts.html">천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../단점/facts.html">단점</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_580036904" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_580036904</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>상상 속의 수호천사 단점에 약화를 적용하면, 어떤 방식으로 단점이 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수호 천사가 말을 적게 할 수도 있고, 유혹이 약해질 수도 있습니다! 어느 방향성인지는 정하셔도 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사 능력의 단점 약화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../심력/facts.html">심력</a>, <a href="../마력/facts.html">마력</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신적 존재/facts.html">정신적 존재</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../두번째 나/facts.html">두번째 나</a>, <a href="../에드워드 씨/facts.html">에드워드 씨</a>, <a href="../얍실론 랭크/facts.html">얍실론 랭크</a>, <a href="../능력 습득/facts.html">능력 습득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581268354" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581268354</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심상세계를 만드는 초능력을 가지고 있다면 그곳에서는 수호천사, 나만 보이는 친구, 두번째 나, 보조 천사, 에드워드 씨 같은 자신에게 귀속된 정신적 존재들이 실체를 가지고 존재할 수 있나요?
+
+얍실론 랭크 초능력의 심력 능력은 후천적으로도 습득 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어차피 정신 세계이니, 안 될 것도 없죠!
+
+2. 모두 가능하지만, 초능력의 특성상 얻고 싶다고 얻기는 어렵습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../악마/facts.html">악마</a>, <a href="../성법/facts.html">성법</a>, <a href="../귀신/facts.html">귀신</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../신성한 존재/facts.html">신성한 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582849735" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582849735</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저번에 단점으로 보이는 귀신을 성법으로 퇴치하는게 가능하다고 들어서, 수호천사도 가능할까? 라는 의미의 질문!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아아. 그건 안 되죠! 신성한 존재인데 성법으로 그게 될 리가......약간 이런 겁니다. 물고기한테 물 뿌리면서 저리가라고 하는 그런......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사를 성법으로 퇴치할 수 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../수호천사/facts.html">수호천사</a>, <a href="../단점 수호천사/facts.html">단점 수호천사</a>, <a href="../성법 수호천사/facts.html">성법 수호천사</a>, <a href="../정신병/facts.html">정신병</a>, <a href="../환청/facts.html">환청</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../종양/facts.html">종양</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582849735" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582849735</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭣 상상속의 수호천사 단점의 수호천사도 신성한 존재였던 건가...
+
+내가 정확하게 안 말해서 오해가 생긴 것 같은데 성법 수호천사 말고 단점 수호천사...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 단점...........성법-특전의 수호 천사인 줄.........하지만 이쪽은 귀신처럼 형태가 있다기 보다는, 일종의 환청과 정신병, 또 다른 자아가 섞인 형태입니다! 영혼에 박힌 종양이랄까.......즉, 불가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 단점 수호천사를 성법으로 처리할 수 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../마력석/facts.html">마력석</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588138908" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588138908</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에 마력석 같은게 있다면 좋으련만...
+
+보조천사나 수호천사는 심상세계에서 진짜 천사급의 스펙을 가지게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>특) 있음.....
+
+심상세계에서? 흠....아뇨. 별 관련 없을 듯....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 마력석 존재 여부와 보조천사의 심상세계 스펙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../불살주의/facts.html">불살주의</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../불로불사/facts.html">불로불사</a>, <a href="../살생/facts.html">살생</a>, <a href="../정신 공격/facts.html">정신 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589678117" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589678117</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 수호천사나 보조천사는 작가가 죽거나, 작가가 정신공격을 받고 정신이 부서지기 전에 대신 그 공격을 받고 죽거나, 다른 정신세계의 주민에게 맞아죽거나 하는 경우가 아니면 불노불사인가요?
+
+불살주의에 약화를 박으면 한번은 지성체를 죽이는 것만 싫어하게 되고 두번은 지성체를 무의미하게 죽이는 것을 꺼리게 되는 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 기본적으로 불로불사입니다.
+
+2. 한 번 약화하시면, 꼭 필요할 때가 아니라면 웬만해서는 살생을 무조건 피하려고 하는 정도일 것 같네요.
+두 번 약화하신다면, 필요한 것이 아니면 반드시 망설이는 정도. 필요하다고 해도 여전히 찜찜한 정도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사나 보조천사의 불노불사와 불살주의 약화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../애드워드 씨/facts.html">애드워드 씨</a>, <a href="../망상/facts.html">망상</a>, <a href="../두번째의 나/facts.html">두번째의 나</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../이중인격/facts.html">이중인격</a>, <a href="../반전/facts.html">반전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556334246" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556334246</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신 장점 두번쨰의 나랑, 단점의 이중인격(반전) 에, 수호천사(망상) 까지 있으면 대체 어떤 혼종이 머리속에서 펼쳐지는 거임? 아니면 몇몇개가 서로 섞이나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;두번째의 나&#x27;와 &#x27;애드워드 씨&#x27;를 고르면 &#x27;두번째의 나&#x27;가 애드워드 씨로 대체됩니다
+수호천사는 그냥 나만 보이는 친구처럼 환상 같은 애라 따로 존재합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신 장점, 단점, 수호천사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../음몽/facts.html">음몽</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../성별/facts.html">성별</a>, <a href="../남성/facts.html">남성</a>, <a href="../여성/facts.html">여성</a>, <a href="../신체 묘사/facts.html">신체 묘사</a>, <a href="../가슴/facts.html">가슴</a>, <a href="../삽입/facts.html">삽입</a>, <a href="../A-B 컵/facts.html">A-B 컵</a>, <a href="../상상력 제한/facts.html">상상력 제한</a>, <a href="../히토미/facts.html">히토미</a>, <a href="../심연/facts.html">심연</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556334246" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556334246</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 수호천사 와 음몽 찍으면 수호천사가 음몽으로 나와 착정해주는거 가능한가요?
+2) 솔직히 성적 단점에서, 남성을 픽하고 가슴이 남성적 가슴인데 함몰이나 삽입형 유방인건 좀 여러모로 아웃이라 생각합니다....(비쥬얼/신체적으로), ㅇ성여도 A-B 컵이면 삽입 가능은 좀 위험하지 않음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1.수호 천사는 정신적인 존재이기 때문에 됩니다
+본체가 직접 나와서 가능할 것 같네요
+
+2.아웃이지만 뭔가 상상력을 막는 것 같아서 제약 걸기가 좀 그래요.....
+원래 오러나 이런 거에도 다 체력 제한 붙여뒀었는데 상상력 제한하는 것 같아서 빼버림.......
+여성일시 가능은.......히토미가 있으니 더 붙일 말이 없네요......저도 이미지 찾다고 보게 됨....
+심연은 깊음......가능성의 영역을 열어두도록 하죠......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사와 음몽, 성적 단점의 신체적 묘사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../애드워드 씨/facts.html">애드워드 씨</a>, <a href="../신앙의 수호천사/facts.html">신앙의 수호천사</a>, <a href="../망상의 천사/facts.html">망상의 천사</a>, <a href="../이중인격/facts.html">이중인격</a>, <a href="../단점의 수호천사/facts.html">단점의 수호천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../장점/facts.html">장점</a>, <a href="../능력/facts.html">능력</a>, <a href="../단점/facts.html">단점</a>, <a href="../성향/facts.html">성향</a>, <a href="../취향/facts.html">취향</a>, <a href="../인격/facts.html">인격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556360808" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556360808</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 이거 좀 햇갈리는게, 신앙의 수호천사, 망상의 천사, 이중인격, 단점의 반대의 인격, 등등은 혼합되거나 뒤섞이거나 하는 느낌인가?
+신앙의 수호천사 찍고, 나만의 천사 찎으면 서로를 인식 가능한가?
+신앙의 수호천사에게 내가 고른 선택지 일부 넘기는게 된다면, 성적인 단점이나 취향도 넘겨 주는게 가능한가?(흐뭇)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;두번째 나&#x27;는 &#x27;애드워드 씨&#x27;에게 덮어씌워지지만, 다른 것은 독립적으로 유지됩니다
+
+수호천사와 단점의 수호천사는 서로를 인식할 수 있습니다
+
+일단은 장점이나 능력을 넘길 수 있지만, 단점은 넘길 수 없습니다.
+하지만 수호 천사의 성향을 애초에 직접 만드시는 구조니, 그냥 취향을 만드시면 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 천사 및 인격 관련 능력의 상호작용과 선택지 공유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../상상 속의 수호천사/facts.html">상상 속의 수호천사</a>, <a href="../약화/facts.html">약화</a>, <a href="../구현/facts.html">구현</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../논박/facts.html">논박</a>, <a href="../할미넴/facts.html">할미넴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605256035" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605256035</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정신적 단점 &#x27;상상 속의 수호천사&#x27;에 정신적 장점 &#x27;약화&#x27;를 하나 쓰면 &#x27;수호천사&#x27;의 말에 반박하는데 성공하면 한동안 &#x27;수호천사&#x27;를 침묵시키는 식으로 구현할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 느낌이 안 되는 건 아닌데......그런 식으로 한다면 논박하지 못 한 말에선 수호 천사가 할미넴 빙의해서 날뛸 수도 있습니다.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 단점과 장점의 조합, 수호천사의 행동 패턴에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../음몽/facts.html">음몽</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../미션/facts.html">미션</a>, <a href="../상상/facts.html">상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>40. 음몽 고르면 상상 속의 수호천사가 착정하는 음몽 꿀 수 있다던데, 그러면 NSFW 미션을 상상 속의 수호천사와 함께 하는거로도 클리어 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>40. 아..............아끼야아아아아아아아악!!!!!!
+....상상에 맡기겠다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음몽 설정을 이용한 NSFW 미션 클리어 가능 여부에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../음몽/facts.html">음몽</a>, <a href="../상상 속의 수호천사/facts.html">상상 속의 수호천사</a>, <a href="../꿈/facts.html">꿈</a>, <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../3P/facts.html">3P</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>54. 음몽이랑 상상 속의 수호천사 고르면 수호천사가 꿈에서 나와서 착정한다는데
+
+나만 보이는 친구를 아냐로 지정 안했을 때, 나만 보이는 친구와 수호천사와의 꿈속 3p 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>54. 이게 전후가 다릅니다. 음몽과 상상 속의 수호천사가 있다면, 수호 천사가 이런 짓을 한다고 봐도 &#x27;된다&#x27;. 가 원래 맞는 것임................그리고 뭐.........이건 가능성을 열어두겠읍니다.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 장점 조합을 통한 꿈속 상황 연출 가능성에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../천사/facts.html">천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../갈굼/facts.html">갈굼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 수호천사에 2약화 하고 나만보이는친구 고르면 친구가 천사 갈궈준다는데, 수호천사에 약화 안박으면 못갈구나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그럴듯.......서로 안 밀리고 싸울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사에 약화를 박을 경우 나만 보이는 친구가 수호천사를 갈구는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../작가/facts.html">작가</a>, <a href="../대화 제어/facts.html">대화 제어</a>, <a href="../사리다/facts.html">사리다</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사에 약화 안박아도 작가가 귀찮아하면 수호천사가 말 멈추고 좀 사리거나, 수호천사가 하는 말 듣기만 하고 그러려니 넘길 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그게 쵸붕이에게 좋은 일이라고 생각한다면 그럴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사에 약화를 박지 않고 작가가 귀찮아할 경우 수호천사의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../약화/facts.html">약화</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../전투력/facts.html">전투력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사에 약화 안박아도 나만보이는친구로 아냐 선택하면 아냐가 워낙 쎄서 수호천사 찍어누를 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 그렇죠....쥐잡듯이 잡을 수 있음.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사에 약화를 박지 않고 나만 보이는 친구로 아냐를 선택했을 때 아냐가 수호천사를 이길 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../갈구/facts.html">갈구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>나만 보이는 친구 + 피드백으로 아냐 선택하면 아냐가 수호천사 갈구나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 갈굴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 나만 보이는 친구와 피드백을 통해 아냐를 선택했을 때 아냐가 수호천사를 갈구하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../수다/facts.html">수다</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../인식/facts.html">인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보조천사랑 수호천사는 서로 인식한다던데, 보조천사는 나만 보이는 친구도 인식하나요? 인식한다면 둘이서 같이 수호천사 갈구고 둘이서 수다도 떨고 그러나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그건 재밌는 그림이군요........됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사와 수호천사의 인식 관계, 그리고 나만 보이는 친구에 대한 인식 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../정신적 영향력/facts.html">정신적 영향력</a>, <a href="../능력 대결/facts.html">능력 대결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보조천사 vs 수호천사(0약화), 보조천사 vs 수호천사(2약화) 정신적 영향력 대결 누가 이기나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 막상막하, 한쪽이 짐</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사와 수호천사의 정신적 영향력 대결에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../유혹/facts.html">유혹</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../성격 변화/facts.html">성격 변화</a>, <a href="../일상적인 유혹/facts.html">일상적인 유혹</a>, <a href="../심각한 상황 회피/facts.html">심각한 상황 회피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630813742" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630813742</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사에 약화를 박으면 유혹의 레벨도 낮아지나요?
+약화없을때는
+&quot;굳이 저 사람을 구할필요가 있어? 솔직히 귀찮지않아? 그냥 모른척 집에가&quot;
+이러고
+
+약화 2번 박으면
+&quot;밤에 먹는 라면이 제일 맛있지! 두개 끓여서 김치랑 같이 먹는거야! 나도 한입만 주면 더 좋고!&quot;
+이렇게 순해져서 심각한 일에는 입 닫고 지켜보기만 하고, 일상적인 부분에서만 참지말라고 유혹하는 느낌으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 그럴 수 있습니다! 그렇게 생각하셔도 무방</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사에 약화 효과를 부여했을 때 유혹의 레벨 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../보조천사/facts.html">보조천사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630813742" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630813742</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사를 [극복]하면 보조천사처럼 변할수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 그럴 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사를 극복했을 때의 변화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../간섭/facts.html">간섭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632379390" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632379390</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 나만 보이는 친구에 피드백을 쓴 아냐와 수호천사는 서로 간섭이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 가능하다고 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 등장인물 간의 상호작용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../수호천사/facts.html">수호천사</a>, <a href="../쟝/facts.html">쟝</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../쾌락/facts.html">쾌락</a>, <a href="../허구의 인물/facts.html">허구의 인물</a>, <a href="../와이푸/facts.html">와이푸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774648132" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774648132</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결국 수호천사 쟝(세상에 없음, 내 쾌락만 생각해줌) 을 사랑해야하는가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>걔도 허구의 인물이 아닙니다. 하지만 사랑하는 건 가능하지.....애초에 하려고 하면 실제 몸도 주고, 와이푸로 만들 수도 있을 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;수호천사 쟝&#x27;이라는 존재를 사랑하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../사자의 서/facts.html">사자의 서</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../정모잔아/facts.html">정모잔아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_841727926" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_841727926</a></div>
+      <div class="meta-line">날짜: 2026년 01월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. 사자의 서랑 상상 속의 수호천사는 초대를 못 받아서 못 왔다네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정모잔아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../약화/facts.html">약화</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../상담 신재/facts.html">상담 신재</a>, <a href="../도덕성/facts.html">도덕성</a>, <a href="../쵸아/facts.html">쵸아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696230087" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696230087</a></div>
+      <div class="meta-line">날짜: 2025년 05월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 상상 속의 수호천사에게 극복이나 약화, 상담 신재 등 쵸아 내의 요소들을 활용해서 도덕성을 주입하는게 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7-1. 극복이라면 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사에게 도덕성을 주입하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../능력/facts.html">능력</a>, <a href="../유혹/facts.html">유혹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560900208" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560900208</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.상상 속 수호천사는 약화하면 어떻게 되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 말을 덜 하거나, 덜 와닿는 유혹을 하며, 말이 잘 들리지 않게 될 수도 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상상 속 수호천사가 약화되었을 때의 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../관계/facts.html">관계</a>, <a href="../갈등/facts.html">갈등</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562676731" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562676731</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 만약 나만 보이는 친구와 상상속의 수호천사를 모두 가지고 있다면 둘이 싸우나요?
+
+피드백과 조합해서 아냐를 나만 보이는 친구로 삼았을 경우에는 수호천사가 개발릴 것 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........둘이 싸울 것 같습니다!
+
+아냐가 나만 보이는 친구라면 수호천사는 무시하고 쵸붕이에게만 말을 걸 겁니다!
+
+하지만 만일 수호천사가 선을 좀 세게 넘었다 싶으면 정신적으로 조질 것 같네요..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 나만 보이는 친구와 수호천사의 관계에 대한 질문입니다. 아냐를 나만 보이는 친구로 설정했을 경우의 상황을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../천사/facts.html">천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../지원/facts.html">지원</a>, <a href="../친구/facts.html">친구</a>, <a href="../능력/facts.html">능력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562676731" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562676731</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사한테 약화까지 발라서 친구를 지원해주면 쳐발리겠네요ㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 수호천사와 나만 보이는 친구의 싸움에 대한 답변에 대한 후속 질문입니다. 약화를 사용한 지원에 대한 반응을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신 공격/facts.html">정신 공격</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../에드워드씨/facts.html">에드워드씨</a>, <a href="../영향/facts.html">영향</a>, <a href="../친구/facts.html">친구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567804344" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567804344</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤의 정신 공격은 수호천사나 에드워드씨 나만 보이는 친구 같은 것들도 영향을 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인이 타격을 받으면, 이 친구들도 괴로워할 겁니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../수호 천사/facts.html">수호 천사</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../단점/facts.html">단점</a>, <a href="../용서/facts.html">용서</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582845542" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582845542</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아싸 단점 마음껏 골라야지~</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신인 우리는 너를 용서하마........그러나 내 수호 천사가 널 용서할까?
+
+착하게 살아라 쵸붕......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 단점을 선택할 수 있다는 언급에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../정신 공격/facts.html">정신 공격</a>, <a href="../수호 천사/facts.html">수호 천사</a>, <a href="../단점/facts.html">단점</a>, <a href="../대미지 분산/facts.html">대미지 분산</a>, <a href="../버티기/facts.html">버티기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776291001" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776291001</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 나만 보이는 친구나, 단점의 수호천사
+
+이 둘도 꽃무덤 정신공격 받을 때 대미지 약간씩 분산해서 버티는데 도움이 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다. 근데 수호 천사가 단일로 이 정도로 영향력이 있진 않으니 얘는 일단 조금 빼두고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;나만 보이는 친구&#x27;와 &#x27;수호천사&#x27;가 정신 공격에 대한 방어에 도움이 되는지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../정신적 존재/facts.html">정신적 존재</a>, <a href="../수호 천사/facts.html">수호 천사</a>, <a href="../상상 속의 존재/facts.html">상상 속의 존재</a>, <a href="../개변/facts.html">개변</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414774" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414774</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 나만 보이는 친구나 상상 속의 수호 천사같은 정신적 존재들한테도 적용이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 될 수 있는데, 뭘 개변하냐에 따라 안 될 수도 있읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 존재에게 서술 개변이 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법/facts.html">마법</a>, <a href="../마나/facts.html">마나</a>, <a href="../지식/facts.html">지식</a>, <a href="../포션 제조/facts.html">포션 제조</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../수호 천사/facts.html">수호 천사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566621277" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566621277</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 흑마법과 성법에서 찍먹해도 문제 없는거 있음? 예를 들어 성법의 포션 제조라던가만 찍고, 흑마법의 신단수 받아오는 거라던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흑마법을 지식으로만 익히고, 마나에 분배를 안 한다면 일단 괜찮습니다. 성법에도......수호 천사 정도는 괜찮을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법과 성법을 부분적으로 학습하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

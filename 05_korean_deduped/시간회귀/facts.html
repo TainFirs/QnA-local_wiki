@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>시간회귀</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>시간회귀</h1>
+
+<div class="total">총 QnA 수: 4</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../감각/facts.html">감각</a>, <a href="../예측/facts.html">예측</a>, <a href="../월살/facts.html">월살</a>, <a href="../운명/facts.html">운명</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../운명 극복/facts.html">운명 극복</a>, <a href="../시간회귀/facts.html">시간회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580643853" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580643853</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐야뭐야 &#x27;다가오지마&#x27; 와같이 예측형(정답율 50%) 단점과 아주 좋은 시너지를 내는군요...?
+
+아무튼 좆될거고, 아무튼 총칼차고다녀야하고...
+음~ 그런 느낌?
+
+근데 
+만일 어떤 방식으로든 운명을 극복해낸다면, 월살의 운은 억제되거나 사라지게 돼.
+언급을본다면 억까 버티다보면 소멸하는 식일까요, 아니면 정해진운명을 지능과 감각으로 예측해서 회피하는 식일까요? 시간회귀물 마냥 미리차단하는 느낌으로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>월살의 운을 이긴가다는 건 이런 거죠. 이전에 밑바닥부터 초월급이 된다면 극복된다고 말한 적이 있습니다.
+
+운명을 이겼다! 라는 느낌입니다. 운명을 이길 정도면 초월급에 자연스럽게 도달하게 되는 역순이고요.
+그러니까 사실 제대로 된 순서로 따진다면, 월살의 운을 극복한다 -&gt; 운명이라는 개념을 찰나나마 극복하며 초월급에 다다른다. 라는 느낌입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운을 극복하는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../창조력/facts.html">창조력</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../시간 간섭/facts.html">시간 간섭</a>, <a href="../준운명급/facts.html">준운명급</a>, <a href="../시간회귀/facts.html">시간회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673226253" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673226253</a></div>
+      <div class="meta-line">날짜: 2025년 03월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>창조력 2는 준운명급, 승화일란도 준운명급인데, 창조력 2가 일회용이라지만 시간회귀인데, 그럼 승화일란급은 제한적으로 시간에 간섭이 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 적어도 시간 간섭을 파훼할 수는 있을 듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창조력 2와 승화일란의 시간 간섭 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../전차원 회귀/facts.html">전차원 회귀</a>, <a href="../시간회귀/facts.html">시간회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_702400822" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_702400822</a></div>
+      <div class="meta-line">날짜: 2025년 05월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 두번째 기회가 전차원을 통째로 회귀시키는데도 고작 창조력 2인건, 일회용 시간회귀 자체는 창조력 2짜리가 맞지만
+
+전차원 회귀 자체는 아냐의 서비스같은 거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네 맞워요~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현의 능력치와 아냐의 서비스에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../회복/facts.html">회복</a>, <a href="../소모/facts.html">소모</a>, <a href="../성법/facts.html">성법</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간회귀/facts.html">시간회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565773640" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565773640</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>스텟과 회복 소모는 관계가 있나요? 이를테면 체력/내구가 높은 사람을 성법이나 초능력(시간회귀) 등으로 치료하려고 하면 낮은 사람보다 더 많은 힘이 소모된다거나.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3.흠........네. 아무래도 꽤나 관계가 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스텟과 회복 소모량의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

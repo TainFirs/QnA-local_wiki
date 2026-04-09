@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>전략</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>전략</h1>
+
+<div class="total">총 QnA 수: 23</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../증오의 지능/facts.html">증오의 지능</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../흑마탑주/facts.html">흑마탑주</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제국/facts.html">제국</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572063621" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572063621</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 증오의 지능은 이데아에서 얼마나 명성이 높은지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흑마탑주는 악행과 범죄 같은 분야로 명성이 높지, 의외로 지략적인 면모는 크게 부각되지 않고 있습니다!
+물론 직접 증오를 상대하는 아일란이나 제국 같은 경우는 전략적인 능력을 아주 절절히 체감하고 있죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 내 증오의 지능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../전술/facts.html">전술</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572321949" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572321949</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 다른 장점 없이 지능만 S라면 경험의 차이 등으로 인해 증오에게 전술, 전략적으로 밀릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 그렇겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 S 능력치만 가진 경우 증오와의 전투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../신재/facts.html">신재</a>, <a href="../전략/facts.html">전략</a>, <a href="../전술/facts.html">전술</a>, <a href="../재능/facts.html">재능</a>, <a href="../전투 재능/facts.html">전투 재능</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579699048" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579699048</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 전략전술 선택지는 신재급 재능의 성능을 얻으려면 어떻게 하는 게 좋을까요?
+총 지능 스탯은 증오보다 낮지만, 순수 전략적 능력만큼은 뛰어난 캐릭터를 짜려고 해서요.
+전투 재능이 이러한 전략전술도 포함하는 선택지일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전투 재능의 영역은 딱히 아니고, 재능에서 관련 재능을 천재나 신재로, 관련 장점/숨겨진 개연성에 적절하게 투자한다면 충분히 신재 전략이 될 수 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전략전술 재능 획득 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../로드/facts.html">로드</a>, <a href="../드래곤 마운틴/facts.html">드래곤 마운틴</a>, <a href="../성룡/facts.html">성룡</a>, <a href="../골드 일족/facts.html">골드 일족</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581271206" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581271206</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.그럼 카를 말고 드래곤 로드 대가리를 쓰죠. 증오+아일란+배 부분에 네버랜드+ 등 부분에 페리 상반신 우로보로스를 이용하면 잡을 수 있?지?않 을?까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>로드를 이길 수 있다고 호언장담하시는...? 제 생각에는 가장 까다로울 텐데..........
+
+뭐 쨌든....
+
+빌드를 명확하게 해드리기 위해서 몇가지 정보를 말씀 드리자면, 로드는 드래곤 마운틴의 중심에서 살고 있습니다! 또한 특수한 권능을 지니고 있어서 말도 안 되는 요상한 짓을 할 수 있고요. 특히 위험한 건, 로드 레어 바로 옆에 성룡이 열 마리, 골드 일족의 전대, 전전대 로드가 같이 있다는 것......그래서 제일 까다롭다고 한 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 로드 공략 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../증오/facts.html">증오</a>, <a href="../종잡을 수 없는 존재/facts.html">종잡을 수 없는 존재</a>, <a href="../설정집/facts.html">설정집</a>, <a href="../전략/facts.html">전략</a>, <a href="../선악대전/facts.html">선악대전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581601766" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581601766</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>선악대전에서 지능 S만으로는 지능 A에 전략경험이 더해진 증오에게 밀린다는 글을 봤던거 같은데
+지능 S에 종잡을 수 없는 존재에 설정집까지 들고 참전하면 전략으로 증오에게서 우세할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>될 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전 참가자 능력치 및 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586008629" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586008629</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 선악대전은 직접 참전해서 싸우지 않더라도 그냥 인공 승화제 먹이거나 후방에서 전략 짜주는 걸로 승리로 이끌어도 되는거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전에서 직접 참전하지 않고 승리할 수 있는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../전략/facts.html">전략</a>, <a href="../지휘/facts.html">지휘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589490786" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589490786</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전투 신재는 직접 몸으로 싸우는 것 뿐만 아니라 책략가처럼 전략을 세우고 아군이 이기도록 뒤에서 지휘하는 것에도 도움을 줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음.........그건 장점-전략에 맞네요. 전투 신재는 직접 싸우는 게 가정이라, 아닐 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투 신재의 활용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../마력/facts.html">마력</a>, <a href="../전투/facts.html">전투</a>, <a href="../전략/facts.html">전략</a>, <a href="../국소적 사용/facts.html">국소적 사용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602088739" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602088739</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하 즉 시간정지 시키고 공격하는건 어려우니
+정지된 시간내에서 적의 공격을 피하는 회피용이나
+폭탄이나 투사체를 근처에 설치해 두는식으로
+싸우는게 좋겠군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 그 또한 좋은 활용법. 또한 시간 정지를 꼭 세계 전체에 쓸 필요도 없습니다. 국소적 사용이 더 유용할 것.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간정지 초능력의 활용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../초월 등급 능력/facts.html">초월 등급 능력</a>, <a href="../마법 빌드/facts.html">마법 빌드</a>, <a href="../능력/facts.html">능력</a>, <a href="../전략/facts.html">전략</a>, <a href="../분신 능력/facts.html">분신 능력</a>, <a href="../약점 보완/facts.html">약점 보완</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556677275" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556677275</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 초월자 찍고 다른 초월자들과 싸운다고 할때 유용하게 쓰일 능력이나 도저히 못써먹을 초월등급 능력이 있을까요?
+
+그리고 전 일단 마법빌드로 마력 EX, 디멘션 컨트롤, 아브라카다브라, 마법 창조, 마도의 의지 정도 찍었는데 이정도면 샌드백인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월의 영역에 있는 걸 얘기하신다면 당연히 못 써먹을 건 없습니다
+
+초월자와의 싸움은 누가 더 완벽하냐의 전투에 가깝지 않나 싶어요.
+
+공격력, 방어력, 회피력, 전략 등에 하나라도 큰 빈틈이 있다면 순식간에 패배할 수도 있으니까요.
+기본적으로는 현재 빌드의 약점을 보완하는 능력이 유용할 거예요.
+
+하지만 저라면 분신 능력을 사용해 적의 전력을 멀리서 파악한다든지,
+상대의 대처법을 파악하기 위해 지능 관련 능력과 민첩을 우선할 것 같네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 능력과 마법 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../득실/facts.html">득실</a>, <a href="../재능/facts.html">재능</a>, <a href="../경제/facts.html">경제</a>, <a href="../전투/facts.html">전투</a>, <a href="../전략/facts.html">전략</a>, <a href="../이득/facts.html">이득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611575777" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611575777</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>득실 재능은 경제적인 이득에만 적용되나요? 아니라면 전투 상황에서 어떤 전략이 더 이득일지도 판단할 수 있게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일부 적용 가능될 수 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 득실 재능이 경제적 이득 외에 다른 상황에도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../초월마법/facts.html">초월마법</a>, <a href="../시간정지/facts.html">시간정지</a>, <a href="../능력자/facts.html">능력자</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../마법/facts.html">마법</a>, <a href="../전투/facts.html">전투</a>, <a href="../전략/facts.html">전략</a>, <a href="../디오/facts.html">디오</a>, <a href="../더 월드/facts.html">더 월드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월마법 시간정지 설명에 격이 높은 능력자는 시간정지를 인식하거나 잠깐 멈췄다가 움직일 수 있다는데, 그러면 대등한 초월자끼리 시간정지는 잠깐 정비하거나, 캐스팅할 시간을 벌거나, 후퇴할 시간을 벌기 위한 용도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그냥 디오마냥 무식하게 더 월드!!!!!!!!!! 써서 최강이 될 수는 없다는 겁니다. 영리하게 이용하셔야죠.
+상대방의 공격만을 멈춰서 강력한 화망을 쉽게 돌파한다든지.........
+
+5. 사실 이런 기술의 특징이, 이거 하나로 최강자를 날먹할 수 있기 때문에 허용할 수 없는 선이랍니다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마법 &#x27;시간정지&#x27;의 실전 활용 용도와 밸런스 제한에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../대화/facts.html">대화</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../전략/facts.html">전략</a>, <a href="../유머/facts.html">유머</a>, <a href="../왕/facts.html">왕</a>, <a href="../백성/facts.html">백성</a>, <a href="../능력/facts.html">능력</a>, <a href="../시전/facts.html">시전</a>, <a href="../비교/facts.html">비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613440226" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613440226</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그럼 일단 밀어버리고 &quot;고통받는 백성들을 위하여&quot; 시전보다 &quot;야 느그 왕 ㅈㄴ 약하더라&quot;가 나을 수 있는것인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 둘 다 하는 것이 일류!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아우포트 국왕의 행동 전략에 대한 질문입니다. 앞선 질문(3)의 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../아우포트/facts.html">아우포트</a>, <a href="../위화도 회군/facts.html">위화도 회군</a>, <a href="../스타스크림/facts.html">스타스크림</a>, <a href="../배신/facts.html">배신</a>, <a href="../수하/facts.html">수하</a>, <a href="../능력/facts.html">능력</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614521686" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614521686</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아우포트 위화도 회군 성공 시, 아우포트 왕을 어차피 배신해봐야 나 못이기는 스타스크림이다 마인드로 살려서 수하로 써먹을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;패배보다 좋은 것은 동귀어진&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아우포트 왕을 수하로 활용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마법융화/facts.html">마법융화</a>, <a href="../번개화/facts.html">번개화</a>, <a href="../능력/facts.html">능력</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625998667" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625998667</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법융화는 어떻게 써먹는게 효율이 좋을까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상황에 맞게 전략적으로 잘........?
+
+그야 당연한 거고..............모든 상황에 무난하게 쓸 수 있는 건 &#x27;번개화&#x27; 같은 게 아닐까 싶군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법융화 능력의 활용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../역량싸움/facts.html">역량싸움</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634120734" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634120734</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 위력은 줄어들지만 물량이랑 이능방해 효과를 조금 덜 받는 특성으로 반반 역량싸움 되는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 구도로 갈 수 있는 전략입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법과 원소마법의 전투 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../전략/facts.html">전략</a>, <a href="../피해 최소화/facts.html">피해 최소화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_645933586" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_645933586</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이 증오 잡아두는 사이 네크로폴리스 개박살내기, 증오 다굴로 증오 목부터 따버리기 둘 중 어느게 더 전체적인 피해가 적을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......둘 다 해야죠. 신속 정확하게 저쪽 주요 전력을 박살내버리고, 아군의 승리가 엄청 유력해졌을 때 빠져서 아일란에게 합류..</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>아일란이 증오 잡아두는 사이 네크로폴리스 개박살내기, 증오 다굴로 증오 목부터 따버리기 둘 중 어느게 더 전체적인 피해가 적을까요?</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../계획가/facts.html">계획가</a>, <a href="../능력/facts.html">능력</a>, <a href="../2단계/facts.html">2단계</a>, <a href="../활용/facts.html">활용</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_780076431" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_780076431</a></div>
+      <div class="meta-line">날짜: 2025년 10월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 위의 2단계 올리는 능력을 썼을 경우에는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있긴 합니다. 그거 맥락 없이 가져다박으면 원래 안 됨......여러가지 상황적으로 계획을 좀 짜서 써야 한달까...........물론 이 경우는 큰 도움이 되고도 남죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2단계 올리는 능력 사용 시 선택지 개수에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../필멸자/facts.html">필멸자</a>, <a href="../무공/facts.html">무공</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../준초월자/facts.html">준초월자</a>, <a href="../이능/facts.html">이능</a>, <a href="../버프/facts.html">버프</a>, <a href="../전략/facts.html">전략</a>, <a href="../함정/facts.html">함정</a>, <a href="../동료/facts.html">동료</a>, <a href="../절대적 차이/facts.html">절대적 차이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_855650989" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_855650989</a></div>
+      <div class="meta-line">날짜: 2026년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-4. 무공은 양패구상 안쓰면 다른 이능같은 버프기가 없어서 준초월자가 하급 초월자도 이길 방법이 없는거 같은데 어떤 식으로 싸워야 무공 준초월자가 초월자를 이길수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-4. 자력으로만 싸우려고 시도하는 것 자체가 엄청난 오만입니다.....애초에 이건 이례적인 변수 수준의 일이라고? 한 명 있다고 두 명 있을 일이 아닌 수준이라는 거시야. 한 세기에 한 번 있을까 말까 한 것이지.........함정 도구 전략 동료 등등 쓸 수 있는 모든 수단을 다 쓰세오. 사실 초월자와 필멸자의 차이는 절대적이니깐</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 준초월자가 초월자를 이길 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../이해득실/facts.html">이해득실</a>, <a href="../재능/facts.html">재능</a>, <a href="../경제 재능/facts.html">경제 재능</a>, <a href="../전략/facts.html">전략</a>, <a href="../전법/facts.html">전법</a>, <a href="../여행 계획/facts.html">여행 계획</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_683903831" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_683903831</a></div>
+      <div class="meta-line">날짜: 2025년 04월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 쵸아 내 텍스트를 봐도 모호해서 그런데
+득실 재능이 정확히 뭐였죠?...
+경제 재능이랑 어떤 차이인지 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이해득실, 얻고 잃음에 관한 겁니다. 단순 돈에 국한되는 게 아니라, 전략이나 전법에도 적용된다고 봐도 되고, 하다못해 여행 계획을 짤 때도 쓸 수 있을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸아의 텍스트에 대한 질문으로, 득실 재능의 정확한 의미와 경제 재능과의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../작가/facts.html">작가</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../내구도/facts.html">내구도</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686961016" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686961016</a></div>
+      <div class="meta-line">날짜: 2025년 04월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 증오는 아일란도 직격하면 위험할 정도의 초월마법을 직격타로 맞아도 피부 조금 까지고 끝인 미친 내구도를 가진 작가와 싸워도, 그걸 뚫을 방법을 엄청 많이 가지고 있을거랬는데, 어떤 방법이 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 엄청 많이.....라고까진 안 하지 않았어.....?
+어쨌든 마법 조합이나 쌓아둔 전략 같은 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 내구도와 증오가 가진 대응 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../금역/facts.html">금역</a>, <a href="../부하괴이/facts.html">부하괴이</a>, <a href="../잔혹동화/facts.html">잔혹동화</a>, <a href="../전략/facts.html">전략</a>, <a href="../어려움/facts.html">어려움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709595927" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709595927</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 혼자서 금역 들어가서 부하괴이랑 잔혹동화 전부 쓸어버리기와
+
+작정하고 만반의 준비를 하고 함정까지 깔고 저격형 전략까지 준비한 흑마탑에 혼자 들어가서 전부 쓸어버리기
+
+어느쪽이 어려움?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 우문이다.......더 어려운 일에 제약을 달고, 더 쉬운 일에 어드벤티지를 줬잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 금역과 흑마탑 중 어느 곳을 혼자 클리어하는 것이 더 어려운지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../심리전투/facts.html">심리전투</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../전략/facts.html">전략</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../종족특성/facts.html">종족특성</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_738584542" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_738584542</a></div>
+      <div class="meta-line">날짜: 2025년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신재-전략, 정신적 장점 전술과 심리전투, 라이칸슬로프의 종족특성
+얘네들 다 중첩되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 같은 분야라면 시너지가 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 능력 및 특성이 중첩되는지 여부를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../능력/facts.html">능력</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561159691" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561159691</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법으로 증오 상대 가능하긴 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 충분히 강력한 마법사라면요.
+다만 그냥 꽝 붙으면 승률이 낮으니 전략을 최대한 활용하고 다른 장단점을 잘 써야 함.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

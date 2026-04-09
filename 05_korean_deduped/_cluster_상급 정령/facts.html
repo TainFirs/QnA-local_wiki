@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">상급 정령  ·  고위 정령  ·  중급 정령  ·  저위 정령  ·  중급 이하 정령  ·  하급 정령</div>
+<div class="total">총 QnA 수: 16</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../정령/facts.html">정령</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../정령왕/facts.html">정령왕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579020483" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579020483</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 하급 정령있으면 그 상급 정령 정령왕까지 다 있나요?...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 다 있어요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령의 등급(하급, 상급, 정령왕) 체계가 모든 원소에 존재하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../부탁/facts.html">부탁</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../소모/facts.html">소모</a>, <a href="../상응하는 양/facts.html">상응하는 양</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608286411" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608286411</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 상급 정령이면 괜찮나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 근데 어차피 그게 부탁이잖아요? 그러면 뭐 상응하는 만큼의 부탁의 양이 소모되는 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕의 능력과 아일란과의 전투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../다중 계약/facts.html">다중 계약</a>, <a href="../정령/facts.html">정령</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../정령술사/facts.html">정령술사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813745841" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813745841</a></div>
+      <div class="meta-line">날짜: 2025년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그럼 다중계약은 같은 4위계에 있는 중급 정령까지만 계약 가능하고 상급부터는 적용이 안 된다고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아닙니다. 정령왕 계약을 하면 애초에 그 아래의 정령들은 다 계약한 느낌이나 다름 없기도 하고, 그 정도의 정령술사라면 상급 정령 다중 계약은 문제 없을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 다중 계약의 등급 제한에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../정령왕/facts.html">정령왕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819790680" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819790680</a></div>
+      <div class="meta-line">날짜: 2025년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 서술 개변으로 상급 정령을 정령왕으로 만드는 건 가능한 것인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 어렵겠군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 정령을 정령왕으로 만드는 방법에 대한 질문과 QnA 댓글 수 증가에 대한 우려를 담고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../고양이/facts.html">고양이</a>, <a href="../정령/facts.html">정령</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../자아/facts.html">자아</a>, <a href="../수준/facts.html">수준</a>, <a href="../개/facts.html">개</a>, <a href="../호오/facts.html">호오</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829374165" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829374165</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 상급 정령은 자아가 옅게나마 있는 정령이 있다는데 대충 어느 정도 수전인가요? 개나 고양이 같은 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 정령마다 다르지만, 보통은 옅은 호오가 있는 정도랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 정령의 자아 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../프나/facts.html">프나</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../계약/facts.html">계약</a>, <a href="../4대 정령왕/facts.html">4대 정령왕</a>, <a href="../4대 원소 정령왕/facts.html">4대 원소 정령왕</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../중급 정령/facts.html">중급 정령</a>, <a href="../하위 정령/facts.html">하위 정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721829037" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721829037</a></div>
+      <div class="meta-line">날짜: 2025년 06월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 프나라는 4대 정령왕하고만 계약? 아니면 4대 원소 정령왕 + 상급정령들 + 중급 정령들까지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 정령왕과 계약한 시점에서 하위 정령과의 계약은 의미가 없읍니다
+도움을 받으려면 얼마든지 받을 수 있을 것.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프나라의 계약 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../동반자 계약/facts.html">동반자 계약</a>, <a href="../정령/facts.html">정령</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../자아/facts.html">자아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769136676" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769136676</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>동반자 계약은 미약하게나마 자아가 있는 상급정령부터 가능?
+
+아니면 자아 없는 아무 정령이나 골라서 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다 됩니다</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../정령/facts.html">정령</a>, <a href="../동반자 계약/facts.html">동반자 계약</a>, <a href="../자아/facts.html">자아</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../하급 정령/facts.html">하급 정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769136676" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769136676</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 상급 정령 이하는 지능은 있어도 자아는 없댔는데, 그럼 상급 정령 이하로는 동반자 계약 손쉽게 가능함?
+
+뭔가 어린애 사탕으로 꼬시는것같은...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>손쉽게는 아닐 겁니다. 말 그대로 어린애를 설득하는 느낌일 거라.....그러나 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 정령과 하급 정령의 자아 유무에 대한 이전 대화에 이은 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정령/facts.html">정령</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769158001" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769158001</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 동반자로 상급 정령을 정령왕으로 만들려면 어느 정도의 시간이 필요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 열려 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 정령을 정령왕으로 만드는 데 필요한 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령/facts.html">정령</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769158001" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769158001</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 상급 정령이 동반자로 정령왕이 된다면 바로 1500 정도? 아니면 정령왕 된 직후에는 좀 약함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아마 그쯤이 될 수도 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 정령이 정령왕이 되었을 때의 능력치에 대한 질문입니다. &#x27;1500&#x27;이라는 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../동반자 계약/facts.html">동반자 계약</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../주인공/facts.html">주인공</a>, <a href="../평화의 시대/facts.html">평화의 시대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772158734" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772158734</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 동반자 계약으로 상급 정령을 동반자로 삼았을 때, 정령왕이 되는데 어느정도의 시간이 걸리는지는 열린 부분이랬는데
+
+그럼 평화의 시대 20년이면 정령왕이 된다라고 해도 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그건 아니지.....그게 얼마나 어려운 일인데....쵸붕이가 &#x27;주인공&#x27;이면 가능하긴 할 겁니다. 아니면 쵸붕이가 그 사이에 엄청 성장하거나 그런 일을 겪으면 일단...가능은 할 수도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동반자 계약과 정령왕이 되는 데 걸리는 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../정령/facts.html">정령</a>, <a href="../정령 생김새/facts.html">정령 생김새</a>, <a href="../관념적인 모습/facts.html">관념적인 모습</a>, <a href="../실체적인 외형/facts.html">실체적인 외형</a>, <a href="../하위 정령/facts.html">하위 정령</a>, <a href="../고위 정령/facts.html">고위 정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655226807" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655226807</a></div>
+      <div class="meta-line">날짜: 2025년 02월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령 생김새는 어떤가요? ...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>편차가 있긴 하지만, 보통 하위 정령은 관념적인 모습을 하고 급이 높아질수록 동물이나 사람 등의 실체적인 외형에 가까워진답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령의 외형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../자연의 대리인/facts.html">자연의 대리인</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../고위 정령/facts.html">고위 정령</a>, <a href="../반 정령/facts.html">반 정령</a>, <a href="../초월의 영역/facts.html">초월의 영역</a>, <a href="../능력/facts.html">능력</a>, <a href="../상위 능력/facts.html">상위 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722493373" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722493373</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 자연의 대리인이 육신을 가진 고위 정령이 되는거라 나오고, 동반자가 반 정령이 되는거라 나오는데, 이 선택지들과 초월의영역 정령화가 뭔가 겹치는것 같은데, 뭔가 다른 점이 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 두 기술의 상위 능력이라고 보는 게 맞워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 대리인, 동반자, 초월의 영역 정령화 사이의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../자연의 대리인/facts.html">자연의 대리인</a>, <a href="../깃들기/facts.html">깃들기</a>, <a href="../마력/facts.html">마력</a>, <a href="../원소융합/facts.html">원소융합</a>, <a href="../중급 정령/facts.html">중급 정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765498392" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765498392</a></div>
+      <div class="meta-line">날짜: 2025년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 자연의 대리인 선택지 고르면, 중급 정령까지는 계약 안하고도 깃들기라던가 원소융합이라던가 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하다고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 대리인 선택지와 정령 깃들기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../정령/facts.html">정령</a>, <a href="../저위 정령/facts.html">저위 정령</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../주종 관계/facts.html">주종 관계</a>, <a href="../자아/facts.html">자아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584229164" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584229164</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 저위 정령은 자아가 없다는 데 얘들도 주인과 부하관계로 대하면 반항하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 자아 문제라기보다는, 정령을 다루는 정령 계약의 형태 자체가 주종이 아닙니다. 전제가 잘못된 것이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령의 자아, 산성 정령의 존재 가능성, 정령술 깃들기의 지속성, 무공과 금속의 상성, 영속 영혼 정령의 배신 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../정령왕/facts.html">정령왕</a>, <a href="../원소/facts.html">원소</a>, <a href="../정령/facts.html">정령</a>, <a href="../명령권/facts.html">명령권</a>, <a href="../중급 이하 정령/facts.html">중급 이하 정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744808363" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744808363</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이데아의 기존 정령왕들은 자기 원소의 중급 이하 정령들에게만 명령권을 가짐?
+
+아니면 모든 중급 이하 정령들에게 명령권을 가짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 그냥 열어두도록 하지......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 정령왕의 명령권 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

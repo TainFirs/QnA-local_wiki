@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">실체화  ·  구체화  ·  마법 실체화  ·  물질화</div>
+<div class="total">총 QnA 수: 34</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../최강/facts.html">최강</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../환상/facts.html">환상</a>, <a href="../성노예화/facts.html">성노예화</a>, <a href="../미션/facts.html">미션</a>, <a href="../가상 초월자/facts.html">가상 초월자</a>, <a href="../무력/facts.html">무력</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../환상 속 최강/facts.html">환상 속 최강</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572116192" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572116192</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초월자 성노예화 미션도 가상 초월자를 구현해서 해결 가능한가요? 초월자 수준의 무력을 갖춘 환상을 처음부터 공략 완료된 상태로 실체화하는 식으로.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 불가능합니다. 사실 그게 허용이면 최강도 환상 속에선 내가 최강, 이런 걸로 해결되지 않습니까! 물론 그 이전에 애초에 환상으로 진짜 사람을 만들 수는 없지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 성노예화 미션 해결 방안에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../초환마법/facts.html">초환마법</a>, <a href="../소환수/facts.html">소환수</a>, <a href="../회복/facts.html">회복</a>, <a href="../괴수/facts.html">괴수</a>, <a href="../주령조술/facts.html">주령조술</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../방목/facts.html">방목</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578085106" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578085106</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 불안하게!!!!!
+
+자꾸 대댓으로 물어서 미안한데 마지막으로 두개만 더 묻겠읆...
+
+1. 마력 거부 단점 고르면 타인의 긍정적인 마력에 영향을 못 받는다고 되어있는데 초환마법 소환수들이 쓰는 회복같은 효과에도 적용되는지? 
+
+2. 초환마법 괴수들... 주령조술마냥 괴수들 다른 차원에서 넣었다 빼서 쓸 수 있는게 아니었던건가? 소환 이후에는 실체화된 상태라 평소에는 방목하듯이 어디 가둬주고 밥주고 산책시켜주고 해야하는건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네!
+
+2. 당연히 키워줘야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 거부 단점과 초환마법 괴수에 대한 질문입니다. 앞선 대화에서 빌드에 대한 질문이 이어지고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../현상/facts.html">현상</a>, <a href="../공간/facts.html">공간</a>, <a href="../지형/facts.html">지형</a>, <a href="../환경/facts.html">환경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=6#c_578942930" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=6#c_578942930</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 공간이 늘어나는 환상 만든 후 실체화하면 공간을 늘리는게 가능할까요? 정확히는 지형지물 주위 환경을 늘리는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 아뇨! 그건 &#x27;현상&#x27; 실체화죠. 물질을 실체화하는 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상실체화와 공간 확장 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../영체/facts.html">영체</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584501989" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584501989</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.벤시는 영체니까 영체화 상태가 오히려 기본 상태일텐데, 실체화는 어떻게 하는 건가요? 마력이 밀집되서 실체화하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 마력을 써서 물리적 형상을 입는다, 정도로 보시면 될 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시의 실체화 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../마력 소비/facts.html">마력 소비</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../환상/facts.html">환상</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../조건 조정/facts.html">조건 조정</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586233252" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586233252</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸작가!!!
+
+빛마법 초월기인 환상실체화에 밸런스 문제와 해결 방안 건의가 있다!!!
+
+환상실체화는 1시간동안 환상이 실물이 되는 마법인데 
+
+높은 상공에서 환상-텅스텐 막대를 떨어뜨린다거나 하는 방법을 통해
+
+적은 코스트(환상)로 너무 강력한 성능을 내는 문제가 있다!!!
+
+나는 쵸작가가 알아서 잘 해줄거라 믿지만!!!
+
+환상실체화의 
+캐스팅시간을 늘린다거나!!!
+마력 소비를 늘린다거나!!!
+
+하는 수치조정으로는 빛마법의 메리트가 사라진다고 생각하기 때문에!!!
+
+&#x27;환상이 실물이 됨&#x27;
+이라는 조건 자체를
+&#x27;일정 영역에서 환상과 실물의 경계가 사라짐&#x27;(예시) 와 같이 
+
+조건 자체를 조정하는게 재미있지 않을까 건의해 본다!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 일리가 있는데................? 근데 그러면 반대로 맹점이 생기지 않을까요......? 사람을 환상으로 만들려고 한다든지........
+
+그리고 그거 조정한은 아이디어가 없어!! 젠장 뭘 만들어야 하는 것이냐.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 초월기 환상실체화의 밸런스 조정에 대한 건의에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../의념/facts.html">의념</a>, <a href="../오러/facts.html">오러</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../검술/facts.html">검술</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601326334" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601326334</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>검술 빼고 오러의 의념 실체화를 깨달음의 표현과 섞어서 쓰면 의념이 깨달음의 영향을 받을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 그럴 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 의념 실체화와 깨달음의 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../AI/facts.html">AI</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../나데나데/facts.html">나데나데</a>, <a href="../금발/facts.html">금발</a>, <a href="../로리/facts.html">로리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557175753" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557175753</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아쉽네요. 금발 로리 ai실체화 나데나데 방법 뭐뭐 있나 했지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>죄송합니다. 해당 질문에는 답변드릴 수 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 금발 로리 AI 실체화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../환상/facts.html">환상</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../마력 소모/facts.html">마력 소모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628087287" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628087287</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 환상을 실체화 하는데 필요한 마력이 양과 질에 따라 소모된다는데 이게 어느 정도임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순한 돌에 비한다면 심한 건 마력이 쭉쭉 누수될 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상 실체화에 필요한 마력 소모량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../환상 실체화/facts.html">환상 실체화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../팔 부상/facts.html">팔 부상</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../환상/facts.html">환상</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../손해/facts.html">손해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628087287" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628087287</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1 효과가 있는이 너무 애매모호한데 팔부상 당한 상태에서 멀쩡한 팔을 환상 실체화하면 이건 ㄱㄴ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조금 대략적으로 설명해서....뭔가 이능적인 능력이 있으면 그게 효과가 있는 것입니다.
+그리고 이건 잘못 이해하신 케이스.....환상이 현실을 대체하는 게 아니라, 환상을 실제로 잠시 만들 수 있는 겁니다.
+그러니까 환상이 있든 없든 원래 팔은 원래 팔인데, 이걸 실체화하려면 원래 팔을 자르고, 그 자리에 환상을 씌우고, 그리고 한 시간 뒤에 사라지는 환상을 실체화해야 하겠죠?
+즉, 하면 안 된다는 거...........손해입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상 실체화의 효과 판정 기준과 팔 부상 상황에서의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../심력/facts.html">심력</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../강화/facts.html">강화</a>, <a href="../그림/facts.html">그림</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../예술품/facts.html">예술품</a>, <a href="../보관/facts.html">보관</a>, <a href="../혼/facts.html">혼</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824483040" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824483040</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. 위 초능력의 심력으로 그림에 빠져든다는 심상을 이용해 역으로 그림을 실체화 하는게 아닌 대상을 그림 속에 넣는게 가능할까요? 이걸로 예술품 보관 아공간 대용 및 사람의 혼을 넣는 등 해서 강화할 생각인데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 글쎄요. 적어도 심력으로 구현할 부분은 아닙니다. 다른 능력이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(4)에서 제시된 초능력의 변형에 대한 질문입니다. &#x27;그림 속으로&#x27; 능력을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../혼/facts.html">혼</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../예술품/facts.html">예술품</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824483040" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824483040</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. 위의 혼을 넣는 경우 혼을 넣은 작품을 실체화 초능력 없이도 존재하는 개별적인 개체로 만들고 싶은데 가능할까요? 기본적으로 혼의 격 만큼 힘을 쓸 수 있으나 실체화 시키지 않음 존재만 하지 막 엄청난 혼이 아님 힘은 거의 없는 식. 안돼면 연금술도 섞어서.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 경우는 그럴 수 있죠. 가능하다는 거시야. 근데 위의 능력이 될지 몰루겠씀
+사람의 혼으로 예술품을 만드는 건 된다고 할 수 있겠는데, 아공간은 흠터레스팅이군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(4, 4-1)에서 제시된 초능력과 연관된 질문입니다. &#x27;혼을 담은 예술품&#x27;의 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../무형/facts.html">무형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673138023" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673138023</a></div>
+      <div class="meta-line">날짜: 2025년 03월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.아일란이 순수히 오러만 사용했을 경우에도 최상위 초월자라고 들었는데, 아일란정도면 스펠 브레이크로 어떤 짓까지 가능한지 알려주실 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음...초월 마법 작살내기? 사실 아일란은 실체화(강제)가 되니까 무형의 것도 다 작살내버릴 수 있긴 합니다.
+제가 말한 &#x27;다른 능력&#x27;이 있는 케이스.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 스펠 브레이크 능력에 대한 질문입니다. 아일란의 특수한 능력(실체화)을 언급합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../물리적 접촉/facts.html">물리적 접촉</a>, <a href="../역량/facts.html">역량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_682325346" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_682325346</a></div>
+      <div class="meta-line">날짜: 2025년 04월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>벤시나 레이스가 신체 강화같은 거 없이 단순히 물리적 접촉만 가능한 일반인 수준으로만 실체화하면 얼마나 오랫동안 유지할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......사실 역량 문제이긴 한데, 그 정도면 거의 상시도 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시나 레이스의 실체화 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../제압/facts.html">제압</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../일루젼/facts.html">일루젼</a>, <a href="../마법/facts.html">마법</a>, <a href="../격통/facts.html">격통</a>, <a href="../타격감/facts.html">타격감</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693807472" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693807472</a></div>
+      <div class="meta-line">날짜: 2025년 04월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 빛마법에 허공에 촉감을 만들어내는것도 있는데
+
+그럼 최상급 일루젼은 실체화시키지 않은 환상으로도 격통이나 타격감을 느끼게 할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제압한 적이라면 일부? 가능할지도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 최상급 일루전의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마법융화/facts.html">마법융화</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../허상화/facts.html">허상화</a>, <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../신체변형/facts.html">신체변형</a>, <a href="../원소화/facts.html">원소화</a>, <a href="../자멸/facts.html">자멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698506086" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698506086</a></div>
+      <div class="meta-line">날짜: 2025년 05월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 마법융화 + 빛마법으로 허상화하고, 환상실체화를 써서 허상화, 실체화, 신체변형, 원소화 등이 가능함?
+
+아니면 실체가 없는 환상의 특성상 자멸할 위험이 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 둘 다 맞는 말이라고 봐도 좋습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 능력 조합 &#x27;마법융화 + 빛마법&#x27;에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../의념/facts.html">의념</a>, <a href="../의념실체화/facts.html">의념실체화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713359945" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713359945</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-3. 예전에 의념이 바뀌는게 아니라 새로운 의념이 추가된다 식으로 의념실체화가 진화한댔는데
+
+그럼 아일란도 실체화하는 의념이 여러개임?
+
+아님 눈보라 하나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰루도 된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 의념 실체화가 여러 개인지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../의념/facts.html">의념</a>, <a href="../오러/facts.html">오러</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../무기/facts.html">무기</a>, <a href="../검/facts.html">검</a>, <a href="../눈보라/facts.html">눈보라</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../조합/facts.html">조합</a>, <a href="../동결/facts.html">동결</a>, <a href="../현상 조종/facts.html">현상 조종</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713437987" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713437987</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 쓰는 무기와, 오러 의념 실체화 형태가 다를 때는 어떻게 적용됨?
+
+아일란의 경우 무기는 검인데, 실체화된 의념은 눈보라
+
+검은 기본적으로 베고 찌르는, 날카로운 공격이 특징인데
+
+눈보라라는 형태는 베기에 적합하진 않은것 같은데
+
+이렇게 쓰는 무기와 의념 실체화 형태가 다를 경우는 어떻게 사용함?
+
+아니면 의념도 결국 오러라, 형태가 베기에 어울리지 않아도 눈보라가 날카롭게 베어내는 식으로 사용자 편리하게 적용됨?
+
+아니면 의념-어빌리티 조합, 검술-오러 조합으로, 굳이 검술이랑 조합할 필요 없이 어빌리티와 조합하는 식?
+
+원래라면 생긴것만 눈보라지 물리력만 있는 의념 실체화를, 동결 어빌리티로 진짜 차가운 눈보라로 만드는 식이라던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 현상 조종이 아닌걸. 쓰기 나름이지 뭐...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 의념 실체화의 무기 및 형태 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../심상/facts.html">심상</a>, <a href="../심마/facts.html">심마</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730154726" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730154726</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심상세계 속에서 실체를 가진 심상이나 두번째 &#x27;나&#x27;가 심상속에서 구현화된 정신적 단점들을 심마로 취급하고, 억누르는것도 가능은 한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 글쎄요? 높게 쳐서 도움은 된다 해도 그것만으론 안 된다고 보는 게 맞겠네요. 심상이 실체를 어떻게 가질지는 일단 제쳐두고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상과 심마에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../영혼계/facts.html">영혼계</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../마력 소비/facts.html">마력 소비</a>, <a href="../영체/facts.html">영체</a>, <a href="../초인/facts.html">초인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_731853912" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_731853912</a></div>
+      <div class="meta-line">날짜: 2025년 07월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그...진짜 밑도끝도 없는 질문 해서 죄송한데, 영혼계 언데드의 실체화에 대해서 정보를 좀 풀어주실 수 있을까요? 마력 소비라던가, 실체화 능력이 가능한 최소한의 급이라던가...진짜 두서없는 질문이긴 한데 그냥 생각나는대로 말씀해주시면 감사하겠습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......실체화에 관한 정보라. 일단 느낌으로 설명해보자면......바람이 비닐로 된 인형 안에 들어간다는 느낌이네요. 따로 뭔가를 하지 않는다면 마력 소비가 심하진 않고, 실체화 능력은.....웬만하면 다 있다고 보는 게 맞겠네요.......기본적으로 영체 계열 언데드는 영체이기 때문에 수준 이하 초인에겐 굉장히 유리한 고지를 차지한다는 것 정도로 있고.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼계 언데드의 실체화에 대한 질문입니다. 마력 소비 및 실체화 가능 최소 급에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../악령/facts.html">악령</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../물리적 힘/facts.html">물리적 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_732318709" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_732318709</a></div>
+      <div class="meta-line">날짜: 2025년 07월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 벤시나 악령은 마력으로 몸을 실체화해 물리적 힘을 쓸 수는 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 일단 그렇읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시와 악령이 마력으로 몸을 실체화하여 물리적 힘을 쓸 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../마력/facts.html">마력</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../환상/facts.html">환상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_748364828" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_748364828</a></div>
+      <div class="meta-line">날짜: 2025년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 그렇담 매직리라이트로 실물이지만 효과는 없게 할 수 있을까요? ex) 실체화된 칼이지만 베이진 않음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 아뇨 그건 실체화를 쓰면 안 되죠. 그냥 환상을 쓰는 게 마즘.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상 실체화된 물체에 매직리라이트를 적용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../일루젼/facts.html">일루젼</a>, <a href="../환상계/facts.html">환상계</a>, <a href="../능력/facts.html">능력</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_754878558" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_754878558</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 환상실체화가 초월급 일루젼인거 보면 환상계 능력들도 어느정도 극에 달하면 별다른 능력 없이 실체화가 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 음......아뇨 완전히 다릅니다. 그거 엄청 &#x27;초월적인&#x27; 일이라고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상계 능력의 극단적인 발전 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../심력/facts.html">심력</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력/facts.html">능력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../오러/facts.html">오러</a>, <a href="../형상화/facts.html">형상화</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../심상/facts.html">심상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769298218" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769298218</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 심력의 사용 예시를 부탁드릴 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러의 형상화랑 비슷하지만, 보다 포괄적입니다. 가장 기본적인 현상은 실체화나 형상화나 초능력자의 심상이 능력에 반영되는 것이겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심력의 사용 예시에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../교단/facts.html">교단</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../종교/facts.html">종교</a>, <a href="../신앙 에너지/facts.html">신앙 에너지</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557703214" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557703214</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>참... 믿음이 모이면 신이 된다고 했었나요? 아냐의 도움을 받는게 아니라, 애초에 교단을 만들 때부터 &#x27;상상 속의 수호천사&#x27;를 신으로 삼아 교리를 만들면 어떨까요? ...그만한 신앙이 모이려면 신자의 숫자가 얼마나 되어야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아예 신을 만드는 건 아냐가 아니면 힘들 겁니다. 그냥 얌전히 커스텀으로 만들거나 하는 것이......
+
+이런 종교를 만들어 신앙 에너지를 모으는 것 자체는 어렵지 않아요. 하지만 신으로써 실체화시키는 건 불가능에 가까울 거예요.
+물론 말씀하신 것처럼 신앙만 모이는 건 오히려 아주 쉽습니다. 그냥 해당 종교를 진심으로 믿는 사람만 있으면 되거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 도움 없이 신을 만들거나 신앙 에너지를 모으는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../근육통/facts.html">근육통</a>, <a href="../닳은 관절/facts.html">닳은 관절</a>, <a href="../기름 없는 기계/facts.html">기름 없는 기계</a>, <a href="../영체/facts.html">영체</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../마력 무효화/facts.html">마력 무효화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558382039" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558382039</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>종족이 슬라임인가 쇼거스면 근육통이랑 닳은 관절 같은 단점이 우회되는 걸로 기억하는데 벤시의 경우는 영체인데 어떻게 판정되나요? 또 기름 없는 기계 단점도 우회되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>벤시는 몸이 없으니 기본적으로 다 무효화되겠지만, 실체화한다면 그때는 터질 겁니다.
+
+평소에 귀신 형태로 살면 해결!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슬라임이나 쇼거스 종족의 단점 우회에 대한 질문에 이어, 벤시 종족의 단점 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마력 흡수율/facts.html">마력 흡수율</a>, <a href="../아사/facts.html">아사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558382039" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558382039</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 실체화 할 때 터지는구나ㅋㅋㅋㅋ 큰일날 뻔ㅋㅋㅋㅋ
+
+벤시로 대식가 단점을 고르면 실체화 할 때만 배가 고파지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>언데드라 밥을 먹을 필요가 없습니다! 
+
+언데드는 대기 중의 마력으로 살아가거든요.
+
+다만 대식가를 고른다면 마력 흡수율 문제로 마력이 많은 곳이 아니라면 아사해버릴지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시가 실체화할 때 발생하는 문제에 대한 질문에 이어, 벤시가 대식가 단점을 가질 경우 실체화 시점에만 배고픔을 느끼는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../영체간/facts.html">영체간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565602773" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565602773</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>즉 벤시같은건 영체간이 가?능하다는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어.......일단 NSFW 패널티상 실체화가 가능하긴 함.......벤시도 NSFW의 힘이 있다면 가능할 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시의 영체간 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../마력/facts.html">마력</a>, <a href="../밴시/facts.html">밴시</a>, <a href="../영약/facts.html">영약</a>, <a href="../오러/facts.html">오러</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_570961594" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_570961594</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영체 취급인 밴시나 리빙 아머가 뭔가를 먹는 게 가능할까요?
+불가능하다면 공청석유같은 영약은 아무 쓸모가 없나요?
+밴시는 직접 뭔가를 드는 게 불가능한데 오러 사용이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......일단 영약 자체는 가능하다고 봐야죠. 각자의 소화 방식이 있을 겁니다! 무엇보다 언데드라고 그것도 막으면 급격하게 과학적인 문제가.......
+
+실체화한 상태라면 오러를 쓰는 것에 문제는 없을 겁니다! 영체로써의 힘은 사라지겠지만요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../영체/facts.html">영체</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../NSFW DLC/facts.html">NSFW DLC</a>, <a href="../실체화 가능/facts.html">실체화 가능</a>, <a href="../영체화/facts.html">영체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_570961594" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_570961594</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 괴식이나 미식 계열 장단점도 적용된다고 보면 되겠군요.
+
+근데... 순수 영체가 실체화가 가능하던가요? nsfw dlc로 nsfw 상황에서 실체화 가능한게 전부로 알고 있었는데....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>NSFW 실체화는 영체화 특전으로 NSFW 단점을 우회하는 것을 막기 위한 방벽!
+
+기본적으로 실체화는 가능합니다! 그러니 벤시가 보이는 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 밴시의 실체화 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../연재/facts.html">연재</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../구체화/facts.html">구체화</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779667539" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779667539</a></div>
+      <div class="meta-line">날짜: 2025년 10월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 내 이데아에선 곱연산이다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 둘 중 하나라고 정하는 것 자체가 재미없다니깐 구체화를 좋아하는 쵸붕이구나..........
+
+자 어서 가서 더더욱 연재를 상상해오도록</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../속도/facts.html">속도</a>, <a href="../불변광속/facts.html">불변광속</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../능력/facts.html">능력</a>, <a href="../구체화/facts.html">구체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_682386139" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_682386139</a></div>
+      <div class="meta-line">날짜: 2025년 04월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 단계에서 구현 가능한 최대 속도는 불변광속은 불가능하고(광자화 초능력 제외) 타나토포비아와 동급 속도가 최대치라 보면 됨?
+
+타나토포비아처럼 타겟팅이 아니라 피하는게 불가능은 아닌데 피하는게 더럽게 어렵고 못피하면 초월기 직격이라 죽냐사냐의 도박이라 차라리 초월기 정면대결 쪽이 생존확률이 높은 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 또한 또 하나의 과한 구체화인 것이다 쵸붕.
+
+그냥 쵸붕이 마음대로 하도록 하여라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 단계에서 구현 가능한 최대 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../정가/facts.html">정가</a>, <a href="../업앤다운/facts.html">업앤다운</a>, <a href="../구체화/facts.html">구체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_691422217" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_691422217</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하긴 3배는 좀 많이 크긴 하지...
+
+2번 찍으면 30인데, 이정도면 2배 빠른 정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>구체화 안 하려고 이렇게 대답해주는데 그 질문은 업앤다운이 되버리는걸......
+&#x27;정가에 사는 느낌&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 영역 스탯 성장성 정도에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../빛마법/facts.html">빛마법</a>, <a href="../방어막/facts.html">방어막</a>, <a href="../환상검/facts.html">환상검</a>, <a href="../마법 실체화/facts.html">마법 실체화</a>, <a href="../필드/facts.html">필드</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_699344567" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_699344567</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 빛마법으로 이런 활용 가능?
+
+작가 /(방어막) 적
+
+이런 구도에서
+
+작가 /(방어막) 적
+       -------(환상검)
+
+빛마법 실체화 안한 환상으로 방어막 무시하고 지나간 다음, 방어막을 넘어간 끝부분만 실체화시켜서 방어막 무시하고 공격하기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 수도 있는데, 상대가 막을 수도 있을 겁니다. 상대의 필드 안이라는 느낌이라서</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법을 이용한 특정 공격 방식의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../그림자 마법/facts.html">그림자 마법</a>, <a href="../매직리라이트/facts.html">매직리라이트</a>, <a href="../그림자차원/facts.html">그림자차원</a>, <a href="../마법/facts.html">마법</a>, <a href="../정신 피해/facts.html">정신 피해</a>, <a href="../영차원/facts.html">영차원</a>, <a href="../어둠의 촉수/facts.html">어둠의 촉수</a>, <a href="../저항/facts.html">저항</a>, <a href="../파훼/facts.html">파훼</a>, <a href="../물질화/facts.html">물질화</a>, <a href="../공격/facts.html">공격</a>, <a href="../파괴/facts.html">파괴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624775857" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624775857</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 그리고, 매직리라이트를 이용해 상대를 그림자차원에 쳐넣고, 마법을 5초이상 지속하여 정신에 심각한 피해를 주는것이 가능할지요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 아예 영차원을 조작하셔서 오래 접촉하면 정신 피해를 주는 어둠의 촉수를 꺼낼 수도 있을 겁니다. 이건 그림자 마법이네요. 다만 말씀하신 경우는 상대가 당연히 저항하거나, 빠져나오거나, 간섭을 파훼할 수도 있겠고, 이 경우는 물질화되는 셈이니 상대가 공격하여 파괴할 수도 있겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바람마법-플레인 워커의 정신 피해 기믹과 매직리라이트 활용 가능성</p></div>
+    </div>
+  </div>
+</body>
+</html>

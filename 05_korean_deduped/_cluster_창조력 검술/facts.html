@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">창조력 검술  ·  검술 창조  ·  창의력 검술  ·  창조검술  ·  창조력급 검술</div>
+<div class="total">총 QnA 수: 16</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../이능/facts.html">이능</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../무력/facts.html">무력</a>, <a href="../오러/facts.html">오러</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러 숙련/facts.html">오러 숙련</a>, <a href="../EX/facts.html">EX</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607097530" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607097530</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 한 이능 파트의 대부분을 선택하고 초월기도 2-3개 선택, 주요 스텟을 EX+++ 이상으로 만들면 잠재력 포인트는 1500 이하로도 가능한데 실질적인 무력은 상위-최상위 초월자 일까요?
+
+오러로 따지면 천무지체 + 창조력 검술 1개, 무기술, 오러 숙련 선택지 거의 전부, 스텟 감각 제외 EX 이상 이런식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월기를 세 개나 고른다고............? 선택지가 하나인데 어떻게.........
+근데 아닙니다. 그 부분은 차후 정정될 예정. 이제 더 명확해질 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 파트 선택, 초월기 선택, 스텟 투자에 따른 잠재력 포인트 및 무력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../단죄의 검/facts.html">단죄의 검</a>, <a href="../진화/facts.html">진화</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../방어/facts.html">방어</a>, <a href="../공격/facts.html">공격</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_690589882" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_690589882</a></div>
+      <div class="meta-line">날짜: 2025년 04월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단죄의 검을 창조력 검술로 진화시키려면 방어를 더 갈고닦아야함, 공격을 보완해야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 쵸붕이 마음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 단죄의 검의 방어력에 대한 논의가 있었습니다. 단죄의 검을 창조력 검술로 진화시키기 위한 방향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../창의력 검술/facts.html">창의력 검술</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../실력/facts.html">실력</a>, <a href="../승패/facts.html">승패</a>, <a href="../그랜드마스터/facts.html">그랜드마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_690590672" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_690590672</a></div>
+      <div class="meta-line">날짜: 2025년 04월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 그랜드마스터의 무기술 실력이 대등할 때, 익힌 무기술의 격으로 승패가 나뉠 수도 있음?
+
+A는 창의력 검술, B는 창조력 검술을 쓰는것 때문에 B가 이기는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 실력이 대등하다는 것 자체가 실력이 대등하다는 뜻입니다.
+무기술도 실력에 포함해서 봐야 하는 게 아닐까?
+
+무기술이 좋으면 실력이 올라가는 그런........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술의 실력 반영 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../독존고검/facts.html">독존고검</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../빙검술/facts.html">빙검술</a>, <a href="../무공/facts.html">무공</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../깊이/facts.html">깊이</a>, <a href="../심오함/facts.html">심오함</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712716244" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712716244</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>깊이가 깊다라고 하는데, 다른 창조력 검술들 중 아예 운명급의 무공을 무기술로 개조한거니 당연히 극도로 심오하고 깊을 독존고검이라거나
+
+똑같이 깊이가 깊고 심오하다고 서술된 빙검술과 비교해도 깊고 심오함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검의 깊이에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../힘/facts.html">힘</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../검수/facts.html">검수</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../제로의 성장성/facts.html">제로의 성장성</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_716087932" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_716087932</a></div>
+      <div class="meta-line">날짜: 2025년 06월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무기술의 검수 선택지를 창조+ 제외 전부 찍고
+
+타고난 제자에 제로의 성장성까지 더해지면
+
+검에 대한 재능에서 아일란급 재능 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음...........일단 다른 걸 빼더라도 창조력 검술을 일부 더하는 게 좋을 것이긴 합니다.
+어쨌든 가능할 수 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술, 창조력 검술 선택과 타고난 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../만상의 검/facts.html">만상의 검</a>, <a href="../초월자 턱걸이/facts.html">초월자 턱걸이</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../검술/facts.html">검술</a>, <a href="../검술 레벨/facts.html">검술 레벨</a>, <a href="../창의력 검술/facts.html">창의력 검술</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_716087932" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_716087932</a></div>
+      <div class="meta-line">날짜: 2025년 06월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월자 턱걸이의 검술 레벨을 1000이라 하면, 아일란의 검술 레벨은 2000 정도라고 했었는데
+
+그럼 쵸아 내에 있는 검술 선택지 전부, 창의력 검술 2개, 창조력 검술 하나, 만상의 검 찍으면
+
+검술 레벨 몇 정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 아 그랬나.............? 전혀 기억이 안 나는군아...........
+일단 모든 선택지가 다 있으면 아일란보다 한 단계 높은 재능이 생기긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 검술 레벨과 관련된 질문입니다. 초월자, 아일란의 레벨을 기준으로 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../만상의 검/facts.html">만상의 검</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../신검합/facts.html">신검합</a>, <a href="../창의력 검술/facts.html">창의력 검술</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../검/facts.html">검</a>, <a href="../재능/facts.html">재능</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_716087932" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_716087932</a></div>
+      <div class="meta-line">날짜: 2025년 06월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2, 4.
+
+무기술 세부 선택지와 신검합일까지 전부 선택
+
+창의력 검술 2개, 창조력 검술 1개
+
+만상의 검
+
+이렇게 찍으면, 검에 대한 재능에서 아일란 바로 아래? 아니면 동급?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음...........일단 다른 걸 빼더라도 창조력 검술을 일부 더하는 게 좋을 것이긴 합니다.
+어쨌든 가능할 수 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다. 검술 선택지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../베기/facts.html">베기</a>, <a href="../찌르기/facts.html">찌르기</a>, <a href="../신검합일/facts.html">신검합일</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../오러 검/facts.html">오러 검</a>, <a href="../재능/facts.html">재능</a>, <a href="../창의력 검술/facts.html">창의력 검술</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../아카샤의 일격/facts.html">아카샤의 일격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730156991" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730156991</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 검 파트 모든 선택지를 고르면 아일란보다 조금 높은 재능을 가질 수 있다고 하셨는데 베기, 찌르기, 신검합일등 기본 선택지에 추가로 10, 15 창의력 검술, 1창조력 검술과 그에 따른 고유 기술(의지검, 아카샤의 일격 등)들을 하나도 빠짐없이 모두 선택한 기준으로 말하신게 맞죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아 그랬나.....? 일단 답변 자체가 기억이 안 나는걸.......몰?루?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 검 파트의 선택지에 따른 재능 수준에 대한 질문입니다. 질문자가 특정 선택지 조합을 모두 선택했을 때의 재능 수준에 대해 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../몬스터 헌터/facts.html">몬스터 헌터</a>, <a href="../신검합일/facts.html">신검합일</a>, <a href="../검술 창조/facts.html">검술 창조</a>, <a href="../버그/facts.html">버그</a>, <a href="../선택 취소/facts.html">선택 취소</a>, <a href="../해금/facts.html">해금</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573096645" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573096645</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>몬스터 헌터 고른 뒤 몇가지 골라서 처형인 해금됐는데 선택한 뒤 몇가지 지웠는데 선택 취소가 안돼서 버근줄 알았습니다. 특히 검술 창조+ 선택해야 개방되던 신검합일이 검술창조 전부 취소했는데도 유지되서 버그인걸 확신해버렸습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 문제는 보이지 않습니다! 제가 못 찾은 다른 문제가 있는지....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 처형인 해금 및 선택 취소 문제, 신검합일 유지 관련 문의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../단죄의 검/facts.html">단죄의 검</a>, <a href="../성검기/facts.html">성검기</a>, <a href="../신성한 돌파/facts.html">신성한 돌파</a>, <a href="../검술 창조/facts.html">검술 창조</a>, <a href="../오러/facts.html">오러</a>, <a href="../이계의 성기사/facts.html">이계의 성기사</a>, <a href="../신성 전투/facts.html">신성 전투</a>, <a href="../마법 대체/facts.html">마법 대체</a>, <a href="../검술 메커니즘/facts.html">검술 메커니즘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580279742" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580279742</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단죄의 검 시리즈를 성검기 기반으로 쓸 수 있나가 애매해서 그것도 찍어봤는데 관련 특성에 오러 이야기가 나오길래
+
+[신성한 돌파
+창의력 -8
+
+신성한 돌파는 이계의 성기사들이 애용하는
+고위의 방어 능력이야.
+
+다량의 오러를 소모하여
+내 몸 전체를 오러로 감쌀 수 있어.
+
+일종의 강화된 오러 방어로,
+이 상태에선 오러 방어력이 버티는 한도 내의
+모든 공격을 무시할 수 있을 거야.
+
+살아있는 전차가 되는 것이 가능하겠네.]
+
+그리고 이데아 성기사가 아니라 [단죄의 검은 이계의 성기사의 검술이야.]
+라는 대목이 있어서 거기도 매커니즘이 같나? 싶어서 질문했음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 매커니즘이 다르구나 근데 어차피 검술창조해도 오러쓰는 비전기는 신성전투로 대체해되자나..?
+걍 단죄의검 검술만빼먹는건 어떰?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 단죄의 검 시리즈와 성검기 기반 사용의 매커니즘 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../검술 창조/facts.html">검술 창조</a>, <a href="../부패의 오러/facts.html">부패의 오러</a>, <a href="../오러/facts.html">오러</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../기술 교류/facts.html">기술 교류</a>, <a href="../개념 조작/facts.html">개념 조작</a>, <a href="../어빌리티/facts.html">어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606693070" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606693070</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>부패의 오러로, 상대의 몸이나 무기, 땅, 생물을 썩어버리게 만든다던가, 초월 이후에는 아일란의 동결처럼 영혼/정신/마력/오러같은 것들도 썩어버리게 만들어서 소멸시키던가, 격이 비슷해서 썩진 않더라도 물렁해져서 베이거나 부숴지기 쉬워진다던가 하는게 될까요?
+
+오러 선택지에서, 스스로의 검술을 창조하려면 어느정도의 시간이 걸릴까요? 그 와중에 선택한 검술들도 익혀서 대상하려면 시간이 좀 많이 걸리겠죠?
+
+아일란과 친해지고, 아일란과 서로 기술교류를 하면서 서로가 가진 검술을 가르쳐주거나 하는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이럴 줄 알아서 &#x27;모든 것&#x27;이 걸렸던 거.......이건 개념 조작이죠. 초능력으로도 못 하는 걸 어빌리티로 어케 합니다. 안 됩니다.......
+
+2. 하기에 따라? 달렸다....
+
+3. 그럼요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../검술 창조/facts.html">검술 창조</a>, <a href="../무공 창조/facts.html">무공 창조</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../중첩/facts.html">중첩</a>, <a href="../아냐의 보조/facts.html">아냐의 보조</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_620543141" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_620543141</a></div>
+      <div class="meta-line">날짜: 2024년 12월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 무공 창조(개파), 검술 창조로 오러-무공 중첩이 가능함?
+검술 창조+ 찍어서 아냐 보조 받아도 불가능한가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능성은 있는데, 더럽게 어려운 일이라는 건 여전합니다.
+애초에 이걸 만들어주는 것과 별개로 제대로 다룰 수 있을지는? 쵸붕이의 실력에 달린 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 창조와 검술 창조를 통해 오러-무공 중첩이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../검술 창조/facts.html">검술 창조</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러/facts.html">오러</a>, <a href="../성법/facts.html">성법</a>, <a href="../신성력/facts.html">신성력</a>, <a href="../검술/facts.html">검술</a>, <a href="../효율/facts.html">효율</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_740679408" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_740679408</a></div>
+      <div class="meta-line">날짜: 2025년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 오러에서 무기술을 선택했는데, 성법의 신성력 코팅 같은걸로 오러없이 무기술 재현 가능할까요?
+
+2. 안된다면 검술 창조로 선택한 검술+그걸 가능하게 하는 검술을 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다. 대신 오러보다 효율과 위력이 낮아지는 건 어쩔 수 없죠. 검술 창조로 만드는 것도 가능하고, 이 경우엔 이 단점이 좀 상쇄될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 무기술, 신성력 코팅, 검술 창조에 대한 질문입니다. 오러 없이 무기술을 재현할 수 있는지, 검술 창조를 통해 무기술을 구현할 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../검술 창조/facts.html">검술 창조</a>, <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../가격/facts.html">가격</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763885345" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763885345</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>검술창조가 마법 창조의 오러 버전인 건가요?
+
+맞다면 왜이렇게 둘의 가격차가 큰지 궁금해요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 별 관계 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 검술 창조와 마법 창조의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../검술/facts.html">검술</a>, <a href="../창조검술/facts.html">창조검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580279742" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580279742</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그...런가? 그냥 있는 검술 써도 되겠네 일단 ㄱㅅㄱㅅ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>창조검술 40%짜리랑 충분히 비슷한 성능일것..(뇌피셜</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 질문자의 긍정적인 반응과 *censoredUsername*의 추가 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../창조력급 검술/facts.html">창조력급 검술</a>, <a href="../초월급 무기술/facts.html">초월급 무기술</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_716087932" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_716087932</a></div>
+      <div class="meta-line">날짜: 2025년 06월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. 창조력급 검술을 마스터한 시점에서 초월급 무기술 턱걸이 수준은 뛰어넘음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 아 그랬나.............? 전혀 기억이 안 나는군아...........
+일단 모든 선택지가 다 있으면 아일란보다 한 단계 높은 재능이 생기긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다. 창조력 검술과 초월급 무기술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

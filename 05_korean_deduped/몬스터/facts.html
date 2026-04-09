@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>몬스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>몬스터</h1>
+
+<div class="total">총 QnA 수: 17</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../리치/facts.html">리치</a>, <a href="../데미리치/facts.html">데미리치</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572776181" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572776181</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸작자는 엘더 리치와 별개로 데미리치를 추가하라!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>데미리치 추가</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../몬스터/facts.html">몬스터</a>, <a href="../전리품/facts.html">전리품</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../몬스터 해체/facts.html">몬스터 해체</a>, <a href="../부산물 처리/facts.html">부산물 처리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573542690" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573542690</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 몬스터를 쓰러뜨리면 그 전리품은 직접 몬스터를 해체해야하나요?(그렇다면, 몬스터 해체업자, 부산물 처리업 같은것도 활성화되어 있는지...)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 몬스터...는 없습니다! 기본적으로요! 혹시 괴이를 말하시는 거라면 괴이 시체는 하나도 쓸데가 없어서 소각 후 폐기가 기본....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 몬스터/괴이 사냥 후 전리품 처리 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../정령/facts.html">정령</a>, <a href="../알 수 없음/facts.html">알 수 없음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579118016" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579118016</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>없긴 헌디...몬스터 융합같은거 보고 정령은 융합시키면 어찌될 지 궁금했서오...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알 수 없음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 추가 설명 및 정령 융합에 대한 궁금증입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../무덤이/facts.html">무덤이</a>, <a href="../회피기동/facts.html">회피기동</a>, <a href="../공격/facts.html">공격</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580862513" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580862513</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤을 공격하면 무덤이는 회피기동을 시도하나요, 아님 공격을 무시하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>피하겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤 공격에 대한 무덤이의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../질서와 순리/facts.html">질서와 순리</a>, <a href="../초신성/facts.html">초신성</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582664523" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582664523</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 세라프 
+
+질서와 순리
+세계의 순리와 질서에 따라,
+모든 삿된 것을 순리대로 되돌릴 수 있어.
+법칙을 거스르는 모든 존재에게 가하는 피해가 두배 증가해.
+기본적으로는 언데드와 몬스터 정도가 포함돼.
+특정한 몇몇의 괴이에게도 이 효과를 적용할 수 있어.
+
+초신성
+넌 이치와 순리의 수호자.
+신성의 주관자야.
+네 성법에 적용되는 질서의 위력이 크게 증가할 거야.
+
+질서와 순리 두배 적용이 초신성 크게 증가 안에 포함되는 거임?
+아니면 초신성으로 먼저 질서의 위력이 크게 증가하고, 거기에 더해 질서와 순리로 언데드에게는 2배인거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>더해서 두배.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 버법 님이 질문한 세라프 능력 &#x27;질서와 순리&#x27;와 &#x27;초신성&#x27;의 중첩 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../레이스/facts.html">레이스</a>, <a href="../테러 와이트/facts.html">테러 와이트</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584501989" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584501989</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.레이스에 대해 자세히 알려주실 수 있나요? 이쪽도 벤시랑 비슷한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 벤시의 고위........고위의 고위입니다. 뭐가 더 붙을 예정인데, 아직은 몰루.............
+아마 이름은 테러 와이트로 바뀔 것 같고............아, 근데 제가 레이스라는 단어를 다른 데에도 몇번 써서,
+몬가 제가 말한 거랑 다르게 묘사되는 부분이 있을 수 있습니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 레이스에 대한 질문입니다. 앞선 답변에서 벤시의 상위 존재에 대해 언급한 후의 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../좀비/facts.html">좀비</a>, <a href="../공포게임/facts.html">공포게임</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../변형/facts.html">변형</a>, <a href="../외형/facts.html">외형</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../게임 디자인/facts.html">게임 디자인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586130926" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586130926</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 원래는 한 공포게임에서 복도 앞에 등장해 눈코입에서 피와 비슷한 물질을 흘리며 빨리 나가지 않으면 익사하는 타입의 친구였는데....대가리를 떼서 다니긴뭐한거 같아서....나쁘지 않으려나...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 전 QnA에서 답했는데? 한심해~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 복도에 등장하는 공포 게임 괴물에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../환수/facts.html">환수</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../와이번/facts.html">와이번</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../설정/facts.html">설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631762307" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631762307</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에는 와이번같은, 드래곤이랑 닮았는데 드래곤은 아닌 몬스터같은게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 쵸붕이의 자유로운 설정이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관 내 몬스터 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../신비한 동물/facts.html">신비한 동물</a>, <a href="../적대자/facts.html">적대자</a>, <a href="../구분 기준/facts.html">구분 기준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_850492239" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_850492239</a></div>
+      <div class="meta-line">날짜: 2026년 02월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 예전에 이데아에는 전형적인 몬스터는 없고 하늘 고래같은 신비한 동물 정도는 있을 수 있다고 했는데, 둘을 구분하는 건 기본적으로 인간에게 적대적인 쪽을 몬스터라고 하는 거 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 구분하는 기준 같은 건 없다예요! 전형적인 몬스터는 고블린이나 오크 같은 걸 얘기한 거라 이거 빼곤 얼추 열린 부분이랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 몬스터와 신비한 동물의 구분 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../힘/facts.html">힘</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744541212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744541212</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Domination on monsters (torn souls)? Magic creation for it?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 물리적으로 힘듭니다. 하지만 수단이 하나 생기긴 할 거예요. ...</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마수/facts.html">마수</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../이세계/facts.html">이세계</a>, <a href="../종족/facts.html">종족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770232901" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770232901</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 마수는 뭐하는 종족인가요? 자가 성장이나 수명은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 이데아 산이 아닌 이세계의 신종, 그 중에서도 몬스터로 분류될만한 것들은 싹 다 마수입니다. 종의 명칭보다는 통칭, 사실 그 중에서도 묶어부르는 명칭이죠. 실제론 다 다릅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수의 정의와 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../몬스터/facts.html">몬스터</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557648085" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557648085</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이데아에 괴이말고 전형적인 몬스터들이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 몬스터 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../몬스터/facts.html">몬스터</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557648085" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557648085</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 있다면 어느정도 있나요? 중세 판타지처럼 이동할 때 호위가 필요할정도인가요? 아니면 현대화의 바람에 휩쓸려 오지에나 있는 멸종위기종인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 몬스터는 괴이로 대체되었답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에 몬스터가 있다면 그 규모와 분포에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../종족/facts.html">종족</a>, <a href="../오크/facts.html">오크</a>, <a href="../고블린/facts.html">고블린</a>, <a href="../트롤/facts.html">트롤</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_558016108" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_558016108</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 오크, 고블린, 트롤처럼 세계관에 따라 몬스터로 나오기도 하고 지성체로 나오기도 하는 종족은 이데아에선 어떤가요? 추후 종족으로 추가할 생각이 있나요, 아니면 괴이 취급인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이데아에는 몬스터가 없습니다! 앞으로 추가 예정도 아닙니다...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 종족 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../판타지/facts.html">판타지</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../유니콘/facts.html">유니콘</a>, <a href="../하늘고래/facts.html">하늘고래</a>, <a href="../카벙클/facts.html">카벙클</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../신수/facts.html">신수</a>, <a href="../마법 나무/facts.html">마법 나무</a>, <a href="../비판타지/facts.html">비판타지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561287716" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561287716</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에 몬스터는 없다고 하셨는데
+유니콘이나 하늘고래나 카벙클 같은 판타지나 상상의 생물도 없나요?
+동물이나 식물들이 아예 비판타지인것도 낭만이 없고 설정짜기도 힘드네요. 미개척지나 세계일주하면서 만나는 신비의 동물이나 식물같은 로망 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 그런 건 있습니다! 다만 오크나 고블린 같은 게 없다는 뜻......
+
+세계수랑 괴이가 있는데 당연히 신수나 마법 나무는 차고 넘치죠!
+로망은 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 몬스터 및 판타지 생물 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../괴수/facts.html">괴수</a>, <a href="../드레이크/facts.html">드레이크</a>, <a href="../와이번/facts.html">와이번</a>, <a href="../그리폰/facts.html">그리폰</a>, <a href="../몬스터/facts.html">몬스터</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566105919" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566105919</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에는 괴수 이외에 드레이크나 와이번, 그리폰 같은 사람을 공격하는 짐승 같은 몬스터가 존재하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 열려 있는 부분입니다만, 일단은 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 몬스터 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../마수/facts.html">마수</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../게임 세계관/facts.html">게임 세계관</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566845889" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566845889</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아엔 괴이도 있고 마수도 있는 거 같은데 이 둘의 차이점이 무엇일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마수는 그냥 몬스터입니다. 괴물은 맞는데, 섭리에 반하는 친구들은 아니죠. 그냥 포악하고 흉악한 생명체 정도이니.
+
+괴이는.....괴이한 무언가입니다. 존재하면 안 되는 무언가요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 &#x27;마수&#x27;와 &#x27;괴이&#x27;의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

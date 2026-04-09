@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">취미  ·  취미생활</div>
+<div class="total">총 QnA 수: 27</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../아나/facts.html">아나</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../음란화/facts.html">음란화</a>, <a href="../취미/facts.html">취미</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../성적 취향/facts.html">성적 취향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579947329" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579947329</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 이데아 음란화가 성공한다면 아나는 몇 안되는 취미중 하나를 잃나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>......적응하려고 노력해보지 않을까요? 뭐, 그냥 세계적으로 성적인 것이 취미 중 하나가 되는 것이니, 다른 판타지 요소는 남아 있을 테고........다만 툭하면 부끄러워서 페이지를 덮는 독자님이 되지 않을까......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 음란화와 아나의 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../제국 암부/facts.html">제국 암부</a>, <a href="../페리/facts.html">페리</a>, <a href="../이상형/facts.html">이상형</a>, <a href="../음식/facts.html">음식</a>, <a href="../취미/facts.html">취미</a>, <a href="../샷-건 난사/facts.html">샷-건 난사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_580988650" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_580988650</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제국 암부의 페리의 경우 선호하는 이상형과 선호 음식 및 취미가 뭔가요(취미는 트리거 해피 답게 총 쏘는것 같지만.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이상형: 딱히 없음
+음식: 시원한 음료수
+취미: 샷-건 난사!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 암부 페리의 개인적인 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../휴식/facts.html">휴식</a>, <a href="../취미/facts.html">취미</a>, <a href="../성격/facts.html">성격</a>, <a href="../서울대/facts.html">서울대</a>, <a href="../공부벌레/facts.html">공부벌레</a>, <a href="../카페/facts.html">카페</a>, <a href="../일상 관찰/facts.html">일상 관찰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581704456" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581704456</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사적으로 친해진 페리는 어떤 느낌인가요? 좋아하는 음식 같은 건? 총 쏘는 것 외에 다른 취미가 있나요? 암부에서 일 안하는 휴식할 때는 대체로 무엇을 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>의외로 성향은 아싸 스타일.......솔직히 좀 칙칙하게 살다 보니 굉장히 어색해 할 수 있습니다. 본인이 싫어하는 건 아니고 기회가 없어서 못 어울려 봤다는 느낌이 진하죠.......공부만 해서 서울대 간 공부벌레 느낌일 겁니다! 물론 타인과 &#x27;어울린다&#x27;라는 분야에 한정해서 말이죠.
+
+휴식할 때는 대부분 집에서 여유롭게 시간을 흘리거나, 사람이 많이 다니는 카페에 앉아, 시원한 음료수를 마시며 사람들의 일상을 지켜보는 것이 취미입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리의 성격과 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../유하연/facts.html">유하연</a>, <a href="../취미/facts.html">취미</a>, <a href="../정령/facts.html">정령</a>, <a href="../정령과 대화/facts.html">정령과 대화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_581969865" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_581969865</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>유하연의 취미는 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정령과 얘기 하기!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 유하연이라는 캐릭터의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../유하연/facts.html">유하연</a>, <a href="../정령/facts.html">정령</a>, <a href="../정령-물/facts.html">정령-물</a>, <a href="../정령-바람/facts.html">정령-바람</a>, <a href="../정령-나무/facts.html">정령-나무</a>, <a href="../취미/facts.html">취미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582714993" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582714993</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>유하연 취미는 정령과 이야기하기라고 하셨는데 유하연과 관련된 정령들의 영역(불과 물 등)은 뭔가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물, 바람, 나무입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 유하연의 취미와 관련된 정령들의 영역에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../별점 평가/facts.html">별점 평가</a>, <a href="../요리 신재/facts.html">요리 신재</a>, <a href="../불닭볶음면/facts.html">불닭볶음면</a>, <a href="../제국/facts.html">제국</a>, <a href="../매운맛 열풍/facts.html">매운맛 열풍</a>, <a href="../취미/facts.html">취미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585638201" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585638201</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 도로시는 자신의 별점 평가로 인한 여파에 신경을 안 쓰는 편인가요? 가령 요리 신재가 만든 도로시 별점 3점급의 불닭볶음면 평가로 제국에서 매운맛 열풍이 터져도 도로시는 별 상관 안할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 큰 관심 없을 겁니다. 취미라서......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 별점 평가와 그 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../취미/facts.html">취미</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../사진/facts.html">사진</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586058246" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586058246</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>파르도 후작의 취미 같은 게 있을까요? 낚시하러 가는 거라던가? 만화나 애니를 본다거나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아리스 사진 돌려보기.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작의 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../취미/facts.html">취미</a>, <a href="../여행/facts.html">여행</a>, <a href="../일탈/facts.html">일탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586058246" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586058246</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스의 취미가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 여행! 뭐든 좋으니 일탈.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../엘프/facts.html">엘프</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../후작/facts.html">후작</a>, <a href="../후작 부인/facts.html">후작 부인</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../속도위반/facts.html">속도위반</a>, <a href="../가족 관계/facts.html">가족 관계</a>, <a href="../후작가의 정원/facts.html">후작가의 정원</a>, <a href="../취미/facts.html">취미</a>, <a href="../성격/facts.html">성격</a>, <a href="../속도위반 방지/facts.html">속도위반 방지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586208088" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586208088</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스네 가족 구성원이 어떻게 될까요?
+
+후작님 마법은 독학이신가요? 아니면 아카데미 출신?
+아카데미 출신이면 아내 분은 아카데미에서 만나신 건가요?
+
+후작님 부인에 대해서 더 알려주세요. 취미나 아리스가 데려온 쵸붕이를 봤을 때 생각이나 기타 등 등… 알려줄 수 있는 거는 다 알고 싶습니다!
+
+쵸붕이와 아리스가 속도위반하면 후작님한테 죽겠죠…? 부인 분이 그걸 막아주고…?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 정확합니다. 어떻게 알았지.........? 아카데미아에서 만난 사이랍니다.
+
+후작은 정통 후작가 직계고, 후작 부인은 순혈 엘프 유학생입니다!
+취미는 꽃 키우기. 그래서 후작가의 정원은 되게 예뻐요. 그나마 몸 안 쓰는 취미라 대부분 여기서 시간을 보내죠.
+아리스가 남친이라고 데려온다면, 일단은 좋아합니다! 웬만해서는 호의적으로 볼 거예요!
+되게 사근사근하고 상냥한 스타일이라..................근데 속도 위반? 요건 좀 맞아야 하는 사안이 아닐까.......따끔하게 혼날 겁니다. 좀 많이 장황하게..............물론 혼낸 이후 후작을 막아주긴 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 후작가의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../파르도 후작/facts.html">파르도 후작</a>, <a href="../취미/facts.html">취미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586547827" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586547827</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 질문으로 파르도 후작의 취미는 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 위에 나온 질문이군요! 가서 보고 와라 휴먼!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작의 취미에 대한 질문입니다. 이전에 답변한 내용이 있다는 것을 언급합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../후작 부인/facts.html">후작 부인</a>, <a href="../사위 점수/facts.html">사위 점수</a>, <a href="../정원 가꾸기/facts.html">정원 가꾸기</a>, <a href="../취미/facts.html">취미</a>, <a href="../사진/facts.html">사진</a>, <a href="../화초/facts.html">화초</a>, <a href="../수련/facts.html">수련</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586547827" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586547827</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>후작 부인과 대화하면서 작가가 정원 가꾸기가 취미이고 자신이 직접 키운 화초나 수련등의 사진등을 보여주면 사위 점수는 후작부인 안에서 높아지나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 그럼요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 후작 부인에게 사위 점수를 높이는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../프루에늄 청장/facts.html">프루에늄 청장</a>, <a href="../취미/facts.html">취미</a>, <a href="../관리청/facts.html">관리청</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587162288" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587162288</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 프루에늄 청장님 관리청에서 일 안 하실 때 따로 즐기시는 취미가 있으신가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 없습니다! 그냥 일 하면서 노는 중.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프루에늄 청장님의 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../0급 해결사/facts.html">0급 해결사</a>, <a href="../바스테드/facts.html">바스테드</a>, <a href="../공무원/facts.html">공무원</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../취미/facts.html">취미</a>, <a href="../순애/facts.html">순애</a>, <a href="../바스테드 빌드/facts.html">바스테드 빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587162288" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587162288</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 일이 취미입니다. 사실 꽤나 불편하고 할 일이 많은 공무원인데, 0급 해결사에서 은퇴했다면 그냥 많은 돈으로 놀고 먹지 뭐하러 공무원을 하겠습니까! 취미라서 하는 것......</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이제 바스테드 빌드라 부활해서 순애 한다는 거지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프루에늄 청장님의 취미에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../동경/facts.html">동경</a>, <a href="../인간/facts.html">인간</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../독서/facts.html">독서</a>, <a href="../취미/facts.html">취미</a>, <a href="../감정/facts.html">감정</a>, <a href="../즐거움/facts.html">즐거움</a>, <a href="../감상/facts.html">감상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587269025" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587269025</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 아냐에게 이야기를 구경하는게 의미가 있나요? 운명급까지 갈 것도 없이 초월급인 지능EX면 결과가 다 예상이되는 수준인데, 운명급보다 몇 단계는 높은 아냐라면...일부러 능력이나 지능을 봉인하고 보는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>보통 그렇겠지만, 아냐에겐 그게 유일한 낙이라서 말이죠.......최대한 현재에 집중하기 때문에 의외로 평범한 인간과 크게 다를 바 없이 독서하는 법을 알고 있습니다. 물론 그래도 통찰력을 완전히 숨기기는 어렵지만 말이죠.
+
+때문에 아냐는 일반적인 독서의 즐거움에 더해, 약간 다른 관점으로 즐거움을 느낍니다. 등장인물들이 성장하고, 나아가고, 발전하며 느끼는 감정을 보는 걸 좋아한달까요...........일종의 동경이라고 할 수 있겠네요. 저희가 감동적인 영화를 보면 즐거움을 느끼는 것처럼........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 이야기를 구경하는 것에 대한 의미를 묻는 질문입니다. 아냐의 높은 지능과 예측 가능성을 언급하며 질문자가 의문을 제기합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../초월의 문/facts.html">초월의 문</a>, <a href="../후원/facts.html">후원</a>, <a href="../연구 재료/facts.html">연구 재료</a>, <a href="../취미/facts.html">취미</a>, <a href="../보드게임/facts.html">보드게임</a>, <a href="../온라인게임/facts.html">온라인게임</a>, <a href="../공부/facts.html">공부</a>, <a href="../집에 가고 싶음/facts.html">집에 가고 싶음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588005945" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588005945</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와.... 이게 초월의 문을 두드릴 인재란 말인가.
+
+작가 10억 정도 후원해주고 연구 재료 조달해주는 와중 얘가 너무 공부만 해서 사는거 보고 약간의 오락(보드게임, 온라인게임 등. 비교적 건전한 취미 생활)을 하자며 일주일 3일 총 12시간 정도 끌고 다니면 싫어하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>캬아악! 싫어! 집에 가서 공부하고 싶단 말이야!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아에게 일주일 3일, 총 12시간 동안 오락을 함께 하자는 제안에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../취미/facts.html">취미</a>, <a href="../카페/facts.html">카페</a>, <a href="../도시 감상/facts.html">도시 감상</a>, <a href="../평화로운 일상/facts.html">평화로운 일상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607853603" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607853603</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제국의 두번째 초월자 페리는 임무가 없을 때는 뭘 하고 지내나요? 그냥 사격장같은데서 놀거나 술 마시면서 한량처럼 지내나요? 아니면 뭔가 취미같은게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 취미가 있다. 카페에 앉아서 평화로운 도시 감상하기. 그리고 평범하게 놀기다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 페리의 일상과 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../취미/facts.html">취미</a>, <a href="../카페/facts.html">카페</a>, <a href="../도시 감상/facts.html">도시 감상</a>, <a href="../평범한 일상/facts.html">평범한 일상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607853603" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607853603</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페리는 임무 없을 때 뭐 하나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 취미가 있다. 카페에 앉아서 평화로운 도시 감상하기. 그리고 평범하게 놀기다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 페리의 일상과 취미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../마법/facts.html">마법</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../일거리/facts.html">일거리</a>, <a href="../취미/facts.html">취미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_635229323" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_635229323</a></div>
+      <div class="meta-line">날짜: 2025년 01월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런 마법들 총탑주한테 가져가서 고쳐달라 하면, 마법사로서는 흥미로운데 인간으로서는 일거리 늘어나서 희비가 교차함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 이건 공무....그러니까 누가 시키는 일은 아니라서 그냥 시간 날 때 취미로 할 거란 말이죠?
+그래서 그냥 좋아할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 실전된 마법을 총탑주에게 가져가서 고쳐달라고 요청했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../여행/facts.html">여행</a>, <a href="../취미/facts.html">취미</a>, <a href="../작가/facts.html">작가</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../캐릭터 성향/facts.html">캐릭터 성향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_662329778" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_662329778</a></div>
+      <div class="meta-line">날짜: 2025년 02월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여행도 즐김?
+
+아니면 사람 구하면서 돌아다니는게 더 좋은데 작가가 원해서 취미 잠깐 접는식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 즐기는 거랑 별개로 좀 꺼리긴 할 겁니다. 웬만해선 응하지 않을 가능성이 높죠. 아예 여행을 이걸로 잡지 않는 이상에야.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 여행을 즐기는지, 아니면 사람 구하는 것을 더 좋아하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../좋아하는 것/facts.html">좋아하는 것</a>, <a href="../음식/facts.html">음식</a>, <a href="../소고기/facts.html">소고기</a>, <a href="../물/facts.html">물</a>, <a href="../취미/facts.html">취미</a>, <a href="../구조/facts.html">구조</a>, <a href="../싸움/facts.html">싸움</a>, <a href="../이성/facts.html">이성</a>, <a href="../색/facts.html">색</a>, <a href="../미정/facts.html">미정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777256255" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777256255</a></div>
+      <div class="meta-line">날짜: 2025년 10월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이 가장 좋아하는 색, 음식, 취미, 드레스코드는 뭐신가유?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 좋아하는 음식은 소고기 익힌거, 좋아하는 마실것은 시원한 물, 취미는 여기저기 돌아다니면서 사람들 구하는것 자체가 취미, 무인이라 싸우는 것도 좋아하긴 하지만 이성을 우선하기 때문에 막 싸움걸고 다니지는 않음
+
+색은 아직 안나왔어... 미안</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 기본적인 정보에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../매혹적인/facts.html">매혹적인</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../취미/facts.html">취미</a>, <a href="../작가/facts.html">작가</a>, <a href="../노래 듣기/facts.html">노래 듣기</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이 홀려서 멍하니 바라볼 정도의 실력을 가지게 되면, 아일란의 새로운 취미로 작가 노래 듣기가 생기게 할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 이것은 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 새로운 취미로 작가 노래 듣기 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../식물가/facts.html">식물가</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../이능력자/facts.html">이능력자</a>, <a href="../생태계/facts.html">생태계</a>, <a href="../동물/facts.html">동물</a>, <a href="../취미/facts.html">취미</a>, <a href="../관리/facts.html">관리</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743528556" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743528556</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 정령술 고위 이능력자는, 초월자가 아니여도 자기 취향이 듬뿍 담아 개조한 동물과 식물이 돌아다니는 숲같은거 만들 수 있을것 같은데
+
+이데아에는 이런식으로 자기만의 생태계를 취미로 만들고 관리하는 정령술사가 흔할지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 할 수 있을 정도로 능력 있는 사람은 전혀 흔하지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술사의 생태계 조성 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../취미/facts.html">취미</a>, <a href="../고문/facts.html">고문</a>, <a href="../개미/facts.html">개미</a>, <a href="../피해자/facts.html">피해자</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766050668" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766050668</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 와 취향 기분나빠... 그럼 기껏 운명급 찍어도 갑자기 기분 나쁘다며 너 죽어 당할일은 없는건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 일단은........개미 가둬서 고문하기가 취미라고 할 수 있겠군. 어쩌면 그 불행한 피해자가 될지도 모를 일이지만?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크로우의 취향에 대한 질문입니다. 앞선 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../식사/facts.html">식사</a>, <a href="../취미/facts.html">취미</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557469005" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557469005</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 체력 ex찍고 대식가 4번찍으면 평생 배부름 못느끼나요? 아니면 체력 ex찍었을때부터 식사는 취미의 영역이라서 자기 상상 나름대로인가요 후자면 체력 ex찍고 대식가 4번찍으면 차이가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>체력과 관계 없이 밥은 먹어야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력 EX와 대식가 스킬의 상호작용에 대한 질문입니다. 배부름을 느끼는지, 식사가 취미가 되는지, 그리고 스킬 투자 순서에 따른 차이가 있는지 문의합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../음식/facts.html">음식</a>, <a href="../취미/facts.html">취미</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../애정표현/facts.html">애정표현</a>, <a href="../성의/facts.html">성의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564813804" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564813804</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>싱클레어는 뭘 좋아해요? 음식이라던가... 취미라던가... 글 쓰는데 조금 막히네요...ㅎㅎ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.......싱클이는 거칠게 살아서 확 싫어하는 건 없습니다.
+
+다만 따듯하고 성의가 담긴 식사를 좋아할 겁니다. 진심이 담긴 애정표현도요.
+취미는......훈련입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 싱클레어의 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../국민 가수/facts.html">국민 가수</a>, <a href="../나르시시스트/facts.html">나르시시스트</a>, <a href="../음악 감상/facts.html">음악 감상</a>, <a href="../취미/facts.html">취미</a>, <a href="../미션/facts.html">미션</a>, <a href="../자존심/facts.html">자존심</a>, <a href="../비명 ASMR/facts.html">비명 ASMR</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567373522" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567373522</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오도 음악 감상 같은 평범한 취미가 있나요? 국민 가수 미션을 클리어 할 정도면 증오도 해당 노래를 흥얼거릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......얘는 비명 ASMR를 듣는 애라 딱히......나르시시스트라 애초에 자존심 상해서 남의 노래는 듣지도 않을 듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오도의 취미 및 음악 감상 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../호감도/facts.html">호감도</a>, <a href="../데이트/facts.html">데이트</a>, <a href="../선행/facts.html">선행</a>, <a href="../여행/facts.html">여행</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../취미생활/facts.html">취미생활</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802634682" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802634682</a></div>
+      <div class="meta-line">날짜: 2025년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-2. 호감도 100 이전에는, 데이트보다는 사람들 구하는거 같이 하면서 여행 겸 선행 겸 아일란 취미생활 같이하기 정도가 한계?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 것 같네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 호감도와 데이트 신청에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

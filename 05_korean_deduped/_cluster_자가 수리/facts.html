@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">자가 수리  ·  자가수리</div>
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../내구/facts.html">내구</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../수리 속도/facts.html">수리 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583004748" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583004748</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.이전에 비슷한 질문이 있던 것 같은데 오토마톤은 자가 수리 고르면 내구 스텟이랑 자연적 지혈, 재생력 장점에 따라 수리 속도가 빨라지는 것 맞나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 아닙니다! 아니지 잠깐......자가 수리가 수리 방법 알려주는 그거 맞나요? 그렇다면 아닌 거 맞습니다 일단...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤의 자가 수리 선택지와 내구, 자연적 지혈, 재생력 장점 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../자연적 지혈/facts.html">자연적 지혈</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../힘/facts.html">힘</a>, <a href="../나노머신/facts.html">나노머신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583004748" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583004748</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2.위 질문들이 맞다면 자가 수리, 나노머신, 내구 EX, 자연적 지혈, 재생력이 있다면 굳이 간단한 수리는 필요가 없을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 나노 머신만으로 간단한 수리는 필요 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤의 자가 수리 관련 질문의 후속 질문입니다. 여러 수리 관련 요소들의 조합으로 간단한 수리 필요 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../간단한 수리/facts.html">간단한 수리</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../자연 재생력/facts.html">자연 재생력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583004748" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583004748</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.3번은 &#x27;자가 면역력이 생기고, 사소한 부상 정도는
+알아서 재생되는 자연 재생력이 생기게 될 거야.&#x27;가 자가 수리, &#x27;바로 간편 수리 시스템!
+필요한 재료를 가지고, 시스템의 안내만 따른다면
+간단하게 혼자서라도 수리를 할 수 있을 거야!&#x27;가 간단한 수리 설명입니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하..........역시 뭔가 걸린다 싶었는데, 헷갈린 거였네........그렇다면 말하신 게 다 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 추가 설명과 *censoredUsername*의 오해 해소에 대한 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639567574" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639567574</a></div>
+      <div class="meta-line">날짜: 2025년 01월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자가 수리 초월 강화 정도면 정령술 몇 계위 정도의 재생력일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니까 초재생 초능력인 건가......적어도 거기에 오메가 랭크를 달았다면 정령술 단일의 재생력은 이겨야죠. 1위계 이상이 맞겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자가 수리 초월 강화의 재생력 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../회복력/facts.html">회복력</a>, <a href="../자연 치유력/facts.html">자연 치유력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639567574" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639567574</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>육체 개조에 자가 수리요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 초능력이 아니었군. 흠.......회복이 눈으로 보일 정도, 라고 해야 하나? 이건 애매하네요. 자연 치유력에 가까운 정도라서. 굳이 비교해보자면 내구 EX의 회복력과 같겠습니다. 둘 다 있으면 이보다 훨씬 빠른 거고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체 개조와 자가 수리에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../전용 개조/facts.html">전용 개조</a>, <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../마력/facts.html">마력</a>, <a href="../개조 특전/facts.html">개조 특전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650656714" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650656714</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14. 근데 전용 개조의 자기 몸 처럼에 쓸 수 있다에 경우 개조 특전 같은 자신의 몸 뿐만 아닌 전체에 영향을 주는 것들을 포함해서 적용되는거죠? 자가 수리면 접촉시 자가 수리 되고 간단한 수리면 망가졌을때 접촉함 수리 방법 알려 주고 그런 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14. 음........뭐 그 정도야 그렇게 받아들이셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전용 개조의 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../간단한 수리/facts.html">간단한 수리</a>, <a href="../수리/facts.html">수리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568730956" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568730956</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.자가 수리, 간단한 수리는 어떤 차이점이 있나요 ? 자가 수리만으로는 수리 불가능한 것을 간단한 수리로 수리 가능한 식인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 팔이 떨어져나가는 게 자가 수리로 해결될 리가 없죠. 뭐든지 따로 수리해야 하는데, 이때 필요한 게 간단한 수리입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>자가 수리와 간단한 수리의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../자가 수리/facts.html">자가 수리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568730956" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568730956</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.자가 수리 없으면은 내구 스텟이 아무리 높아도 수리되지 않나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 네! 기계니깐요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>자가 수리의 필요성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../스텟/facts.html">스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568730956" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568730956</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.자가 수리를 고르면 수리 가능한 정도와 속도는 내구 스텟 설명 그대로인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠........네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>자가 수리의 수리 정도와 속도에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../자가 수리/facts.html">자가 수리</a>, <a href="../유기형 무기체/facts.html">유기형 무기체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568730956" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568730956</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.그럼 재생력 장점도 자가 수리를 선택해야 활성화되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 확실히 그렇습니다만, 유기형 무기체가 있다면 적용될 수 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>재생력과 자가 수리의 연관성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../나노 기술/facts.html">나노 기술</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../강화/facts.html">강화</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../초재생/facts.html">초재생</a>, <a href="../자가수리/facts.html">자가수리</a>, <a href="../재료수급/facts.html">재료수급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578590200" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578590200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>22. 나노 기술+자가수리(강화)+아공간(강화)로 아공간에서 실시간으로 재료수급하면서
+재생력 수준으로 자가수리 하는거 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 충분히 가능합니다만, 보통 재료로는 안 되니 주의하시고, 초재생 수준으로 빠르지도 않을 겁니다! 다만 아주 좋은 조합이니 큰 이점을 차지하실 수 있겠군요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../자가수리/facts.html">자가수리</a>, <a href="../육체장점/facts.html">육체장점</a>, <a href="../기술력/facts.html">기술력</a>, <a href="../화성 진출/facts.html">화성 진출</a>, <a href="../테라포밍/facts.html">테라포밍</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579751163" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579751163</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자가수리랑+재생력(육체장점)시너지 나나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기술력이 안 되었기 때문입니다. 우리도 화성 진출 못 한것과 같은 느낌....그냥 우주선 날려보내는 거야 몰라도 도망은 테라포밍 기술이 있어야 할 테니 말이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자가수리와 재생력의 시너지 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../체내공장/facts.html">체내공장</a>, <a href="../나노머신/facts.html">나노머신</a>, <a href="../자가수리/facts.html">자가수리</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../재료/facts.html">재료</a>, <a href="../이능/facts.html">이능</a>, <a href="../장단점/facts.html">장단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589336992" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589336992</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.체내공장+나노머신+자가수리면 싸우면서 실시간으로 나노머신만들어서 상처 수복가능한가요?
+이거관련된 질문을 봤던거같기는한데 못찾겠음...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 빠르지는 않아도 자체는 가능할 것 같군요. 대신 체내 공장에 초월 강화하세요! 재료가 귀하다는 것도 명심하시고......
+
+2. 음? 아뇨. 그대로 적용됩니다만.........기본적으로 장단점은 이능이 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체내 공장, 나노머신, 자가 수리 능력과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../간단한 수리/facts.html">간단한 수리</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../나노머신/facts.html">나노머신</a>, <a href="../공장_초고속 공정/facts.html">공장/초고속 공정</a>, <a href="../자가수리/facts.html">자가수리</a>, <a href="../아이언맨/facts.html">아이언맨</a>, <a href="../능력/facts.html">능력</a>, <a href="../기술/facts.html">기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557428185" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557428185</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>육체 개조 나노머신의 경우엔 효과가, 공장/초고속 공정 , 자가수리, 간단한 수리 종합인건가요? 그리고 그 경우 저것들 안 찍어도 되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 찍어야 합니다. 그냥 한쪽 기능이 박살나도, 다른 기능 떼와서 고치는 등......아이언맨 나노 기술을 그대로 생각하시면 됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체 개조 나노머신의 효과와 필수 스킬에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

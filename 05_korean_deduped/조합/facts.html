@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>조합</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>조합</h1>
+
+<div class="total">총 QnA 수: 28</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../의지력/facts.html">의지력</a>, <a href="../명천진결/facts.html">명천진결</a>, <a href="../천단결/facts.html">천단결</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580616844" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580616844</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 천단결-패스파인더 조합이 괜찮은 것처럼 의지력을 중요시하는 의지검과 명천진결의 조합도 괜찮을 까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 오. 확실히 그럴 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천단결-패스파인더 조합과 유사하게 의지검과 명천진결의 조합이 괜찮은지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마법(물리)/facts.html">마법(물리)</a>, <a href="../무공/facts.html">무공</a>, <a href="../마법/facts.html">마법</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581425687" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581425687</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무공이랑 마법 조합이 충돌은 안해도 썩 어울리진 않는 조합이라는 답변이 있던거 같은데 조화심결이랑 마법(물리) 써도 마찬가지인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조화심결은 예외. 그건 애초에 같이 쓰라고 만들어진 것이니, 어울리는 게 당연하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공과 마법 조합의 시너지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../방어력/facts.html">방어력</a>, <a href="../조합/facts.html">조합</a>, <a href="../시너지/facts.html">시너지</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587664308" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587664308</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하...! 이해해버림....
+
+감사합니다...
+
+그런데 방어력이 강한 조합은 맞다는게 또 마음에 드네요
+서로 시너지는 아니지만...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 사이를 이어줄 능력이 있다면 혹시 모릅니다! 물론 매직 리라이트처럼 적용 방식을 다소 변경해야 하겠지만요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카운터오러와 흡성대법의 조합에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마수화/facts.html">마수화</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../조합/facts.html">조합</a>, <a href="../나노머신/facts.html">나노머신</a>, <a href="../거대화/facts.html">거대화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588777280" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588777280</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 정령술과 조합을 얘기하신거 보면 마수화를 염두에 두신 듯 한데, 마수화로 거구의 괴수가 되는 느낌으로 위 조합이 거대한 나노머신 안개가 되거나는 불가능하려나요?
+더 양을 늘리거나는 못하지만 일단 커다란 거로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어려울 것 같은데............일단 저거 하나만으로는 쉽지 않을 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수화와 나노머신 조합의 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../테마/facts.html">테마</a>, <a href="../심상/facts.html">심상</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601017711" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601017711</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1번의 삼재검법이랑은 관련 없는 별계의 질문입니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠............솔직히 저는 하나만 단순히 파는 것보단, 여러 심상을 조합해서 하나의 거대한 테마를 만드는 것이 좋다고 봅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문 수정 후, 심상 조합에 대한 *censoredUsername*의 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../스닙/facts.html">스닙</a>, <a href="../바이오 밤/facts.html">바이오 밤</a>, <a href="../심력/facts.html">심력</a>, <a href="../시간차 폭발/facts.html">시간차 폭발</a>, <a href="../마나/facts.html">마나</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603806347" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603806347</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-8. 마법 융합과 매직 리라이트로 스닙과 바이오 밤을 합치면 시간차 폭발이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 됩니다! 그러나X2 이 모든 것은 그만큼 더 많은 마나와 심력, 시간을 소모합니다. 당연한 것이죠. 물론 조합은 좋습니다! 효율적인 운용이랄까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../명천진결도/facts.html">명천진결도</a>, <a href="../무형검도/facts.html">무형검도</a>, <a href="../조합/facts.html">조합</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608746151" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608746151</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>명천진결도 의지가 필요하고 무형검도 극의는 의지검... 딱 봐도 조합이 맞네</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검과 명천진결의 조합에 대한 질문에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../명천진결도/facts.html">명천진결도</a>, <a href="../무형검도/facts.html">무형검도</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608746151" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608746151</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>명천진결도 의지가 필요하고 무형검도 극의는 의지검... 딱 봐도 조합이 맞네</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 둘 다 같은 생각으로 만든 거라 거울상 같은 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검과 명천진결의 조합에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../초고속 돌진기/facts.html">초고속 돌진기</a>, <a href="../경신법/facts.html">경신법</a>, <a href="../제운종/facts.html">제운종</a>, <a href="../폭포/facts.html">폭포</a>, <a href="../흐름/facts.html">흐름</a>, <a href="../고통/facts.html">고통</a>, <a href="../땅/facts.html">땅</a>, <a href="../노동/facts.html">노동</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../조합/facts.html">조합</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>경신법이 제운종 밖에 없어서 아쉬운데, 폭포(흐름)+고통+(땅+노동+혼돈)으로 폭포를 거슬러 오르는 듯한 기세로 파괴적으로 돌진하는 초고속 돌진기를 만들어도 될까요? 독고지아도 흥미로워할 개쩌는 무공을 만들고 싶었지만, 단순하게 강한 무공보다는 그래도 조합이 더 중요할것 같아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그것은 쵸붕이의 자유!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 심상을 조합해 새로운 초고속 돌진 무공을 만드는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../PTSD/facts.html">PTSD</a>, <a href="../자괴감/facts.html">자괴감</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../나르시스트/facts.html">나르시스트</a>, <a href="../조합/facts.html">조합</a>, <a href="../능력 조합/facts.html">능력 조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628379198" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628379198</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 조합 가능한가요?
+
+PTSD + 자괴감 + 나르시스트(2약화) 조합으로
+
+원래 자뻑 기질이 좀 있었는데, PTSD와 자괴감이 그 자뻑기질을 누르고 있었고, PTSD와 자괴감이 극복되면 자뻑기질이 나오게 되는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 수도 있죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: PTSD, 자괴감, 나르시스트 트레잇 조합의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../마법/facts.html">마법</a>, <a href="../조합/facts.html">조합</a>, <a href="../마법으로 만들기/facts.html">마법으로 만들기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631734136" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631734136</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 융화를 통해 만든 조합을 아예 하나의 마법으로 만드는것도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 무리.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 융화를 통해 조합된 마법을 하나의 마법으로 만드는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../조합/facts.html">조합</a>, <a href="../무공 조합/facts.html">무공 조합</a>, <a href="../그림자 비술 조합/facts.html">그림자 비술 조합</a>, <a href="../동시 사용/facts.html">동시 사용</a>, <a href="../초식/facts.html">초식</a>, <a href="../응용/facts.html">응용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666098440" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666098440</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그림자비술+무공조합이면 그림자가 대신 초식을 취하게 하는 걸로 무공을 여러 개 동시에 쓰는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그게 표현할 수 있는 것이라면 그렇겠습니다만, 그런 만큼 표현의 질이 비례하는 건 아니니 무공 완전 복사까진 아닙니다! 좋은 응용인 것은 펙트.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자비술과 무공 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../세계관/facts.html">세계관</a>, <a href="../뒤틀림/facts.html">뒤틀림</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774603775" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774603775</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-3. 뒤틀린 무언가가 애초에 그 사람의 세계인거죠. 사실 비교적 뒤틀림이지 애초에 절대적 기준이 없으니 이게 잘못되었다고 할 수는 없습니다. 하지만 일반적인 깨달음에선 상당히 멀어질 수 있다는 뜻. 그리고 이런 건 조합이니까 알아서 하면 되는 부분이라구?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-3. 뒤틀린 무언가가 애초에 그 사람의 세계인거죠. 사실 비교적 뒤틀림이지 애초에 절대적 기준이 없으니 이게 잘못되었다고 할 수는 없습니다. 하지만 일반적인 깨달음에선 상당히 멀어질 수 있다는 뜻. 그리고 이런 건 조합이니까 알아서 하면 되는 부분이라구?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 질문자의 추가적인 생각입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../살아있다는 축복/facts.html">살아있다는 축복</a>, <a href="../공허/facts.html">공허</a>, <a href="../고독/facts.html">고독</a>, <a href="../자해/facts.html">자해</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../인격/facts.html">인격</a>, <a href="../속성/facts.html">속성</a>, <a href="../내탓이야/facts.html">내탓이야</a>, <a href="../성격/facts.html">성격</a>, <a href="../조합/facts.html">조합</a>, <a href="../인격 형성/facts.html">인격 형성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_781129636" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_781129636</a></div>
+      <div class="meta-line">날짜: 2025년 10월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정신적 장점 하나와 정신적 단점 여러개를 각각으로 묶을 수 있음?
+
+예를 들어 살아있다는 축복 + 공허 2약화, 살아있다는 축복 + 고독 2약화 해서
+
+전자로는 돈이나 재보따위에 관심 가지지 않는 허허로운 성격, 후자로는 외로움을 많이 타지만 그것에 무너지지 않고 다음에 만날 날을 기약하며 행복하게 살아가는 성격
+
+장점들을 땅으로, 단점들을 땅에 뿌리내린 나무처럼, 장점 하나와 단점 하나를 엮는게 아니라 장점을 기반으로 단점들을 각각 묶을 수 있음?
+
+오히려 이게 보통인가?
+
+살아있다는 축복을 토양으로, 거기에 고독 2약화라는 나무와 공허 2약화라는 나무, 내탓이야2약화+자해 2약화라는 나무가 자라나고, 그 나무에 각각 허허로운 성격이라는 열매와/외로움을 많이 타지만 긍정적인 성격/사람을 구하지 못했을 때 자해로 스스로에게 벌을 주고 털고 일어나는 성격/이라는 열매가 맺히는 느낌</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 왜 안 되지? 그건 카드패 조합이 아니라 한 명의 인격을 이루는 속성이라고? 그건 가능함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인격 속성 조합에 대한 질문입니다. 정신적 장점과 여러 정신적 단점을 묶는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../원소/facts.html">원소</a>, <a href="../조합/facts.html">조합</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824775936" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824775936</a></div>
+      <div class="meta-line">날짜: 2025년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 그리고 5번은 이러면 2개로 합쳐서 만들 수 있는 원소는 예를 들어 물+빛+합쳐서 나오는 안개+정령화 지정-안개 같은 식으로 하면 시너지가 엄청 늘어날까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 음 그렇게도 볼 수 있겠군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다. 원소 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../마법/facts.html">마법</a>, <a href="../개편/facts.html">개편</a>, <a href="../덱/facts.html">덱</a>, <a href="../조합/facts.html">조합</a>, <a href="../작업/facts.html">작업</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_703684950" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_703684950</a></div>
+      <div class="meta-line">날짜: 2025년 05월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>창의력 이슈가 마법이 가장 크게 불타서, 어떻게 개편될지도 가장 궁금한 것이다
+
+창의력 할인되면 할 수 있는, 짜고싶은 덱? 조합? 그런것도 많고
+
+편의주의적인 방향이긴 해도, 궁금하니까... 그리고 어떻게 개편될지 상상하는거 재미있는걸</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 재밌게 해줘서 기쁘군아..........그치만 본인도 제대로 작업에 들어가야 갈피를 잡을 수 있어서 아직 말하기엔 섣부르다는 거시에오. 지금은 마법 말고 전체적인 작업 중이라.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 개편에 대한 아이디어에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../물/facts.html">물</a>, <a href="../조합/facts.html">조합</a>, <a href="../추천/facts.html">추천</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710673708" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710673708</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불 물 조합이 확실히 서로 약점 보완도 되고 잘 맞을 것 같네요
+추천 감사합니다!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 긍정적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../의념/facts.html">의념</a>, <a href="../오러/facts.html">오러</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../무기/facts.html">무기</a>, <a href="../검/facts.html">검</a>, <a href="../눈보라/facts.html">눈보라</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../조합/facts.html">조합</a>, <a href="../동결/facts.html">동결</a>, <a href="../현상 조종/facts.html">현상 조종</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713437987" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713437987</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 쓰는 무기와, 오러 의념 실체화 형태가 다를 때는 어떻게 적용됨?
+
+아일란의 경우 무기는 검인데, 실체화된 의념은 눈보라
+
+검은 기본적으로 베고 찌르는, 날카로운 공격이 특징인데
+
+눈보라라는 형태는 베기에 적합하진 않은것 같은데
+
+이렇게 쓰는 무기와 의념 실체화 형태가 다를 경우는 어떻게 사용함?
+
+아니면 의념도 결국 오러라, 형태가 베기에 어울리지 않아도 눈보라가 날카롭게 베어내는 식으로 사용자 편리하게 적용됨?
+
+아니면 의념-어빌리티 조합, 검술-오러 조합으로, 굳이 검술이랑 조합할 필요 없이 어빌리티와 조합하는 식?
+
+원래라면 생긴것만 눈보라지 물리력만 있는 의념 실체화를, 동결 어빌리티로 진짜 차가운 눈보라로 만드는 식이라던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 현상 조종이 아닌걸. 쓰기 나름이지 뭐...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 의념 실체화의 무기 및 형태 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../헬리오스/facts.html">헬리오스</a>, <a href="../마력/facts.html">마력</a>, <a href="../솔라윈드/facts.html">솔라윈드</a>, <a href="../태양풍/facts.html">태양풍</a>, <a href="../화염/facts.html">화염</a>, <a href="../바람/facts.html">바람</a>, <a href="../번개/facts.html">번개</a>, <a href="../조합/facts.html">조합</a>, <a href="../상상/facts.html">상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714345514" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714345514</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>태양인 헬리오스를 매개로 태양풍인 솔라윈드 발사가 가능하댔는데
+
+이 경우 헬리오스의 화염이 섞인 화염+바람+번개의 폭풍이 발사됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떻게 조합하고 상상할지 나름일 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러 극의/facts.html">오러 극의</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717321450" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717321450</a></div>
+      <div class="meta-line">날짜: 2025년 06월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 극의가 개연성에 영향을 받아 진화할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 쵸아는 조합이니깐. 개연성이 당연히 도움이 될 수 있는 거시야?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 극의와 개연성의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../깨달음/facts.html">깨달음</a>, <a href="../산/facts.html">산</a>, <a href="../대지/facts.html">대지</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_734559462" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_734559462</a></div>
+      <div class="meta-line">날짜: 2025년 07월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>산이나 대지의 깨달음을 구현하려면 어케해야 하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>없으니까 자유롭게 조합하는 것이 정배</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 산과 대지의 깨달음 구현 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../갱생/facts.html">갱생</a>, <a href="../암흑기/facts.html">암흑기</a>, <a href="../타임슬립/facts.html">타임슬립</a>, <a href="../2.0 업데이트/facts.html">2.0 업데이트</a>, <a href="../동생/facts.html">동생</a>, <a href="../눈나/facts.html">눈나</a>, <a href="../터프/facts.html">터프</a>, <a href="../조합/facts.html">조합</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759221155" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759221155</a></div>
+      <div class="meta-line">날짜: 2025년 08월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기껏 갱생한 다음 중요한 국면에서 침잠하려는 동생 머리 한 번 깨서 정신차리게 해주는 터프한 눈나 아일란...
+되기만 하면 정말 재밌는 조합이긴하죠
+되기만 하면...
+그러니 2.0에는 암흑기 타임슬립을 업데이트 해야한다고 생각해오...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241204sac/9f7dac6970d5b7e9005e92b51ec219eac4610331791dc2d23f3b344f63a27247.png?expires=1777597200&amp;key=NjKrF-VA-Z0CfkEnjuoAKw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 관계, 암흑기 타임슬립 업데이트에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../키워드/facts.html">키워드</a>, <a href="../조합/facts.html">조합</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766261822" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766261822</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무공의 깨달음에서 여러 깨달음을 조합하는게 우선 각 깨달음별 키워드를 정하고(예를들어서 하늘-공간, 바다-유능제강) 깨달음을 조합할때는 그 키워드들을 조합해서 능력을 구현하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 깨달음 조합 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../축제의 깨달음/facts.html">축제의 깨달음</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565297080" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565297080</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 조화심결과 축제의 깨달음이면 조합이 좋을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 나쁘지 않습니다만, 제가 말한 조합이 보다 가까울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조화심결과 축제의 깨달음 조합에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../꿈의 깨달음/facts.html">꿈의 깨달음</a>, <a href="../명천진결/facts.html">명천진결</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565297080" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565297080</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 2번이 된다면 꿈의 깨달음은 명천진결과 조합이 좋을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 좋죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꿈의 깨달음과 명천진결 조합에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../극복/facts.html">극복</a>, <a href="../마력/facts.html">마력</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../조합/facts.html">조합</a>, <a href="../특징/facts.html">특징</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569064567" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569064567</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성에는 약화나 극복을 박을수 없는 것으로 알고있는데, 그 구성이 되는 조합에 약화나 극복을 박아서 약화시키거나 없앴다면, 결과론적으로 숨겨진 개연성도 약하게 적용될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........그건 아닐 거예요. 숨겨진 개연성은 좀 더 무거운 특징이라......다만 약화 자체는 할 수 있을 듯?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성에 약화/극복 부여 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마법(물리)/facts.html">마법(물리)</a>, <a href="../이십사수매화검법/facts.html">이십사수매화검법</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../조합/facts.html">조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570598971" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570598971</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이십사수매화검법과 마법(물리), 빛마법의 조합은 괜찮을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 나쁘지 않습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이십사수매화검법과 마법 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a>, <a href="../오행/facts.html">오행</a>, <a href="../팔괘/facts.html">팔괘</a>, <a href="../이능/facts.html">이능</a>, <a href="../조합/facts.html">조합</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571153533" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571153533</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아직 주술이 정해진 것은 없다고 하셨었는데 오행 및 팔괘등의 원리로 작동하는 것이면 이것저것 조합하는 이능(오행의 목을 팔괘의 震(번개)와 겹친다는 식)이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰루!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 작동 원리와 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

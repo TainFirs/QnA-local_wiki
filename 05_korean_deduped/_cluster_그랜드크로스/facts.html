@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">그랜드크로스  ·  그랜드 크로스</div>
+<div class="total">총 QnA 수: 23</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../체력/facts.html">체력</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../만상의 파편/facts.html">만상의 파편</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../페름/facts.html">페름</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573178562" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573178562</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 조아쓰
+
+2. 그치만 의지검이랑 개간지나는 그랜드크로스 못버리겠고..
+
+3. 만상의 파편은 무적이고 바바야가는 신이다
+
+4. 얘는 뭐 인공태양으로 계속 태워죽이는거밖에 답이 안보이네..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>의지검의 멋을 아는 당신은 좋은 쵸붕이!
+
+의지검만 대성해도 페름을 이길 수 있을 겁니다! 물론 체력이 좋아야 하겠지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의지검과 그랜드크로스에 대한 애정을 표현하며, 페름을 이길 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../에테르/facts.html">에테르</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../무술/facts.html">무술</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../신성/facts.html">신성</a>, <a href="../마법 경지/facts.html">마법 경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576709533" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576709533</a></div>
+      <div class="meta-line">날짜: 2024년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러-무술-무형검-오러-의지검,그랜드크로스는 체내신전 상태로는 사용 불가능한가요?
+오러 대신 신성을 사용해서 비슷하게나마 따라할 순 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신성 마법-에테르를 사용하시면 됩니다! 마법 경지가 좀 높아야 소모량을 따라가긴 하겠지만.......
+
+어쨌든 신성으로 오러 모방은 힘듭니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그랜드 크로스 사용 가능 여부와 오러 대신 신성 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../위계/facts.html">위계</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>18. 이미 정신 Ex를 찍어서, 그랜드크로스 전력전개를 위해 정신력을 더 올리고싶은데 어떻게 해야할지 상상이 안가서
+
+초능력을 베타까지 찍고, 초능력 위계를 올리는것으로 정신력을 올리려 하는것이다...
+
+그런데 다른 이능과 달리 초능력은 어떻게 위계를 올려야하는지 상상이...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>18. 이능은 강해지고 싶다고 올릴 수 있는 것이 아니에오 쵸붕.
+그에 맞는 행동과 서사를 쌓도록 하세욧! 그리고 그랜드 크로스를 기준으로 보자면, 단순히 정신 스탯이 높은 것도 아주 중요하지만, 그만큼 사용자의 성격도 아주 중요한 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신력 스탯과 그랜드크로스 전력전개 및 초능력 위계 상승 방법에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../마력/facts.html">마력</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>24. 의지검 발동만으로는 그랜드크로스 완전 사용은 불가능하고 의지검 상시발동급은 되야 그랜드크로스 완전 사용이 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>26. 일시적인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그랜드 크로스 완전 사용을 위한 조건과 의지검의 관계에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../수호자/facts.html">수호자</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../의지=힘/facts.html">의지=힘</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../순수 민물장어/facts.html">순수 민물장어</a>, <a href="../불괴/facts.html">불괴</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../살아축복/facts.html">살아축복</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../규칙 주작/facts.html">규칙 주작</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>36. 오러 어빌리티로 의지=힘을 하면
+
+정신력 Ex 광기 순수 민물장어, 불괴, 강철멘탈, 살아축복, 수호자 다 찍는 의지검 그랜드크로스 빌드에서 잠재력 이상의 강한 힘을 발휘할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>36. 잠재력 이상의 힘이 나올지는 쵸붕이의 상상에 달린 게 크긴 한데,
+사실 그게 그러기는 어렵다.........그렇게 따지면 잠재력 1000 이하인 초능력으로 규칙 주작을 쳤을 때 잠재력 2500만큼의 힘을 낼 수 있는 거랑 같은 맥락이라.......아, 물론 이런 결의 질문은 아니었겠지만 제작자로써는 이렇게 답할 수밖에 없다.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 빌드에서 잠재력 이상의 힘을 발휘할 수 있는지에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../각성/facts.html">각성</a>, <a href="../수호자/facts.html">수호자</a>, <a href="../의지/facts.html">의지</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>37-3. 각성, 수호자 둘 다 강렬한 의지에 관련된 개연성같은데
+
+각성, 수호자 둘 다 발동된 상태에서 의지검과 그랜드크로스를 쓴다면 평소보다 더 강한 위력이 나올 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>37-3. 그건 당연한 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 각성 및 수호자 상태에서 의지검과 그랜드크로스 사용 시의 위력에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../오러/facts.html">오러</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673569391" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673569391</a></div>
+      <div class="meta-line">날짜: 2025년 03월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무형검 그랜드크로스는 오러로만 쓸 수 있음? 아니면 의지검이 중요해서 의지검 발동만 하면 다른 이능으로도 사용 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다고 보면 된다 쵸붕.
+애초에 오러 탭에 있는 오러 전용 능력을 다른 이능으로 쓸 수 있다는 것부터 상당히 열린 처사이기 때문.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../십자베기/facts.html">십자베기</a>, <a href="../오의/facts.html">오의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그랜드크로스는 의지검 발동 전에는 그냥 조금 쎄게 십자베기가 끝? 아니면 그래도 오의 값은 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 일단 쓰는 순간부터 약하다는 말을 붙일 수는 없을 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그랜드크로스의 의지검 발동 전 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../독존고검/facts.html">독존고검</a>, <a href="../무형검/facts.html">무형검</a>, <a href="../사역마/facts.html">사역마</a>, <a href="../오러 무기술/facts.html">오러 무기술</a>, <a href="../오의/facts.html">오의</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709592004" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709592004</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 초능력으로 소환한 사역마로 오러 무기술 오의도 사용 가능?
+
+독존고검 오의로 한순간 사역마의 물리력을 어마무시하게 증가시킨다던가
+
+사역마가 무형검 그랜드크로스 쓴다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 준다면 그게 되겠죠 뭐
+100%가 아니거나, 열화되거나 할 수는 있겠지만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사역마가 오러 무기술 오의를 사용할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../마력/facts.html">마력</a>, <a href="../극의/facts.html">극의</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../고점/facts.html">고점</a>, <a href="../저점/facts.html">저점</a>, <a href="../운명/facts.html">운명</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712716244" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712716244</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무형검 개쩌네... 진짜, 극의를 찍어도 발동 가능할지 불가능할지 불확실하고, 아예 발동조차 안될 수도 있다는 위험성만 아니면 찍을텐데...
+
+고점은 순간 운명급으로 미친듯이 높긴 한데, 저점은 마력 동내는데도 상대 못죽일 위험 있는 그랜드크로스로 미친듯이 낮아서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검에 대한 감상에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../내구/facts.html">내구</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../상처/facts.html">상처</a>, <a href="../경지/facts.html">경지</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557648085" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557648085</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 그랜드크로스 설명중에 아냐도 상처입을 수 있다는 언급이 있었는데 이건 어느 경지의 사람이 썼다는 가정하에 나온 말인가요? 초월이나 운명급 따위로 아냐를 상처입힐 수 없을 것 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 몸의 세포가 한 마리 죽는 것도 상처라면 상처죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 상처입을 수 있다는 언급에 대한 질문입니다. 그랜드크로스 설명과 아냐의 경지에 대한 의문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../발동 조건/facts.html">발동 조건</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563129659" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563129659</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.무형검의 그랜드크로스는 의지검하곤 다르게 발동조건 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네. 다만 그냥 쓰면 위력이 약함......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검의 그랜드크로스 발동 조건과 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드크로스/facts.html">그랜드크로스</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563129659" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563129659</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.자유롭게 쓸 수 있다면 의지검 발동없는 그랜드크로스의 위력은 어느정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 야캐요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의지검 없이 그랜드크로스를 사용할 때의 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../상처/facts.html">상처</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613898685" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613898685</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>의지검을 제대로 쓸 수 있다면... 남극이에게도 상처를 입히는게 가능한건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 또 왜곡된 정보! 그랜드 크로스를 전력으로 전개했을 때, 아냐에게도 상처 자체를 입힐 수 있게 된다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의지검의 위력과 남극이에게 상처를 입힐 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../자아의 거울파편/facts.html">자아의 거울파편</a>, <a href="../운명/facts.html">운명</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>24. 그랜드 크로스 완전사용이 자아의 거울파편급 난이도라는 Q&amp;A글을 본적이 있는데, 그럼 의지검 발동으로 일시적 운명급 도달도 자아의 거울파편 급인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>24. 그거.......뜨지 않나?
+아, 아니다. 뭘 얘기했는지 깨달았다.
+
+네 그래서 방금 고쳐드렸읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그랜드 크로스 완전 사용의 난이도와 의지검 발동의 효과에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../하르마게돈/facts.html">하르마게돈</a>, <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../선행/facts.html">선행</a>, <a href="../악행/facts.html">악행</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../신체능력/facts.html">신체능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 영구상승/facts.html">스탯 영구상승</a>, <a href="../자아의 거울/facts.html">자아의 거울</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>25. 하르마게돈이 선행과 악행을 먹고 정신력과 신체능력이 강화되는건 스탯 영구상승임? 만약 그렇다면, 선행을 많이 먹여서 정신력 스탯에 강화치를 붙일 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>25. 그렇게 딱딱 나눌 수 있는 것이 아니다. 대략적인 느낌을 전달할 뿐이니 그렇게 이해하도록!
+다만 그랜드 크로스 완전 사용은 자아의 거울 파편과 비슷하거나, 그 이상 정도라고 느끼면 되는 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하르마게돈의 스탯 강화 방식과 영구 상승 여부에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../검격/facts.html">검격</a>, <a href="../만상검/facts.html">만상검</a>, <a href="../무공/facts.html">무공</a>, <a href="../검술/facts.html">검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>38. 초월기로 그랜드 크로스와 아카식의 편린 검격을 동시 발동하는게 가능? 한번의 참격에 만상검에 담긴 모든 기술이 다 들어가는데, 그게 두번의 참격 전부에 담겨있는 식으로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>38. 그건......무공과 검술의 융합과도 같다!
+불가능은 아니지만 더럽게 어려움.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기를 이용한 복합 기술 동시 발동 가능 여부에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../염동력/facts.html">염동력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614974077" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614974077</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 그런데, 초능력은 초월기를 어떻게 짜야 하는가? 오러나 무공은 대충 상상이 가는데, 조합할게 마땅히 없는 초능력은 뭘 어떻게 해야할지 모르겠...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 본인도 염동력자 빌드인데, 그냥 그랜드 크로스로 대체함.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 초월기 빌드 구성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../무명일섬/facts.html">무명일섬</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../풀발동/facts.html">풀발동</a>, <a href="../만상시리즈/facts.html">만상시리즈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817886912" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817886912</a></div>
+      <div class="meta-line">날짜: 2025년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 완성 무명일섬/풀발동 그랜드크로스/독존고검 강화판/만상시리즈 5중 시전 등도 포함하면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그랜드 크로스가 제일 충격이 클 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 무술들이 아카식의 편린-검격보다 독고지아에게 더 큰 충격을 줄 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../남극베기/facts.html">남극베기</a>, <a href="../이데아베기/facts.html">이데아베기</a>, <a href="../차원베기/facts.html">차원베기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_845000831" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_845000831</a></div>
+      <div class="meta-line">날짜: 2026년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 저 무형검으로 쓰는 의지검 최대출력 그랜드 크로스는 어느정도인가요 남극베기를 넘어선 이데아(차원)베기...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 될 수도 있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검으로 사용하는 의지검의 그랜드 크로스 위력이 남극베기를 넘어 이데아(차원) 베기가 가능한지 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../아일란식 오러 압축/facts.html">아일란식 오러 압축</a>, <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../초강격/facts.html">초강격</a>, <a href="../각성/facts.html">각성</a>, <a href="../혼신의 일격/facts.html">혼신의 일격</a>, <a href="../신력/facts.html">신력</a>, <a href="../S+++++/facts.html">S+++++</a>, <a href="../행성 파괴/facts.html">행성 파괴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730153944" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730153944</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 딱 한 걸음 차이등 이런 저런 개연성들 도움을 얻어 준초월 경지에서 간신히 의지검을 발동시키는데 성공했다면 여기서
+독존고검 패도 + 아일란식 오러 압축 + 신력 극대화 + 최종 페이즈 120%, 각성, 초강격, 혼신의 일격을 전부 사용해서 위력을 높인 그랜드 크로스는 어느정도 위력을 가질까요? (의지검 발동전 스탯 힘, 정신, 마력 S+++++ 기준)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 그거 발동만 하면 굳이 따질 필요도 없이 원샷원킬이라......뭐 행성 반갈죽된다고 봐도 됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 준초월 경지에서 의지검 발동 후 그랜드 크로스의 위력에 대한 질문입니다. 스탯과 사용 기술이 구체적으로 명시되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../의지검/facts.html">의지검</a>, <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../검/facts.html">검</a>, <a href="../보구/facts.html">보구</a>, <a href="../낡은 철검/facts.html">낡은 철검</a>, <a href="../원주인/facts.html">원주인</a>, <a href="../스토리/facts.html">스토리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557442343" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557442343</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼, 검의 원래 모습이나 이름을 가르쳐주실 수 있냐여얼!?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>낡은 철검에는 스토리가 있습니다.
+
+본디 검의 주인이 최후의 전투에서 상대와 싸울 때 쓰던 검은 해당 세계의 보구 중 보구입니다.
+하지만 싸우다가 검이 부서져버렸고, 그때 주인이 주워서 쓴 게 전쟁터에 떨어져 있는 평범한 검, 그러니까 지금의 낡고 헤진 검이죠.
+
+원주인은 이때 의지검을 각성해서 그랜드 크로스로 화려하게 승리합니다. 그래서 낡고 헤진 검에 의지력이 깃든 거예요.
+그러니 아쉽게도 이름은 없습니다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의지검 발동 연출에 대한 질문에 이어, 검의 기원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../페름/facts.html">페름</a>, <a href="../초재생력/facts.html">초재생력</a>, <a href="../오러파트/facts.html">오러파트</a>, <a href="../정신공격/facts.html">정신공격</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../실질 전력/facts.html">실질 전력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563364734" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563364734</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤이 육체 능력이 무지막지한 괴이는 아니라면서 힘,내구가 EX++++에 민첩과 감각이 EX면 폐렴보다 위험한거 아닙니까...거기에 상시 광역 정신공격에.....그랜드 크로스나 오러파트 필살기 정도면 타격이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>패렴이라뇨......페름이라는 예쁜 이름이 있는데........
+
+페름은 감정을 사용하는 신체 강화 능력이 있습니다.
+
+실질 전력 스탯은 힘, 내구 강화치 25정도.....거기에 초재생력까지 있음.........
+
+그랜드 크로스는 뭐든 제대로 발동시키고 맞추면 다 범/부만들 수 있습니다. 의지검 발동이 헬이라 그렇죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름이라는 괴이의 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">제어  ·  제어력  ·  통제  ·  통제력</div>
+<div class="total">총 QnA 수: 41</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../오버클락 프로토콜/facts.html">오버클락 프로토콜</a>, <a href="../능력/facts.html">능력</a>, <a href="../가속/facts.html">가속</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578590200" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578590200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 민첩 S면 오버클락 프로토콜로 인해 가속하는 육체를 제어할수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 글쎄요오......지능이 높다면 S로도 가능할 것 같네요. 지능이 낮다면 EX여야 할 것........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../폭주/facts.html">폭주</a>, <a href="../극복/facts.html">극복</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606112430" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606112430</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>폭주에 극복 넣으면 극복했을 때, 폭주 상태를 제어할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>극복한다면 폭주가 사라집니다.
+아, 그렇지만 말한대로 이용할 여지가 있을지도 모르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폭주 상태 극복 시 효과 및 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 상상에 맡기겠다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화와 침잠의 강화 수준 비교 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 실력이 엥간히 차이나지 안 고서야 불가능.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 작가의 제국 합류 시 증오의 반응 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../지성체/facts.html">지성체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. &#x27;다른&#x27; 지성체의</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집 내 오러와 무공 동시사용 단서 존재 여부 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../이터널 라이프/facts.html">이터널 라이프</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. &#x27;이터널 라이프&#x27;를 읽고 오십시오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상태창 퀘스트 보상 및 부탁권을 통한 병행사용 힌트 획득 가능성 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 자기가 언데드가 되면 자유로운 언데드지, 내가 제어권이 있는 언데드는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로맨서 외형의 캐릭터에 대한 아일란과 증오의 반응 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../휴거/facts.html">휴거</a>, <a href="../제어/facts.html">제어</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631718943" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631718943</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>휴거 제어하고 싶제? 안해줄거다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/47dab63ed6b881b16f67ffd819addc08234809ea52b9b406d0c895a6af9bd3d0.mp4?expires=1777597200&amp;key=LPz6jZcbD09FVr98TZMkLg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 가짜 영생교 관련 대화에 이어서, 휴거 제어에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../폭주/facts.html">폭주</a>, <a href="../인격/facts.html">인격</a>, <a href="../두 번째 인격/facts.html">두 번째 인격</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_644915785" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_644915785</a></div>
+      <div class="meta-line">날짜: 2025년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 두 번째 나로 인격 하나 추가하고, 폭주 단점으로 폭주하는 몸을 두 번째 나의 인격이 제어하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>16. 조금 영향을 줄 수는 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 인격과 폭주에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../복속/facts.html">복속</a>, <a href="../식물 제어/facts.html">식물 제어</a>, <a href="../교감/facts.html">교감</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 계급/facts.html">능력 계급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838019656" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838019656</a></div>
+      <div class="meta-line">날짜: 2026년 01월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정령술의 제어 중인 대상이라는 게 무슨 의미인가요. 복속이랑은 별개 같은데
+
+그냥 일정 수준 이상의 교감을 나누고있는 대상이라고 보면 될까요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정령술의 이능 부분에 동식물을 제어하는 능력이 있습니다. 소통 능력의 상위 버전인데 3~2위계쯤에 있는.....이걸로 조종 중인 대상을 말하는 겁니다. 복속이면 이것의 상위 능력이니, 복속된 대상에게도 쓸 수 있워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 능력의 &#x27;제어&#x27;와 &#x27;복속&#x27;의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 잠깐.........이게 뭐야? 1년 반 동안 신체 능력이라고 써놓은 걸 모르고 있었잔아?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../스탯 올리기/facts.html">스탯 올리기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 잠깐잠깐 이거 이때까지 완전히 반대로 답하고 있었잔아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../진화/facts.html">진화</a>, <a href="../마수/facts.html">마수</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마수 스탯이 강화, 증강, 진화 시리즈 이거 아닌가요? 제어 중인 생명체 스탯 올리기 이거 아녜요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단....쵸붕이 말 대로 안 되는 게 맞군아 젠장 이걸 내가 써놓고 까먹었다고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 스탯과 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../폭주/facts.html">폭주</a>, <a href="../성법 보조천사/facts.html">성법 보조천사</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../제어/facts.html">제어</a>, <a href="../아군 공격/facts.html">아군 공격</a>, <a href="../도망/facts.html">도망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669250602" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669250602</a></div>
+      <div class="meta-line">날짜: 2025년 03월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 성법 보조천사나, 정신적 장점 또하나의 나는 폭주를 어느정도 제어 가능하댔는데, 이건 어느정도로 제어 가능? 공격할 대상과 안할 대상을 구분하는 정도? 둘이 같이 있으면 폭주상태에서 도망치기도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 일순간 정도 막아줄 수는 있지만, 금방 힘이 풀리는 정도. 아군에게 향하는 직접적이고 명백한 공격을 몇번 막아주거나, 이보다 작은 단위의 유도가 가능한 정도. 도망치기는 무리.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 보조천사/정신적 장점의 폭주 제어 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../복속/facts.html">복속</a>, <a href="../공생고리/facts.html">공생고리</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../초월마수/facts.html">초월마수</a>, <a href="../이능/facts.html">이능</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../부활능력/facts.html">부활능력</a>, <a href="../성장가속/facts.html">성장가속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723358945" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723358945</a></div>
+      <div class="meta-line">날짜: 2025년 06월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령술에 제어와 복속은 따로 나뉘어져 있고, 초월마수로 만들거나, 이능/개연성을 부여하는건 제어 중인 동식물에게도 가능이라 나오는데
+
+복속이 일반적인 제어에 비해 갖는 메리트는, 초월의 영역 공생고리를 통한 부활능력과 성장가속이라고 보면 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 제어는 일일히 계속 유지해야 하지만, 복속은 완전한 부하가 된다는 느낌입니다.
+뭐 그것도 맞긴 하지만 이게 더 크죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술의 제어와 복속의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../힘 조절/facts.html">힘 조절</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766261822" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766261822</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 자신의 민첩보다 힘이 높다고 할때, 최대 강화치 몇개이상의 힘의 속도까지 제어할 수 있나요? 민첩EX(23)정도면 힘EX(40)정도의 속도는 제어 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>된다고 보시면 됩니다. 수치적이니 대략 느낌만 느끼도록</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩과 힘의 관계, 그리고 힘의 속도 제어 가능 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../증강/facts.html">증강</a>, <a href="../복속/facts.html">복속</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562714735" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562714735</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술의 강화나 증강은 본인에게도 사용 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨! 복속 중인 생명체, 또는 제어 중인 생명체에게만 사용할 수 있습니다. 같은 맥락으로 사람에게 쓰는 것도 불가능함....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 강화/증강 능력 사용 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563389391" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563389391</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 제법 제어가 힘들겠네요, 민첩능력치가 힘과 어느 정도 차이일 때 제어가 용이할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 흠.....절댓값을 봐야 할 것 같습니다. EX라면 전혀 문제가 없을 테고, S라면 꽤나 집중해야 하겠죠....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오버클럭 프로토콜 사용 시 민첩 능력치와 힘의 차이에 따른 제어 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../자유의지/facts.html">자유의지</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../제어/facts.html">제어</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../판정/facts.html">판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564735341" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564735341</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월기로 정령술의 &#x27;제어&#x27;를 아무 생명체한테나 사용할수 있게함 (단 이렇게 사용한 제어는 생명체의 자유의지를 제약 불가능, 즉 제어 당하는 판정만 부여)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1/2/3. 안 됩니다. 초월기에 관한 판정은 https://arca.live/b/cyoa/112304199 이쪽을 참조해주세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../마나통/facts.html">마나통</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579154717" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579154717</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신체적 단점 - 컨디션 타는 스타일로 마력 스탯이 감소할 때 쌓아놓은 마력도 줄어든 마나통만큼 증발하진 않겠죠? 제어력만 떨어질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 쌓아놓은 마력 증발합니다. 제어력이 그만큼 떨어지는걸요. 떨어져도 EX라면 괜찮을 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 단점의 마력 감소 시 쌓아놓은 마력 증발 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../신체 부위/facts.html">신체 부위</a>, <a href="../조종/facts.html">조종</a>, <a href="../잠시/facts.html">잠시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583522744" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583522744</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 피와 상아로 자신의 몸에서 떨어저 나간 신체부위도 조종할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어느 정도, 잠시라면 말입니다. 물론 제 힘도 안 나고, 제어력도 크게 떨어집니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피와 상아 능력을 이용한 신체 부위 조종 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../능력치 증가/facts.html">능력치 증가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_786561153" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_786561153</a></div>
+      <div class="meta-line">날짜: 2025년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 제어력 증가같은걸 포함해서 10배인 걸까요? 만약 그런거라면 마력이 10배 좀 안되게 늘었으니 다른건 10배 넘게 늘어난 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐야 그냥 잘못 쓴 거군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 B(2만 MP)에서 마력 A(15만 MP)로 증가했을 때, 제어력 증가 등의 요인이 포함된 10배 증가인지, 아니면 마력 자체의 증가가 10배에 미치지 못했는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../악마/facts.html">악마</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../이능/facts.html">이능</a>, <a href="../강탈/facts.html">강탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_808917050" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_808917050</a></div>
+      <div class="meta-line">날짜: 2025년 11월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 악마가 사용하는 그림자 비술의 그림자를 강탈하기 위해선 상대보다 제어력, 즉 민첩과 감각, 정신, 마력 등이 높으면 되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순화하면 그렇습니다만, 단순히 높다고 되는 건 아닙니다. 일단 실력차가 큰 게 아니면 강탈하는 것의 효율이 안 나올 겁니다. 그리고 제어력은 해당 이능에 관한 기초적인 실력도 포함이랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술의 그림자 강탈 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../나무 원소/facts.html">나무 원소</a>, <a href="../불꽃 원소/facts.html">불꽃 원소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726007882" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726007882</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 1. 그린 드래곤이 담당하는 원소는 산천초목(자연의 힘)이라던데
+같은 정령술 원소조작이어도 불꽃 원소보단 나무 원소쪽에 더 높은 제어력을 발휘하나요? 
+아니면 뭔 원소를 조작하든 같은 자연의힘을 다루는거여서 똑같은 수준의 제어력을 발휘하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 해석하는 게 맞긴 하답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그린 드래곤의 원소 제어력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../마력/facts.html">마력</a>, <a href="../얼음/facts.html">얼음</a>, <a href="../얼음 원소/facts.html">얼음 원소</a>, <a href="../냉기/facts.html">냉기</a>, <a href="../물질/facts.html">물질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_763248405" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_763248405</a></div>
+      <div class="meta-line">날짜: 2025년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 냉동 분말은 얼음 원소 조작의 제어력 내의 물질인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 물질 자체는 몰라도 그 냉기는 확실히 제어력이 미칠 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 냉동 분말의 냉기 제어 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../강화계/facts.html">강화계</a>, <a href="../신체/facts.html">신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764917892" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764917892</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.강화계 이능을 복합 사용하는 것은 민첩 스탯의 영향이 큰 것 같은데 마력도 높다면 제어력이 강해지니 이 부분에서는 민첩 스탯을 어느정도는 대체 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨. 신체적인 문제입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 강화계 이능 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../제어력/facts.html">제어력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../한우물/facts.html">한우물</a>, <a href="../특화/facts.html">특화</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능력자/facts.html">이능력자</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770232901" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770232901</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 한우물임 어느정도 보정되나요? 마법-불마법 정도일때.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 완전 특화니까, 체감은 물론 상당히 큰 영향을 줄 겁니다. 적어도 동등한 실력의 똑같은 분야의 이능력자라도 제어력이나 위력에선 어느 정도 압도가 가능하려나....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 한우물 선택 시 마법-불마법 분야에서의 보정 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../제어력/facts.html">제어력</a>, <a href="../마력/facts.html">마력</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../불의 정령왕/facts.html">불의 정령왕</a>, <a href="../레드블/facts.html">레드블</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_771281424" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_771281424</a></div>
+      <div class="meta-line">날짜: 2025년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 불마법 한 우물 레드블이면 제어력 싸움에서 불의 정령왕과 비슷할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5-1. 하기 나름으로 가능할지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 추가 질문입니다. &#x27;한 우물&#x27; 불마법 캐릭터의 제어력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../제어력/facts.html">제어력</a>, <a href="../기억 형상화/facts.html">기억 형상화</a>, <a href="../자기증강/facts.html">자기증강</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559799521" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559799521</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 자기증강 초능력에 제어력이나 있을 수 없는 것, 기억 형상화 같은거는 쓸데가 없겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 대부분의 경우에는 그럴 겁니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../미시 조작/facts.html">미시 조작</a>, <a href="../거시 조작/facts.html">거시 조작</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../기억 형상화/facts.html">기억 형상화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../동시통제/facts.html">동시통제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564264293" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564264293</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>있을 수 없는 것, 동시통제, 미시/거시 조작, 제어력, 기억 형상화는 자기 증강 계열은 제외한 모든 초능력에 도움이 되는게 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 당연히 초능력이 뭔지에 따라 다르죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 초능력 관련 능력치들이 다른 초능력에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../카데바/facts.html">카데바</a>, <a href="../초차원 기생체/facts.html">초차원 기생체</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../기관체/facts.html">기관체</a>, <a href="../통제/facts.html">통제</a>, <a href="../자아 없음/facts.html">자아 없음</a>, <a href="../고깃덩어리/facts.html">고깃덩어리</a>, <a href="../사수/facts.html">사수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586139173" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586139173</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 현재 초차원 기생체를 정령술로 개조해서 거대한 언데드 기관체(우우...자아 없다... 그냥 카데바로 뭉친 고깃덩어리 사수로 만든거다...우우..)에 넣어 통제할 생각을 가지고 있는데, 이는 가능한가?!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 통제할 수 있지 않을까요? 어차피 본인 언데드라면 뭐........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초차원 기생체와 언데드 기관체 통제 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../신화/facts.html">신화</a>, <a href="../진짜 신/facts.html">진짜 신</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../아냐의 구라/facts.html">아냐의 구라</a>, <a href="../통제/facts.html">통제</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../신성 모독/facts.html">신성 모독</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603170912" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603170912</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진짜 신이 은하급 존재이니 사실상 절대적인 통제는 또 아냐의 구라였군요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 그 정도의 강한 통제도 가능합니다. 그치만 이건 진짜 신!이라고 불릴 수 있는 수준이여야 하고,
+이데아 단계에서는 신성 모독적인 신도에게 벌을 내리는 정도나, 쵸붕이의 힘을 압수하는 정도가 아닐까 싶군요.
+
+&#x27;거의&#x27;는 여지를 열어둔 것입니다. 신화에서 증명되었듯이 신도 신도를 100% 통제할 수는 없으니.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신의 능력에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../신벌/facts.html">신벌</a>, <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../능력/facts.html">능력</a>, <a href="../통제/facts.html">통제</a>, <a href="../조종/facts.html">조종</a>, <a href="../차원참/facts.html">차원참</a>, <a href="../능력의 효과/facts.html">능력의 효과</a>, <a href="../능력 최고점/facts.html">능력 최고점</a>, <a href="../불가능한 조건/facts.html">불가능한 조건</a>, <a href="../구라/facts.html">구라</a>, <a href="../밈/facts.html">밈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603170912" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603170912</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이건 &#x27;절대적인 통제&#x27;라는 말이 가져다주는 뉘앙스의 문제인 듯...
+사실 보통의 인식은 통제를 넘어서 조종이라기보다는 통제가 곧 조종이니까...
+
+그리고 후자의 경우... 개인적으로는 그게(조건이 명확하게 안붙어있고 실질적으로 불가능한 것도 가시권처럼 서술된 것) 구라냐 밈이 단순 밈 이상의 설득력을 가지는 원인인듯 합니다...
+
+패스파인더도 관련 질문 많이 나왔으니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히 본다면 통제만 따지면 원래도 충분히 되는 것인걸......
+신벌 내려서 족치거나, 초인을 일반인 수준으로 전락시킬 수 있는데,
+이미 충분한 통제력이라고 생각해요........신도했다고 사람 영혼으로 공예하고 이런 건 애초에 &#x27;통제&#x27;를 넘어서 &#x27;조종&#x27;이고...........그러니까 애초에 능력의 최고점을 가져와버서 비교하고 있는 것.........
+
+그리고 아냐가 말하는 건 능력의 효과지, 그게 정확하게 어느 정도 수준에서 될 수 있냐만 따져보면 문제되는 선택지가 한두개가 아님.......당장 패스파인더만 봐도 차원참은 어마어마한 수준의 능력인데, 사실 당장 못 쓰는 건 확정인걸........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;절대적인 통제&#x27;라는 표현의 뉘앙스와 아냐의 설명 방식에 대한 추가적인 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../조우 빈도/facts.html">조우 빈도</a>, <a href="../노예/facts.html">노예</a>, <a href="../통제/facts.html">통제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604297499" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604297499</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 언데드는 자연 발생 이외에는 흑마법사보다도 오히려 보기 힘들까요? 절대적인 숫자가 아니라 조우 빈도로 봤을 때</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조우 빈도로만 보면 사람에 따라 갈릴 수 있을 정도로 비슷비슷하지 않을까...........
+
+수는 언데드가 더 많긴 한데, 대부분 철저하게 통제되는 노예들이고,
+비교적? 자유로운 흑마법사는 웬만해서는 눈에 띄지 않으려고 숨어다니니......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드와 흑마법사의 조우 빈도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../제국/facts.html">제국</a>, <a href="../페리/facts.html">페리</a>, <a href="../사회적 해악/facts.html">사회적 해악</a>, <a href="../통제/facts.html">통제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714641250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714641250</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 초월자들은 대체로 법없이 사는편임?
+
+
+아일란이 24시간 보모노릇 하기에는 바쁘니
+
+모든 초월자들을 관리하고 다닐수는 없을거같고
+
+그럼 제국도 딱히 초월자들을 통제할 수단이 없을거같은대
+
+
+페리라는 대답은 ㄴㄴ해
+
+걔는 중위밖에 안되잖아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 어느 정도는 그런데, 사회적 해악 수준이면 당연히 누군가는 맞서려고 할 거예요.
+그리고 페리 쎄다고.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 법 준수 여부와 제국의 통제 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../섬세한 움직임/facts.html">섬세한 움직임</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../통제/facts.html">통제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559253183" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559253183</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 장점 - 섬세한 움직임이랑 초능력 부문의 통제 관련 선택지들을 찍으면 민첩이 낮아도 초능력을 정밀하고 섬세하게 사용할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 기본적으로 민첩이 높아야 하겠지만, 그 둘이라면 &#x27;어느 정도&#x27;는 커버가 될 겁니다. 하지만 민첩이 낮으면 집중력이 떨어질 테고, 전투 중과 같은 급박한 순간에서는 문제가 생길 수도 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩이 낮은 경우 초능력 통제 관련 장점 선택지로 어느 정도 커버가 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../신화/facts.html">신화</a>, <a href="../제약/facts.html">제약</a>, <a href="../통제력/facts.html">통제력</a>, <a href="../신도/facts.html">신도</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../신성 모독/facts.html">신성 모독</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../격/facts.html">격</a>, <a href="../거의/facts.html">거의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603170912" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603170912</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현인신에서 말하는 거의 절대적인 통제력은 무슨 의미인가요?
+생각으로 목숨을 앗아가고, 사고를 개변하는 그런 건가요?
+그럼 거의라는 제약은 신도의 격에 따른 제약인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 그 정도의 강한 통제도 가능합니다. 그치만 이건 진짜 신!이라고 불릴 수 있는 수준이여야 하고,
+이데아 단계에서는 신성 모독적인 신도에게 벌을 내리는 정도나, 쵸붕이의 힘을 압수하는 정도가 아닐까 싶군요.
+
+&#x27;거의&#x27;는 여지를 열어둔 것입니다. 신화에서 증명되었듯이 신도 신도를 100% 통제할 수는 없으니.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../마력/facts.html">마력</a>, <a href="../신도/facts.html">신도</a>, <a href="../통제력/facts.html">통제력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603170912" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603170912</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>엥. 아니 할 수 있다는 뜻인데.........현인신이 아니면 할 수 없고, 현인신이 되어야지 할 수 있는 것이니.......
+게다가 본인이 직접 신도 수가 많을수록 통제력이 생긴다고 하는걸........</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엥. 아니 할 수 있다는 뜻인데.........현인신이 아니면 할 수 없고, 현인신이 되어야지 할 수 있는 것이니.......
+게다가 본인이 직접 신도 수가 많을수록 통제력이 생긴다고 하는걸........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신의 통제력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../신벌/facts.html">신벌</a>, <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../능력 설명/facts.html">능력 설명</a>, <a href="../통제력/facts.html">통제력</a>, <a href="../초인/facts.html">초인</a>, <a href="../차원참/facts.html">차원참</a>, <a href="../능력 최고점/facts.html">능력 최고점</a>, <a href="../구라/facts.html">구라</a>, <a href="../능력 효과/facts.html">능력 효과</a>, <a href="../선택지 설명/facts.html">선택지 설명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603170912" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603170912</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 운명급도 아니고 은하급의 진짜 신에 오르면 할 수 있다는 건 실질적으로는 그냥 못한다는 것...
+
+현인신 선택지가 전체적으로 그렇지만, &#x27;이론적으로는 할 수 있으니 거짓말이 아니다&#x27;로 설명하면 아냐한테 계약으로 장난치는 악마 속성이 붙어버려요...
+
+보통은 선택지를 읽을 때 설명에 나온 능력을 &#x27;선택한 즉시, 혹은 내가 가시적인 범위 안에서 노력하면 가능&#x27;으로 받아들이니까 이런 부분은 아냐의 구라라고 느껴지는 면이...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히 본다면 통제만 따지면 원래도 충분히 되는 것인걸......
+신벌 내려서 족치거나, 초인을 일반인 수준으로 전락시킬 수 있는데,
+이미 충분한 통제력이라고 생각해요........신도했다고 사람 영혼으로 공예하고 이런 건 애초에 &#x27;통제&#x27;를 넘어서 &#x27;조종&#x27;이고...........그러니까 애초에 능력의 최고점을 가져와버서 비교하고 있는 것.........
+
+그리고 아냐가 말하는 건 능력의 효과지, 그게 정확하게 어느 정도 수준에서 될 수 있냐만 따져보면 문제되는 선택지가 한두개가 아님.......당장 패스파인더만 봐도 차원참은 어마어마한 수준의 능력인데, 사실 당장 못 쓰는 건 확정인걸........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신의 능력에 대한 질문과 답변, 그리고 아냐의 설명 방식에 대한 비판입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../감응력/facts.html">감응력</a>, <a href="../통제력/facts.html">통제력</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628667506" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628667506</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감응력, 통제력 계통은 체내의 감각적인... 그런 느낌이라 생각했는데, 또 다른 느낌일까요? 그렇다면 어떤 감각이 감응력과 조절, 통제능력에 영향을 미칠까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>감각도 맞습니다만, 적어도 촉감에 의존하는 건 아닙니다.
+
+약간 딱 들어맞지는 않아도, 스탯으로 보자면 마력-민첩-감각의 영향을 받겠군요!
+한 가지 감각에 감지된다기보단 종합적으로 느껴지는 느낌에 가깝고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 감응력, 통제력에 영향을 미치는 감각에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../오메가 초능력자/facts.html">오메가 초능력자</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../통제력/facts.html">통제력</a>, <a href="../상황 따라 다름/facts.html">상황 따라 다름</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746415130" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746415130</a></div>
+      <div class="meta-line">날짜: 2025년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 쓰는 순간 불 통제권 뺏기는게 아니었나...? 통제력이 마법사 &lt; 원소 조작 &lt; 오메가 초능력자 &lt; 정령왕 순으로 강해서 자기 원소 공격은 역으로 제어권 뺏어버리거나 안먹히는 줄 알았는데 아니었음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하루에도 세 번 이상 쓰는 표현이지만, 기본적으로 모든 건 상황 따라 다른 거랍니다. 쵸아인걸.
+그건 일반적으로 그렇다는 거지 법칙이 아니자너...! 증황은 증황이니까 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불마법 봉인에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

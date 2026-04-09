@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">오해  ·  잘못된 이해</div>
+<div class="total">총 QnA 수: 25</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제국/facts.html">제국</a>, <a href="../제국 정보부/facts.html">제국 정보부</a>, <a href="../암부/facts.html">암부</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../직속 부하/facts.html">직속 부하</a>, <a href="../정보부/facts.html">정보부</a>, <a href="../첩자/facts.html">첩자</a>, <a href="../선악 판단/facts.html">선악 판단</a>, <a href="../미션 해결/facts.html">미션 해결</a>, <a href="../갈등 해결/facts.html">갈등 해결</a>, <a href="../정보 누설/facts.html">정보 누설</a>, <a href="../국가 간 관계/facts.html">국가 간 관계</a>, <a href="../명분/facts.html">명분</a>, <a href="../윤리적 딜레마/facts.html">윤리적 딜레마</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571483474" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571483474</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제국 정보부의 공격을 받게 되었을 때 반격으로 모두 박살내면 아일란이 나설 거라고 되어 있는데, 아일란이 극선이라면 특정 국가의 이해관계만을 위해 나서는건 의롭지 못한 일이지 않나요?
+제국도 국가고, 국가니만큼 블랙옵스도 하고 그러는걸 선인이 이해하고 굳이 들추지 않을수는 있겠다 생각하는데 굳이 박살난 정보부를 위해 나서는 명분은 뭘지 모르겠어용.
+그쪽이 먼저 알게 된 기밀을 함구하라고 회유/협박/설득 없이 문답무용으로 공격부터 시작한거니 덤비는데로 죽여도 최소한 악은 아니지 않나 싶워요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 특정 국가의 이해 관계가 아니라, 일단 아일란의 직속 부하에 해당하는 친구들입니다.
+대부분의 분들이 오해하시는 게, 제국은 아일란의 근무처나 직장이 아니라 아일란이 만들어가는 하나의 이상향에 가깝습니다.
+에초에 직접 세운 나라고요. 애정만 따지면 황제보다 더 할걸요?
+무엇보다 암부의 전신이 되는 조직을 세우고, 암부를 만든 것도 아일란입니다. 사실 제국의 군부 중에 아일란의 손길이 닿아 있지 않은 곳은 없는 수준이고.......상식적인 양지의 기사와 음지의 요원의 관계를 생각하신다면 약간 다릅니다!
+같은 회사의 다른 부서 애들이 아니라 내 애들인 느낌......
+
+2. 그리고 이건 오해인데.......사건을 본다면 
+
+&#x27;넌 실수로, 그러니까 아주 우연찮게
+제국 암부의 전체 요원 목록을 봐버렸어.&#x27;
+
+라고 되어 있습니다! 암부 전체 요원 목록 같은 게 어디 있겠습니까? 말단 애들이 들고 다닐 리는 없고......
+
+즉, 사건을 선택한다면 쵸붕이는 아주 아주 우연찮게 암부의 &#x27;본진&#x27; 깊은 곳에 들어가게 됩니다.....
+나라도 이건 일단 죽일듯! 정보부 심부에 잠입해서 요원 목록 보다가 걸렸는데, 이게 일반인으로 보이겠습니까?
+당연히 적국 첩자지.....이미 선례가 많기 때문에 일단 공격이 들어오는 것!
+
+그리고 아냐는 이런 말도 하는데,
+
+&#x27;어떻게든 말로 상황을 해결해야만 하겠지.&#x27;
+
+그러니까, 어렵긴 하고 일단 공격이 들어오는 것 맞는데, 상황 설명과 더불어 잘 한다면 피를 보지 않고 해결할 수 있단 겁니다!
+애초에 문맥상 이 사건은 싸우라는 사건이 아니에요. 어떻게든 싸우지 말고! 해결하라는 사건이죠. 싸우면 일이 커질 테니까!
+
+얘네가 선은 아닌데, 딱히 악도 아닙니다. 정보부 특성이 있지만 &#x27;제국&#x27; 정보부니깐요.
+
+아냐의 이 사건에 대한 미션은 이것입니다! 이렇게 적혀 있죠.
+
+&#x27;어떻게든 이 사건을 무사히 해결해봐.&#x27;
+
+&#x27;무사히&#x27;. 암부를 다 족치는 건 솔직히 사건 해결이라고 보기 어렵습니다. 설득시키는 것이 정도죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 정보부 공격 사건과 아일란의 개입 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../오해/facts.html">오해</a>, <a href="../근친/facts.html">근친</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574036339" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574036339</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.진짜 쌍둥이랑 하면 근친으로 오해 받나요..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 근친 맞잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쌍둥이 간의 관계에 대한 근친성 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583338467" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583338467</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 제가 많이 오해하게 해드린거 같내요 
+말씀하신건 다 이해했는데
+
+제가 &#x27;창조력 12개 넘어서부터 계산이 된다&#x27;
+
+는 말을 &#x27;창조력 쓰든 안쓰든 12개는 찍어야된다&#x27;
+로 이상하게 받아들였습니다
+그래서 계속 이상하다고 말씀드렸던 거에요
+
+고생시켜서 죄송하고 항상 비현현 재밌게 
+하고 있습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아.........고생이랴뇨......... (full text)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 오해를 풀고, 게임에 대한 관심에 감사를 표하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../자연 적안/facts.html">자연 적안</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../눈 색깔/facts.html">눈 색깔</a>, <a href="../빨간색/facts.html">빨간색</a>, <a href="../인간 위장/facts.html">인간 위장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_585208963" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_585208963</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 분명 관련 질문 있었을 것 같은데 물어봐서 죄송하지만 이데아에서 자연 적안은 드물어서 몇몇 지역에선 곤란한 오해를 받는다고 한 부분이 대략적으로 어떤 오해를 받는 건가요?
+특정 불길한 종족의 상징 같은 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물어봐서 미안하다니! 어서 더 많은 질문을 가져오라고.........! 심지어 제 기억상 아직 나오지 않은 질문입니다.
+
+별 건 아니고, 괴이들 눈색깔이 딱 빨간색입니다. 그리고 인간으로 위장한 괴이가 자주 나오는 지역이 있거든요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 지역의 자연 적안에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../순수/facts.html">순수</a>, <a href="../흉신악살/facts.html">흉신악살</a>, <a href="../사악의 체취/facts.html">사악의 체취</a>, <a href="../선인/facts.html">선인</a>, <a href="../오해/facts.html">오해</a>, <a href="../적안/facts.html">적안</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_585208963" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_585208963</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>광기 순수 적안 흉신악살 사악의 체취+선인은 괴이 오해 받기 딱이겠네요
+감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 특성 조합이 괴이로 오해받을 가능성에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../작가/facts.html">작가</a>, <a href="../지칭하는 존재/facts.html">지칭하는 존재</a>, <a href="../대화/facts.html">대화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586217811" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586217811</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 &#x27;네&#x27;가 맞기는 한데 제가 보기에는 &#x27;네&#x27;보다는 「내」가 들어가는게 맞지 않나 싶은겁니다
+지칭하는 존재의 차이로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 그러니까.............지칭하는 존재가 작가인 줄 알았네...........그러면 틀린 게 맞죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 &#x27;네&#x27;의 사용에 대한 논쟁에 이어서, &#x27;네&#x27; 대신 &#x27;내&#x27;가 더 적절하다는 의견에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../설득/facts.html">설득</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../악인/facts.html">악인</a>, <a href="../공격/facts.html">공격</a>, <a href="../합/facts.html">합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589790443" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589790443</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 만약 작가가 아일란을 악인으로 오해하고 공격한다면 아일란은 그냥 줘패고 오해를 풀까요 아니면 싸우면서 오해를 풀까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 상대에게 악의가 없다면 적당히 합을 맞춰주면서 설득하겠네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 성격 및 전투 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../마력/facts.html">마력</a>, <a href="../오해/facts.html">오해</a>, <a href="../마법/facts.html">마법</a>, <a href="../허수 공간/facts.html">허수 공간</a>, <a href="../규격/facts.html">규격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615971022" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615971022</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 딱히 보관도 보내는것이 아니라 
+쓰다보니 이상해져서 그렇지
+추방한다는 명제는 지키고 있는거 같은데.. 아니면 말고요..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>차원 추방이라는 마법은 허수 공간으로 이어지는 통로를 여는 마법이라, 단순히 차원을 주무를 수 있게 된다는 게 아닙니다! 미약한 오해가 있었던듯...........
+
+허수 공간으로 통하는 통로를 여는 것과 다른 차원에 통제를 행사하는 건 완전히 규격이 다른 것........!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 차원 추방의 본질에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../오해/facts.html">오해</a>, <a href="../나니아/facts.html">나니아</a>, <a href="../아디마/facts.html">아디마</a>, <a href="../작가/facts.html">작가</a>, <a href="../경계/facts.html">경계</a>, <a href="../신앙/facts.html">신앙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_620234383" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_620234383</a></div>
+      <div class="meta-line">날짜: 2024년 11월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 성법 성장형 신 아디마 데려오고, 나니아 악연 찍으면
+
+나니아는 처음엔 경계했다가 아디마가 작가 옆에 있는거 보고 바로 머리 박으면서 오해해서 죄송합니다 오체투지 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좀 오버스러운 반응인데...............일단 신이 강림했다는 것 자체가 정상이 아닌 상황은 맞습니다만,
+애초에 나니아는 아버지를 신앙하는 쪽이니 굳이.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 나니아와 아디마의 관계 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../인/facts.html">인</a>, <a href="../나니아/facts.html">나니아</a>, <a href="../작가/facts.html">작가</a>, <a href="../선행/facts.html">선행</a>, <a href="../미사/facts.html">미사</a>, <a href="../사과/facts.html">사과</a>, <a href="../경계/facts.html">경계</a>, <a href="../주시/facts.html">주시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626208188" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626208188</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 나니아 악연 찍으면 운명적인 인과로 나니아가 경계하면서 주시하지만, 작가가 수십년 동안 수만 수십만의 사람을 구하고 항상 선을 베풀며 자기가 직접 주도하여 대규모 미사도 진행하는 성실성을 보이면, 나니아가 자기가 오해했다 생각하고 작가에게 사과할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 그럴 수도 있죠.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../서큘레이션/facts.html">서큘레이션</a>, <a href="../오해/facts.html">오해</a>, <a href="../마법/facts.html">마법</a>, <a href="../마나/facts.html">마나</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../9서클마법/facts.html">9서클마법</a>, <a href="../방어/facts.html">방어</a>, <a href="../직격/facts.html">직격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626276765" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626276765</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 집광한번에 9서클마법 직격도 막아주는 서큘레이션 마나+마력장이 소멸하는건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니아니.....그냥 맨몸에 직격당한다는 느낌으로 답한 건데, 이건 오해군요.
+
+방어를 떼놓고 맞으면 저렇게 된다~라고 이해하면 될 것 같습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법융화 상태에서 마법 방어의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../암부/facts.html">암부</a>, <a href="../미션/facts.html">미션</a>, <a href="../살인멸구/facts.html">살인멸구</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../기억 삭제/facts.html">기억 삭제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_837499997" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_837499997</a></div>
+      <div class="meta-line">날짜: 2026년 01월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 암부의 추격 미션에서 암부가 다짜고짜 살인멸구를 하려는 건 사건을 고른 여파로 오해가 겹친 건가요, 아니면 살인멸구가 기본인건가요? 설마 후자는 아니라고 생각하긴 하지만...아닌가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 미션 난이도를 위해서......원래는 그냥 기억을 지워버립니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 암부 추격 미션에서 암부의 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../제육감/facts.html">제육감</a>, <a href="../오해/facts.html">오해</a>, <a href="../파훼/facts.html">파훼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857707816" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857707816</a></div>
+      <div class="meta-line">날짜: 2026년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 엄청난 오해 제육감으로 파훼 할 수 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 적혀 있듯이 불가하다...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력으로 특정 상황을 해결할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../근접방어전/facts.html">근접방어전</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../원거리 참격/facts.html">원거리 참격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670207156" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670207156</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 아일란과 근접방어전을 성립시키는 마법사 증오라던가, 원거리 참격의 달인인 아일란 보고 오해했다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 여기서 한층 더 확장된 거죠......서로 맨날 치고박다 보니..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 마법사의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../악연/facts.html">악연</a>, <a href="../참작/facts.html">참작</a>, <a href="../처벌 완화/facts.html">처벌 완화</a>, <a href="../성향/facts.html">성향</a>, <a href="../사건/facts.html">사건</a>, <a href="../악연 해결/facts.html">악연 해결</a>, <a href="../완화 가능/facts.html">완화 가능</a>, <a href="../악연 찍음/facts.html">악연 찍음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746447880" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746447880</a></div>
+      <div class="meta-line">날짜: 2025년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 하다못해 참작의 여지는 있나요? 그러니까, 첫인상 개박살나는건 못막는다 해도, 얘는 이런이런 사정도 있고, 착한 애고, 반성도 하고, 도움도 되고 하니, 좀 처우가 완만해지고(예를 들면 아일란 악연은 최소가 종신형 받고 감옥 들어가는거라 했는데, 여기서 좀 처벌이 덜해진다거나), 악연의 해결도 좀 쉬워지고... 악연을 찍음으로서 발생하는 그 자체는 못 막는다해도, 그 이후의 여러가지 요소가 고려되서 완화될수는 있냐, 는 것입니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 오해가 그 일일 수 있죠. 다만 너무 공교롭고 정확한 오해라서 실제 한 것과 똑같이 보일 정도의 오해.......반대로 봤을 때, 악연이라도 저런 성향의 사람이 누군가를 죽이거나 그렇게 되진 않을 거예요. 그렇게 보일 정도의 사건에 휘말리게 되는 겁니다. 그리고 그 이후 완화는 가능합니다. 어려울 뿐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악연에 대한 참작 가능성 및 완화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../의식 공유/facts.html">의식 공유</a>, <a href="../오해/facts.html">오해</a>, <a href="../기억 읽기/facts.html">기억 읽기</a>, <a href="../이능/facts.html">이능</a>, <a href="../증명/facts.html">증명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746447880" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746447880</a></div>
+      <div class="meta-line">날짜: 2025년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오해일 수 있어요? 그럼 의식 공유랑 더불어서 다른 기억 읽는 이능 있는 사람 통해서 증명해주면 좀 더 괜찮아 질 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요 가능하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악연의 오해 가능성과 증명 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../복속된 생명/facts.html">복속된 생명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760367456" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760367456</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 타인이 다른 사람을 말한게 아니라 자신 이외의 복속된 생명을 말한거였음
+말이 오해의 소지가 있었음ㅈㅅ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 해명 및 오해 소지 해소.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../월영/facts.html">월영</a>, <a href="../사파/facts.html">사파</a>, <a href="../정파/facts.html">정파</a>, <a href="../후기지수/facts.html">후기지수</a>, <a href="../작가/facts.html">작가</a>, <a href="../아벨_랑/facts.html">아벨/랑</a>, <a href="../악연/facts.html">악연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767321038" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767321038</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 자주 일어난다면, 월영 악연으로 이런 사건 벌어질 수 있음?
+
+사파 후기지수랑 정파 후기지수가 시비붙어서 싸우는데, 싸우다가 작가랑 아벨/랑이 놀러와서 밥먹는 곳에 떨어져서 음식 엎어짐 + 아벨/랑이 엎어진 음식에 살짝 데임
+
+눈 돌아간 작가가 사파 정파 후기지수 전부 때려눕히는데, 이걸 본 월영이 오해해서 싸움붙음
+
+이런식의 악연 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월영의 악연 시나리오에 대한 질문입니다. 앞선 질문(3)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../제육감/facts.html">제육감</a>, <a href="../오해/facts.html">오해</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562454698" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562454698</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 만약 이게 사실이라면 개연성 선택 항목에 관련내용을 올려두는게 좋지 않을까요? 상당히 중요하다고 생각해서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아닙니다. 일단 기억상 전 그런 말을 한 적이 없는데......제육감 관련 질문하다가 다들 오해하신듯..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 개연성 선택 항목에 관련 내용 추가 제안에 대한 답변입니다. &#x27;제육감&#x27; 관련 오해에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../오해/facts.html">오해</a>, <a href="../붉은 눈/facts.html">붉은 눈</a>, <a href="../편견/facts.html">편견</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563129659" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563129659</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.붉은 눈은 몇몇지역에선 오해받는다는데 어떤 오해인가요? 뱀파이어도 사회에 합류한 세계인데 이런 편견은 신기하네요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 대부분의 괴이 눈깔이 빨간색입니다.....그래서 그럼......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 붉은 눈에 대한 편견의 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../실눈 캐릭터/facts.html">실눈 캐릭터</a>, <a href="../수상한 미소/facts.html">수상한 미소</a>, <a href="../오해/facts.html">오해</a>, <a href="../흑막/facts.html">흑막</a>, <a href="../숨겨진 단점/facts.html">숨겨진 단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564808936" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564808936</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.실눈+수상한웃음 골라도 흑막오해같은거 없어서 아쉬운데 흑막같은 녀석 같이 오해받는 숨겨진 단점있으면 좋을거 같아요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. &#x27;진 흑막&#x27;이라는 흑막계 장점이 있긴 합니다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합(실눈+수상한웃음) 선택 시 흑막 오해를 받지 못하는 점에 대한 아쉬움을 표현하며, 숨겨진 단점 추가를 제안하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../떡밥/facts.html">떡밥</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565179238" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565179238</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 이건 또 맞나보네....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>떡밥 안 풀면 좋은 점.
+
+그냥 웃어도 다들 오해함.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전생자 설에 대한 추가적인 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../사실/facts.html">사실</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571196343" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571196343</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오해라기 보다는 일부 사실이여야 합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오해라기 보다는 일부 사실이여야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월영과 악연이 된다면 월영에게 인의예지를 어기는 행동을 하게 되는 상황에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../엄청난 오해/facts.html">엄청난 오해</a>, <a href="../제육감/facts.html">제육감</a>, <a href="../오해/facts.html">오해</a>, <a href="../움찔/facts.html">움찔</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=7#c_571383831" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=7#c_571383831</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 [엄청난 오해]와 [제육감]을 모두 가지면 &quot;아잇 싯팔 누가 나를...! 아, 아니구나...&quot; 이런식으로 움찔 하고 끝나나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨! 엄청난 오해 도중에는 적용 안 될 겁니다! &quot;아잇 싯팔 쵸끼야아아악!&quot;하고 도망갈듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 특정 상황(엄청난 오해, 제육감) 발생 시 묘사되는 대사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../잘못된 이해/facts.html">잘못된 이해</a>, <a href="../빌드 수정/facts.html">빌드 수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626890798" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626890798</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순간 잘못 이해하고 빌드 수정해야 하나 하고 식겁했음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>순간 잘못 이해하고 빌드 수정해야 하나 하고 식겁했음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 이해를 확인한 후의 반응입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

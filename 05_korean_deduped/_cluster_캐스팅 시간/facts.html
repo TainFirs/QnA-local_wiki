@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">캐스팅 시간  ·  시전 시간  ·  케스팅 시간  ·  시전시간</div>
+<div class="total">총 QnA 수: 17</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마법 중첩/facts.html">마법 중첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월급 마법/facts.html">초월급 마법</a>, <a href="../마법 위력 강화/facts.html">마법 위력 강화</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../초월기/facts.html">초월기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572170116" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572170116</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.초월급 마법도 마법 중첩을 통해 위력 강화가 가능한가요?
+2.만약 1번 질문이 가능하다고 했을때 당신만의 초월기로 만든 마법의 위력을 통상적인 초월 마법보다
+약하게 설정하는 대신 캐스팅 시간을 줄이고 중첩횟수 통해 위력과 시전시간을 조절하는 형태의 마법이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠....되긴 합니다만, 정신 용량이 꽉차서 힘들 수도 있습니다.
+
+2. 아뇨! 그건 불가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마법의 위력 강화 및 초월기 마법의 캐스팅 시간/위력 조절 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../라그나로크/facts.html">라그나로크</a>, <a href="../데스 게이저/facts.html">데스 게이저</a>, <a href="../헬리오스/facts.html">헬리오스</a>, <a href="../마법/facts.html">마법</a>, <a href="../지속형 마법/facts.html">지속형 마법</a>, <a href="../반지속형 마법/facts.html">반지속형 마법</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../마법 종류/facts.html">마법 종류</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579591538" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579591538</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 일반형 말고도 지속형 마법과 반지속형 마법이 있어. 
+지속형 마법은 캐스팅을 끊지 않고 계속 유지해야 하는 마법이고,
+반지속형 마법은 주기적으로 재시전해주지 않으면 사라지는 마법이야.
+-마법의 종류와 캐스팅 시간
+
+한 번 옮겨 붙은 지옥불은 절대로 꺼지지 않을 거야. 진정한 의미의 소사가 뭔지 보여줄 수 있겠네.
+지속형
+-라그나로크
+
+
+위력도 9서클치곤 약하다 하니... 뭔가 뭔가읾...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 정석적으로 붙이는 건 효율이 떨어지고, 한 번 불을 붙인 후, 어떤 방식으로든 장기전으로 가는 것이 제대로 된 사용법입니다! 얘를 들어 이걸 붙이고, 어떻게든 유지하면서 방어전을 한다? 이거 진짜 까다롭거든요.........물론 일반적인 개쎈 불마법은 데스 게이저나 헬리오스가 나음!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라그라노크 화력발전소의 마법 종류에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../고정 캐스팅/facts.html">고정 캐스팅</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../절대 시간/facts.html">절대 시간</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580140492" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580140492</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>고정 캐스팅 스킵이 안 된다면, 오러 어빌리티 예시의 &#x27;추월&#x27;이나 시간 계통 초능력의 가속 등으로 고정 캐스팅에 걸리는 시간을 더 빨리 감을 수는 있나요? 고정 1분 걸리는 캐스팅을 시간 가속해서 자기 입장에선 1분 꼬박 캐스팅했지만 외부에서 볼 때는 1초 혹은 사실상 의지 즉발로 발동한다든가.
+아니면 고정 캐스팅은 그런 것도 불가능한 절대 시간으로만 세는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>절대 시간으로 봐야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 고정 캐스팅에 대한 시간 가속 능력의 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../고정 캐스팅/facts.html">고정 캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580327173" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580327173</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 자신에게 시간가속을 걸고 차원추방을 시전한다면 캐스팅 시간이 1분 걸렸지만 외부에서 봤을때는 1초만에 시전되었다는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 한 번 나온 질문인데, 고정 캐스팅은 절대 시간 고정입니다. 1분.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 가속 상태에서의 마법 시전 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../마력 소비/facts.html">마력 소비</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../환상/facts.html">환상</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../조건 조정/facts.html">조건 조정</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586233252" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586233252</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸작가!!!
+
+빛마법 초월기인 환상실체화에 밸런스 문제와 해결 방안 건의가 있다!!!
+
+환상실체화는 1시간동안 환상이 실물이 되는 마법인데 
+
+높은 상공에서 환상-텅스텐 막대를 떨어뜨린다거나 하는 방법을 통해
+
+적은 코스트(환상)로 너무 강력한 성능을 내는 문제가 있다!!!
+
+나는 쵸작가가 알아서 잘 해줄거라 믿지만!!!
+
+환상실체화의 
+캐스팅시간을 늘린다거나!!!
+마력 소비를 늘린다거나!!!
+
+하는 수치조정으로는 빛마법의 메리트가 사라진다고 생각하기 때문에!!!
+
+&#x27;환상이 실물이 됨&#x27;
+이라는 조건 자체를
+&#x27;일정 영역에서 환상과 실물의 경계가 사라짐&#x27;(예시) 와 같이 
+
+조건 자체를 조정하는게 재미있지 않을까 건의해 본다!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 일리가 있는데................? 근데 그러면 반대로 맹점이 생기지 않을까요......? 사람을 환상으로 만들려고 한다든지........
+
+그리고 그거 조정한은 아이디어가 없어!! 젠장 뭘 만들어야 하는 것이냐.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 초월기 환상실체화의 밸런스 조정에 대한 건의에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../카피/facts.html">카피</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../위력/facts.html">위력</a>, <a href="../쿨타임/facts.html">쿨타임</a>, <a href="../선딜/facts.html">선딜</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 마법 카피하려면 카피한 마법의 하위마법은 다 알고 있어야함?
+
+아니면 그런거 없이 그냥?
+
+조커로 이런 카피마법 쓰려면 쿨타임이나 선딜 필요?
+
+아니면 캐스팅 시간이나 영창같은것도 스킵하고 결과값만 가져옴?
+
+조커로 카피한 마법은 기본적인 위력만 나옴? 아니면 마력 스탯에 맞는 위력 그대로? 그러니까, 조커로 카피하면 그 마법을 쓸 수 있는 마법사들 중 최약체 위력으로 시전됨, 작가의 마력 스탯으로 낼 수 있는 위력으로 시전됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음...........아유. 제대로 안 정해진 선택지로 답변하려니 머리가 터질 것 같다......
+
+쵸붕이 마음에 맡기죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용한 마법 카피의 상세 메커니즘(하위 마법 필요 여부, 캐스팅 스킵, 위력 결정 방식 등)에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../체화/facts.html">체화</a>, <a href="../미숙/facts.html">미숙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629397468" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629397468</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아직 완전 체화하지 못한 마법은 캐스팅 시간이 길어지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 셈이죠. 제대로 못 쓰는 것이니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 체화 정도에 따른 캐스팅 시간 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../즉발/facts.html">즉발</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655853549" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655853549</a></div>
+      <div class="meta-line">날짜: 2025년 02월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서술개변으로 캐스팅시간 스킵해서 즉발이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 가능하다고 보셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술개변을 이용한 마법 시전 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../낭만의 격앙 라잔/facts.html">낭만의 격앙 라잔</a>, <a href="../이블죠/facts.html">이블죠</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../페름급 스펙/facts.html">페름급 스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801614235" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801614235</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 초월급 마수의 소환에는 어느정도의 시간과 마력이 필요함? 설마 소환되는 대상도 랜덤인데 마력도 메테오폴급으로 들고 캐스팅도 오래걸리는 함정 9서클 마법은 아니라고 믿어 낭만의 격앙 라잔 소환 미친 이블죠 소환 페름급 스펙의 마허라 소환 못참는다고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떨지 잘 생각해보도록! 이럴 땐 적당히 열려두는 거시...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../서클/facts.html">서클</a>, <a href="../민첩 스탯/facts.html">민첩 스탯</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../지능 스탯/facts.html">지능 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809959948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809959948</a></div>
+      <div class="meta-line">날짜: 2025년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 고정 캐스팅인 마법을 제외하고 마법의 캐스팅 시간을 줄이는 수단이 마법 사용 능력의 캐스팅 속도 증가, 서클 상승, 마도의 의지, 민첩 스탯, 마력 스탯, 지능 스탯 정도가 끝인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법 실력이 그냥 느시면 됩니다. 하나 더 있네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 캐스팅 시간 단축 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../그림자 차원/facts.html">그림자 차원</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../이론/facts.html">이론</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558788506" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558788506</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 남을 허수차원으로 보내는 차원 추방 처럼 타인을 그림자 차원에 던져넣는 마법도 만들수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 이론상 가능하지만, 이론상만 가능한 것 같습니다. 강제 공간 이동은 힘과 상관없이 상대의 마력장만 충분하다면 성립이 힘들 거든요. 때문에 차원 추방도 캐스팅 시간이 고정으로 1분이나 걸리는 거구요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 차원으로 타인을 추방하는 마법의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../밝은 희생/facts.html">밝은 희생</a>, <a href="../부활 성법/facts.html">부활 성법</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564190399" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564190399</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 부활 성법에는 캐스팅 시간이 있죠? 밝은 희생은 발동에 방해를 받을 일이 없거나 비교적 적을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.......아뇨. 둘 사이에 큰 차이는 없을 것 같네요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 부활 성법과 밝은 희생의 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../그림자 차원/facts.html">그림자 차원</a>, <a href="../시전 시간/facts.html">시전 시간</a>, <a href="../감지 능력/facts.html">감지 능력</a>, <a href="../영차원/facts.html">영차원</a>, <a href="../콤보/facts.html">콤보</a>, <a href="../역량/facts.html">역량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624775857" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624775857</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1의 그림자차원에서 시전시간벌고 튀나와서 타나토포비아를 갈기는 콤보 자체는 여전히 유효할까요? 이 경우, 영차원에 숨어있을때 감지능력을 피하기 용이할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그게......역량이 되려나. 흠. 이것도 의문이군요. 대상이 없으니......사실 이것도 안 된다고 보는 게 좋을 것 같군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바람마법-플레인 워커와 그림자차원을 이용한 타나토포비아 시전 콤보</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../구미호/facts.html">구미호</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../마나 소비/facts.html">마나 소비</a>, <a href="../마나/facts.html">마나</a>, <a href="../능력 사용 불가/facts.html">능력 사용 불가</a>, <a href="../시전 시간/facts.html">시전 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767284774" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767284774</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 구미호 꼬리로 타나토포비아를 사용한다면 어떻게 되나요? 시전 시간은 예외 없이 5초로 고정되어 나가나요? 구미호 꼬리의 능력 탓에 마나 소비가 두 배로 늘어 전체 마나의 100%를 소비해야 하는데, 이렇게 늘어난 소비량에도 타나토포비아의 특징인 소모된 마나만큼 위력이 강해진다는 부분이 적용될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 경우는 그냥 깔끔하게 못 쓴다 보는 게 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구미호 꼬리와 타나토포비아의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마법/facts.html">마법</a>, <a href="../케스팅/facts.html">케스팅</a>, <a href="../케스팅 시간/facts.html">케스팅 시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604013910" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604013910</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 케스팅은 동서클 기준 5초인데
+민첩EX는 케스팅 시간이 수십배 빨라지니
+고정케스팅 시간이 존재하는 몇몇 마법 제외하면
+절대시간으로 따지면 5초보다 훨씬더 케스팅이 빨라지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇지 않을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 케스팅 시간과 민첩EX 스킬 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../마법/facts.html">마법</a>, <a href="../마력 컨트롤/facts.html">마력 컨트롤</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../케스팅 시간/facts.html">케스팅 시간</a>, <a href="../마력 압축/facts.html">마력 압축</a>, <a href="../물리력 강화/facts.html">물리력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606702104" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606702104</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 혹시 마법 창조로  아냐에게
+9서클짜리 마력 컨트롤을 만들어 달라고
+할수 있을까요? 마력을 뭉쳐서 적에게 레이저
+처럼 쏜다던지 압축된 마력을 몸에 둘러서
+적의 공격을 막는다던지 마력으로 근원마법으로
+강화시킬수 있는 단순한 물리력을 행사할수 있는
+마법입니다
+
+디멘션 컨트롤처럼 하고자하는 범위에 따라
+케스팅시간이랑 마력소모가 늘어나는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>씁.............오케이 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조를 통해 특정 능력을 구현할 수 있는지에 대한 질문입니다. 앞선 질문에서 마력을 직접 사용하는 방법에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../구미호/facts.html">구미호</a>, <a href="../마력/facts.html">마력</a>, <a href="../꼬리/facts.html">꼬리</a>, <a href="../주문/facts.html">주문</a>, <a href="../시전시간/facts.html">시전시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649037066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649037066</a></div>
+      <div class="meta-line">날짜: 2025년 02월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 구미호 꼬리로 주문 하나를 꼬리 여러개로 동시에 캐스팅은 가능할까요? 그러면 시전시간이 짧아질 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음.....네. 된다고 하죠. 두 개를 쓴다면 9분의 2속도, 세 개를 쓴다면 3분의 1속도가 나는 식으로.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구미호 꼬리로 주문을 동시에 캐스팅하여 시전 시간을 단축할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

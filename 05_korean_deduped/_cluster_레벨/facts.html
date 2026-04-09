@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">레벨  ·  레벨업  ·  수준</div>
+<div class="total">총 QnA 수: 21</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573271380" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573271380</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이제 20까지 가야죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220825sac2/58f851e6aff0cc194e4665b2a2ce34f6bc34ffe02cebe78f93a1e62a6407936f.jpg?expires=1777597200&amp;key=EVBbHqHV0jSdE1-kRT0Lkw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: CYOA 게임의 다음 단계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../대수림/facts.html">대수림</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../레벨/facts.html">레벨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574125929" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574125929</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 요르문간드로 대수림 가면 바로 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 모든 게 달라집니다. 운명급이 되거든요. 물론 한참 남음....한 10만년?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드로 대수림에 가는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../언변/facts.html">언변</a>, <a href="../전략전술/facts.html">전략전술</a>, <a href="../매력/facts.html">매력</a>, <a href="../행운/facts.html">행운</a>, <a href="../지능/facts.html">지능</a>, <a href="../삶/facts.html">삶</a>, <a href="../증오/facts.html">증오</a>, <a href="../능력 레벨/facts.html">능력 레벨</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../핵인싸 소통 재능/facts.html">핵인싸 소통 재능</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../유하연/facts.html">유하연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615937583" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615937583</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 언변 5레벨,10레벨, 전략전술 7레벨, 15레벨은 대충 어느 정도의 효력을 발휘하나요? 
+가령 언변 10레벨과  매력, 행운, 지능, 삶, 핵인싸 소통 재능 가지고 있으면 증오나 아일란을 말빨로만 농락할 수 있다던가, 싱클레어나 유하연을  케이크 먹기처럼 쉽게 구원해버린다던가 등.... 또는 전략전술 15레벨이면 지구의 명장들과 비교했을 때 어느정도다 라든지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 혹시 언변이나 전략을 고르는 만큼 한 가지의 언변/전술이 올라간다고 생각하신 건 아니죠...................??
+그거 그냥 여러 분야에서 언변이나 전략을 고를 수 있게 되는 거지 스탯처럼 레벨제가 아닙니다만.................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언변과 전략전술 레벨에 따른 효력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../9급/facts.html">9급</a>, <a href="../8급/facts.html">8급</a>, <a href="../승급/facts.html">승급</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../견습/facts.html">견습</a>, <a href="../인턴/facts.html">인턴</a>, <a href="../능력/facts.html">능력</a>, <a href="../레벨/facts.html">레벨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622148196" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622148196</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 근데 방문 조사가 7~8급이면, 9급 의뢰는 어떤 수준일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 9급은 제대로 된 해결사라기 보단 그냥 견습, 인턴입니다.
+구조와 생리에 익숙해지는 기간이라 봐도 될 정도.......
+
+그러니까 당연히 진짜 싸울만하거나, 제대로 된 의뢰는 거의 없죠.
+잃어버린 애완 동물 찾기 정도.............?
+
+9급은 그래서 능력이 뛰어난 경우엔 의뢰 몇번만 수행해도 금방 8급으로 승급이 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9급 의뢰 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../에피소드/facts.html">에피소드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623852988" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623852988</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대형에피 하나급이잔아...? 엄청 크다!
+감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하기에 따라서 40까지 올라갈 수도 있습니다.
+
+빌드 쓸 때마다 5점씩 더 주고 막.......그러니까 빌드 가져와! 요즘은 못 봐서 몰아보고 있긴 하지만!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빌드 작성 포인트에 대한 감탄과 추가 설명, 그리고 빌드 제출 독려.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../유혹/facts.html">유혹</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../성격 변화/facts.html">성격 변화</a>, <a href="../일상적인 유혹/facts.html">일상적인 유혹</a>, <a href="../심각한 상황 회피/facts.html">심각한 상황 회피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630813742" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630813742</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사에 약화를 박으면 유혹의 레벨도 낮아지나요?
+약화없을때는
+&quot;굳이 저 사람을 구할필요가 있어? 솔직히 귀찮지않아? 그냥 모른척 집에가&quot;
+이러고
+
+약화 2번 박으면
+&quot;밤에 먹는 라면이 제일 맛있지! 두개 끓여서 김치랑 같이 먹는거야! 나도 한입만 주면 더 좋고!&quot;
+이렇게 순해져서 심각한 일에는 입 닫고 지켜보기만 하고, 일상적인 부분에서만 참지말라고 유혹하는 느낌으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 그럴 수 있습니다! 그렇게 생각하셔도 무방</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사에 약화 효과를 부여했을 때 유혹의 레벨 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../리니지/facts.html">리니지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639276385" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639276385</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭣 무기술4계통 마스터하고도 2배밖에 차이가 안난다닛</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 6번 답을 빠트렸군 난 바보다..........어쨌든 숙련도는 상수가 아니다 쵸붕! 그래서 요렇게 비교하면 좀 이상한데, 어쨌든 굳이 비슷하게 이해하려면 이렇게 볼 수 있음.........숙련도 100, 숙련도 200이 아니라, 숙련도 100LV, 숙련도 200LV라고나 할까.........100LV차면.....ㅗㅜㅑ. 이게 리니지지. 어쨌든 실제로 출력이나 전투력으로 정비례 이어지는 건 아니지만, 검술만 따진다면야........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 검 숙련도에 대한 이전 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../물리/facts.html">물리</a>, <a href="../팬다/facts.html">팬다</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673569391" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673569391</a></div>
+      <div class="meta-line">날짜: 2025년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 그냥 레벨을 올려서 물리로 팬다가 가장 효율이 좋은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 세게 때린다! 가 보편적으로는 제일 좋죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이 퇴치 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../성장/facts.html">성장</a>, <a href="../마법/facts.html">마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../레벨/facts.html">레벨</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../마법 습득/facts.html">마법 습득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723586810" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723586810</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 서클이 낮은 상태에서 마법을 배우는 것과 서클이 높은 상태에서 마법을 배우는 건 뭔가 차이가 날까요?
+
+같은 재능을 가진 인간이 9서클까지 달고 2서클 마법 배우는 것과 3서클 상태에서 2서클을 배우는 것이, 마법에 대한 경험? 지식?과 별개로 서클 자체의 보정 같은 게 있는지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 말 그대로 초월적인 차이일 겁니다. 9서클 마법사라면 이미 마법과 하나된 존재나 다름없는데, 일반인이나 다름없는 1서클과는 비교 자체가 불가능하죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 환생 세계관에서 마법 서클 레벨에 따른 마법 습득 난이도 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../성장/facts.html">성장</a>, <a href="../영성 가속/facts.html">영성 가속</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../경지/facts.html">경지</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../레벨업/facts.html">레벨업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578413193" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578413193</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3번은 이전 영성 가속 초능력 질문에 &#x27;말한 것처럼 백배.....실력이 낮다면 거의 천배까지 될지도요.
+
+다만 높은 경지로 갈수록 비례하여 둔화되기 시작할 겁니다.
+초월자가 되는 건 경험 잠재력 문제가 아니니까 초월 자체에는 도움이 안 될 테고요.&#x27;라고 하셨는데 위에 답변에 100~1000배라고 설명 하셨는데 경험치 문제라면 경지가 올라가도 둔화되지 않고 타인에 비해 100~1000배 가속인건 똑같지 않나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 이게 약간 느낌이 다른데.....제가 설명을 복잡하게 했나 보네요.
+
+위에 건 무시하시고 다시 설명할게요.
+
+초등학생이 공부를 한다고 칩시다. 1+1 배우면 2+2도 배울 수 있죠. 쉽게 말해 다음 단계, 윗 단계의 경지가 아주 가깝고 빠르다는 겁니다. 하지만 대학교, 더 나아가 완전 탑 클래스 교수 수준으로 간다면? 요 경계가 매우 멉니다. 1+1처럼 간단한 경험치보다는 개인의 성장이 있어야 한다고 하나......아, 이게 설명이 어렵네.
+
+쨌든 결과적으로는 경지가 올라갈수록 효과가 낮아집니다만, 생각해보니 이건 수능 문학이 아니군요. 이해하기 더 쉽게 말하죠. 초월급의 초능력으로는, 초월급에 가까워질수록 효과가 낮아질 겁니다! 이렇게 보면 편하겠네요. 어른이 애들 들어올려주면 쉽지만, 어른이 어른을 들어올려주는 건 어려운 것과 같죠. 이때 들어주는 어른이 초능력/ 들어올려지는 사람이 아이입니다. 이 아이가 점점 더 커져서 어른이 되면 들기 힘들어지는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영성 가속과 종족 특성 극대화의 성장 둔화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../레벨업/facts.html">레벨업</a>, <a href="../소드마스터/facts.html">소드마스터</a>, <a href="../나이/facts.html">나이</a>, <a href="../인연의 카를/facts.html">인연의 카를</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../경지/facts.html">경지</a>, <a href="../개인 편차/facts.html">개인 편차</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579947329" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579947329</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 나 혼자 레벨업 미션을 보다보니 생각난건데 소드마스터가 되는 평균적인 나이는 몇인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>평균 나이는 의미가 없습니다. 그쯤 되는 경지라면 개인 편차가 아주아주아주 심해서요.......인연의 카를 같은 경우에는 거의 천 년(물론 그냥 하루 종일 놀아서 그럼). 아일란은 17 정도일 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소드마스터가 되는 평균 나이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../6서클/facts.html">6서클</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../마법 습득 속도/facts.html">마법 습득 속도</a>, <a href="../레벨업/facts.html">레벨업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589286970" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589286970</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9서클 마법사가 노베이스에서 6서클, 7서클, 8서클, 9서클 마법을 습득하는 속도는 각각 어느 정도 차이나나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거의 제곱 수준으로 차이가 클 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사의 마법 습득 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../세계수/facts.html">세계수</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../성체/facts.html">성체</a>, <a href="../레벨업/facts.html">레벨업</a>, <a href="../시간/facts.html">시간</a>, <a href="../10만년/facts.html">10만년</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611185086" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611185086</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세계수 성체찍고 운명급 되기까지 10만년보다는 더 걸린다는 언급 같은데, 그럼 이제는 세계수 성체찍고 운명급 되려면 몇년 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠........그걸 딱 말한다면 머리가 아파질 것 같다는 생각이 든다......그냥 10만 년 이상이라고만 답하겠다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 성체와 운명급에 도달하는 데 필요한 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../그림 영식/facts.html">그림 영식</a>, <a href="../레벨업/facts.html">레벨업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653700783" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653700783</a></div>
+      <div class="meta-line">날짜: 2025년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그림 영식은 추가 레벨업 요소?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>굳이 따지면 그렇게 되죠. 또 다른 성장 방법이라고 보는 게 더 맞지만!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림 영식의 성장 요소에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../성장/facts.html">성장</a>, <a href="../미션/facts.html">미션</a>, <a href="../나 혼자만 레벨업/facts.html">나 혼자만 레벨업</a>, <a href="../이능/facts.html">이능</a>, <a href="../재능/facts.html">재능</a>, <a href="../레벨업/facts.html">레벨업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814454157" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814454157</a></div>
+      <div class="meta-line">날짜: 2025년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>소소한 질문인데 미션-나 혼자만 레벨업의 배우지 않은 이능을 배우려고 할 때 재능 얻는 용으로 최하위 부분 한두개 찍기만 하는 것도 안 될까요?
+성장과 별개로 이능 입문은 재능이라고 들어서요 아예 안 찍었으면 힘들 거라고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능함 ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;미션-나 혼자만 레벨업&#x27; CYOA 게임 내에서 이능을 배우는 방식에 대한 질문입니다. 재능 투자와 이능 입문의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../성장/facts.html">성장</a>, <a href="../환생/facts.html">환생</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../재능/facts.html">재능</a>, <a href="../세계수의 총애/facts.html">세계수의 총애</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../레벨업/facts.html">레벨업</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767550161" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767550161</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 환생을 고르면 원래 빌드보다 더 강한 상태에서 15살 맞이할 수도 있음?
+
+예를 들어 하이엘프 빌드에서 정령술 선택지 다 고르면 자체적인 정령술 재능만으로도 엄청난 초천재에, 하이엘프의 종족적 재능과 세계수의 총애로 인한 재능까지 더해져 엄청난 초초천재가 될텐데
+
+아직 미출시된 5~3위계 정령술들 중 일부를 환생 15년 동안 배워서, 기존 빌드 잠재력에 +@가 붙는 식으로, 작성한 빌드 이상으로 강해질 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그럴 수도 있긴 한데, 어렵기도 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 시스템과 빌드 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../나혼랩/facts.html">나혼랩</a>, <a href="../미션/facts.html">미션</a>, <a href="../목표/facts.html">목표</a>, <a href="../레벨업/facts.html">레벨업</a>, <a href="../소드마스터/facts.html">소드마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569376516" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569376516</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.미션 정진하는 매일의 목표는 어느정도 수준이야 하나요? 이거 다른 미션이랑 묶어서 목표를 정해도 되는 건가요?
+
+  예를 들어 나 혼자서만 레벨업이랑 묶어서 소드마스터 되는 걸 목표로 잡는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 됩니다만, 나혼랩의 목표가 보다 커져야 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;미션 정진&#x27;의 목표 수준과 다른 미션과의 연계 가능성에 대한 질문입니다. &#x27;나혼자 레벨업&#x27; 미션을 예시로 들었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../고양이/facts.html">고양이</a>, <a href="../정령/facts.html">정령</a>, <a href="../상급 정령/facts.html">상급 정령</a>, <a href="../자아/facts.html">자아</a>, <a href="../수준/facts.html">수준</a>, <a href="../개/facts.html">개</a>, <a href="../호오/facts.html">호오</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829374165" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829374165</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 상급 정령은 자아가 옅게나마 있는 정령이 있다는데 대충 어느 정도 수전인가요? 개나 고양이 같은 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 정령마다 다르지만, 보통은 옅은 호오가 있는 정도랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상급 정령의 자아 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법/facts.html">마법</a>, <a href="../4서클/facts.html">4서클</a>, <a href="../능력/facts.html">능력</a>, <a href="../수준/facts.html">수준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_853548976" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_853548976</a></div>
+      <div class="meta-line">날짜: 2026년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사들의 수준은 오러, 마법 기준으로 보면 일반적으로는 어느정도일까요? 그냥 딱 보통 이정도다 싶은 수준으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순히 평균을 따지면 좀 이상해지고, 제대로 된 해결사라고 인정받을 정도를 따진다면야....마법사는 4서클 이상, 오러 유저 중에서도 상위권쯤은 되어야 하지 않으려나 싶군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사들의 능력 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../현경/facts.html">현경</a>, <a href="../무인/facts.html">무인</a>, <a href="../심상/facts.html">심상</a>, <a href="../능력/facts.html">능력</a>, <a href="../수준/facts.html">수준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_732318709" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_732318709</a></div>
+      <div class="meta-line">날짜: 2025년 07월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 현경 무인의 평균적 심상 갯수와 수준은 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 케바케입니다. 사실 굳이 종잡을 필요가 없는 부분이죠. 아예 한 가지 깨달음만 극한으로 갈고닦은 인물이 있을 수도.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현경 무인과 심상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../초절정/facts.html">초절정</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../졸업/facts.html">졸업</a>, <a href="../수준/facts.html">수준</a>, <a href="../마스터/facts.html">마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561526510" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561526510</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 및 무공 사용자 학생들의 경우 졸업까지 어느정도 수준에 도달하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러 기준 마스터면 최상위권입니다!
+
+무공이라면 초절정 정도일까요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 졸업생들의 오러 및 무공 도달 수준에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

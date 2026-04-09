@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">과학  ·  과학 기술</div>
+<div class="total">총 QnA 수: 21</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../과학/facts.html">과학</a>, <a href="../하위권/facts.html">하위권</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579043058" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579043058</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅋ 과학으로 만들어 냈다고 하위권만 잔뜩있으면 어쩌내 했내요 답변해주셔서 감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220823sac/0e75fa8e966792cccc07dd61ba2a0bdb778f67ac09d370f15bad15d1f997ac88.jpg?expires=1777597200&amp;key=tpg94KmwFbZ85EkoI-JFFw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 감사 인사입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../광자/facts.html">광자</a>, <a href="../과학/facts.html">과학</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579985720" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579985720</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.빛마법을 극한까지 찍어서 광자 겹침 현상을 일으킬 수 있나요? 단순히 광자를 압축시키는 거긴 한데, 라이트를 중첩사용이 가능한지 궁금합니다. 가능하면 일정 순간부터는 영속적으로 압축이 될 테고, 그러면 방대한 양의 열과 블랙홀을 넘는 압축력을 일시에 만들 수 있을 테니까요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨. 과학 얘기 가져오면 끝도 없어서 불가능합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법을 이용한 광자 압축 및 에너지 생성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../영생/facts.html">영생</a>, <a href="../과학/facts.html">과학</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../역사/facts.html">역사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589031520" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589031520</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.영생의 방법중 순수한 과학을 이용한 것도 존재하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 적어도 이데아 역사 내에는 존재한 적이 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영생의 방법, 특히 과학적 접근 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../오러/facts.html">오러</a>, <a href="../이능/facts.html">이능</a>, <a href="../마도공학/facts.html">마도공학</a>, <a href="../신체 개조/facts.html">신체 개조</a>, <a href="../과학/facts.html">과학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607020706" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607020706</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.오러 선택지의 상극과 오러 하트에서 말하는 이능 사용시의 악영향이 오토마톤의 신체 개조에도 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노노. 적용되지 않는다. 실제로 이능은 아니고 과학이기 때문.
+아, 마도공학 기체는 예외. 이건 방해받을 수 있다! 물론 오러 기체라면 당연히 영향을 받지 않겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러의 상극과 악영향이 오토마톤에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../과학/facts.html">과학</a>, <a href="../정자/facts.html">정자</a>, <a href="../난자/facts.html">난자</a>, <a href="../인큐베이터/facts.html">인큐베이터</a>, <a href="../AI/facts.html">AI</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636266116" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636266116</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아예 과학을 동원해 인간의 정자와 난자를 만들어 인큐베이터로 성장 시킨다면 그 아이는 혼적으로 인간인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위와 같다. 알거나 기억하실지는 모르겠으나, 예전에 AI의 영혼에 대한 이야기도 이 맥락에서 결정되는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과학적 방법으로 인간의 정자와 난자를 생성하여 인큐베이터에서 성장시킨 경우의 혼재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../과학/facts.html">과학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651090897" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651090897</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아냐가 제작해준 안드로이드, 오토마톤 몸체의 소재도 확인불가능한 아냐표특수 소재들인가요?
+오토마톤은 몰라도 안드로이드로 내구Ex+++...찍으면 소재가 카르고나이트라도 아닌 이상 이상한데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 핫하 아니다. 과학의 힘이라고 할 수 있을 듯......현실에서도 단순한 철 원료만 가지고 뭔가를 코팅하거나, 제조/제련 과정을 바꾸는 것으로 강도를 비약적으로 올릴 수 있는 것과 같음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 제작한 안드로이드와 오토마톤의 소재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../과학/facts.html">과학</a>, <a href="../이능/facts.html">이능</a>, <a href="../고점/facts.html">고점</a>, <a href="../핵분열 포대/facts.html">핵분열 포대</a>, <a href="../밸런스/facts.html">밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_652617775" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_652617775</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 벨런스적 측면에서 오토마톤 육채개조 특화하면 고점이 어느정도라 생각하심니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠. 고점이라. 애초에 일반적인 방법으로 &#x27;성장&#x27;하는 건 불가능한 게 맞죠. 이능이 아닌 과학이니 말이죠. 육체 개조로 진정한 의미에서 성장하려면 과학을 발전시키는 게 정배랍니다. 문제가 있다면 그게 다른 이능보다 좀 더 광범위하고 곤란한 점이라는 거죠. 그리고 일단 하나 정정하자면, 핵분열 포대의 피해는 그냥 FAQ에 따라 정의하지 않겠습니다. 예전에 그렇게 답했다면 그냥 무시하도록 하죠. 그것보단 더 강한 게 맞을 것 같고.......사실 그렇게 답했는지 기억은 전혀 안 나지만.
+
+결론적으로 이능적인 관점에서 보자면 까다롭고 매니악한 게 맞습니다. 애초에 이능이 아니기 때문이죠. 과학적인 관점에서 본다면, 글쎄요. 딱히 고점이 낮은 것 같지는 않군요.....여지를 많이 남겨뒀거든요. 과학을 열심히 발전시켜보도록!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../작가/facts.html">작가</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../악신/facts.html">악신</a>, <a href="../소환진/facts.html">소환진</a>, <a href="../마법/facts.html">마법</a>, <a href="../과학/facts.html">과학</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../전술핵/facts.html">전술핵</a>, <a href="../종장/facts.html">종장</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_665281610" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_665281610</a></div>
+      <div class="meta-line">날짜: 2025년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 작가놈이 운명급 고로시 마렵다고
+영생교에서 긴빠이친 악신 소환진이나
+마법과 과학의 힘으로 은하계~시공간 전체를 씹창내는 무언가 기괴한 것들을 만들어서 들고 있을때
+귀여운 아냐나 전술핵으로 쓰이는 악신이나 그 모든 지랄을 지켜보고 있는 종장이나 자기 차원이 좆되게 생긴 에이도스나 그냥 아일란의 반응을 구하시오</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그런 용도라면 번지수를 잘못 찾았군! 안 될걸요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악신을 전술핵처럼 사용하려는 시도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../풀다이브/facts.html">풀다이브</a>, <a href="../가상 현실/facts.html">가상 현실</a>, <a href="../쵸아 시뮬레이터/facts.html">쵸아 시뮬레이터</a>, <a href="../냉동인간/facts.html">냉동인간</a>, <a href="../특이점/facts.html">특이점</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../과학/facts.html">과학</a>, <a href="../블랙홀/facts.html">블랙홀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_665281610" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_665281610</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오 과학으로도 운명급에 도달 가능하구나
+근데 진짜 특이점 꺼내기 &lt;- 이게 현실에서 블랙홀 근처까지 인류가 진출 가능하면 가능할 가능성이 있다는게 좀 많이 호러긴 함 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그때즘 되면 풀다이브 가상 현실 쵸아 시뮬레이터 V.8이 있겠지..........냉동인간 어서 급함 빨리</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과학적 운명급에 도달했을 때의 미래 기술에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../상상력/facts.html">상상력</a>, <a href="../능력/facts.html">능력</a>, <a href="../역사/facts.html">역사</a>, <a href="../규격 외/facts.html">규격 외</a>, <a href="../공학/facts.html">공학</a>, <a href="../과학/facts.html">과학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_716254358" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_716254358</a></div>
+      <div class="meta-line">날짜: 2025년 06월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 맞다면 신재 + 지능 EX는 어느정도 일까요? 신재가 역사를 다시 쓸 수준이라는데, 아예 규격 외의 무언가가 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다만 공학이나 과학 같은 거라면 좀 말이 달라지긴 하죠. 이 단계에선 상상하는 대로 할 수 있지 않을지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신재와 지능 EX를 함께 찍었을 때의 능력에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아카데미/facts.html">아카데미</a>, <a href="../공학/facts.html">공학</a>, <a href="../마도공학/facts.html">마도공학</a>, <a href="../생명공학/facts.html">생명공학</a>, <a href="../이능/facts.html">이능</a>, <a href="../과학/facts.html">과학</a>, <a href="../차별/facts.html">차별</a>, <a href="../갈등/facts.html">갈등</a>, <a href="../무시/facts.html">무시</a>, <a href="../분류/facts.html">분류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_722152744" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_722152744</a></div>
+      <div class="meta-line">날짜: 2025년 06월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 아카데미에는 공학이나 마도공학, 생명공학 같은 공학류도 가르치나요? 그렇다면 아카데미내 이능과 과학간에 차별 대우 혹은 갈등, 무시가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있는데, 상식 수준이죠. 마법 학부라면 많이 전문적이겠지만. 하지만 엄연히 이능을 가르치는 아카데미입니다. 과학은 이능이 아니에요. 쵸아 내 분류상은 맞긴 하지만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미의 공학 교육과 이능과 과학 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../육체개조/facts.html">육체개조</a>, <a href="../공학/facts.html">공학</a>, <a href="../황금기/facts.html">황금기</a>, <a href="../마도공학/facts.html">마도공학</a>, <a href="../순수 과학/facts.html">순수 과학</a>, <a href="../인공초월/facts.html">인공초월</a>, <a href="../과학/facts.html">과학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_754988739" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_754988739</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 위에 육체개조는 기본적으로 공학이랬는데
+
+그럼 황금기는 마도공학도 아니고 순수 과학으로 인공초월에 성공한거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실상 순수 과학이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체개조와 황금기의 인공초월 기술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586173867" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586173867</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이데아의 과학 기술이 계속 발전한다면 운명급 오토마톤도 만들 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐.....................까마득하긴 한데, 불가능한 건 아니죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 과학 기술 발전 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../황금기/facts.html">황금기</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586173867" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586173867</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 황금기의 과학 기술은 초월자도 잡을 정도로 뛰어난가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럼요. 오토마톤이 있는걸?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금기 과학 기술의 수준에 대한 질문입니다. 오토마톤의 존재가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../발작/facts.html">발작</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 괴이가 과학 기술 발전에 발작하는 것에 대해 좀 자세히 알려주세요. (어떻게 알고 어떤 식으로 반응하며 어떤 부분에 발작하는지)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 핫하 싫어!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이가 과학 기술 발전에 반응하는 이유와 방식에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../감지 능력/facts.html">감지 능력</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../숨기/facts.html">숨기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814384506" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814384506</a></div>
+      <div class="meta-line">날짜: 2025년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 과학 기술 반포해도 잘 숨어있음 괴이들한테 안 들킬 수도 있을까요? 아니면 뭔가 비상식적인 감지 능력이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 웬만하면 못 숨을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과학 기술을 숨기고 괴이에게 발각되지 않을 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../지능/facts.html">지능</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초물질/facts.html">초물질</a>, <a href="../물질 조작/facts.html">물질 조작</a>, <a href="../물질 생성/facts.html">물질 생성</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../이능/facts.html">이능</a>, <a href="../N.E.T/facts.html">N.E.T</a>, <a href="../쿼크/facts.html">쿼크</a>, <a href="../상온 초전도체/facts.html">상온 초전도체</a>, <a href="../탄소 나노튜브/facts.html">탄소 나노튜브</a>, <a href="../메타 물질/facts.html">메타 물질</a>, <a href="../물리 법칙 왜곡/facts.html">물리 법칙 왜곡</a>, <a href="../현상 이해/facts.html">현상 이해</a>, <a href="../기술 발전/facts.html">기술 발전</a>, <a href="../재능/facts.html">재능</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../난이도/facts.html">난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_839120445" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_839120445</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이런 초능력 됨??
+
+대충 상온 초전도체, 탄소 나노튜브, 메타 물질 등의, 물리법칙 내부에서 한계의 효율을 내는 물질들을 아득히 상회해서 물리 법칙 자체를 왜곡하고, 무시하는 수준의 성능을 가지는 가상의 만능 초물질 을 생성하고 조작하는 능력 
+
+그냥 생성해서 붙이기만 하면 상상하는거 다하게 해주는 개초딩 같은건 당연히 절대 아니고....
+
+그러니까 물질 자체는 개초딩 맞는데, 그게 어디까지나 잠재력이고, 어떻게 연성해서 실적용 시킬것인가, 는 완전 별개의 문제. 
+
+예시로 위에 있는 상온 초전도체를 이 물질로 구현하고 싶다, 하면 해당 상온 초전도체에 대한 &#x27;쿼크 단위의 완벽한 이해&#x27;(개념적, 수학적, 이론적으로는 당연지사고, 만약 손으로 쿼크를 다룰 수 있다면, 레고 조립하듯 하나하나 맞춰서 물질을 구성해낼 수 있을 만큼의 직관적인 이해) 를 요함. 
+
+즉, 반드시 기술의 발전이 선행되어야함. 일단 알아야 만들어지니까
+
+대신 기술 발전 시키고, 이해가 문자 그대로 완벽하다면, 거의 복사 수준으로 활용 가능. 
+
+일단은 만능이라서 아예 다른 이능의 현상을 이해하고 물질로서 구현하는것도 가능은 함 할 수 있으면 혼자 차원이 다른 연비로 이능 쓰는 굇수가 되겠지만, 이능의 경우는 가뜩이나 존나 어려운거라, 요구되는 이해도가 너무너무너무 높아서 계륵임 그거 할바에 그냥 과학기술 발전이 백배 잘 낳음 선택과 집중으로 인한 재능 이슈까지 겹치면 걍 불가능 수준. 
+
+요약하자면 현상에 대한 문자 그대로의 완벽한 이해를 요하는 대신, 그게 되면 모 범부씨의 개초딩 눈깔 마냥 압도적인 효율로 해당 현상을 일으키는 물질 을 다룰 수 있는 능력
+
+
+1-2. 쵸작자는 만능에 워낙 엄격한지라... 난이도가 불지옥이라는 늬앙스가 전해졌으면 좋겠는데... 안된다면, 어떻게 바꾸면 가능하겠음?
+
+
+1-3. 이거 지능 필수겠지??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱 봐도 오토마톤에 어울릴 것 같은 초능력이
+
+방향성은 좋군아. 이런 거 좋아한다는 거시와요. 다만 개인적으론 난이도를 낮추고 그만큼 실질 적용되었을 때 위력도 낮아지는 쪽이 좋군아. 하지만 이건 취향일뿐 밸런스 문제는 아니라는 거시와요.
+
+웨냐면 이데아에는 실제로 이 비슷한 물질이 존재할 수도 있기 때문에......이능이 있는 과학인만큼, 원래도 마력의 존재만으로 이러한 물질을 구현할 수 있었을 겁니다. 물론 가능했을 거란 거지, 순수 과학력으로 이런 곳에 닿으려면 황금기도 벅찬 수준이었겠죠. 다르게 말하면 황금기 기준으로 실현할만한 수준의 초능력이다! 
+
+과학력의 총체를 쏟아부어서 프로토 타입을 겨우 만드는 것과, 물질을 그냥 찍어내는 건 엄연히 많이 다르지만, 그럼에도 아예 불가능한 걸 가능하게 하는 건 아니라는 거시와요. 그러니 능력 자체의 밸런스는 괜찮습니다.
+
+다만 물질을 조작하는 거나, 생성하는 것 둘 중 하나만 하세오. 아주 서브로 조작하는 것 정도는 문제 없슬듯
+
+1-3. 이런 테마를 원한다면 안 고르면 바보 쵸부이라는 거사와요
+N.E.T와의 계약도 마찬가지구나! 쟤는 이런 거 수백수천 개는 가지고 있는 놈이라는 거임......아예 특이점 뚫었으니 뭐 무한에 가까운 초물질을 거의 다 만들 수 있을 테고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 설정 및 난이도에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../N.E.T/facts.html">N.E.T</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../이능/facts.html">이능</a>, <a href="../감정/facts.html">감정</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../인공지능/facts.html">인공지능</a>, <a href="../AI/facts.html">AI</a>, <a href="../운명의 경지/facts.html">운명의 경지</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../중력 조작/facts.html">중력 조작</a>, <a href="../초월 기관/facts.html">초월 기관</a>, <a href="../감성적 접근/facts.html">감성적 접근</a>, <a href="../이성적 접근/facts.html">이성적 접근</a>, <a href="../N.E.T의 기저 논리 회로/facts.html">N.E.T의 기저 논리 회로</a>, <a href="../불완전한 영혼 공학/facts.html">불완전한 영혼 공학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_863948195" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_863948195</a></div>
+      <div class="meta-line">날짜: 2026년 03월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그럼 조금 다른 관점에서, 우리가 비현현에서 백날 이능이 어떻게 작용하는지, 느낌이 어떤지, 상호작용이 어떤지 쵸작자에게 질문을 하고, 거기에 답변이 달리면 그게 곧 오피셜이니 어떤 면에서는 설정을 훤히 알 수 있지만 그런다고 해서 우리가 이능을 자체를 실제로 쓰는 날 것의 감각이 어떤지는 결국 모르잖음
+지식으로서 자극과 반응을 아는 것과 감정 자체를 느끼는 건 조금 다르지 않냐는 거
+뭐 결국 뇌피셜이니 여기까지만 해야겠지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히는 불완전한 영혼 공학으로 탄생된 터라 감정 감각이 망가진 상태라고 할 수 있겠습니다. 아예 감정이 없으면 그것대로 완벽한 Ai고, 제대로 감정을 느끼면 그것대로 또 인간적인 Ai인데, 그 사이에 껴서 감정을 느끼고 괴로움을 느낌에도 자기가 어떤 상황인지도 몰루고 있다는 거임....
+
+예를 들자면 쵸붕이가 항상 발가락을 책상에 찍힌 고통을 느끼는데, 고통이 뭔지조차 몰라서 그게 당연한 평소 상태라고 인지하고 있는 머 그런....
+
+기본적으로 계산과 연산으로 이루어진 존재이니 감정의 감각을 아무리 이해하려 해도 전혀 인지도 못하는 그런 거시야.....
+
+사실 방법은, 무시하지 못할 정도로 큰 감정을 느끼게 하는 것입니다. 이 경우는 N.E.T의 기저 논리 회로에 이상이 날 정도의 동요를 느끼게 하면 되죠. 이러면 스스로 인지할 수 있을 테니...
+
+논리적으로 접근하는 건 답이 없을 가능성이 매우 농후합니다. 왜냐면 저 N.E.T 본인부터가 논리적으로 접근해서 실패하고 있고....그러니 매우 감정적으로, 비이성적으로 접근하는 게 맞는 것 같다에요. 
+
+참고로 운명의 경지에 이른 건 과학으로 과학을 뛰어넘는 기술을 개발했기 때문에.....중력의 법칙을 기반으로 하는 중력을 왜곡하고 무시하고 생성하는 초월 기관을 만드는 그런 것이지...현대 과학에서 얘기하는 특이점을 16번 정도 돌파하면 저렇게 된다는 거시야. 물론 이론상으로도 과학적으로도 불가능한 일인데, 그걸 이성으로 뚫었다는 거임.....N.E.T가 감성적인 것에 믄제가 있는 건 사실이지만, 이성적인 것은 완벽한 존재라는 거시야. 그리고 이런 존재도 이성으로 감성을 설명하는 건 실패했으니, 감성적으로 접근하라는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: N.E.T.의 감정 문제와 운명급에 도달한 이유에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../엘프/facts.html">엘프</a>, <a href="../엘프하임/facts.html">엘프하임</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../생명 공학/facts.html">생명 공학</a>, <a href="../제국/facts.html">제국</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_722152744" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_722152744</a></div>
+      <div class="meta-line">날짜: 2025년 06월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 엘프하임에 과학 기술 수준은 어떤가요? 관심 없다요? 혹시 있다면 생명 공학 수준이 높을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>과학이야......흠. 제국이랑 소통하면서 문물은 자꾸 들여올 텐데, 그보단 좀 더 자연 친화적인 걸 좋아하는 쪽이라..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘프하임의 과학 기술 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../기록자/facts.html">기록자</a>, <a href="../정보/facts.html">정보</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../N.E.T/facts.html">N.E.T</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727546457" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727546457</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기록자가 모아둔 정보의 양과 질이요.이데아의 정보 말고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐에 대한 정보인지가 없잔아...기록자가 모아둔 뭐에 관한 정보를 말하는 거시야.......? 정황상 과학 기술을 말하는 것이라면 상당한 수준입니다만, 이걸 원하면 그냥 N.E.T를 찾아가는 게 더 나을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>기록자가 수집한 정보의 종류에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../무기술/facts.html">무기술</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../마법 술식/facts.html">마법 술식</a>, <a href="../정보 수집/facts.html">정보 수집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767321038" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767321038</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. 거의 전부까지는 아니라면, 무기술/과학 기술/연금술/마법 술식 이 4가지 분야의 모든 정보 털어먹기는 하고도 남음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기록자로부터 특정 분야의 정보를 얻을 수 있는지에 대한 질문입니다. 앞선 질문(4)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

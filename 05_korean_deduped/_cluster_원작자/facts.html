@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">원작자  ·  원작자 권리</div>
+<div class="total">총 QnA 수: 13</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../무공/facts.html">무공</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../일생/facts.html">일생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588655293" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588655293</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무공 - 기연에서 여러번 고를 시 원작자 일생 보여주는 건 몇 번 골랐을 때부터 적용인가요? 최대치 없이 그냥 많이 고를 수록 적용인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음..........한 다섯 번?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 - 기연 시스템에서 원작자 일생 보여주는 이벤트 발생 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../저작권/facts.html">저작권</a>, <a href="../초아/facts.html">초아</a>, <a href="../글귀/facts.html">글귀</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../이미지/facts.html">이미지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614188563" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614188563</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비현현의 이미지 저작권은 원작자에게 있고... 글귀 그거 슬쩍해서 제 초아에 그대로 가져다 써도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>(본인도 다른 쵸아에서 가져왔다는 비밀)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현의 이미지와 글귀의 저작권 및 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../설정 변경/facts.html">설정 변경</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../다듬기/facts.html">다듬기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628466821" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628466821</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그런 건 없다!
+그 정도의 설정 변경은 들어가나보군요
+아예 변경이 없다는 줄 알았네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그러니까 원작자님이 만든 건 웬만해선 그대로 냅두고, 약간 설정과 괴리될 때 개연성이 될만한 걸 추가하는 식으로는 약간 다듬어볼 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정 변경에 대한 오해를 풀고, 설정 변경 방향을 설명하는 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../무공/facts.html">무공</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../기억/facts.html">기억</a>, <a href="../기억 획득/facts.html">기억 획득</a>, <a href="../선택/facts.html">선택</a>, <a href="../기억의 양/facts.html">기억의 양</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651305300" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651305300</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기연은 선택하면 아냐가 무공을 만든 원작자의 기억을 보여주고 여러개 고를수록 많이 보여준다는데
+      한번 고를때마다 어느정도의 기억이 들어오는걸까? 세번정도 고르면 원작자의 모든 기억을 다 볼 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......생각해보니 이걸 정한 적이 없는 것 같군요. 일단 기억에는 없음......세 번이면 일생을 다 보여주는 게 맞는 걸로 할까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기연을 통해 얻는 무공 창시자의 기억의 양에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../무극/facts.html">무극</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../궁구/facts.html">궁구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655577089" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655577089</a></div>
+      <div class="meta-line">날짜: 2025년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 원작자도 닿지 못한 무극을 궁구하셔야죠. 이거 절대 쉬운 거 아님.....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 원작자도 닿지 못한 무극을 궁구하셔야죠. 이거 절대 쉬운 거 아님.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패스파인더 완성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../설득/facts.html">설득</a>, <a href="../캐릭터 설계/facts.html">캐릭터 설계</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../허구/facts.html">허구</a>, <a href="../현실/facts.html">현실</a>, <a href="../인격/facts.html">인격</a>, <a href="../단점 설계/facts.html">단점 설계</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../메타/facts.html">메타</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../단점/facts.html">단점</a>, <a href="../피로/facts.html">피로</a>, <a href="../장문 댓글/facts.html">장문 댓글</a>, <a href="../논박/facts.html">논박</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../업데이트 일정/facts.html">업데이트 일정</a>, <a href="../연재/facts.html">연재</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../인간 관계/facts.html">인간 관계</a>, <a href="../이해/facts.html">이해</a>, <a href="../배신/facts.html">배신</a>, <a href="../모순/facts.html">모순</a>, <a href="../상호작용/facts.html">상호작용</a>, <a href="../독립된 인격/facts.html">독립된 인격</a>, <a href="../이계/facts.html">이계</a>, <a href="../현타/facts.html">현타</a>, <a href="../완벽한 사랑/facts.html">완벽한 사랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774648132" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774648132</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사람은 타인을 기본적으로 &#x27;완전히&#x27; 이해하진 못해요.
+그렇기에 &#x27;우리 □□가 그럴리가 없다&#x27;, &#x27;우리 ㅇㅇ는 착한 아이다&#x27; 같은 말을 하고, 배신이 일어나기도 하고…
+수많은 일들이 일어나는 거죠.
+
+왜냐하믄 완전히 이해하지 못하니까.
+
+그러나 가상의 캐릭터는 다르죠.
+
+&#x27;원하는 성질&#x27; 만을 그냥 모아둘 수도 있고, 아무렇지 않게 모순되는 성질을 모아둘수도 있죠.
+
+&#x27;3000년 산 처녀빗치 미소녀&#x27; 라던지 모순되는 성질이라 하더라도 그냥 구현이 가능합니다.
+그리고 알지 못했던, 기대를 배신하는 특질이 나올 경우, 드리프트 같은 이유로 비난을 받는 것으로 보아, 현실의 사람들과 같이 &#x27;예상하지 못한 특질&#x27; 을 지닐 가능성이 적습니다. 없다봐도 무방하겠지요.
+
+그렇기에 &#x27;완벽한 사랑&#x27; 이라 명명했다고 생각합니다.
+
+사랑은 상호작용이에요.
+서로를 변화시키는 과정이지요.
+허구를 향한 사랑은 그것이 안되기에 슬픈 사랑이 되죠.
+
+그렇다면, 내가 사랑하는 성질만을 모두 보유(인격자체를 설계)하고, 모든 성질을 통제가능하나 독립된 인격이고, 상호작용이 가능하며 서로를 변화시킬 수 있다면.
+
+허구의 캐릭터를 그대로 가져온 것과 어떻게 다를까요?
+
+안 된다는 주장은 알겠는데, 어떤 점에서 안되는 것인지 모르겠습니다.
+
+미묘한 불일치는 정신을 혼동시키거나 맹신을 증폭시키는, 혹은 집념계통으로 뭉갤수도 있으며, 넷넷이가 완벽하게 인격을 설계해준다면… 못할 이유가 없지 않나? 싶은 것.
+
+오히려 이계로 가서 만난다면 상상 속과 다를 가능성이 존재하기에, 오히려 현타 개오질거 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐가 되었든 그게 당신이 사랑하는 그 존재는 아닙니다. 본인이 될 수 없습니다. 말 그대로 본인이 아니니깐. 가져온 것과 다르지 않다는 게 문제입니다. 가져와선 안 되는 것이기 때문.
+
+그리고 무엇보다 쵸붕아. 그냥 단점 설계가 그런 거라고! 전제가 그거라니까 단점을 바꿀 수는 없잖아...
+
+
+
+
+본인을 논박하려고 하지 말고 그냥 단점 설계가 그런 거라니깐......그냥 제가 만들 때 그렇게 만들었다는 겁니다. 그냥 그런 거구나 해달라니까 또 장문 댓글이 왔구나....솔직히 정말로 피곤해지는구나....분명 지금은 컨디션이 안 좋으니까 대략 그렇구나하고 넘어가줬으면 하고 말했다만......
+
+쵸붕이는 예전부터 왜 자꾸 본인을 설득하려는 거임.....거의 항상 복잡한 내용이 담긴 장문 대댓글이나, 기억이 잘 안 나는 예전 QnA 내용까지 나오곤 하는데, QnA는 논박장이 아니란 말임....쵸붕이랑 대화하면 말의 허점을 하나하나 방어하고, 설명하고, 반박해야 해서 너무 피곤하다는 거임.....
+
+그리고 온갖 관점이나 수단을 다 동원해서 단점을 우회하려고 하는 것도 솔직히 원작자 입장에선 얄밉게 보일 때가 있습니다. 요런 식으론 우회 못 한다, 라고 하면 그걸 존중해줬으면 좋겠는데, 여러가지 수단을 계속 들어오면서 이건 어떨까요, 이래서 안 될 것 같습니다 하면, 그럼 이건 어떨까나, 아뇨 이러이러한 이유로 인해서, 제가 봤을 땐 그건 좀 다른데요 그러면 되어야 하는 게 아닐까요?, 하고 반복되는 이 과정이 슬슬 힘들단 말이다.....이전에 똑같은 질문이 있었고, 게다가 쵸붕이가 하는 다른 질문들도 꼭 안 된다고 하면 왜 안 되는지, 이유를 말하면 그에 관한 의문과 반박이 들어옵니다.
+
+물론 당연히 왜 그런지 물을 수 있죠...있는데, 안 된다고 말하면 매번 이유 질문이 들어오고, 쵸붕이만의 이러면 될 수 있지 않냐? 라는 질문이 들어오고, 그로 인해 엄청난 장문 설명을 대부분 붙어야 하고, 이 마저도 나중에 또 질문이 들어올 때가 있고......이게 그래도 조금 어느 정도까지여야지 너무 과하잖아.....QnA가 힘들고 피곤하단 말입니다. 이건 심각한 문제라고.....
+
+누구 말이 옳고 그르고, 되고 안 되고를 떠나서 이게 힘들단 말이다.....뭐 제 상태가 멀쩡했으면 적어도 다섯 번 이상은 더 답변하고 그때부터 이런 말을 했을 텐데.....그게 제 QnA 철학이니깐....근데 지금은 그럴 컨디션이 안 되고, 그래서 그렇군아 하고 생각해달라고 했다만.......
+
+
+어.....쓰고 보니까 또 더럽게 길군....미안합니다 쵸부이. 어쨌든 본인이 쓴 대댓글이 더 장문이 되어버렸구만........요즘 이런 성토 글 쓸 게 많은데, 이런 건 제가 예전부터 쌓아뒀던 생각이 요즘 성토식으로 자꾸 나오는 것 같군요......늘 그랬듯이 딱히 화내는 거나 뭐라 하는 건 아닙니다....그저 원작자의 의견을 좀 존중해줬으면 하는구나..........옳고 그름을 떠나 QnA에서 논박을 하고 싶지는 않다는 것입니다......예전처럼 음해나, 재밌는 질문들, 비현실적 현실 세계관에 관한 알면 재밌는 얘기를 하고 싶지, 특정 단점을 우회할 수 있는 방법에 관한 구체적인 토론은.......하고 싶지 않달까요.......예전에야 정신력이 되니까, 그리고 QnA에서 질문 제한을 할 순 없다고 생각해서 그냥 묵묵히 답변했는데......이젠 정신력도 안 되고, 또 QnA의 본질이 이게 맞나 싶은 생각이 갈수록.......뭐 결국 제가 피곤해서 그런 거긴 합니다. 그치만 제 현생의 힘듦을 쵸붕이에게 푸는 건 아니니 그런 쪽으로 생각하진 말아주세요. 그저 이런 식의 질문은 이제 끊고 싶어서 그런 것이다............사실 예전부터 많이 피곤하고, 재밌지 않은 형태라고 생각했었거든........
+
+어쨌든 이제 구체적인 논박은 여기서 끊어주시길 바랍니다......언제나 고맙고 감사한 쵸붕이지만, 앞으로도 이런 과한 장문 논박은 소화하기 어려울 것 같네요......결국 오늘도 제가 못 끊어버렸는데, 이런 거 할 때마다 단비 같은 휴식 시간이 한두 시간씩 그냥 날라가버렸다는 거임.......뭐 제가 글을 잘못 쓴 탓이긴 하겠죠. 더 능력 있는 쵸작자였다면 더 깔끔하게 답해서 의문도 없었을 거고, 게다가 QnA도 지금보다 훨씬 빠르게 답했으니 스트레스도 없었겠지.......뭐 그렇다는 것이다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가상 캐릭터 구현의 가능성과 &#x27;닿을 수 없는 애정&#x27; 단점의 설계 의도에 대해 원작자와 질문자가 논쟁하는 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../CYOA/facts.html">CYOA</a>, <a href="../아르카/facts.html">아르카</a>, <a href="../부탁권/facts.html">부탁권</a>, <a href="../나레이터/facts.html">나레이터</a>, <a href="../타인의 작품 존중/facts.html">타인의 작품 존중</a>, <a href="../원작자/facts.html">원작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_676818676" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_676818676</a></div>
+      <div class="meta-line">날짜: 2025년 03월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/cyoa/131947290 부탁권 써서 이 쵸아의 나레이터 구할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다른 쵸아잖니 쵸붕아. 그걸 내가 뭐라 하면 타인의 작품을 존중하지 않는 것이라고...!
+저는 원작자가 아니기 때문에 해당 작품에 간섭할 수 없습니다.
+
+음.....그러니깐 사실 뭐 쵸붕이가 생각해야죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다른 쵸아 작품의 나레이터 구하기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../원작자/facts.html">원작자</a>, <a href="../쥐흔/facts.html">쥐흔</a>, <a href="../마음/facts.html">마음</a>, <a href="../무단고처/facts.html">무단고처</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_719979618" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_719979618</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠. 실체가 있더라도 내 마음이 진짜이거늟...
+
+결국 돌고돌아 원작자 쥐흔인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 내 마음대로 정해버려야지
+바로 단점 100배 무단고처</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;닿을 수 없는 애정&#x27; 특성과 관련된 심리적 고찰에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../무공/facts.html">무공</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../능력/facts.html">능력</a>, <a href="../투자/facts.html">투자</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../재연/facts.html">재연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564830090" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564830090</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무공의 기연을 5번 선택해서 하나의 무공에 전부 투자하면 원작자 수준으로 펼칠수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오우........원작자가 누구인가에 따라 다르지만 한 번만 해도 큰 깨달음을 얻을 수 있을지도 모릅니다.
+그렇다고 그건 아닙니다. 그냥 도움이 되는 거지, 기억을 봤다고 재연이 될 리가 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 기연 투자 횟수에 따른 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../최고의 독자/facts.html">최고의 독자</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../무공/facts.html">무공</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../심득/facts.html">심득</a>, <a href="../기억/facts.html">기억</a>, <a href="../대성/facts.html">대성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564839928" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564839928</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.기연 5번, 천무지체, 화안금정, 최고의 독자, 무아지경이면 그 원작자의 심득을 익히고 무공의 숙련도에 대해서는 바로 대성 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그럴 리가요. 기억 본다고 다 대성하면 세상에 낙제생이 어디 있겠습니까?
+결국은 남의 기억이니, 도움이 되는 정도에 그칠 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기연과 수련법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../위키/facts.html">위키</a>, <a href="../참여/facts.html">참여</a>, <a href="../도움/facts.html">도움</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../연재/facts.html">연재</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../시간/facts.html">시간</a>, <a href="../12월/facts.html">12월</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=1#c_567632421" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=1#c_567632421</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠......제가 위키라도 쓸까요? 그럴 수는 없는 것 같은데......나중에 시간이 나면 그냥 제가 도와드리겠습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......제가 위키라도 쓸까요? 그럴 수는 없는 것 같은데......나중에 시간이 나면 그냥 제가 도와드리겠습니다. 
+다만 한 12월에 난다는 게 문제지.......
+
+어쨌든 위키를 만들 정도로 열정을 가져줘서 너무 고마울 뿐인 것입니다!
+원작자로써 최대한 도움을 드리고 싶으니, 말하고 싶은 것이 있다면 부담없이 언제든 말해주세요!
+
+무엇보다 돈 받고 하시는 것도 아니니, 쉬엄쉬엄, 쉬어가면서 하시고! 저도 요즘 허리가 많이 아픕니다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 위키 생성 프로젝트에 대한 *censoredUsername*의 질문에 *censoredUsername*이 답변합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../저작권/facts.html">저작권</a>, <a href="../원작자 권리/facts.html">원작자 권리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742620587" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742620587</a></div>
+      <div class="meta-line">날짜: 2025년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아앗 알겠어... ㅠㅠ 그러면 해당 부분에 관해서는 어렵게 생각해냈지만 밀어버리는 걸로 할게 ㅠㅠㅠ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히 따지자면 저작권이라 표현할 수는 없는 거지만, 원작자의 권리라고는 할 수 있는 것이지 그건.......뭐 비슷하긴 하지만!
+
+아쉽게도 아냐아냐인 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 후속 질문이며, 능력 이름 변경에 대한 저작권 침해 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../저작권/facts.html">저작권</a>, <a href="../원작자 권리/facts.html">원작자 권리</a>, <a href="../뒤틀림/facts.html">뒤틀림</a>, <a href="../에고 각성/facts.html">에고 각성</a>, <a href="../합치기/facts.html">합치기</a>, <a href="../비공식/facts.html">비공식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742620587" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742620587</a></div>
+      <div class="meta-line">날짜: 2025년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>침잠이랑 승화를 각각 뒤틀림이랑 에고 각성으로 합쳐버리면 좋겠다는 생각을 했어서....
+만일 이대로 갔다간 저작권 침해라고 난리날까봐 물어보는 거라...
+정말 안된다고 했으니 눈물을 머금고 밀어버릴게... ㅠㅠㅠㅠ
+좀 아까우면 비공식이라고 박아두고 하던지 할게...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히 따지자면 저작권이라 표현할 수는 없는 거지만, 원작자의 권리라고는 할 수 있는 것이지 그건.......뭐 비슷하긴 하지만!
+
+아쉽게도 아냐아냐인 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 후속 질문이며, 능력 이름 변경에 대한 저작권 침해 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

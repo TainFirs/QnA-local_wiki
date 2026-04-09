@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">마법 계열  ·  마법 계통  ·  계통 마법</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../마법 저항/facts.html">마법 저항</a>, <a href="../레지스트/facts.html">레지스트</a>, <a href="../근접전/facts.html">근접전</a>, <a href="../숙련/facts.html">숙련</a>, <a href="../마법 계열/facts.html">마법 계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580270514" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580270514</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 마법사한테 밀접하면 강한 화력을 낼 수 없죠? 자기 몸도 휘말릴거고 그런 이유로요 아님 숙련된 마법사라면 딱 대상만 공격할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 잘만 냅니다. 모든 마법 계열에 필수적으로 있는 마법이 레지스트~~로, 본인 마법에 저항성 가지게 해주는 겁니다!
+다만 아예 자기 몸에 가져다 박으면 그건 상처입기는 하는데, 근접전 정도야 뭐.......숙련된 마법사라면 근접전에서 마법이 약해지지는 않습니다. 마법 자체가 근접전이 약한 것뿐이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법사의 근접 전투 능력과 마법 저항성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../초월/facts.html">초월</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법지식/facts.html">마법지식</a>, <a href="../서클/facts.html">서클</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법 계열/facts.html">마법 계열</a>, <a href="../빠른 습득/facts.html">빠른 습득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581038209" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581038209</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전에 내가 질문을 잘못 한걸 깨달았음
+한 계열에서 9서클 초월까지 마친 지능 S가, 마법지식만으로 다른 계열 마법을 배운다고 하면 몇 서클 마법까지는 빠르게 익힐 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 백두산 천지였다네요.............메데타시?
+
+2. 빠르게 익힌다, 를 따지면 모든 마법을 보다 빠르게 익힐 수 있을 겁니다. 쉽게 익힐 수 있냐를 물으신다면 5서클 정도라 봅니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천지 마법사의 마법 계열 숙련도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../데드 매직/facts.html">데드 매직</a>, <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../마법 계열/facts.html">마법 계열</a>, <a href="../마법 출력/facts.html">마법 출력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587402506" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587402506</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>데드 매직의 생명력 강탈 효과를 흑마법 이외의 마법에 부여하고 싶습니다. 그래서 이하의 방법을 생각해보았습니다. 어떤 방법이 가장 효율적인가요?
+2-2-1. 마법 융합으로 다른 계열의 공격 마법과 흑마법을 합치고, 이것을 데드 매직으로 강화한다.
+2-2-2. 마법 융합과 매직 리라이트로 카데바와 데드 매직을 합쳐서 다른 계열의 마법을 시전한다.
+2-2-3. 마법 융합과 매직 리라이트로 데드 매직 + 스칼렛 커즈 or 적화를 합치고, 이를 다른 계열의 마법에 코팅한다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 다른 마법에 적합하지 않습니다! 왜냐면 흑마법을 기반으로 만든 것이기 때문이죠. 즉, 합치는 것 자체가 큰 이득은 아닙니다. 출력이 크게 깎인달까요. 어쩌면 아예 아무 일도 없을 수도 있고.........어쨌든 그나마 1번이 나을지도.......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../계통 마법/facts.html">계통 마법</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../번개 마법/facts.html">번개 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../마법 계열/facts.html">마법 계열</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../마법 연관성/facts.html">마법 연관성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_628069046" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_628069046</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>계통 마법을 익히면 그 마법의 재능과 계통 전체의 재능 자체를 같이 얻는다 했었는데
+
+바람 마법을 고르면 그 하위인 바람, 번개, 공간마법 전체의 재능을 얻는건가요, 아니면 바람 마법 안에서도 번개마법/바람마법/공간마법의 세 계통 따로따로인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어느 한쪽에 대한 재능이 크다면, 다른 쪽에서 간접적인 영향을 끼칠 수 있습니다. 이 계열들은 굉장히 밀접하거든요.
+
+아, 그리고 바람 마법이랑 번개 마법은 같은 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 계통 마법과 하위 계통 마법의 재능 획득 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../그래비티 코핀/facts.html">그래비티 코핀</a>, <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../그래비티 컨트롤/facts.html">그래비티 컨트롤</a>, <a href="../마법 계열/facts.html">마법 계열</a>, <a href="../마법 기반/facts.html">마법 기반</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816531947" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816531947</a></div>
+      <div class="meta-line">날짜: 2025년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 9서클 마법 창조를 아예 없던 마법을 새로 만드는게 아니라 원래 있는 마법을 기반으로 그 계열의 9서클 마법을 만들면 만드는 시간이 줄어드나요? 예를 들어서 일반 마법의 그래비티 코핀을 기반으로 디멘션 컨트롤 같은 그래비티 컨트롤을 만든다거나 하는 식으로요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 마법 창조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../헬리오스/facts.html">헬리오스</a>, <a href="../라그나로크/facts.html">라그나로크</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../마법 계열/facts.html">마법 계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_823383975" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_823383975</a></div>
+      <div class="meta-line">날짜: 2025년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 9서클 마법사가 다른 9서클 마법 익히는데 1년정도 걸린다고 봤는데 자기가 익힌 마법 계열 한정이죠? 불마법 9서클 마법사가 헬리오스 익힌 상태에서 라그나로크 익히는데 1년정도 걸리는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>고런 느낌이긴 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법 습득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../한우물/facts.html">한우물</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 계열/facts.html">마법 계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_699096996" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_699096996</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>한우물에 경우 아브라카다브는 어떻게 적용되나요? 일반 마법? 아님 한우물로 지정한 마법 계열의 현상이면 되는걸로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 한우물 파기에 아브라카다브라를 적용하는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../재능/facts.html">재능</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../죽은마나/facts.html">죽은마나</a>, <a href="../술식/facts.html">술식</a>, <a href="../마법 계열/facts.html">마법 계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_700925622" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_700925622</a></div>
+      <div class="meta-line">날짜: 2025년 05월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. https://arca.live/b/cyoa/131112337/700855817?target=comment&amp;keyword=%EA%B5%AD%EA%B0%80%EB%8A%94+%EC%95%84%EB%8B%88%EC%A3%A0&amp;p=1#c_700855817 이 답변 6-2번에서 나오는 마법 자체의 문제라면, 그 마법 계열에 재능이 0이거나, 흑마법이라 죽은마나가 필요한데 죽은마나에 분배가 안되어있거나, 술식이 미완이거나 불안정하거나 하는 문제들?
+
+1-2. 특정 마법 계열에 대한 재능이 0이면, 9서클 마법사도 그 마법 계열 익히는게 다른 마법 계열의 몇배에서 몇십배까지 걸림?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇게 봐도 좋습니다.
+1-2. 아예 0이면 그렇겠지만, 9서클 마법사한테 재능이라는 게 안 생길 수가 없을걸...........애초에 마법이랑 동화된 존재들인데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변(6-2번)에서 언급된 마법 문제와 재능, 흑마법, 술식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../원소 마법/facts.html">원소 마법</a>, <a href="../화염 마법/facts.html">화염 마법</a>, <a href="../마법 계열/facts.html">마법 계열</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../불마법/facts.html">불마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723257958" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723257958</a></div>
+      <div class="meta-line">날짜: 2025년 06월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화염 마법 항목이 화염, 부여 마법을 모두 포함하듯이 4대 원소 마법에는 원소 계열, 부가 계열이 각각 하나씩 들어있는데, 
+화이트 루츠의 원소 마법 보너스는 부가 계열을 얼마나 강화시켜 주나요? 원소 계열과 같나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 일단 전제가 틀린 게, 딱히 그걸 나누지 않습니다. 광시곡이든 헬 파이어든 똑같은 불마법이지, 광시곡이 부가, 헬 파이어가 주 계열이 아니라는 거죠. 그러니까 애초에 우문이군 연금술사! 차이는 딱히 없다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 4대 원소 마법의 계열 분류와 화이트 루츠의 보너스 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../지능/facts.html">지능</a>, <a href="../마법/facts.html">마법</a>, <a href="../재능/facts.html">재능</a>, <a href="../마법 계열/facts.html">마법 계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568652371" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568652371</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법을 고르면 재능이 조금 늘어난다고 적혀있는데 이건 같은 계열 몇개를 집어도 상관없이 일정량만 오르는건가요?
+
+아님 같은 계열 마법을 여러개 고르면 중첩해서 늘어나나요?
+
+2. 후자라면 한 계통 마법을 다 고르면 그 마법계열에 한정해서 천재라고 불릴수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &#x27;해당&#x27; 마법에 재능이 오릅니다! 계열이 아님!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 선택 시 재능 증가량에 대한 질문입니다. &#x27;계열&#x27;이 아닌 &#x27;해당&#x27; 마법에 재능이 증가한다는 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../천재/facts.html">천재</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 계통/facts.html">마법 계통</a>, <a href="../미션/facts.html">미션</a>, <a href="../클리어/facts.html">클리어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632379390" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632379390</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 새로운 마법 계통을 만들면 미션의 한 명의 천재로써를 클리어 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 충분히 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 진행 및 미션 클리어 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../마법 계통/facts.html">마법 계통</a>, <a href="../소양/facts.html">소양</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638804041" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638804041</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오랑 총탑주가 혈마법에 소양 없다는걸 보면 마법이 학문이라도 각자 잘 맞는 마법 계통이 있는것같은데
+
+작가는 안찍은 마법 계통에는 어차피 소양이 없을테니 이데아 가서 배우고 싶은 마법 계통이 있다면 그냥 꼴리는대로 배우면 되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....배우고 싶으면 배우면 되죠? 얼마나 어렵게 배울지는 장담할 수 없는 것뿐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 소양과 이데아에서 배우는 마법 계통에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../그래비티 업/facts.html">그래비티 업</a>, <a href="../그래비티 컨트롤/facts.html">그래비티 컨트롤</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../마법/facts.html">마법</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../중력/facts.html">중력</a>, <a href="../마법 계통/facts.html">마법 계통</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_770800682" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_770800682</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 7서클 일반 마법 그래비티 컨트롤
+하위 마법 그래비티 업
+도로시 하위호환이 된다.
+그래비티 코핀은 중력 계통의 강한 공격 기술이고 이쪽은 다른 마법계통에도 다 있는 기본 컨트롤이라는 설정</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>서클이 애매하긴 한데, 사실 8서클인 게 맞을 것 같긴 하지만 다른 건 괜찮네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조 관련 질문입니다. 여러 마법의 가능성에 대한 질문 중 일곱 번째입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../초월/facts.html">초월</a>, <a href="../마력/facts.html">마력</a>, <a href="../종족 제로/facts.html">종족 제로</a>, <a href="../기초 마법/facts.html">기초 마법</a>, <a href="../마법 마스터/facts.html">마법 마스터</a>, <a href="../전이/facts.html">전이</a>, <a href="../마법 계통/facts.html">마법 계통</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562671007" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562671007</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 종족 제로에 기초 마법 장점과 정신, 지능 장점등을 다 찍은 상태인데다 한 계통마법을 마스터했을시 전이 후 다른 계통 마법을 1서클부터 배운다고 가정한다면 초월에 다다를 가능성이 높은가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아닌 것보다 수치적인 확률이 높을 수는 있지만, 초월은 장담할 수 있는 부분이 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 종족과 능력치, 마법 숙련도를 고려했을 때 초월 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../지능/facts.html">지능</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../계통 마법/facts.html">계통 마법</a>, <a href="../스킬 습득/facts.html">스킬 습득</a>, <a href="../능력 성장/facts.html">능력 성장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562687414" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562687414</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>한 계통을 초월마법까지 익힌 마법사가 다른 계통을 처음부터 익힌다고 가정하면 초월마법까지 다다르는데 오래걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오래 걸리죠. 물리학 교수가 전기공학을 처음부터 배운다고 보시면 됩니다. 물론 일반인에 비하면 이해가 훨씬 낫고 속도도 빠르겠지만, 시간이 오래 걸리는 건 매한가지죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마법 숙련도와 다른 계통 마법 습득 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

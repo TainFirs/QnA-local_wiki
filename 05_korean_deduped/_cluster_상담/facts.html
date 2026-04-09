@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">상담  ·  상담하기  ·  컨설팅</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../최고의 독자/facts.html">최고의 독자</a>, <a href="../언변/facts.html">언변</a>, <a href="../친화력/facts.html">친화력</a>, <a href="../심정 털어놓기/facts.html">심정 털어놓기</a>, <a href="../밝은 기운/facts.html">밝은 기운</a>, <a href="../상담/facts.html">상담</a>, <a href="../상담-신재/facts.html">상담-신재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572950069" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572950069</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.삶, 최고의 독자, 언변 - 상담 관련, 친화력, 심정 털어놓기, 밝은 기운, 상담 - 신재라면 증오에게 끊임없이 상담하는 것으로 침잠시킬 수 있을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 흠. 글쎄요. 일단 &#x27;삶&#x27;, &#x27;최고의 독자&#x27;는 별 도움이 안 될 겁니다. 밝은 기운이나 친화력도 그러하구요.
+그러면 언변과 상담-신재뿐인데, 음........아뇨. 안 될 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력들을 활용하여 &#x27;증오&#x27;를 침잠시키는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../상담/facts.html">상담</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../재능/facts.html">재능</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_581946322" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_581946322</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성에 있는 삶이 있을때 상담의 재능과 시너지가 좋나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어유 그럼요. 이거 두 개 같이 한다면 진짜 누구의 멘탈에도 큰 도움을 줄 수 있겠죠</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../성법/facts.html">성법</a>, <a href="../상담/facts.html">상담</a>, <a href="../티치/facts.html">티치</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582385045" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582385045</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오
+&#x27;뭐든지&#x27;?
+흐흐흐흐흐흐
+
+그거랑 별개로 너무 많은걸 한번에 하려고 해서 그런 것 같기도 하네... 이것저것 손대려다보니 창의력만 모자라지고 결국 깊이는 부족한 것 같다
+차라리 성법으로 뭔 컨셉을 하고싶은지 정하는게 맞는듯
+
+상담해줘서 정말 고마워요! 젠장 쵸작자 난 네가 늘 좋다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>젠장 티치! 난 네가 좋다! 위하하하하하하하!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 질문자의 반응 및 추가적인 고민을 담고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../핵인싸/facts.html">핵인싸</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../혼돈의 기운/facts.html">혼돈의 기운</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../상담/facts.html">상담</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../관계/facts.html">관계</a>, <a href="../인보메이션/facts.html">인보메이션</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../계약/facts.html">계약</a>, <a href="../능력/facts.html">능력</a>, <a href="../친밀도/facts.html">친밀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 사랑/상담, 신재 핵인싸, 매력EX, 지능S, 혼돈의 기운 그외 관계 관련 능력 전부 찍어서 아무튼 관계 관련으론 최강인 상태에서 인보메이션의 운명급 존재들과 엄청 친해져서 계약에 이점 얻기 가능할까요? 아님 선 긋거나 정신도 전부 운명급이라 아예 안 통하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 되죠! 왜냐면 전제가 일단 친해졌다~라는 거니까. 다만 앞의 수단으로 친해지는 것이 쉽냐? 라고 물으신다면 당연히 불가능은 아니지만, 만만히 볼 수 없는 어려운 일이다, 라고 답해드릴 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 관계 관련 능력 최강 상태에서 인보메이션의 운명급 존재들과 친해져 계약을 얻는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../바바 야가/facts.html">바바 야가</a>, <a href="../마검/facts.html">마검</a>, <a href="../분노/facts.html">분노</a>, <a href="../상담/facts.html">상담</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606378217" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606378217</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 바바 야가를 억지로 금쪽이 상담 하지 않고, 마검으로서의 있는 그대로를 보며 &quot;그래 니 분노를 맘껏 뿜어봐라&quot;식으로 운용하면 바바 야가와 양호하게 지낼 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 양호? 는 아닐 겁니다. 대신 분노를 사용자가 아닌 타인에게 떠넘길 수 있게 되는 것이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바 야가와의 관계 운용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../언변/facts.html">언변</a>, <a href="../설득/facts.html">설득</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../희망/facts.html">희망</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../상담/facts.html">상담</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659720430" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659720430</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 &#x27;삶&#x27;은 상대를 설득할 언변과 분위기도 제공함? 아니면 상담사같은 언변은 장점 따로 찍어야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 분리하긴 애매하네요. 그러니까 선택지 자체의 능력이 어느정도인지만 생각하도록 하죠.
+자살하려는 사람에게 희망을 심어줄 수 있을 정도입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 &#x27;삶&#x27;의 능력 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../신념/facts.html">신념</a>, <a href="../꿈/facts.html">꿈</a>, <a href="../철학/facts.html">철학</a>, <a href="../무공/facts.html">무공</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../내공/facts.html">내공</a>, <a href="../가치관/facts.html">가치관</a>, <a href="../성격/facts.html">성격</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../긍정적 허무주의/facts.html">긍정적 허무주의</a>, <a href="../신선/facts.html">신선</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../상담/facts.html">상담</a>, <a href="../정신적 견고함/facts.html">정신적 견고함</a>, <a href="../정신적 성숙함/facts.html">정신적 성숙함</a>, <a href="../지혜/facts.html">지혜</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779288135" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779288135</a></div>
+      <div class="meta-line">날짜: 2025년 10월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 무공의 깨달음은, 진짜로 현실이나 자연이나 현상에서 무엇을 느꼈는가를 내공으로 구체화하여 현실에 강림시키는건데
+
+그럼 무공의 깨달음들을 통해, 개연성 탭의 정신적 장단점들이 아니더라도 추가적인 가치관이나 신념, 성격을 형성할 수 있음?
+
+세계의 깨달음을 정신적 장점 살아있다는 축복과 연계해서 긍정적 허무주의적 성격을 강화시켜서 신선같은 성격이 된다던가
+
+민물장어와 꿈의 깨달음을 연계해서 더 견고한 신념과 꿈을 가진다던가
+
+사랑해x4와 사랑의 깨달음을 연계해서, 광기와 집착으로 비틀린 사랑일지라도 그게 나름의 철학과 가치관과 기준을 가진 통제된 혼돈으로 만든다던가
+
+깨달음들이 일종의 철학처럼 작용해서 누군가를 상담해주는데 도움된다거나
+
+무공의 깨달음을 단순히 전투뿐만 아닌 정신적 견고함과 성숙함과 지혜를 키우는 선택지라고도 볼 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 물론 됩니다. 그렇게 보는 게 옳죠. 말 그대로 깨달음이기도 하기에....하지만 성향에 작용한다는 점에선 정신적 장/단점이 압도적으로 강력하게 작용할 테니 얘를 먼저 보는 게 맞워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 깨달음이 정신적 장단점 외에 가치관이나 성격 형성에 영향을 줄 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../천재/facts.html">천재</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../광신도/facts.html">광신도</a>, <a href="../삶 숨특/facts.html">삶 숨특</a>, <a href="../상담/facts.html">상담</a>, <a href="../대화 재능/facts.html">대화 재능</a>, <a href="../성향 완화/facts.html">성향 완화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678146338" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678146338</a></div>
+      <div class="meta-line">날짜: 2025년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>삶 숨특이 있다면 프나라의 광신도 성향을 조금 마일드하게 완화 시킬 수 있나요?
+아니라면 상담 같은 대화 재능을 천재 이상으로 찍어도 힘들까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자기 입장에선 전혀 잘못된 게 없기 때문에 그건 불가능할듯.....
+
+그러니까 본인의 행동이 잘못되었다거나, 최소한 그 비슷하게 느껴질 게 조금이라도 있어야 하는데,
+걔는 본인의 행동이 비정상적이라는 생각이 0을 넘어 마이너스나 허수까지 다다랐을 것 같달까....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프나라의 광신도 성향 완화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../상담/facts.html">상담</a>, <a href="../능력/facts.html">능력</a>, <a href="../성능/facts.html">성능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723687325" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723687325</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 숨겨진 개연성 삶과 상담 신재 중 어느게 더 성능이 좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 그냥 열린 걸로 하지......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성, 삶, 상담 신재의 성능 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../슈퍼 상담가/facts.html">슈퍼 상담가</a>, <a href="../이능/facts.html">이능</a>, <a href="../정신 관련 초능력/facts.html">정신 관련 초능력</a>, <a href="../무공/facts.html">무공</a>, <a href="../성법/facts.html">성법</a>, <a href="../멘탈 케어/facts.html">멘탈 케어</a>, <a href="../상담/facts.html">상담</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../효율/facts.html">효율</a>, <a href="../이능 고점/facts.html">이능 고점</a>, <a href="../무인의 철학/facts.html">무인의 철학</a>, <a href="../자애/facts.html">자애</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743614916" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743614916</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각하니까 좀 관련하여 궁금한게 또또또 생겼는데
+이런 슈-퍼 상담가 빌드를 짠다면 정신 관련 초능력과 무공과 성?법 중에서 어느쪽이 가장 효과적일까?
+
+이건 뭐가 더 강하다~보다 이런쪽으로 더 효율적인 이능이라면 뭐가 좋을지 고민되는 부분이라 물어보고 시픔... 
+
+이능의 고점은 다 같지만 그래도 상담이나 멘탈케어부분에서 조금 더 효과적인 이능은 있지 않을까 싶어서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠 효율이라............멘탈 케어와 상담에 도움이 되는 건 역시 기본적으로는 성법이 맞습니다. 반대로 멘탈 케어적인 능력과 성향, 가치관이 무력 자체에 도움을 주는 건 무공이고.......하지만 하기에 따라 무인의 철학적인 부분을 쓸 수도 있는 거고, 자애를 성법의 믿음삼아 무력으로 승화시킬 수도 있는 노릇이니.........모든 건 쵸붕이 하기에 달린 문제라는 거시다! 빌드 따라 가능성은 열려 있다....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슈퍼 상담가 빌드를 위한 정신 관련 초능력, 무공, 성법 중 어떤 것이 가장 효과적인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../NTE/facts.html">NTE</a>, <a href="../상담/facts.html">상담</a>, <a href="../계약 관계/facts.html">계약 관계</a>, <a href="../친밀도/facts.html">친밀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769975486" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769975486</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. NTE한테 상담을 권하면 받아 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>친하거나 계약 관계라면야 뭐 어렵지 않은 일이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NTE에게 상담을 권하면 받아주는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../약화/facts.html">약화</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../상담/facts.html">상담</a>, <a href="../재능/facts.html">재능</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772521859" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772521859</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아파? 약화2개에 상담 신재에다가 기본적으로 성격이 선량하면 문제없이 상담 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그 정도로 뛰어난 재능이라면 어떻게든 우회가 가능합니다만, 그냥 상담 신재만 있는 것과 비교하면 크게 능력이 떨어질 수 있읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상담 가능 여부에 대한 질문입니다. &#x27;약화2개&#x27;, &#x27;상담 신재&#x27;, &#x27;선량한 성격&#x27; 등의 조건이 전제되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../상담/facts.html">상담</a>, <a href="../재능/facts.html">재능</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559557964" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559557964</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&#x27;삶&#x27;에다가 상담 재능 추가하는게 의미가 있나열?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네! 당연히 의미가 있어요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;삶&#x27; 스킬에 상담 재능을 추가하는 것의 의미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../언변/facts.html">언변</a>, <a href="../상담하기/facts.html">상담하기</a>, <a href="../흉악범/facts.html">흉악범</a>, <a href="../후회/facts.html">후회</a>, <a href="../속죄/facts.html">속죄</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659720430" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659720430</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흉악범이 절망하여 흐느낄 정도로 후회하며 속죄하고 살아갈 정도가 되려면
+
+언변에서 &#x27;상담하기&#x27; 언변 찍는게 좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무래도 있는 게 좋긴 하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;삶&#x27; 개연성을 활용하여 흉악범을 개화시키는 방법에 대한 질문입니다. 앞선 질문에서 &#x27;삶&#x27;의 능력 범위에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../농사/facts.html">농사</a>, <a href="../재능/facts.html">재능</a>, <a href="../풀개화/facts.html">풀개화</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../대수림/facts.html">대수림</a>, <a href="../지식/facts.html">지식</a>, <a href="../컨설팅/facts.html">컨설팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_832656665" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_832656665</a></div>
+      <div class="meta-line">날짜: 2026년 01월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 농사 신재 재능 풀개화하면 세계수랑 대수림 더 빨리 잘 자라라고 지식적인 부분에서 컨설팅 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능함 ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 농사 신재 재능 풀개화 시 세계수와 대수림 성장에 대한 컨설팅 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

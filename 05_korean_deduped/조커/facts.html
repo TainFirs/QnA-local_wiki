@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>조커</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>조커</h1>
+
+<div class="total">총 QnA 수: 76</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../조커/facts.html">조커</a>, <a href="../개화/facts.html">개화</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572177525" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572177525</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>즉 조커 장점과 조합한다면......!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 하나라면 가능하죠. 제로의 개화의 원리를 알아낸다면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 종족 특성 구현 가능성에 대해 논의한 후, 조커 장점과의 조합 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../장점/facts.html">장점</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 제한/facts.html">스탯 제한</a>, <a href="../혈액 소모량/facts.html">혈액 소모량</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573347511" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573347511</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혈마법을 조커 장점으로 베껴 쓰면 스탯 제한 무시처럼 혈액 소모량도 일부 무시할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법과 조커 장점의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../능력 이해/facts.html">능력 이해</a>, <a href="../능력 원리/facts.html">능력 원리</a>, <a href="../능력 발동/facts.html">능력 발동</a>, <a href="../능력 작동 방식/facts.html">능력 작동 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573347511" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573347511</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커 장점으로 능력을 베낄 때 이해해야 하는 원리라는 건 얼마나 자세해야 하나요? 이런 수단으로 발동해서 이런 식으로 작동한다, 정도면 충분할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그보다 훨씬 더 자세해야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 장점으로 능력 복사에 대한 이해 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../조커/facts.html">조커</a>, <a href="../인간/facts.html">인간</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../사고 개변/facts.html">사고 개변</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../확률/facts.html">확률</a>, <a href="../심리학/facts.html">심리학</a>, <a href="../다크 나이트/facts.html">다크 나이트</a>, <a href="../합리성/facts.html">합리성</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../뇌/facts.html">뇌</a>, <a href="../오만/facts.html">오만</a>, <a href="../CYOA 시스템/facts.html">CYOA 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579526577" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579526577</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 예측? 그건 어럽지 않습니다 지능 EX면 대상이 가능한 모든 행동과 사고를 계산해 모든 가능성을 염두해 둘 수 있을거죠 그리고 현실에도 많은 정신의 심리학자 상담사들이 인간의 광기를 이해하고 분석하고 있습니다 신재급 재능과 지능 S라면 도로시가 인간으로 지닐것을 지녔고 자아가 있다면 해석하고 이해할 수 있을거라 전 생각합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 확실히 오만한 생각입니다. 그건 도로시의 미학에 아주 중대하게 어긋나는 사안이거든요. 대상이 아주 잘못되었네요.
+
+불가능은 없다곤 하나, 모든 일에 난이도 차이는 분명 존재하죠. 세상 모든 일에는 불가능은 없다고 볼 수 있겠습니다만, 그럼에도 안 될 일은 안 되는 게 이치인 것처럼요. 가끔씩 희박한 확률과 운을 뚫고 &#x27;이게 왜 됨?&#x27;하는 일도 나오지만 이는 결국 아주 일부 중의 일부.
+ 
+솔직히 말해서 CYOA 내의 수단으로 도로시의 사고를 개변하는 건 불가능에 가깝습니다. 오메가 초능력자인걸요. 이 불가능을 할 수 있다고 생각하는 것이 오만이죠. 제가 보증할 테니, 믿으셔도 좋습니다!
+
+그러니 이걸 된다고 표현하는 건 너무 낙관적인 겁니다. 지나치게요. 개인적으로 어떤 수단으로든 도로시의 행동 패턴을 그런 식으로 바꾸는 건 남극 따잇보다 몇십배는 어렵다고 생각합니다. 정신이란 그런 것이니깐요.
+
+로또 한 장 샀을 때, 확률이 있으니 될 거라고 가정하지는 않잖아요? 안 하는 게 정상적이며, 된다고 할지라도 사실 &#x27;우리&#x27;에겐 일어날 수 없죠. 대부분의 사람은 된 사람이 있다!라는 사실만으로도 나도 되지 않을까? 하지만 그렇게 본다면 저희가 왜 돈 걱정하고 삽니까? 로또 당첨되보시진 않았잖아요...저도 그렇고........
+
+애초에 로또에 비교할 수 없을 정도로 확률이, 아니, 이런 건 확률 문제도 아니죠 뭐........
+
+애초에 지능 EX &#x27;따위&#x27;로 그런 일까지 할 수 있다면, 지능 EX는 행운보다도 더한 공인 치트였을 겁니다. 이미 여러 철학적 실험과 연구에서 &#x27;인간은 합리적이지 않다&#x27;는 명제가 증명되었으며, 정신과 심리학자들도 심리적인 예측과 고려를 할 뿐, 인간 광기의 근원을 파악하지는 못 했지 않습니까? 영혼이라는 걸 빼놓고 봐도 심지어 뇌의 작용에 대한 물리적 지식조차 말이죠.
+
+납득은 해도, 이해는 어려울 것이며, 이해와 상대의 주류 사고방식을 상대가 전혀 원하지 않는 쪽으로 바꾸는 것은 불가능합니다. 영화 다크 나이트에 직접 들어가신다면, 조커를 일반적인 사고를 하고, 일상을 누리는 평범한 직장인으로 바꿀 자신이 있으신가요?
+
+전 없다고 생각하며, 할 수 없을 거라 생각합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 EX 능력과 심리학적 분석을 통해 도로시의 광기를 예측하고 사고를 개변할 수 있는지에 관한 논쟁 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../조커/facts.html">조커</a>, <a href="../또라이/facts.html">또라이</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579526577" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579526577</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 혹시 주면 좋긴 한데 관심이 없는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 얘는 정신 단점 둘둘 박고 있는 조커 같은 애로 보시면 됩니다! 제가 한 말을 잘 살펴보면, &#x27;행동&#x27;이 상식선에 머물러 있다고 표현할 거예요! 한 번도 성격이 상식선에 머물러 있다고 한 적은 없을 것.........그만큼 또라이인 거죠........
+
+3. 있으면 좋고, 없으면 상관 없어! 입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시가 편리한 환경에 대해 가지는 관심도와 성격에 관한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../힘/facts.html">힘</a>, <a href="../정신/facts.html">정신</a>, <a href="../조커/facts.html">조커</a>, <a href="../고어/facts.html">고어</a>, <a href="../고어 면역/facts.html">고어 면역</a>, <a href="../미친 놈/facts.html">미친 놈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581008420" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581008420</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>광기-광인으로 시체밭에 굴러도 신경안쓰는 미친놈 되나요?
+고어 면역은 어떻게 찍어야 하는 것인가..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>될 수 있죠. 그러나 명시되어 있듯 그건 별로 미친 것 같지는 않네요. 조커를 생각해보십쇼! 시체밭에서 굴러도 눈 하나 깜빡 안 할 테지만, 고어 면역이 있어서 미친 놈인 건 아니잖아요?</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../숨겨진 능력/facts.html">숨겨진 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582815672" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582815672</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 중 조커 가진 사람이 이데아에서 대충 몇명쯤 되나요?
+내가 가지면 유용한데 상대하는 입장에선 되게 경계해야 할거 같은 느낌이라</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단은 없을걸요..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 내에서 &#x27;조커&#x27;라는 숨겨진 개연성을 가진 플레이어의 존재 유무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../조커/facts.html">조커</a>, <a href="../데우스/facts.html">데우스</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../예수/facts.html">예수</a>, <a href="../위계/facts.html">위계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582845542" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582845542</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성장형 신으로 내려온 아버지나 데우스는 위계 1400 정신적 단점 떡칠 쵸붕이도 사랑해줄 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 당연하죠. 예수가 조커를 미워하지는 않잖아요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../성법/facts.html">성법</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../죽은 마나/facts.html">죽은 마나</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582997270" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582997270</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9서클이지만 성법을 익혀서 흑마법을 못 익히는 마법사가 조커를 통해 죽은 마나 없이 타나토포비아를 재현할 경우 효율이 어느 정도 깎이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>죽은 마나 없으면 못 써서 전제가 틀렸군요........불가능! 물론 제대로 사용한다면 그냥 일반 위력이 나올 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법과 타나토포비아 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../무공/facts.html">무공</a>, <a href="../내공/facts.html">내공</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../죽은마나/facts.html">죽은마나</a>, <a href="../발동 조건/facts.html">발동 조건</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582997270" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582997270</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음? 조커는 내공 없이도 무공이 일단 발동은 하는데 흑마법은 죽은마나 없이 발동 안되나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;위의 경우에는 아무리 무공을 펼처도 힘이 형편 없고 
+오러나 내공도 없으니까 있으니만 못하겠지.&quot;
+
+라고 되어 있듯이, 내공이 없으면 발동 못 한다고 봐야 합니다! 내공 없으면 의미 없다고 나와 있는걸......
+예시가 무공이라 그런 겁니다! 무공은 내공 없어도 조금 쓸 수는 있어서........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 통한 무공 발동과 흑마법 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../광마/facts.html">광마</a>, <a href="../바람마법/facts.html">바람마법</a>, <a href="../미친놈/facts.html">미친놈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583272702" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583272702</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸끼아아악!
+암튼 뭐... 바람마법 계열로 날아다니면서 구워버리면 되겠구만.
+명색이 광마인데 불리하다고 도망가진 않겠지....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원래 미친놈이 영악한 법.....조커를 보십시오.................!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진천명의 성격과 전략에 대한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../쐐기/facts.html">쐐기</a>, <a href="../분석/facts.html">분석</a>, <a href="../배끼기/facts.html">배끼기</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../초월적인/facts.html">초월적인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584012094" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584012094</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 조커있는 상태에서 감지 감각EX로 주술이 걸렸다는 아이템, 쐐기 같은걸 보고 분석해 배낄 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어느 정도 정보를 파악할 수는 있습니다. 그치만 죄다 초월적인 수준이라..........일반인이 바로 9서클 마법을 보는 꼴이니, 정상적으로 익히는 건 어려울 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커와 감지 감각EX를 이용한 주술 아이템 분석 및 습득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../기술 모방/facts.html">기술 모방</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584012094" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584012094</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 조커로 초능력도 모방 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기본형은 기술을 배껴오는 거라.....초능의 기술을 배껴온다-&gt; 어 근데 초능력이 없넹?
+의미 없어지는.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용한 초능력 모방 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../능력/facts.html">능력</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../무공/facts.html">무공</a>, <a href="../내공/facts.html">내공</a>, <a href="../수단/facts.html">수단</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584076811" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584076811</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 조커 개연성이라면 어떨까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........그럴 능력이나 수단이 없다면 마찬가지로 무용지물.
+
+이는 예시에도 나와 있습니다! 무공 배워봤자 내공 못 쓰고 능력 없으면 못 함....같은 거죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 빌드의 개연성에 대한 질문입니다. 앞선 질문에서 촉각슈트 능력 모방에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../순수/facts.html">순수</a>, <a href="../약화/facts.html">약화</a>, <a href="../조커/facts.html">조커</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587480851" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587480851</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 사실상 장점!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상식적으로 받아들일만한 순수, 어느 정도 집념으로 봐줄 수 있는 순수라면 약화를 쓰는 게 안전하긴 합니다! 진짜 조커 같아야 순수라서......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 장점 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../광대적인 능력/facts.html">광대적인 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588950934" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588950934</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기 증강 계열 초능력으로 해서 자신의 광대적인 능력을 강화한다&lt;- 같은거 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>광대적인 능력.......? 조커 같은 건가요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 증강 계열 초능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../만신의 사도/facts.html">만신의 사도</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../복사/facts.html">복사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 조커로 만신의 사도나 보조 천사를 복사하면 그들은 어떻게 생각할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 복사 못 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 만신의 사도나 보조 천사를 조커로 복사했을 때의 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../정령/facts.html">정령</a>, <a href="../스킬 복사/facts.html">스킬 복사</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-3. 조커로 정령 계약 스킬을 복사하여 정령과 계약을 맺으면 나중에 정령 계약 스킬을 없애도 정령을 부릴수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 대신 자연의 힘이 있어야 하겠지만........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 계약 스킬 복사 후 스킬 제거 시 정령 소환 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 복사/facts.html">능력 복사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-4. 조커로 염동력 초능력자의 능력을 복사한다면 염동력을 사용할수 있게되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그건 아닙니다. 그나마 정확하게 설명드리자면, &#x27;어떤 행동을 하는 법&#x27;을 복사하는 것입니다! 염동력을 조커로 복사한다? -&gt; 염동력으로 물건을 움직이는 법을 정확히 알게 된다! -&gt; 어 근데 나는 염동력이 없는데? -&gt; 나락</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 염동력 능력 복사 시 능력 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../신/facts.html">신</a>, <a href="../힘/facts.html">힘</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../초월 능력/facts.html">초월 능력</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../2.0 업데이트/facts.html">2.0 업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-5. 조커가 능력이 있다면 초월 능력도 복사할수 있다고 알고있는데 현인신, 정령화처럼 육체가 완전히 변하는 능력을 얻고 진짜 신이 되거나 정령왕이 되고나서 조커로 복사한 스킬를 없애면 모든 힘을 잃고 원래대로 되돌아오나요? 아니면 힘은 남아있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아마 위와 같이 법을 아는 거지 능력은 없는 판정이니 그런 부분도 어렵지 않을까 싶네요......어쨌든 이게 기준이 다소 들쭉날쭉입니다. 일단은 6-4번대로 알고 있어 주세요! 2.0에 기준이 제대로 잡힐 예정......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 능력 복사 후 스킬 제거 시 힘 유지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../약속의 증표/facts.html">약속의 증표</a>, <a href="../정령왕 계약/facts.html">정령왕 계약</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../계약/facts.html">계약</a>, <a href="../스킬 복사/facts.html">스킬 복사</a>, <a href="../보구/facts.html">보구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 조커로 정령왕 계약 스킬을 복사하고 보구에 있는 약속의 증표의 중요한 부탁을 사용하면 3명의 정령왕과 전부 계약을 맺을수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음.........자연의 힘을 정령왕과 계약할 정도로 다룰 능력/또는 수단이 있다면 진짜 가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕 계약 스킬 복사 후 정령왕과의 계약 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../드라큘라/facts.html">드라큘라</a>, <a href="../복사/facts.html">복사</a>, <a href="../중첩/facts.html">중첩</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589654111" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589654111</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 예를 들어 조커로 드라큘라 복사하고 사용자도 원래 드라큘라를 가지고 있으면 중첩해서 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 이미 하나인 판정. 하나만 적용됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커와 드라큘라 복사본 중첩 적용 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../드래곤로드/facts.html">드래곤로드</a>, <a href="../권능/facts.html">권능</a>, <a href="../모방/facts.html">모방</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601326334" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601326334</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>절대 안될 것 같지만 드래곤로드의 권능을 조커로 모방 가능한가요..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 절대 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤로드의 권능을 조커로 모방 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../정공/facts.html">정공</a>, <a href="../무인도/facts.html">무인도</a>, <a href="../마공/facts.html">마공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601326334" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601326334</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정공을 쓰는 무인도 조커로 마공을 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 될듯!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정공 무인이 조커를 사용하여 마공을 사용할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../미스틸테인/facts.html">미스틸테인</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../기술/facts.html">기술</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601326334" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601326334</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 미스틸테인의 원리를 파악하면 미스틸테인의 효과를 여러번 사용할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에이. 기술 복사지 만물 능력 복사가 아닙니다. 그게 될 리가.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 사용하여 미스틸테인의 효과를 반복적으로 사용할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../양의심공/facts.html">양의심공</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../진 삼재검법/facts.html">진 삼재검법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601326334" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601326334</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와! 조커+양의심공으로 마라역천공+진 삼재검법 쓰기 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 실제로 좋은 접근 방법입니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../명경지수/facts.html">명경지수</a>, <a href="../조커/facts.html">조커</a>, <a href="../능력/facts.html">능력</a>, <a href="../카피/facts.html">카피</a>, <a href="../영명형결/facts.html">영명형결</a>, <a href="../아군/facts.html">아군</a>, <a href="../적군/facts.html">적군</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601815082" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601815082</a></div>
+      <div class="meta-line">날짜: 2024년 10월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아군의 공격도 명경지수, 영명형결, 조커 등등으로 일시적으로 카피가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 아군/적군 안 가립니다. 애초에 그러면 게임이고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 명경지수, 영명형결, 조커 등의 능력으로 아군 공격을 카피할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../광대/facts.html">광대</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../히든 개연성/facts.html">히든 개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557232777" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557232777</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>히든 개연성 - 조커 힌트 받을 수 있을까요? 
+장단점 있는대로 다 누르는데 찾을 수가 없어서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>타고난 제자, 광대, 민첩 S입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 개연성 &#x27;조커&#x27; 힌트를 찾는 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../압탈/facts.html">압탈</a>, <a href="../조커/facts.html">조커</a>, <a href="../마수화/facts.html">마수화</a>, <a href="../컨버젼/facts.html">컨버젼</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../위력/facts.html">위력</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../6서클/facts.html">6서클</a>, <a href="../7서클/facts.html">7서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605256035" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605256035</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 일전에 숨겨진 개연성 &#x27;조커&#x27;에 5서클 혈마법 &#x27;압탈&#x27;을 사용해서 성능을 끌어올릴 경우 위력이나 숙련도가 증가한다는 답변을 받았는데 &#x27;조커&#x27;로 1위계 정령술 &#x27;마수화&#x27;를 베낀다면(사용되는 생명력은 7서클 혈마법 &#x27;컨버젼&#x27;이나 작가가 정령술을 습득하였여 충족시킨다고 가정) 위력 증가에 의해 강화되는 수치가 증가되는 방식일까? 아니면 숙련도 증가에 의해 4개의 스탯을 강화하는게 쉬워지는 방식일까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>더 강해지는 쪽일 테니, 전자가 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 &#x27;조커&#x27;, 혈마법 &#x27;압탈&#x27;, 정령술 &#x27;마수화&#x27;의 조합, 능력 강화 방식에 대한 질문입니다. 이전 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../강화기/facts.html">강화기</a>, <a href="../이능/facts.html">이능</a>, <a href="../기술/facts.html">기술</a>, <a href="../어레인지/facts.html">어레인지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606275128" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606275128</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. &#x27;당신의 초월기&#x27;로 숨겨진 개연성 &#x27;조커&#x27;를 주축으로 베껴낸 기술을 바탕으로 다양한 강화기, 이능에 의한 보조로 자신만의 어레인지로 만드는 기술은 만들 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 정보글에서 초월기에 대한 설명을 자세히 보고 와라 쵸붕! 그거 보고 자율로 정하면 될 것이다......
+시리즈로 묶어뒀으니 아무 정보글이나 들어가면 뜰 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;당신의 초월기&#x27;와 &#x27;조커&#x27; 개연성을 활용한 기술 개발 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../조커/facts.html">조커</a>, <a href="../사건의 지평선/facts.html">사건의 지평선</a>, <a href="../변신/facts.html">변신</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../DNA/facts.html">DNA</a>, <a href="../오메가급/facts.html">오메가급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609486529" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609486529</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 오메가급 변신능력에 +조커+사건의 지평선으로
+상대의 모습을 흉내 낼때 상대의 이능도 어느정도
+흉내내는게 가능하다 같은게 가능할까요? 
+상대가 자신보다 강하면 그만큼 열화되고
+기본적으로 자신이 직접본 이능만 배낄수 있는 식으로
+부족하다면 여기다 DNA를 입수한 상대만 가능하다 
+같은 제약을 붙일까 하는데 이거까지 필요할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제약은 있는 게 맞습니다. 하지만 된다고 치죠 뭐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 변신 능력으로 상대의 이능을 흉내내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../학습 프로토콜/facts.html">학습 프로토콜</a>, <a href="../무아 프로토콜/facts.html">무아 프로토콜</a>, <a href="../조커/facts.html">조커</a>, <a href="../프로토콜/facts.html">프로토콜</a>, <a href="../역사 강탈 프로토콜/facts.html">역사 강탈 프로토콜</a>, <a href="../능력/facts.html">능력</a>, <a href="../능력 모사/facts.html">능력 모사</a>, <a href="../능력 간파/facts.html">능력 간파</a>, <a href="../익힐 수 있는 능력/facts.html">익힐 수 있는 능력</a>, <a href="../없는 능력/facts.html">없는 능력</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611317492" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611317492</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역사 강탈 프로토콜+학습 프로토콜+무아 프로토콜+조커 조합이면 어디까지 간파하고 모사해오는 게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조커가 껴 있으니까 머리가 아프네. 흠..........
+
+글쎄요. 이건 쵸붕이의 상상에 맡겨도 될 것 같습니다. 다만 이 능력의 구성을 보자면, 익힐 수 있는 걸 익힌다에 가깝지, 없는 능력을 만들어 주는 게 아니란 말이죠. 그렇다면 본인에게 없는 능력을 쓰는 것은 못 익히거나, 익히더라도 의미가 없다고 볼 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력 조합의 간파 및 모사 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../이능/facts.html">이능</a>, <a href="../해석/facts.html">해석</a>, <a href="../파훼/facts.html">파훼</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../2.0/facts.html">2.0</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611794277" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611794277</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 조커가 자신이 사용할 수 없는 이능이라도 해석하는 건 가능할까요? 오토마톤으로 해석된 상대 이능을 파훼하는 이능을 설계해보고 있어서 그렇습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네 된다고 하죠. 사실 조커는 아주 슬픈 히스토리가 있는데.............
+제작자도 선에 대해서 감을 못 잡아서, 그냥 일단 딱 봐도 안 되는 것 빼고 된다고 하고 그냥 2.0에 리메이크하기로 했음.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커의 이능 해석 가능성에 대한 질문입니다. 오토마톤 이능 파훼 이능 설계와 조커의 배경 이야기가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../강화/facts.html">강화</a>, <a href="../오러/facts.html">오러</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../이능/facts.html">이능</a>, <a href="../성장능력/facts.html">성장능력</a>, <a href="../카피/facts.html">카피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_620234383" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_620234383</a></div>
+      <div class="meta-line">날짜: 2024년 11월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 조커 찍으면, 오러의 운용법이나 무기술을 카피해서 이능을 빠르게 강해지는 성장능력으로 이용할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 수 있습니다. 일단은?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 각성을 통한 이능 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능거부/facts.html">이능거부</a>, <a href="../동력원/facts.html">동력원</a>, <a href="../능력 카피/facts.html">능력 카피</a>, <a href="../공격/facts.html">공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622089143" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622089143</a></div>
+      <div class="meta-line">날짜: 2024년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오토마톤 이능거부+조커면
+
+마력 대신 동력원을 매개로 상대 이능 카피해서 공격하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 그건 안 된다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../부활/facts.html">부활</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../부여능력/facts.html">부여능력</a>, <a href="../개연성 부여/facts.html">개연성 부여</a>, <a href="../마수/facts.html">마수</a>, <a href="../기술 카피/facts.html">기술 카피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623326937" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623326937</a></div>
+      <div class="meta-line">날짜: 2024년 12월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 초월급 마수 부여능력으로 개연성도 부여 가능?
+
+완전각성 열화판으로 죽을것같으면 한번 부활하는 초월급 마수들이라던가, 조커 부여해서 서툴게나마 상대 기술 카피하는 마수들이라던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금 사과의 획득 방식, 효능, 정령술을 이용한 마수 양산 및 개연성 부여, 마수화의 부작용, 폴리모프 외형에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../완전 기억 능력/facts.html">완전 기억 능력</a>, <a href="../조커/facts.html">조커</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법 수식/facts.html">마법 수식</a>, <a href="../체화/facts.html">체화</a>, <a href="../근의 공식/facts.html">근의 공식</a>, <a href="../이해/facts.html">이해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 설정집으로 마법 공부도 할 수 있고, 조커는 원리를 이해한 기술을 카피할 수 있는데
+
+그러면 수학 수식인 마법의 수식을 설정집으로 찾아서 머리에 집어넣고, 완전기억능력으로 외우고, 조커로 아직 체화하지 못한 마법을 쓰는 식의 활용 가능? 9서클 찍었다는 가정 하에</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 오. 좋은 접근입니다. 근데 완전 기억 능력은 외우는 거지, 이해하는 거랑 상관 없습니다.
+근의 공식을 완벽히 외운다고 중등 수준의 방정식을 모두 풀 수 있는 게 아니죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집, 완전기억능력, 조커를 조합하여 체화하지 않은 마법을 사용하는 메커니즘에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마법/facts.html">마법</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../체화/facts.html">체화</a>, <a href="../이해/facts.html">이해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 수식을 봐도 일단 머릿속에 있어야 조커로 쓸 수 있을까 싶어서 말했던건데... 일단 가능하다는? 대신 완전히 이해한게 아니라 체화한 마법보다는 위력이 약함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 조커로 마법의 경험치와 숙련도를 올리는 건 좋은 생각입니다만,
+마법은 학문이라 어차피 이해하고 있지 않다면 의미가 없을 겁니다.
+대신 이미 쓸 수만 있는 마법을 이렇게 숙련한다면 굉장히 빠르게 능숙해질 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용해 마법 수식을 복제하여 사용할 때의 위력과 체화 과정에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../설정집/facts.html">설정집</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../마법 숙련도/facts.html">마법 숙련도</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 일단 조커+설정집으로 초월마법을 쓰고, 마법 공부는 공부대로 계속 하면 되겠네...
+
+마법 숙련도가 높아지면 위력이 높아지거나 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞습니다. 숙련도나 요령 같은 게 있기 마련이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커와 설정집을 이용해 초월마법을 사용하면서 동시에 마법 공부를 병행하는 효율과 숙련도에 따른 위력 변화에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 카피하는 마법도 신성마법으로 쓸 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 그냥 신성 마법을 쓸 수 있고, 마법도 쓸 수 있으면 신성 마법을 쓸 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커로 카피한 마법을 신성 마법의 형태로 사용할 수 있는지에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../카피/facts.html">카피</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../위력/facts.html">위력</a>, <a href="../쿨타임/facts.html">쿨타임</a>, <a href="../선딜/facts.html">선딜</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 마법 카피하려면 카피한 마법의 하위마법은 다 알고 있어야함?
+
+아니면 그런거 없이 그냥?
+
+조커로 이런 카피마법 쓰려면 쿨타임이나 선딜 필요?
+
+아니면 캐스팅 시간이나 영창같은것도 스킵하고 결과값만 가져옴?
+
+조커로 카피한 마법은 기본적인 위력만 나옴? 아니면 마력 스탯에 맞는 위력 그대로? 그러니까, 조커로 카피하면 그 마법을 쓸 수 있는 마법사들 중 최약체 위력으로 시전됨, 작가의 마력 스탯으로 낼 수 있는 위력으로 시전됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음...........아유. 제대로 안 정해진 선택지로 답변하려니 머리가 터질 것 같다......
+
+쵸붕이 마음에 맡기죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용한 마법 카피의 상세 메커니즘(하위 마법 필요 여부, 캐스팅 스킵, 위력 결정 방식 등)에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../매력/facts.html">매력</a>, <a href="../약화/facts.html">약화</a>, <a href="../배트맨/facts.html">배트맨</a>, <a href="../선한 행동/facts.html">선한 행동</a>, <a href="../악한 행동/facts.html">악한 행동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631276316" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631276316</a></div>
+      <div class="meta-line">날짜: 2024년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>백과 흑 약화 2번 넣으면 어떻게 되나요?
+(일정 규모 이상) 선한 행동은 무조건 멋있는 것, (일정 규모 이상) 악한 행동은 무조건 멋없는 것, 같은 식으로 생각하면서 배트맨 영화의 조커가 되게 멋없는 캐릭터라고 생각하게 되는 식도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도면 충분합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 백과 흑 약화 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../내공/facts.html">내공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632116142" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632116142</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아 맞다, 조커. 조커로!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아아. 조커도 재료는 필요합니다 쵸붕!
+설명을 보면 내공이 필요하다고 할 거임......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용한 흑마법 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../서클/facts.html">서클</a>, <a href="../위계/facts.html">위계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636660592" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636660592</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13.숨겨진 개연성[조커]는 마력만 있다면 마력 제어력과 서클/위계를 무시하고 사용할 수 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성[조커]가 마력 제어력과 위계를 무시하고 사용 가능한지에 대한 질문</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../진 흑막/facts.html">진 흑막</a>, <a href="../조커/facts.html">조커</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../간지폭풍/facts.html">간지폭풍</a>, <a href="../관심/facts.html">관심</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113674" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113674</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 들고 있으면 증오가 관심을 보인다는데, 아일란도 숨겨진 개연성에 관심을 보이나요? 삶이라던가, 진 흑막이라던가, 조커라던가, 간지폭풍 같은 것들.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>관심은 몰라도 확실히 본다면 신기하게 보기는 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 숨겨진 개연성에 보이는 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../공령/facts.html">공령</a>, <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마나/facts.html">마나</a>, <a href="../내공/facts.html">내공</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../마법/facts.html">마법</a>, <a href="../컨트롤/facts.html">컨트롤</a>, <a href="../이능/facts.html">이능</a>, <a href="../서클/facts.html">서클</a>, <a href="../작가 설정/facts.html">작가 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653474781" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653474781</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 연재에 나온 것 같은 공령을 활용한 콤보가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 공령은 내공 무한이라 마나 무한은 아님
+
+2. 메테오폴 캐스팅하면서 다른마법 캐스팅은 증오도 못하는데 메테오폴 60개 동시 캐스팅을 마법사가 아닌 작가는 불가능
+
+3. 서클도 없음. 조커는 이능의 재료-마법이면 마나와 서클이 필요함. 이게 되려면 내공을 마나로 바꾸는 능력이 필요하고, 그 전에 서클도 있어야하는거로 아는데... 이건 확실하진 않음. 애초에 현재 조커가 좀 애매해서...
+
+4. 공령은 내공 총량만 무한이지 컨트롤 능력은 별개. 이건 메테오폴 60개 멀티플 캐스팅 + 마법 대기까지 하는건데, 마력 Ex로 아는데 이정도 컨트롤로는 불가능
+
+5. 그리고 조커는 한번에 하나만 카피되는데 이건 멀티플 캐스팅 + 메테오폴까지 2개를 카피함
+
+내가 아는건 이정도인데, 쵸작자 설정에 어긋나거나 하는게 있을 수 있음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공령과 관련된 콤보 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../마법 빌드/facts.html">마법 빌드</a>, <a href="../마법 개량/facts.html">마법 개량</a>, <a href="../마법 습득/facts.html">마법 습득</a>, <a href="../원리 이해/facts.html">원리 이해</a>, <a href="../마법 초월자/facts.html">마법 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653474781" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653474781</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 조커가, 무공도 쓸 수는 있는데 심상이 없으니 허약한 빈껍데기가 나갈거랬던거로 기억함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조커에 마법빌드가 확실히 좋은게
+
+마법 계열 초월기는, 결국 개량이거나 융화거나 그런거라, 결국은 마법이고
+
+마법은 타인이 마법창조로 만든 오리지널 마법이나 개량마법도 결국 마법이라 배울 수가 있음
+
+그리고 조커는 원리를 이해하면 따라할 수 있고
+
+즉 조커 + 마법빌드면, 역대 모든 마법초월자들의 초월기를 따라할 수가 있고
+
+즉 초월기를 한개가 아니라 수십 수백 수천개도 가질 수 있음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커의 무공 사용에 대한 언급과 마법 빌드의 장점에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마법 빌드/facts.html">마법 빌드</a>, <a href="../해석/facts.html">해석</a>, <a href="../goat/facts.html">goat</a>, <a href="../joat/facts.html">joat</a>, <a href="../연재/facts.html">연재</a>, <a href="../스포일러/facts.html">스포일러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653474781" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653474781</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해석 하나에 goat와 joat를 오가는 개연성... 역시 조커 제대로 써먹으려면 마법빌드 뿐이야...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건...........쵸끼야아아아아아앗 이거 봐야 하는데......너무 보고 싶은데..................
+보면 스포당할 것 같아서 못 보겠음..........그리고 연재니까 일단 되는 걸로 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커의 활용에 대한 의견과 연재에 대한 기대감입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../작가/facts.html">작가</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../2.0/facts.html">2.0</a>, <a href="../현생/facts.html">현생</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653474781" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653474781</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 쵸작자야... 분명 빌드글은 다 봐준다고 하지 않았니...? 언제 2.0 때문에 조커가 &quot;정상화&quot;될지 몰라 달려온 쵸붕이를 속인거니...?
+
+농담이고! 항상 응원합니다! 2.0을 기다리며 두근두근...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 현생이 너무 바쁜 걸 어떻게 할 수가 없어서......쵸흑흑 쵸흑흑...............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸작자에게 빌드글 확인을 요청하고 2.0 업데이트를 기다리는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../조커/facts.html">조커</a>, <a href="../취조관/facts.html">취조관</a>, <a href="../영명형결/facts.html">영명형결</a>, <a href="../연기/facts.html">연기</a>, <a href="../신재 초월자/facts.html">신재 초월자</a>, <a href="../능력 모방/facts.html">능력 모방</a>, <a href="../외형 모방/facts.html">외형 모방</a>, <a href="../성격 모방/facts.html">성격 모방</a>, <a href="../주화입마/facts.html">주화입마</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776660749" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776660749</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쇼거스 +영명형결 한우물+ 최고의 독자+조커+취조관+연기 신재 초월자로 상대의 공격뿐만 아니라 외형,성격까지 모방해서 싸우는건 영명형결의 방향성에 알맞은 전투법일까요?
+......조금만 잘못하면 주화입마 걸리고 영혼 바사삭되기 딱 좋은 조합이긴 하지만!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알맞다는 기준은 없습니다만, 좋은 조합입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영명형결과 다른 능력들의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../정공/facts.html">정공</a>, <a href="../심라만싱/facts.html">심라만싱</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../능력/facts.html">능력</a>, <a href="../비급서/facts.html">비급서</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782659914" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782659914</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정공의 심상을 가진 작가가 조커 + 심라만싱의 비급서로 마라역천공을 익히는건 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어렵죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마라역천공 습득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../마공/facts.html">마공</a>, <a href="../심상/facts.html">심상</a>, <a href="../무공/facts.html">무공</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../내공/facts.html">내공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782659914" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782659914</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 조커로 마라역천공 사용 가능시 마공에는 어떤 심상을 담는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무공은 이론이 아닙니다. 깨달음이죠. 사실 깨달음과 내공이 없으면 조커로 무공을 복사해봤자 그냥 의미가 없슴.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커로 마라역천공을 사용할 때 마공에 담아야 할 심상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../조커/facts.html">조커</a>, <a href="../초대 천마/facts.html">초대 천마</a>, <a href="../무공 모방/facts.html">무공 모방</a>, <a href="../심상/facts.html">심상</a>, <a href="../비급서/facts.html">비급서</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782659914" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782659914</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 비급서를 통해서 조커로 모방하는게 불가능하다면 기연 선택지를 골라 초대 천마의 인생을 보는 것으로 그 무공에 담긴 심상까지 모방할 수 있나요? 그렇다면 기연을 몇번 선택하는게 좋을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....아직은 열려 있는데, 일단 남자입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기연 선택지를 통해 초대 천마의 무공 심상을 모방하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../개인 아공간/facts.html">개인 아공간</a>, <a href="../물건 훔치기/facts.html">물건 훔치기</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_786939368" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_786939368</a></div>
+      <div class="meta-line">날짜: 2025년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 개인 아공간 몰래 열어서 물건 훔치는 게 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에이 그건 안 되죠.......근데 뭔가를 덧붙이면 될지도</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../조커/facts.html">조커</a>, <a href="../최고의 독자/facts.html">최고의 독자</a>, <a href="../이해력 강화/facts.html">이해력 강화</a>, <a href="../무공/facts.html">무공</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../영명형결/facts.html">영명형결</a>, <a href="../반동/facts.html">반동</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../신체/facts.html">신체</a>, <a href="../무공 카피/facts.html">무공 카피</a>, <a href="../에너지 보존 법칙/facts.html">에너지 보존 법칙</a>, <a href="../운명의 존재/facts.html">운명의 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_820319392" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_820319392</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 태극지체, 화안금정, 조커, 최고의 독자 +@(이해력 강화 등)을 다 갖춘 무공 초월자는 스텟과 신체의 부족함이 없다면 영명형결로 모든 종류의 무공을 카피해도 반동이 없을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 반동은 무조건 있습니다. 적어지는 문제죠. 없는 힘을 그대로 복사 창조하는 수준의 능력이라.....애초에 반동이 없으면 그냥 에너지 보존 법칙 무시하는 운명의 존재 수준이군아. 다 복사해서 무한히 반복으로 쓸 수 있을 테니</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 능력과 영명형결 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../설정집/facts.html">설정집</a>, <a href="../조커/facts.html">조커</a>, <a href="../서클 체계/facts.html">서클 체계</a>, <a href="../눈의 수호자/facts.html">눈의 수호자</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../마법 학습/facts.html">마법 학습</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_823383975" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_823383975</a></div>
+      <div class="meta-line">날짜: 2025년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 근원 마법이 서클 체계 이전의 마법 사용법인데 그러면 눈의 수호자 같이 서클 체계 이전의 마법 초월자들의 초월 마법을 설정집+조커를 통해 학습하고 근원 마법으로 사용할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>머 되지 않으려나.....열린 부분이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 근원 마법과 초월 마법 학습 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../복제/facts.html">복제</a>, <a href="../기술/facts.html">기술</a>, <a href="../마법/facts.html">마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../설계 이슈/facts.html">설계 이슈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_840109173" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_840109173</a></div>
+      <div class="meta-line">날짜: 2026년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 조커로 복제 가능한건 육체적인 기술 뿐인가요? 아니면 마법이나 성법 같은 것도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 그 선택지는 설계 이슈가 있어서 밸런스를 논하기가 어려워졌군아
+지금으로썬 그냥 해석상에 맡기도록 하겠읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력의 복제 가능 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법/facts.html">마법</a>, <a href="../밸런스/facts.html">밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_840109173" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_840109173</a></div>
+      <div class="meta-line">날짜: 2026년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 만약 마법적인 것도 가능하다면 흑마법을 익히고 조커로 성법을 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 그 선택지는 설계 이슈가 있어서 밸런스를 논하기가 어려워졌군아
+지금으로썬 그냥 해석상에 맡기도록 하겠읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력의 복제 가능 범위에 대한 후속 질문입니다. 앞선 질문에 대한 답변과 함께 묶였습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../조커/facts.html">조커</a>, <a href="../검술/facts.html">검술</a>, <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../교수/facts.html">교수</a>, <a href="../역사강탈 프로토콜/facts.html">역사강탈 프로토콜</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_853907493" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_853907493</a></div>
+      <div class="meta-line">날짜: 2026년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신비 거부 오토마톤이 역사강탈 프로토콜 + 타고난 제자 + 조커로 온갖 검술을 습득하여 오러는 없지만 검술의 천재가 된다면 문라이트 아카데미아에 검술 교수로 들어가는 게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비 거부 오토마톤의 문라이트 아카데미아 검술 교수 임용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../눈폭풍 베기/facts.html">눈폭풍 베기</a>, <a href="../바바 야가/facts.html">바바 야가</a>, <a href="../능력 모방/facts.html">능력 모방</a>, <a href="../기술 이해/facts.html">기술 이해</a>, <a href="../이능 조합/facts.html">이능 조합</a>, <a href="../신비 거부 오토마톤/facts.html">신비 거부 오토마톤</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../냉각기/facts.html">냉각기</a>, <a href="../육체 개조/facts.html">육체 개조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_855165303" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_855165303</a></div>
+      <div class="meta-line">날짜: 2026년 02월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커 선택지는 능력이 받쳐주는 만큼 원리를 이해한 기술을 모방할 수 있는데 그러면 이해한 기술을 자신의 이능에 맞게 조합해 모방하는 것도 가능할까요?
+
+예를 들자면, 신비 거부 오토마톤이 눈폭풍 베기를 모방해 초월 강화한 냉각기로 발생시킨 냉기를 전용 개조했고 수렴과 응축의 힘이 있는 바바 야가에 담아 날리는 눈폭풍 베기 ver. 육체 개조.
+
+같은 거 라던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕이가 말한 건 되는데, 말한 예시는 다른 느낌입니다. 원리를 이해한 거랑 별개로 원리나 근본이 다를 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 선택지를 통한 기술 모방 및 조합 가능성에 대한 질문입니다. 구체적인 예시를 들어 설명하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../네크로 라이프/facts.html">네크로 라이프</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../오러/facts.html">오러</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../마력 사용 불가/facts.html">마력 사용 불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861144784" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861144784</a></div>
+      <div class="meta-line">날짜: 2026년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭔가 괜찮은 조합인 듯 하여 묻는 조합 질문! 조커로 오러 기술을 복사했는데 본인이 오러를 못 쓰는 몸이면 네크로 라이프로 휘하 언데드의 몸을 잠시 빌려서 오러 기술을 쓰는 거 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 수 있죠잇</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 기술 복사 및 네크로 라이프 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-62">
+    <div class="pair-header">
+      <span class="pair-num">QnA 62</span>
+      <div class="tags">태그: <a href="../검은 상아/facts.html">검은 상아</a>, <a href="../아크메이지/facts.html">아크메이지</a>, <a href="../조커/facts.html">조커</a>, <a href="../종잡을 수 없는 존재/facts.html">종잡을 수 없는 존재</a>, <a href="../증오/facts.html">증오</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../천사소녀 네티/facts.html">천사소녀 네티</a>, <a href="../앱솔루트 프로텍션 스트롤/facts.html">앱솔루트 프로텍션 스트롤</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../번개구이 도마뱀/facts.html">번개구이 도마뱀</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../버프/facts.html">버프</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711709914" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711709914</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여기서 천사소녀 네티 메타로 검은 상아만 훔치면 앱솔루트 프로텍션 스트롤이 있어도 확실하게 잡을 수 있을 거 같아서 무리 좀 했음 아크메이지 미션 달성하려면 정령술 안쓰고 잡아야 하니까 2번 빌드에서 최종 페이즈 120% 버프에 라미엘 0.02초 일시현현+조커+종잡을 수 없는 존재로 허를 찌르면 더하면 증오를 번개구이 도마뱀으로 만들?수 있지 않을?까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241217sac/d05ee4511d7e53ba30360443ac8d5d760cc854aaaa1b3b0b607002f9f4bf69dc.png?expires=1777597200&amp;key=9Ih5H3vkAMaRj_wDzVoakQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천사소녀 네티 메타를 활용하여 증오를 잡는 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-63">
+    <div class="pair-header">
+      <span class="pair-num">QnA 63</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../기술 지정/facts.html">기술 지정</a>, <a href="../오러 초월자/facts.html">오러 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721018235" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721018235</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 조커로, 초식을 알고만 있고 무기술 역량은 없어서 제대로 못쓰는 무기술을 지정해서, 완벽하게 마스터한 것처럼 쓸 수 있음?
+
+조커로 무기술 지정해서 일시적으로 오러 초월자급 무기술 쓰기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. &#x27;기술&#x27; 지정입니다. 너무 범위가 넓음....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력으로 무기술을 지정하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-64">
+    <div class="pair-header">
+      <span class="pair-num">QnA 64</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../숨특/facts.html">숨특</a>, <a href="../복제 슬롯/facts.html">복제 슬롯</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../쿨타임/facts.html">쿨타임</a>, <a href="../사기/facts.html">사기</a>, <a href="../밸런스/facts.html">밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721115609" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721115609</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>갑자기 엄청난 의문이 들었는데, 숨특 조커의 복제 슬롯은 하나지만 다시 갈아끼울 수는 있잖아요?
+그렇다면 이론상 이해한 초월마법들을 매초마다 갈아끼우며 번갈아 쓸 수도 있는 건데, 이건 너무 사기 같아서 쿨타임 같은 게 있다고 봐야할까요? 있다면 어느정도로 해줘야할지...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 조커가 사실 좀 잘못 만든 개연성이란 말이죠.........그래니 원하는 대로 해도 좋읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨특 조커의 복제 슬롯과 초월마법 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-65">
+    <div class="pair-header">
+      <span class="pair-num">QnA 65</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../설정집/facts.html">설정집</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../초월기도/facts.html">초월기도</a>, <a href="../필살기/facts.html">필살기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_737455181" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_737455181</a></div>
+      <div class="meta-line">날짜: 2025년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 설정집으로 과거 초월자들의 초월기도 검색이 가능할까요? 필살기모음집감상 못 참지 조커로 배껴야지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과거 초월자들의 초월기 검색 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-66">
+    <div class="pair-header">
+      <span class="pair-num">QnA 66</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../베끼기/facts.html">베끼기</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557937430" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557937430</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 숨겨진 개연성의 조커로 초월기를 베끼는거 가능하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 원리를 거의 완전히 파악하고, 이를 재현할 능력이 있다면 당연히 가능합니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-67">
+    <div class="pair-header">
+      <span class="pair-num">QnA 67</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../모방/facts.html">모방</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 숨겨진 개연성 장점 - 조커은 한 번에 하나만 가능할 뿐 딱히 다른 제한없이 몇 번이고 모방 가능하죠 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력의 사용 횟수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-68">
+    <div class="pair-header">
+      <span class="pair-num">QnA 68</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../기술 복사/facts.html">기술 복사</a>, <a href="../무술 복사/facts.html">무술 복사</a>, <a href="../특성 복사/facts.html">특성 복사</a>, <a href="../지식 로드/facts.html">지식 로드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 저 너머의 가능성으로 지식만 로드하고 조커로 모방 가능하죠 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 네! 그걸 구현할 능력이 있다면 가능하죠.
+다만 조커는 타인의 능력을 통채로 복사하는 게 아니라, 기술이나 무술 같은 것 하나를 복사하는 겁니다.
+아예 특성을 복사할 수도 있긴 하고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력으로 지식 로드 후 모방 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-69">
+    <div class="pair-header">
+      <span class="pair-num">QnA 69</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../모방/facts.html">모방</a>, <a href="../모방 슬롯/facts.html">모방 슬롯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.아 조커가 한 번에 하나 모방한다는게 모방 슬롯이 1개고 다른 것을 모방하면 이전에 모방한 것을 버려야하는 식인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네. 그런 느낌으로 이해하시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력의 모방 슬롯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-70">
+    <div class="pair-header">
+      <span class="pair-num">QnA 70</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../모방/facts.html">모방</a>, <a href="../기술/facts.html">기술</a>, <a href="../체화/facts.html">체화</a>, <a href="../경험/facts.html">경험</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560833005" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560833005</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커로 모방한 기술을 연습해서 체화하는데 성공하면 다른걸 모방하더라도 어느정도는 남게되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 경험 정도는 좋게 남을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커의 기술 모방 및 체화 후 다른 기술 모방 시 잔존 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-71">
+    <div class="pair-header">
+      <span class="pair-num">QnA 71</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../제약/facts.html">제약</a>, <a href="../복사/facts.html">복사</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561377088" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561377088</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 조커는 스탯과 상관이 없이 베낀는게 가능한거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네! 복사 자체는 아무 제약이 없습니다. 물론 원리 정도는 알아야 하지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력의 복제 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-72">
+    <div class="pair-header">
+      <span class="pair-num">QnA 72</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마공의 영명형결/facts.html">마공의 영명형결</a>, <a href="../능력/facts.html">능력</a>, <a href="../고점/facts.html">고점</a>, <a href="../복제/facts.html">복제</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561377088" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561377088</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 마공의 영명형결과 조커 어느쪽이 고점이 더 높을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 조건을 무시하고 일단 복제가 가능한 건 조커.
+복제 했을 때 더 잘 다룰 수 있는 건 영명형결입니다! 애초에 후자는 일회성이긴 해도 뭐든 복제가 가능하니 전투적으로는 아마 후자가 높겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영명형결과 조커 능력의 고점 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-73">
+    <div class="pair-header">
+      <span class="pair-num">QnA 73</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../정신/facts.html">정신</a>, <a href="../조커/facts.html">조커</a>, <a href="../능력/facts.html">능력</a>, <a href="../연재/facts.html">연재</a>, <a href="../창작/facts.html">창작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562781579" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562781579</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>광기를 두번 정도 약화시키면 조커 같은 광기에서
+하루에 3개의 작품을 각각 3편씩 매일 연재하는 느낌의 광기로 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저는 후자가 조커보다 더 무서울 것 같은데요.....?
+
+그냥 인터넷에 떠도는 &#x27;가짜 광기&#x27;가 될 것 같습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 광기 능력의 약화 정도에 따른 효과 변화에 대한 질문입니다. 조커의 광기와 작품 연재 광기를 비교하여 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-74">
+    <div class="pair-header">
+      <span class="pair-num">QnA 74</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../조커/facts.html">조커</a>, <a href="../예민/facts.html">예민</a>, <a href="../과거/facts.html">과거</a>, <a href="../할로윈/facts.html">할로윈</a>, <a href="../위험도/facts.html">위험도</a>, <a href="../난폭/facts.html">난폭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563723322" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563723322</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 과거에 비해서 얼마나 위험도가 줄어든건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>과거는 15일에 한 번씩 정신머리가 조커+할로윈이 되었지만, 요즘은 난폭해지고 예민해지는 것에 그칩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라이칸슬로프의 위험도 변화에 대한 질문입니다. 과거와 현재를 비교합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-75">
+    <div class="pair-header">
+      <span class="pair-num">QnA 75</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../눈폭풍 베기/facts.html">눈폭풍 베기</a>, <a href="../숨겨진 개연성 장점/facts.html">숨겨진 개연성 장점</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../기술/facts.html">기술</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../오러/facts.html">오러</a>, <a href="../냉기/facts.html">냉기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564134675" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564134675</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 장점 조커는 초능력의 경우 그냥 초능력 자체를 베껴버리나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에헤이 아니죠......
+
+기술입니다. 복사 초능력이 아니라요.
+
+아일란의 초월기 눈폭풍 베기, 같은 걸 가져오는 거죠.
+물론 이를 제대로 쓰려면 아일란과 같은 신체 능력, 오러의 밀도와 양, 냉기를 다룰 힘이 있어야 하겠지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 장점 조커의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-76">
+    <div class="pair-header">
+      <span class="pair-num">QnA 76</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../조커/facts.html">조커</a>, <a href="../웨폰 마스터/facts.html">웨폰 마스터</a>, <a href="../유사 웨폰 마스터/facts.html">유사 웨폰 마스터</a>, <a href="../캐릭터 작성/facts.html">캐릭터 작성</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569803182" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569803182</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 안찍으면 안되는건줄 알고 조커로 우회해서 유사 웨폰 마스터 캐릭터 작성 중이었는데 굳이 그럴 필요는 없었군요..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 웨폰 마스터 캐릭터 작성과 관련된 질문입니다. 초월 스킬의 필요성에 대한 오해를 풀고 있습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

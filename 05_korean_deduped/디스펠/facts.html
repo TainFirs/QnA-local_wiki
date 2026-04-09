@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>디스펠</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>디스펠</h1>
+
+<div class="total">총 QnA 수: 26</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../마력/facts.html">마력</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법/facts.html">마법</a>, <a href="../물질계/facts.html">물질계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581271206" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581271206</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.인벤토리는 시간이 정지되있잖습니까..?그러면 사수를 담았을 때 마법을 유지하지 않아도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그 경우에는 그냥 연결이 끊겨서 디스펠될 겁니다. 계속 마력을 공급하고 실시간으로 물질계에 붙잡아둬야 한다는 소리인지라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사수 보관과 마법 유지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../마력/facts.html">마력</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법/facts.html">마법</a>, <a href="../물질계/facts.html">물질계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581271206" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581271206</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.인벤토리는 시간이 정지되있잖습니까..?그러면 사수를 담았을 때 마법을 유지하지 않아도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그 경우에는 그냥 연결이 끊겨서 디스펠될 겁니다. 계속 마력을 공급하고 실시간으로 물질계에 붙잡아둬야 한다는 소리인지라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사수 보관과 마법 유지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../에테르/facts.html">에테르</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../오러 블레이드/facts.html">오러 블레이드</a>, <a href="../멜팅 다운/facts.html">멜팅 다운</a>, <a href="../마법/facts.html">마법</a>, <a href="../오러/facts.html">오러</a>, <a href="../신체강화/facts.html">신체강화</a>, <a href="../이능/facts.html">이능</a>, <a href="../아스트랄 밴/facts.html">아스트랄 밴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581588179" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581588179</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 마법 - 에테르는 디스펠이 가능한가요? 생성이 끝나서 오러 대체로 신체강화나 오러 블레이드에 쓰고 있는 에테르도 사라질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 에테르 만드는 걸 막을 수는 있는데, 이미 만들었으면 마법은 끝이고 이후 남은 현상이죠. 멜팅 다운 후에 생긴 열기와 같습니다! 그러나 아스트랄 밴은 몰라도 적어도 디스펠은 아님. 물론 이능임은 같으니 다른 이능 방해에 영향은 받습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에테르 마법의 디스펠 가능성과 에테르 지속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법/facts.html">마법</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../사악한 계획/facts.html">사악한 계획</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601663333" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601663333</a></div>
+      <div class="meta-line">날짜: 2024년 10월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>호오 알겠습니다 히히히 그럼 마법 디스펠 하기가 어려운 이유도 마력장 때문이 아니겠군요 히히히</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>웃는 걸 보니 뭔가 사악한 계획을 짜려는 것이 분명하다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 디스펠의 어려움에 대한 질문에 대한 답변입니다. 앞선 대화에서 마력장에 대한 언급이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../마나/facts.html">마나</a>, <a href="../마나 조작/facts.html">마나 조작</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602659849" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602659849</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.마법사끼리 마나 조작력이 많이 차이나면 디스펠 없이 한쪽이 다른 한쪽의 마나를 조작해 마법시전 자체를 막을수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그게 디스펠이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마나 조작력 차이에 따른 마법 방해 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../구체/facts.html">구체</a>, <a href="../소환/facts.html">소환</a>, <a href="../이능/facts.html">이능</a>, <a href="../랭크_오메가/facts.html">랭크:오메가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602930347" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602930347</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 구체를 여러개 소환할 수도 있고, 뭉쳐서 크게 소환할 수도 있는 식.
+
+추가로 부가 초능으로 이 구체가 스펠 브레이크나 디스펠로 무너진 이능을 소화할 수 있게 해도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 다 됩니다. 다만 현재 대답 기준은 &#x27;랭크:오메가&#x27;라는 것을 명심........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구체의 소환 방식과 스펠 브레이크/디스펠된 이능 소화에 대한 질문입니다. &#x27;랭크:오메가&#x27;라는 이전 언급이 전제되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력 저항/facts.html">마력 저항</a>, <a href="../마력 분해/facts.html">마력 분해</a>, <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603588938" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603588938</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 디스펠이나 스펠 브레이크 같은 상대가 마력을 사용하지 못 하게 하는 초능력이 가능할까?
+1-1. 가능하다면 초능조율로 들어가나?
+1-2. EX 2차 각성 오메가 기준 신체에 닿는 마력만 분해할 수 있다는 제약을 건다면 어느정도 초월자의 마력 까지 분해할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 문제 없습니다!
+1-1. 원리에 따라 다르지만, 그렇다고 보는 게 맞을 듯........
+1-2. 동급까지는 무리 없고, 더 위의 존재라도 가능은 하겠죠.
+물론 분해?가 뭔지는 어감 그대로의 느낌으로 생각했고, 속도와 양은 고려하지 않았습니다!
+그리고 선택지 제약이 아니라 초능력 자체의 제약으로 고려하고 답한 것이니 참조.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 무효화 초능력의 가능성, 초능조율 포함 여부, 그리고 제약 조건 하에서의 마력 분해 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../캔슬/facts.html">캔슬</a>, <a href="../마력/facts.html">마력</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../광휘/facts.html">광휘</a>, <a href="../정신력/facts.html">정신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605517769" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605517769</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신성마법으로 디스펠이나 캔슬 사용하면
+효과가 더 좋나요? 여기다가 성법으로 무효화랑
+부정까지 섞어준다면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좋죠. 다만 캔슬 쓸 정신력으로 그냥 광휘 쓰는 게 더 나음..........
+뭔가 특별한 것이 있지 않는 한?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성마법의 디스펠/캔슬 능력과 다른 마법과의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../감각/facts.html">감각</a>, <a href="../지능/facts.html">지능</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../아스트랄 벤/facts.html">아스트랄 벤</a>, <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../마법 감지/facts.html">마법 감지</a>, <a href="../마법 실력/facts.html">마법 실력</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법 약화/facts.html">마법 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_619601738" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_619601738</a></div>
+      <div class="meta-line">날짜: 2024년 11월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 빛 마법의 환영이나 인비지블을 마력시나 높은 감각, 지능등의 장점 또는 디스펠, 아스트랄 벤, 성법등 마법 자체의 약화로 더 쉽게 감지해낼 수 있나요? 혹은 불가능하다면 빛 마법을 구분하거나 더 정교하게 만드는 데 어떤 방식이 효과적일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇죠. 그리고 빛 마법을 더 잘 쓰고 싶다면 관련 장점과, 무엇보다 마법 실력 그 자체가 제일 중요할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법 감지 및 강화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능 방해/facts.html">이능 방해</a>, <a href="../환영 실체화/facts.html">환영 실체화</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626238188" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626238188</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법은 이능을 방해하는 성질도 지니고 있는데 이러한 이능 방해 특성은 다른 이능의 &#x27;이능 방해&#x27; 기술도 방해하나요?
+예를 들어, 신성 마법으로 사용한 마법은 성법의 이능 방해 성질로 인해 디스펠에 저항하나요?
+
+디스펠 잘 안 먹히는 신성-환영 실체화 같은거 써보고 싶어요...!
+그리고 아냐 귀여워요...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 출력 싸움이 됩니다. 더 밀리는 쪽이 지죠.
+다만 일종의 맞불처럼 성법에 대해선 나름 유효한 대책인 게, 원래가 &#x27;씻어내는&#x27; 것처럼 이능이 사라진다면,
+이 경우는 이쪽이 밀린다고 해도 유형의 힘싸움이 되기 때문에, 저항이나 지체가 가능해집니다.
+
+2. 아냐아냐!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법과 이능 방해 기술 간의 상호 작용, 그리고 디스펠 저항에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../이능/facts.html">이능</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능 방해/facts.html">이능 방해</a>, <a href="../출력 싸움/facts.html">출력 싸움</a>, <a href="../저항/facts.html">저항</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626890798" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626890798</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 &#x27;출력 싸움&#x27;이란 건 다른 이능의 디스펠계 기술에 대해서 성법의 이능 방해를 걸어서 저항할 순 있지만 출력에서 밀리면 진다, 는 느낌인가요?
+아니면 디스펠계 기술에 대해서는 성법의 이능 방해를 걸 순 없고 기술 자체의 출력으로 디스펠을 찍어눌러야 한다, 는 느낌인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자죠. 하지만 후자도 일단 방법이긴 합니다......? 좀 기괴한 대처긴 해도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 이능 방해 특성이 다른 이능의 디스펠계 기술에 어떻게 작용하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../힘싸움/facts.html">힘싸움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628107123" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628107123</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신성마법은 디스펠이 안먹히나요? 아니면 먹히긴 하는데 어느 쪽의 방해가 더 강한지의 힘싸움이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 후자가 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성마법과 디스펠의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../폴리모프 귀걸이/facts.html">폴리모프 귀걸이</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법 해제/facts.html">마법 해제</a>, <a href="../변신/facts.html">변신</a>, <a href="../효과 지속/facts.html">효과 지속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628537607" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628537607</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.폴리모프 귀걸이로 모습을 바꾼 상태에서 폴리모프를 쓰고 누군가가 폴리모프를 디스펠하면 귀걸이 효과는 남는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 그렇게 쓰는 것 자체가 불가능합니다. 한 번에 하나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폴리모프 귀걸이와 폴리모프 마법을 동시에 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../귀걸이/facts.html">귀걸이</a>, <a href="../효과/facts.html">효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628537607" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628537607</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.귀걸이효과도 디스펠 ㄱㄴ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 가능하긴 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폴리모프 귀걸이 효과를 디스펠할 수 있는지에 대한 짧은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../간섭력/facts.html">간섭력</a>, <a href="../마법/facts.html">마법</a>, <a href="../제어권/facts.html">제어권</a>, <a href="../제어권 싸움/facts.html">제어권 싸움</a>, <a href="../이능/facts.html">이능</a>, <a href="../정신 조작/facts.html">정신 조작</a>, <a href="../마법 강탈/facts.html">마법 강탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650760172" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650760172</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그리고 소위 간섭력 싸움에 관해서 간섭력이 구체적으로 뭘 말하는거야?
+
+   서로의 마력장이 충돌하는 상황에서 어느쪽의 지배력이 더 강한지 다투는건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 동어 사용이 많아서 헷갈릴만한 부분이군요. 간섭력이 상황에 따라 의미하는 바가 다르거든요. 
+
+기본적으로 간섭은 말 그대로 상대에게 간섭하는 것을 의미합니다. 정신 조작, 디스펠, 이능으로 영향을 주는 것 등등.
+이 경우에서 간섭은 일방적인 겁니다. A가 B에게 간섭을 하려고 하는 것이고, 이 과정에서 방어-공격 간의 싸움이 일어나는 거죠.
+
+또 하나는 제어권 싸움을 표현하는 건데, 한 번쯤 보셨을 만한 이런 상황을 말하는 겁니다.
+A와 B 둘 다 강력한 마법사다 -&gt; A가 마법으로 거대한 불을 일으켜서 B를 공격한다 -&gt; B는 상대의 마법에 &#x27;간섭&#x27;하여 불의 일부를 자신이 다룬다(쉽게 말해서 마법 강탈 시도. 다른 이능에도 적용될 수 있음) -&gt; 이 과정에서 간섭력은 양방향적인 겁니다. 쵸작자가 이와 같은 맥락의 상황을 제어권 싸움이라고 표현하는데, 가끔 이걸 간섭력 싸움이라고도 함. 사실 이건 어감이 비슷할 뿐 제대로 된 표현은 제어권 싸움이 맞음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 간섭력의 정의에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마법(물리)/facts.html">마법(물리)</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법 저항/facts.html">마법 저항</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_820319392" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_820319392</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신체적 장점:마법(물리) 로 마법을 사용하면 
+디스펠이나 , 스펠 브레이크, 성법의 효과가 안먹히나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 좀 덜 먹힌다고 보는 게 맞겠군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법(물리) 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법/facts.html">마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법 저항/facts.html">마법 저항</a>, <a href="../상성/facts.html">상성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709833135" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709833135</a></div>
+      <div class="meta-line">날짜: 2025년 05월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법사용 능력에 디스펠 저항있어도 성법에 녹아내리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 예전답변 생각해보면 마법 자체가 성법에 상성상 약하지 않은 거 같던데</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법과 성법의 상성 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법/facts.html">마법</a>, <a href="../원소공격/facts.html">원소공격</a>, <a href="../마법 저항/facts.html">마법 저항</a>, <a href="../역량 싸움/facts.html">역량 싸움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709833135" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709833135</a></div>
+      <div class="meta-line">날짜: 2025년 05월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법에 가장 약한게 마법일걸…</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원소공격 같은 건 이미 구현된 원소는 실존해서 성법 갈겨도 안 없어진다는 답변 들은적 있어서... 마법마다 다르겠지만.
+그게 아니더라도 성법을 통한 방해작용 자체가 동급상대면 완전무효화까진 안 가는지라 디스펠저항 없어도 역량싸움일걸 아마</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법과 성법의 상성 관계에 대한 추가 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../성법/facts.html">성법</a>, <a href="../내성/facts.html">내성</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능 파훼/facts.html">이능 파훼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709833135" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709833135</a></div>
+      <div class="meta-line">날짜: 2025년 05월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법이 있으면 한번 제대로 치는걸 못하지 않나해서요
+그래서 디스펠 내성 찍으면 어지간해선 안 녹게되나? 하는것</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>내성이 있으면 말 그대로 내성이 생기는데, 이게 꽤나 클 겁니다.
+어려울 뿐이지 잘 치면 되는 거시다......아예 못 때릴 정도로 이능 파훼가 심하다는 건 상대도 여기에만 주력하고 있다는 거니 공격하기 힘들 것</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디스펠 내성이 성법 공격에 대한 저항력을 높이는 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 원리/facts.html">마법 원리</a>, <a href="../설정글/facts.html">설정글</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_753882268" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_753882268</a></div>
+      <div class="meta-line">날짜: 2025년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>캐스팅과 디스펠의 원리가 궁금해요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>캐스팅의 원리는 설정글 쪽에 제대로 정리된 게 있습니다. 제가 쓴 건 아니고 쵸작자가 예전에 길게 답한 걸 누가 옮겨둔 거니까 그걸 확인하는 게 더 상세하다. 해당 답변을 기준으로 디스펠을 설명해주자면, 상대의 마법에 간섭해서 정확한 특정 부위의 구조를 무너트린다고 보는 게 맞습니다. 이러면 도미노처럼 마법 전체가 붕괴하죠. 그런 겁니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐스팅과 디스펠의 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../삼라만상의 비급서/facts.html">삼라만상의 비급서</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../제로/facts.html">제로</a>, <a href="../무공/facts.html">무공</a>, <a href="../원소 마법/facts.html">원소 마법</a>, <a href="../증오의 원소 마법/facts.html">증오의 원소 마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../피/facts.html">피</a>, <a href="../커스텀/facts.html">커스텀</a>, <a href="../마법 제어력/facts.html">마법 제어력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762328724" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762328724</a></div>
+      <div class="meta-line">날짜: 2025년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 오... 그러면 삼라만상의 비급서 속에는 단전이 있어야 쓸 수 있는 찐퉁 무공도 있을 수 있겠구만!!
+
+2. 화이트 루츠의 최상위급 원소 마법 제어력은 다른 마법사가 쓴 원소 마법을 디스펠하는 것에도 큰 도움이 될까요?
+
+아일란이 전위에서 싸우는 동안 냉기 마법으로 보조하면서 증오의 원소 마법을 디스펠하는 방식으로 보조하면...!
+
+3. 투구게의 피나 푸른색의 피를 가지도록 커스텀한 제로의 피 같은 푸른 피로 혈마법을 쓰면 혈마법도 전체적으로 파래지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음 가능할지도.....................
+
+2. 네 충분히 가능하고도 남습ㅂ니다
+
+3. 뭐어.....그렇게 봐도 좋지 않으려나.......된다고 보죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 삼라만상의 비급서, 화이트 루츠의 마법, 혈마법에 대한 복수 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../앱실론/facts.html">앱실론</a>, <a href="../시그마/facts.html">시그마</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초능력 폭주/facts.html">초능력 폭주</a>, <a href="../마법 디스펠/facts.html">마법 디스펠</a>, <a href="../자까/facts.html">자까</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773569808" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773569808</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>앱실론 초능력자가 정줄 놓고 폭주할 경우, 시그마를 스킵하고 바로 오메가급에 도달한 출력을 낼 수 있다는 건가?
+
+그렇다면 작가의 폭주도 비슷한 상승폭을 보일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그 아이는 자까가 아닌만큼 단점이 없고, 따라서 쵸붕이가 가진 그 폭주가 아닙니다. 초능력 폭주라고 보시면 됩니다. 사실 더 알맞게 보자면 여기에 침잠 비스무리한 게 겹쳤다고 봐도 될 것 같고......쨌든 아니라는 거.
+
+2. 그 디스펠은 마법 디스펠을 겨냥한 거라서 당연히 파훼할 수 있죠. 그거 하나로 막히면 안 된다는 거시야.....그리고 다 없앤다고 하면 그만큼 소모도 큰 거고, 계속 그러기도 어렵습니다. 뭐가 되었든 파훼하거나 대처할 방법은 있으니까 너무 절대적으로 보지 마세오. 오피셜로 보자면 쵸붕이가 경계하는 그 정도가 아님...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 폭주와 마법 디스펠에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../제육감/facts.html">제육감</a>, <a href="../마법/facts.html">마법</a>, <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../환술/facts.html">환술</a>, <a href="../마법 파훼/facts.html">마법 파훼</a>, <a href="../마법 캔슬/facts.html">마법 캔슬</a>, <a href="../마나/facts.html">마나</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../정신계 마법/facts.html">정신계 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566601712" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566601712</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼... 빛 마법 환술을 파훼할 방법은 어떤게 있을까?
+방법이 없다면 얘가 왜 주류 마법이 되지 못한걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가장 좋은 것은 마법의 캔슬과 디스펠, 아예 다른 방법으로 마나 자체를 흐트려트리는 겁니다. 아예 제육감 등의 초월적인 직감을 써도 되고요. 좀 무식하지만 환상 범위 밖으로 그냥 빠르게 나가도 되겠죠.
+
+2. 별다른 공격 마법이 없다는 것이 크고, 무엇보다 익히기가 매우 까다롭습니다. 일단 8서클까지 성장하기도 힘든데, 성장할 수 있는 인재들도 저서클에선 약하니까 다른 이능에 비해 더딜수밖에 없고, 정신계의 일종이라 배척도 받고........어쨌든 여러 여건이 합쳐져 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법 환술 파훼 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../무력화/facts.html">무력화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../환술/facts.html">환술</a>, <a href="../마법/facts.html">마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마나/facts.html">마나</a>, <a href="../스캐닝/facts.html">스캐닝</a>, <a href="../범위 공격/facts.html">범위 공격</a>, <a href="../마법 저항/facts.html">마법 저항</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566601712" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566601712</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 최상위권 초월자 5인은 각자 이런 환술 계열에 어떻게 대처할까? 할 수 있다면 어느 수준까지 대처 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란은 환상을 자를 수 있습니다. 단순 환상은 시간 벌이용 이상의 의미가 없을 테고, 환상 실체화를 잘 이용해야 뭐라도 할 수 있을 거예요. 
+
+증오는......아무리 그래도 마법의 1인자인데 대처법이 다 있죠. 얘는 머리를 좀 굴릴 겁니다. 스캐닝이나 다른 마법을 계속 날려서 얼추 구조를 파악한 뒤에 당하는 척 하다가 기습 타나토포비아를 날리거나, 아예 디스펠 대결, 마나로 밀어버리는 제어권 싸움을 걸 수도 있고 전방위를 대형 공격 마법으로 휩쓸 수도 있을 겁니다.
+
+도로시는 그냥 범위 밖으로 나가거나, 범위 전체를 짓눌러 버릴 겁니다. 그리고 뭐가 환상인지 파악하겠죠.
+
+메타트론은 성법으로 무력화를 시도할 거예요. 질서의 화신 같은 친구니깐요.
+
+프나라는......얘는 걍 무시할 겁니다. 무시하고 죄다 부술듯.......각이 안 잡힌다 싶으면 정령술을 써서 범위기로 갈 테고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 환술 대처 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../디스펠/facts.html">디스펠</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../마법 저항/facts.html">마법 저항</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../마법 구성/facts.html">마법 구성</a>, <a href="../작동 기작/facts.html">작동 기작</a>, <a href="../환상 마법/facts.html">환상 마법</a>, <a href="../파회법/facts.html">파회법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569704199" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569704199</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 지능 S, 빛마법 찍고 작동기작? 마법구성? 같은걸 꼬아서 여러 버전 준비하고 돌려가며 사용하면 디스펠 대책이 될 수 있을까요?
+( A 버전이랑 B버전 환상마법의 파회법을 다르게 해서 디스펠을 지연시킨다던가)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그냥 디스펠 저항을 찍고, 9서클 마법사시라면 디스펠이 문제가 될 일은 없을 겁니다. 그 단계에 간다면 상대의 디스펠 효율이 나락으로 빠져서 하는 게 미약한 손해가 될 정도........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법과 디스펠에 대한 질문입니다. 디스펠 대책으로 마법의 작동기작을 다양화하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../환상/facts.html">환상</a>, <a href="../마법/facts.html">마법</a>, <a href="../전개/facts.html">전개</a>, <a href="../오인/facts.html">오인</a>, <a href="../허공 공격/facts.html">허공 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569704199" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569704199</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 빛마법을 이중으로 전개하서 A 환상이 파괴 되어도 B환상이 남아서 상대를 오인시키는게 가능할까요?
+(상대는 디스팰 했다고 생각하고 공격했지만 사실은 허공에 공격하고 있었다던가)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 안 될 것 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법의 이중 전개와 환상 마법의 지속성에 대한 질문입니다. 디스펠 후에도 환상을 유지하여 상대를 오인시키는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

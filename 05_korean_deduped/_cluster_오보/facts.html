@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">오보  ·  오보 사건</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../작가/facts.html">작가</a>, <a href="../보상/facts.html">보상</a>, <a href="../수배/facts.html">수배</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572321949" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572321949</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 사건 오보에서 하루가 지나서 수배를 정정할 때 해결사 협회는 작가에게 무언가 보상을 할까요? 아니면 입 싹 닫고 모르쇠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엄청 미안해하면서 보상해줄 거예요....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사건 오보 후 수배 정정 시 해결사 협회의 보상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../유하연/facts.html">유하연</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../추격전/facts.html">추격전</a>, <a href="../숨겨주기/facts.html">숨겨주기</a>, <a href="../돕기/facts.html">돕기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581020737" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581020737</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사건에서 오보의 경우 하룻동안 해결사들과 추격전을 해야하는데 만약 작가가 유하연과 친하게 지내는 상태라면 유하연은 어떻게 나오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>숨겨주거나 도와주려고 하겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사건 발생 시 유하연과의 관계에 따른 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../호구/facts.html">호구</a>, <a href="../선인/facts.html">선인</a>, <a href="../오보/facts.html">오보</a>, <a href="../협회/facts.html">협회</a>, <a href="../공신력/facts.html">공신력</a>, <a href="../작가/facts.html">작가</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../행실/facts.html">행실</a>, <a href="../상호구/facts.html">상호구</a>, <a href="../착해빠진 놈/facts.html">착해빠진 놈</a>, <a href="../사건/facts.html">사건</a>, <a href="../정정/facts.html">정정</a>, <a href="../반응/facts.html">반응</a>, <a href="../패닉/facts.html">패닉</a>, <a href="../보상/facts.html">보상</a>, <a href="../덮고 넘어가기/facts.html">덮고 넘어가기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608357953" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608357953</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자인 작가 평소 행실이 대놓고 호구+상호구+선인+착해빠진 놈이었어도 사건 ‘오보’뜨면 이상하게 여기는 사람은 없나요? 정정뜨기 전까지 쟤가 그럴리 없어라는 반응인가요 아님 그게 다 연기였나 사악한놈! 이런 반응인가요? 사건 끝나고 작가가 괜찮으니까 다신 이런일 없게 해달라고 살짝 패닉한 모습으로 튀면 협회에선 그대로 덮고 넘어가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>게임 NPC들이 아니니 당연히 전자의 반응을 보일 수도 있을 것이다! 하지만 이런 사람들도 반신반의하게 할 만큼 협회의 공신력은 뛰어나다는 것을 인지해라! 그리고 협회는 이 일을 그냥 넘어가지 않을 것...........바로 머리 박고 오체투지할 테니 어쩌면 꽤나 달달한 보상을 뜯어낼 수 있을지도 모른다?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 작가의 평소 행실과 사건 발생 시 반응, 그리고 협회의 대처에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../미션/facts.html">미션</a>, <a href="../랜덤/facts.html">랜덤</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../텍스트 추가/facts.html">텍스트 추가</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649037066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649037066</a></div>
+      <div class="meta-line">날짜: 2025년 02월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 미션들은 언제 터질지는 완전 랜덤인가요? 운안좋으면 전이하자마자 오보가 터질수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 랜덤이라기보단 정해두지 않은 것에 가깝습니다. 쵸붕이가 정하면 되죠. 다만 이걸 미룰 수는 있으니....약간 텍스트를 추가해둬야 하겠군요. 어쨌든 자유롭게 생각하셔도 좋습니다. 대략 몇년 내에 일어나면 돼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미션 발생 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../인보케이션 흑법/facts.html">인보케이션 흑법</a>, <a href="../누명/facts.html">누명</a>, <a href="../추격령/facts.html">추격령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653700783" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653700783</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오보 사건 쓰려고 하는데 작가가 인보케이션 흑법+라이칸 숨김이라는게 밝혀진다면 오보가 아니라 죽일 대상인거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기본적으로 오보는 하루 뒤에 풀리는 누명이기 때문에, 그건 누명이 될 수 없어서 일단 안 된다고 보셔도 됩니다. 아니면 이렇게 봐도 되고요. 해당 죄목으로 추격령이 떨어졌는데, 하루 뒤에 오해로 여겨지고 해결되었다! 라든가......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 사건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../추적/facts.html">추적</a>, <a href="../난이도/facts.html">난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814273606" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814273606</a></div>
+      <div class="meta-line">날짜: 2025년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 언데드랑 오보를 같이 고르면 추적 당하면서 언데드인게 아무래도 드러날텐데 그럼 오보(였던 것)이 될까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1일 뒤에 풀리는 건 똑같은데, 난이도가 확 올라가는 건 그럴 수도....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드와 오보 선택 시 추적 가능성, 구울의 피와 살점의 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../수배/facts.html">수배</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../숨김/facts.html">숨김</a>, <a href="../정체/facts.html">정체</a>, <a href="../정보 누수/facts.html">정보 누수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814273606" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814273606</a></div>
+      <div class="meta-line">날짜: 2025년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.오보가 정정되는게 의미없어지지 않냐는 관점에서 여쭤본 겁니다
+기껏 열심히 숨기고 살았는데 오보로 까발려지거나 아예 신규 수배 대상이 되면 많이 억울할 것 같군아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 관점에서라면야.....흠터레스팅. 그럴 수도 있죠.
+
+애초에 언데드임을 잘 숨겨야 하지 않나 싶군아...적어도 외형만으로 들통날 정도면, 오보가 아니더라도 다른 곳에서 들킬 확률이</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보로 신분이 드러나는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../협회/facts.html">협회</a>, <a href="../초월자까아/facts.html">초월자까아</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../수배/facts.html">수배</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862662926" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862662926</a></div>
+      <div class="meta-line">날짜: 2026년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 오보 사건 터졌을때 초월자까아가 저항하다가 해결사들이 결국 초월자까아를 죽여버렸는데 
+협회의 수배가 사실 오보였다는 사실이 밝혀졌을 때,
+도로시, 아일란, 페리, 그리고 협회 최고위층의 반응은 각각 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 그냥 &#x27;ㅈ됐다&#x27;의 향연인 거시야. 그나저나 아일란이나 페리는 딱히 관계 없으니 반응할 게 없다는 거시에요. 특별한 연이 있는지 없는지도 모르겠고.....도로시는 쵸붕이가 웬만큼 표독하게 반응한 게 아니면 죽이거나 할 것 같진 않으니 별 생각 없는 쪽일 확률이 크고..........반대로 도로시가 잘못한 쪽이라면 굉장히 정중하게 사과합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 사건으로 사망한 초월자까아와 관련된 인물들의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../킹반인/facts.html">킹반인</a>, <a href="../협회/facts.html">협회</a>, <a href="../노멀초월자/facts.html">노멀초월자</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../대응/facts.html">대응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862662926" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862662926</a></div>
+      <div class="meta-line">날짜: 2026년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 오보가 정정되었을 때, 오보 피해자가 노멀초월자까일 때랑 킹반인 찍은 초월자까일 때 협회의 대응이 다를까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 굳이 다를 것 같진 않구나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 정정 시 피해자의 신분에 따른 협회의 대응 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../초월자까아가/facts.html">초월자까아가</a>, <a href="../배상/facts.html">배상</a>, <a href="../아냥이인형/facts.html">아냥이인형</a>, <a href="../포교/facts.html">포교</a>, <a href="../협회/facts.html">협회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862662926" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862662926</a></div>
+      <div class="meta-line">날짜: 2026년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 오보 정정 후 초월자까아가 배상받을 때 귀엽고 사랑스러운 아냥이인형 포교를 조건으로 걸면 협회차원에서 대대적인 포교 들어가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5-1. 그 정도야 해주긴 할 텐데 굉장히 의문을 표하며 꽤나 의심할듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 정정 후 배상 조건으로 아냥이 인형 포교를 제안했을 때 협회의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../미식/facts.html">미식</a>, <a href="../오보/facts.html">오보</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../횡령청장/facts.html">횡령청장</a>, <a href="../골드매수각희/facts.html">골드매수각희</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../돌가루/facts.html">돌가루</a>, <a href="../식탁/facts.html">식탁</a>, <a href="../수습/facts.html">수습</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_863540798" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_863540798</a></div>
+      <div class="meta-line">날짜: 2026년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 우연히 그런기분이 들었던 횡령청장님이 자까 밥사주고
+
+우연히 지나가던 도로시가 미식이라고 껴들고
+
+우연히 못보던 초월자를 발견한 골드매수각희가 껴들어서
+
+넷이서 밥 먹으러간 사이 오보 터져서 자까랑 사이좋게 돌가루 뒤집어쓰고 식탁 엎어지면
+
+이거 어케 수습함....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 도로시랑 같이 앉아 있는 거 보는 순간 그 어떤 해결사도 건드리지 않을 거라 아무 일 없을듯,,,</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 횡령청장, 도로시, 골드매수각희와 자까가 함께 식사 중 오보가 터진 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../오보/facts.html">오보</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤의회/facts.html">드래곤의회</a>, <a href="../환생/facts.html">환생</a>, <a href="../로드/facts.html">로드</a>, <a href="../작가/facts.html">작가</a>, <a href="../신성 방사능 브레스/facts.html">신성 방사능 브레스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_869756224" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_869756224</a></div>
+      <div class="meta-line">날짜: 2026년 03월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오보 터져서 작가가 뒈짓했는데 작가가 드래곤의회 소속이고 환생골드드래곤이어서 로드 동생이면 로드가 직접 협회 족치러 가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 줠라 당연하다는 거임.....고질라 마냥 신성 방사능 브레스 쏘는 골드 드래곤이 하늘에서 떨어진다는 거임.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가의 사망과 그가 드래곤의회 소속이었다는 정보에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../작가/facts.html">작가</a>, <a href="../폭발/facts.html">폭발</a>, <a href="../의도/facts.html">의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712820756" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712820756</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. &#x27;오보&#x27; 가 작가에게 최악의 타이밍에 터질거랬는대
+
+
+그럼 작가가 생각하기에 최악일때 터지는거임
+
+객관적으로 볼때 지금 터지면 가장 피해를 크게 입을때 터지는거임?
+
+
+작가가 아일란에게 승화제 설명하고 전달하던 중
+
+오보가 터져서 승화제 먹으려다 박살나서 부들거리는 아일란 생각했는대
+
+이럴수도 있음?
+
+
+그리고 이런일이 일어나면 아일란도 폭발함?
+
+아니면 &#x27;그래도 좋은의도니까...&#x27; 라면서 습격한거 넘어감?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 둘 다 가능하긴 합니다만, 그 정돈 아닐 것.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보의 발동 시점과 아일란에게 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../백도마뱀/facts.html">백도마뱀</a>, <a href="../인연친구/facts.html">인연친구</a>, <a href="../해결사동료/facts.html">해결사동료</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../오보임/facts.html">오보임</a>, <a href="../잘못된 정보/facts.html">잘못된 정보</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616262219" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616262219</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 오보 사건때 무언가가 잘 안풀린 쵸붕이는 아일란/페리/도로시에게 죽어버렸다. 나중에 오보임이 밝혀지고 잘못된 정보로 해명 믿지도 않고 자기손으로 인연친구/해결사동료를 죽여버린걸 알게된 백도마뱀/페리/도로시의 반응</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 반응은 [상상에 맡긴다.]</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../페리/facts.html">페리</a>, <a href="../인연/facts.html">인연</a>, <a href="../포획/facts.html">포획</a>, <a href="../안전하게 제압/facts.html">안전하게 제압</a>, <a href="../사건 종결/facts.html">사건 종결</a>, <a href="../진상 조사/facts.html">진상 조사</a>, <a href="../공과 사/facts.html">공과 사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654080614" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654080614</a></div>
+      <div class="meta-line">날짜: 2025년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오보 사건에서, 페리는 공과 사가 확실한 타입이라 인연 찍었어도 일단은 포획하려 한다는데, 그럼 일단 안전하게 제압해서 사건을 최대한 빨리 종결시키고 이후 진상을 알아보려 하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 가장 비슷하겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 사건과 페리의 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../전투광/facts.html">전투광</a>, <a href="../작가/facts.html">작가</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../수배/facts.html">수배</a>, <a href="../신분 숨김/facts.html">신분 숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654080614" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654080614</a></div>
+      <div class="meta-line">날짜: 2025년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 작가가 이중신분으로 초월자로서의 신분을 숨기는데, 페리/아일란은 작가의 두 신분을 모두 알고있으며
+
+작가가 전투광(약화)를 가져서 굳이 싸움을 걸진 않지만 싸움이 걸려오면 신나서 즐긴다는걸 알고있는데
+
+오보 사건으로 인해 작가의 약한쪽 신분이 수배되서, 잘못하면 제국 수도에서 잔뜩 신난 최상위 초월자가 전투를 벌일지도 모르는 상황이란걸 알게 된다면 두사람은 어떻게 반응할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아끼야아아아아아아아앗!!! 저거 저 샛기 당장 막아!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가의 이중 신분과 오보 사건으로 인한 위험 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../체포구금/facts.html">체포구금</a>, <a href="../적대 관계/facts.html">적대 관계</a>, <a href="../싸움/facts.html">싸움</a>, <a href="../갈등/facts.html">갈등</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_781333052" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_781333052</a></div>
+      <div class="meta-line">날짜: 2025년 10월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오보 사건이 프나라한테 적용되어서 해결사 협회가 프나라를 생사불문으로 적대하는 상황에 도로시랑 프나라가 마주쳐서 도로시가 프나라한테 제가 선생님을 체포구금해도 되겠습니까 하는 상황에 두 사람은 무슨 대화를 나누나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 그럴 일이 없는대.........한 쪽은 나 아님 안 갈래, 한 쪽은 그래도 잠시만 와주시면 안 될까요? 를 젠틀하게 계속 권하는데, 결국 전자가 꼴받아서 대충 밀치고 가려다가 싸움날듯.........물론 서로 심각한 부상은 자제하는 싸움이겠구나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시와 프나라의 만남 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../작가/facts.html">작가</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../처벌/facts.html">처벌</a>, <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../역바니/facts.html">역바니</a>, <a href="../학생/facts.html">학생</a>, <a href="../수업/facts.html">수업</a>, <a href="../용납 범위/facts.html">용납 범위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710389433" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710389433</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월자인 작가가 오보 사건에 휘말려 크게 엿먹은 뒤 책임자를 직접 처벌하고 싶다고 하면 어디까지 용납되나요?
+책임자에게 역바니 옷을 입히고 문라이트 아카데미아에서 학생들 사이에 섞여 수업 듣게 하는 건 세이프?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 가능....하긴 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 작가가 오보 사건의 책임자를 처벌하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../작가/facts.html">작가</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../제국/facts.html">제국</a>, <a href="../아황/facts.html">아황</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711314031" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711314031</a></div>
+      <div class="meta-line">날짜: 2025년 06월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 오보 사건으로 삔또상한 작가가
+
+느그가 주는 보상이 곧 초월자의 목숨값이니
+
+그만큼 지불하고 니들 초월자를 죽이겠다
+
+라며 으르렁 거리면 눈폭풍부터 날아옴?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 쟤가 잘못했는데 아황이 왜 화를 내요. 오히려 진정시키면 모를까.......그리고 해결사 협회와 제국은 엄연히 별개의 세력이랍니다. 친한 남 정도가 맞음..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 사건으로 분노한 작가와 아황, 해결사 협회, 제국의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../습격/facts.html">습격</a>, <a href="../도시/facts.html">도시</a>, <a href="../협회/facts.html">협회</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../협회장/facts.html">협회장</a>, <a href="../재산 피해/facts.html">재산 피해</a>, <a href="../욕조/facts.html">욕조</a>, <a href="../입욕제/facts.html">입욕제</a>, <a href="../목욕/facts.html">목욕</a>, <a href="../추격전/facts.html">추격전</a>, <a href="../정정보도/facts.html">정정보도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711770601" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711770601</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오보 사건은, 집에서 있다가 집이 습격받을 수도 있음?
+
+1-2. 오보 사건의 습격은 도시 내부에서도 일어남? 아니면 도시 내부는 재산 피해 있을 수도 있어서 피해감?
+
+1-3. 만약 그렇다면, 다른 사치에는 관심 없지만 몇 안되는 사치이자 취미인 개인 욕조에서 비싼 입욕제 잔뜩 넣고 하는 비싼 목욕 즐기다가 습격받아서 알몸에 수건 한장 두르고 싸우거나 쫓겨다니는 일이 생기면
+
+추격전 적당히 즐기려고 오보 찍어서 습격 일어날건 알았지만, 일이 이렇게 진행될 거라고는 예상 못한 작가가, 정정보도 나간 후에 사람 수십은 죽일 눈으로 칼 들고 해결사 협회 찾아가면
+
+협회장과 행정 관련 인사들이 단체로 나와서 도게자하는 광경 볼 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1-2. 1-3. 당연히 그럴 수도 있고, 도시 안에서도 일어날 수 있는 겁니다. 그리고 어차피 그게 그거인 상황이야.....협회 입장에선 더 나빠질 게 없달까</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보 사건과 관련된 습격 상황에 대한 질문입니다. 특히 도시 내부에서의 습격 가능성과 그로 인한 협회에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

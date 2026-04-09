@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">체급  ·  체급 싸움</div>
+<div class="total">총 QnA 수: 33</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../행운-S/facts.html">행운-S</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../마왕/facts.html">마왕</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573704914" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573704914</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.영생교 정도는 행운S로도 망해라 하면 망하나요? 마왕이랑 비슷한 체급인 거 같기도 하고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 망해라 하면 좀 망하긴 할 겁니다! 아주 결정적으로 그냥 소멸할 정도는 아니지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영생교 파멸 가능성에 대한 질문입니다. 마왕과의 체급 비교가 언급되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../창조력/facts.html">창조력</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../체급/facts.html">체급</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../밸런스/facts.html">밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583297624" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583297624</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 제일 처음에 주어졌던 창조력 5개를 최종적 전투력에 더하지 않는것은 이해됩니다 처음부터 공짜로 주어지는 것이니까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 다 맞읍니다.......그래서 제가 바꾸려고 하는 거죠! 말하신 건 이미 인지한 사실이며, 그걸 알아서 바꾸려는 것이니 걱정 안 하셔도 됩니다!
+
+아마 보다 직관적이고, 계산도 편하고, 편차가 없는 방식으로 대거 변경될 겁니다!
+
+그러니 바꾸기 전까지는 체급 정도로 생각하시면 좋을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 상세한 질문과 비판입니다. *censoredUsername*는 여러 가지 예시를 들어 현재 계산 방식의 문제점을 지적하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../체급/facts.html">체급</a>, <a href="../포인트 계산/facts.html">포인트 계산</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../오러 사용자/facts.html">오러 사용자</a>, <a href="../신력/facts.html">신력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583297624" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583297624</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 하지만 S급과 EX급의 차이를 포인트 계산에 반영하지 않는건 잘 이해가 안됩니다 
+이렇게 계산하면 육체 스탯올 S인 오러사용자가
+신력 극대화로 일시적으로 올 EX급이 되어도
+포인트 계산에서 볼때는 별 차이가 없다는것인데
+이건 좀 이상하지 않을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 다 맞읍니다.......그래서 제가 바꾸려고 하는 거죠! 말하신 건 이미 인지한 사실이며, 그걸 알아서 바꾸려는 것이니 걱정 안 하셔도 됩니다!
+
+아마 보다 직관적이고, 계산도 편하고, 편차가 없는 방식으로 대거 변경될 겁니다!
+
+그러니 바꾸기 전까지는 체급 정도로 생각하시면 좋을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 상세한 질문과 비판입니다. *censoredUsername*는 여러 가지 예시를 들어 현재 계산 방식의 문제점을 지적하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../오러/facts.html">오러</a>, <a href="../신체강화/facts.html">신체강화</a>, <a href="../부스트기/facts.html">부스트기</a>, <a href="../능력선택지/facts.html">능력선택지</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../체급/facts.html">체급</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583297624" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583297624</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 쵸작자님 말씀으로는 특정 선택지가 어떤 이득을 주는지에 상관없이 전부 능력선택지에 들어간 포인트로 계산해야 한다는 것인데...이러면 10포인트로 육체를 전부 1단계씩 올려주는 오러의 신체강화와
+비슷한 포인트로 1개스탯을 +1~2하는 부스트기의 가치가 같다라고 여겨집니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 다 맞읍니다.......그래서 제가 바꾸려고 하는 거죠! 말하신 건 이미 인지한 사실이며, 그걸 알아서 바꾸려는 것이니 걱정 안 하셔도 됩니다!
+
+아마 보다 직관적이고, 계산도 편하고, 편차가 없는 방식으로 대거 변경될 겁니다!
+
+그러니 바꾸기 전까지는 체급 정도로 생각하시면 좋을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 상세한 질문과 비판입니다. *censoredUsername*는 여러 가지 예시를 들어 현재 계산 방식의 문제점을 지적하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../초월능력/facts.html">초월능력</a>, <a href="../오러/facts.html">오러</a>, <a href="../정량술/facts.html">정량술</a>, <a href="../메이킹/facts.html">메이킹</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../체급/facts.html">체급</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583297624" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583297624</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 쵸작자님이 말씀하신 계산법으로 증오나 아일란급의 전투력을 가지려면 EX급 스탯이랑 초월능력은 하나도 찍지 않고 오러나 정량술등 일반 선택지에 창의력을 소모해 메이킹한 캐릭터가 더 강하다는 모순이 생기는거 같습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 다 맞읍니다.......그래서 제가 바꾸려고 하는 거죠! 말하신 건 이미 인지한 사실이며, 그걸 알아서 바꾸려는 것이니 걱정 안 하셔도 됩니다!
+
+아마 보다 직관적이고, 계산도 편하고, 편차가 없는 방식으로 대거 변경될 겁니다!
+
+그러니 바꾸기 전까지는 체급 정도로 생각하시면 좋을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 상세한 질문과 비판입니다. *censoredUsername*는 여러 가지 예시를 들어 현재 계산 방식의 문제점을 지적하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../드래곤/facts.html">드래곤</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../마법/facts.html">마법</a>, <a href="../수명/facts.html">수명</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602560295" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602560295</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.1만살 꽉 채운 드래곤은 초월자도 능가한다는 데 초월 안하고 만년 동안 놀고 다녀도 해당 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>평균-일반적인 느낌인데, 그쯤 살면 보통 드래곤 하트 영향으로 체급이 엄청 올라가고, 하루에 10분만 공부해도 마법 초월하게 되기 때문..............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 1만 살 드래곤의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../이능력/facts.html">이능력</a>, <a href="../투시/facts.html">투시</a>, <a href="../도청/facts.html">도청</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605256035" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605256035</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 각종 세력들이 이능력을 사용한 투시, 도청 등에 대한 대처는 충실히 세웠지만 감각에 대한 정보는 이데아에 부족해서 감각 EX에 뚫렸다, 라는 전개는 무리가 없을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 웬만한 건 그냥 순수 체급으로 다 뚫을 수 있을 겁니다! 특히 신체 능력이니 더더욱.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 보안 취약점, 감각 EX 능력에 대한 질문입니다. 앞선 질문(3)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘-S/facts.html">힘-S</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../성룡/facts.html">성룡</a>, <a href="../카를/facts.html">카를</a>, <a href="../주요 스탯/facts.html">주요 스탯</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610514496" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610514496</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 드래곤 평균 = 준초월은 1000살 성룡 기준인가요?
+1 - 1. 카를은 갓 성룡인데 초 재능충이라 주요 스탯이 S급정도면, 다른 드래곤은 일반적으로는 그 이하죠? 주요 스탯 평균이 S 미만이라도 준초월로 쳐줄 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 1000살 기준 아닙니다.
+성룡은 1000살 맞는데, 아무 것도 안 해서 준초월하려면 1000살 가지고는 에바.......
+그건 한국인 평균 월급을 계산해서 20살 대학생의 월급이 그 정도 되냐는 느낌인 것이다!
+1-1. 아니다. 카를은 어린 용이라 체급은 낮음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤의 준초월 조건과 카를의 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../체급/facts.html">체급</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611743556" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611743556</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>베히모스 초월자 아니다? 그냥 깡 체급만으로 재앙이였다?
+역시 그림자 비술은 약한게 아녔어! 그냥 사용자가 문제 였던거야!!
+그림자를 유기하고 체급에만 집착하다니 멍청한 베히모스녀석 크크큭 네놈종족의 초거대 그림자는 이몸이 잘 써주도록 하지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/cda2217c97f684ef5c4e4c339491511c4c31b13a085502b8474949bf47ad6c30.png?expires=1777597200&amp;key=zcoVee8phXjS9yKP3fWauw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스의 능력과 그림자 비술에 대한 언급에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../체급/facts.html">체급</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../초작/facts.html">초작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625350327" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625350327</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법이 체급을 높힐방법이 근원마법 밖에 없다는 점...
+
+개인적으로 마법을 배워서 포인트 아끼겠다는 이야기가 많은게, 마법을 비싸게 배워서 가도, 얼마든지 거기서 배울수 있고, 설정집으로 달달외워서 쓰는게 가능하고, 그렇게해도 결괏값이 같기 때문에 나오는 이야기라고 봐서...
+
+마법이 출력자체를, 체급자체를 올릴수단이 필요하다 개인적으루 생각...
+
+바뀐다는 목록 볼때마다 2.0 &lt;&lt; 기대되네용,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 제 계획대로 된다면 많이 재밌는 업데이트가 될 겁니다.
+
+....문제는 계획대로 될지는 모르겠다는 거지만! 어쨌든 실력이 될진 몰라도 해보는 거죠 뭐.......
+어차피 처음 쵸작할 때도 비현현 잘될지 몰랐고...........
+사실 요즘 쵸작에 집중하지 못하고 있는 게 한이지만.....쵸흑흑.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 체급 상승 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘-S/facts.html">힘-S</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 종족/facts.html">드래곤 종족</a>, <a href="../이능/facts.html">이능</a>, <a href="../체급/facts.html">체급</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626388552" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626388552</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이능을 뺀 드래곤 종족 자체의 체급은 어느정도 일까요? 서클로 비유하자면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 최소 7서클 이상이죠. 이미 브레스랑 S스탯이 있는 애들이라.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 종족 자체의 마법 체급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636049177" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636049177</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비초월은 스탯이 S+5.999...에서 막히지 않나요? 깡체급이 그렇게 큰 영향을 주는 이유가 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞네????? 왜 이걸 생각하지 못하고 있었지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스의 스탯과 깡체급의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../Ex+/facts.html">Ex+</a>, <a href="../신력/facts.html">신력</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러/facts.html">오러</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../체급/facts.html">체급</a>, <a href="../정신공격/facts.html">정신공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤 가장 높은 스탯이 Ex+6인가 3으로 기억하는데
+
+그러면 꽃무덤은 정신공격 버티면, 자체 체급은 신력 극대화만 쓰고 무기술 못쓰는 오러 하위초월자급 정도일것 같은데
+
+하위초월자급이면 아일란이 초컷내는것도 될것같은데
+
+꽃무덤 기믹이 흉악하지 자체체급은 약함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 자체 체급이 약한 건 사실입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 체급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../웨이브/facts.html">웨이브</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../전력투구/facts.html">전력투구</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>첫 웨이브 못버티면 즉사, 버티면 3분 시간제한 시작으로 알고있었는데 아녔음?
+
+그러면 아일란은 첫 웨이브는 버틸 수 있댔으니, 바로 전력투구하면 자체체급은 하위 초월자급인 꽃무덤 초컷 낼 수 있는게?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아닌대.............강한 초월자라도 버틸 수 있는 시간은 대략 10분 정도, 라고 말했지 않았나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤과의 전투 규칙 및 아일란의 초컷 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../체급/facts.html">체급</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../솔격/facts.html">솔격</a>, <a href="../초컷/facts.html">초컷</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아무튼, 꽃무덤 자체체급만 보면 아일란이 전력투구하면 초컷도 낼만한 체급이고, 아일란은 첫 즉사기 웨이브는 버티고 싸울 수 있는거면, 노말일란도 꽃무덤 솔격 초컷 낼 수 있을것같음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 체급과 아일란의 초컷 가능성에 대한 요약 및 추가 질문을 위한 맥락입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../정신공격/facts.html">정신공격</a>, <a href="../체급/facts.html">체급</a>, <a href="../하위초월자/facts.html">하위초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664668760" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664668760</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 노말일란은 승산 적고, 승화일란도 1분은 걸린다 하니, 꽃무덤한테 정신공격 웨이브랑 뇌 녹아내리는 시간제한 말고 또 뭐가 있나 싶어서 물어보는거
+
+꽃무덤의 체급은 아일란이 초컷낼 수 있누 하위초월자 정도인데, 즉사기 웨이브를 버틸 수 있는 노말일란이 왜 승산이 희미한지가 궁금함
+
+꽃무덤한테 뭐가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확인해보겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 추가적인 능력 및 노말 일란의 낮은 승산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../멘탈/facts.html">멘탈</a>, <a href="../체급/facts.html">체급</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_816101471" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_816101471</a></div>
+      <div class="meta-line">날짜: 2025년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 뎃... 아일란이 멘탈도 좋고 강하니까 꽃무덤을 상대한다거나?
+물론 겪어온 거야 있겠지만 체급도 있고 하니 충분히 홀로 맞서기 쉬울 것 같아서
+멘탈 문제만 빼면 나머지 중 하나 정도는 최상위 작가가 맡을 수 있지 않을까 싶기도 한디..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 꽃무덤의 매치업 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../체급/facts.html">체급</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../재생능력/facts.html">재생능력</a>, <a href="../영혼공격/facts.html">영혼공격</a>, <a href="../노말일란/facts.html">노말일란</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../Ex+/facts.html">Ex+</a>, <a href="../정신공격/facts.html">정신공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668647250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668647250</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 꽃무덤 자체체급은 가장 높은 스탯이 Ex+4, 정신공격 외에 이능 없어서, 이정도면 해봤자 하위, 많이 쳐줘도 중위 초월자급 같은데
+
+이정도면 아일란이 전력투구하면 초컷도 낼만한 체급이고, 아일란은 첫 즉사기 웨이브는 버티고 싸울 수 있는거면, 노말일란도 꽃무덤 솔격 초컷 낼 수 있을것같음
+
+그런데 노말일란은 승산 적고, 승화일란도 1분은 걸린다 하니
+
+꽃무덤의 체급은 아일란이 초컷낼 수 있는 하위초월자 정도인데, 즉사기 웨이브를 버틸 수 있는 노말일란이 왜 승산이 희미한지가 궁금함
+
+꽃무덤의 재생능력이 그정도로 뛰어남? 아니면 실시간으로 영혼공격 들어오는것 때문에 격통을 참으면서 싸워야해서?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 부분에 의문이 생길 수 있다고 판단하여 해당 부분이 바뀔 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤의 체급과 아일란과의 전투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../최강/facts.html">최강</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../권능/facts.html">권능</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673569391" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673569391</a></div>
+      <div class="meta-line">날짜: 2025년 03월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>티아매트가 초월자 아닌데 권능빨로 최상위 초월자인거면, 자체 체급이 최상위 초월자인데 권능까지 있으면 루시퍼도 찜쪄먹는 최강이 되는거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음...맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 티아매트의 권능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../마법 실력/facts.html">마법 실력</a>, <a href="../체급/facts.html">체급</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전공 분야/facts.html">전공 분야</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686937253" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686937253</a></div>
+      <div class="meta-line">날짜: 2025년 04월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅎ 전에 오러 마스터 안 고르면 그만큼의 역량을 못 얻는다고 했던 것 같은데 내가 아마 오러 경지랑 헷갈렸던 듯 감사함!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 체급이랑 마법 실력 때문이긴 합니다. 그냥 본판이 초월자니까 전공 분야 아니라도 다 패고다니는 느낌</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 경지에 대한 이해를 명확히 하기 위한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../체급/facts.html">체급</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686937253" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686937253</a></div>
+      <div class="meta-line">날짜: 2025년 04월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅎ 확실히 이것도 크지 않을까 생각하긴 했슴당
+답변 감사함다!!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 체급이랑 마법 실력 때문이긴 합니다. 그냥 본판이 초월자니까 전공 분야 아니라도 다 패고다니는 느낌</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 답변에 대한 감사의 표현과 함께 추가적인 동의를 나타내는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../체급/facts.html">체급</a>, <a href="../아디마교/facts.html">아디마교</a>, <a href="../남극이급/facts.html">남극이급</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_700880754" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_700880754</a></div>
+      <div class="meta-line">날짜: 2025년 05월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>갑자기 궁금해진건데
+
+기본 체급이 루시퍼급 + 아디마교급 위세의 현인신이면 어느정도로 강함?
+
+남극이급?
+
+아니면 그 아래?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230705sac/2c7383d07093920550fbcf284343c50350b2b4935a1d9eb16d3c830f101a85d9.png?expires=1777597200&amp;key=OwrPtS0ZIVsd40EJChmCVA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신의 체급에 대한 질문입니다. 루시퍼급과 아디마교급의 위세를 함께 고려하여 어느 정도 강한지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../힘/facts.html">힘</a>, <a href="../아디마/facts.html">아디마</a>, <a href="../승화급/facts.html">승화급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../신도/facts.html">신도</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_702208884" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_702208884</a></div>
+      <div class="meta-line">날짜: 2025년 05월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 현인신이 격 그 자체도 오르는것 같고
+
+아디마급 신도 가진 현인신의 힘은 거의 승화급 같은데
+
+현인신 제외하고 자체체급이 승화일란급일 때, 아디마교급의 신도를 얻은 현인신의 힘이 추가되면 운명급 될 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>글쎄요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신, 아디마급 신, 승화급, 운명급 체급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마법/facts.html">마법</a>, <a href="../원소 지배/facts.html">원소 지배</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706433269" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706433269</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오랜만에 옛날 글 보다가, 정령술 원소조작이면 그 계통 마법 전부 차단된다는 글이 보여서 궁금해진건데
+
+체급이 동급일 때, 마법의 원소지배력과 정령술의 원소지배력 어느쪽이 우위?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자가 훨 낫습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법과 정령술의 원소 지배력 우위를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../체급/facts.html">체급</a>, <a href="../꽃무덤/facts.html">꽃무덤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711459845" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711459845</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초능력은 기본적으로 정신스탯 엄청 높게 챙기는데
+
+그럼 꽃무덤 상대할 때 정신에 약점 있어도 체급으로 버티고 찍어누르기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 웬만한 정신 스탯으로는 크게 유효하진 않을 겁니다. 꽤 유효하긴 하지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 정신 스탯, 그리고 꽃무덤과의 전투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../이능/facts.html">이능</a>, <a href="../벽/facts.html">벽</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../체급/facts.html">체급</a>, <a href="../오러/facts.html">오러</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715724799" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715724799</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여러 이능을 다중으로 익혔을 때
+
+그 이능에도 벽이 각각 적용됨?
+
+스탯+개연성 자체체급 700, 오러 500, 초능력 900으로 2100일 때
+
+체급 + 오러 1400으로 중하위인게 중위로 가기 위해서 벽을 뚫어야 하고
+
+자체체급 + 초능력 1600으로 중상위인가 할 때 상위로 가기 위해 벽을 뚫어야 하는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수치적이고 현학적이고 지루하군아......
+
+&#x27;명확한 성장&#x27;을 이루려면 어떤 형태로든 벽을 마주하기 마련일 겁니다. 꼭 일반적인 벽의 형태는 아니지만, 뭐든 이루려면 스스로를 뛰어넘어야 하는 법........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다중 이능과 스탯, 개연성, 오러, 초능력 수치에 따른 벽의 적용 여부에 대한 질문입니다. 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728394711" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728394711</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 괴이는 잔혹동화들도 초월기같은건 없댔는데, 그럼 얘네는 그냥 체급으로 미친듯이 강한거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자가 아니니까 초월기가 없는 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이의 강함과 초월기 유무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../강화/facts.html">강화</a>, <a href="../체급/facts.html">체급</a>, <a href="../수련/facts.html">수련</a>, <a href="../고정수치 강화/facts.html">고정수치 강화</a>, <a href="../체급비례 강화/facts.html">체급비례 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744790840" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744790840</a></div>
+      <div class="meta-line">날짜: 2025년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 근데 정령화가 체급비례 강화인지에 대한 답변이...
+
+고정수치 강화인지, 아니면 체급비례라 최대한 수련으로 강해지고 쓰는쪽이 좋은지?
+
+아니다, 생각해보니 이건 그냥 열린거로 해도 되잖아?
+
+체급비례인 쪽이 고점이 높을테니 그쪽으로 내맘대로 생각해야지!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 아니라는 뜻이래......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>정령화가 체급비례 강화인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../보구/facts.html">보구</a>, <a href="../꼼수/facts.html">꼼수</a>, <a href="../본체/facts.html">본체</a>, <a href="../체급/facts.html">체급</a>, <a href="../10분컷/facts.html">10분컷</a>, <a href="../회로/facts.html">회로</a>, <a href="../마법/facts.html">마법</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../작동/facts.html">작동</a>, <a href="../어그러짐/facts.html">어그러짐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_755032063" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_755032063</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>즉 보구준비같은 꼼수 없이 본체 체급만으로 10분컷 내야한다는?
+
+어째서 꼼수가 안통하는거지... 온갖 보구와 기계병기로 날먹하고싶다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 똑같습니다. 그냥 주체적으로 공격하는 순간 회로나 마법으로 작동되는 것들은 어그러지기 시작할 것임.......그치만 지성체에게 작용하는 것보다 나은 것도 사실이긴 하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤과의 전투 전략에 대한 질문으로, 꼼수 없이 정면으로 승부해야 하는 상황에 대한 불만과 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../프나/facts.html">프나</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756457356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756457356</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 프나라는 4대 정령왕까지 동원해야 다른 최상위 초월자들과 동격이랬는데
+
+그럼 프나라는 정령왕 제외한 자체체급은 최상위 초월자 최약체?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그것까지 본인의 능력이라 그걸 빼고 본다는 것 자체가 요상하달까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프나라의 전투력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../이능/facts.html">이능</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../질서/facts.html">질서</a>, <a href="../순리/facts.html">순리</a>, <a href="../신성/facts.html">신성</a>, <a href="../체급/facts.html">체급</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../보정/facts.html">보정</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560741104" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560741104</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세라프의 질서와 순리, 신성에 보정을 주는건 다른이능을 익힌 초월자와 전투할때 체급(잠재력)이 완전히 같다는 가정하에 어느정도의 이점을 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상대가 어떤 이능이냐에 따라 다르죠.
+
+딱히 부정하지 않다면 그다지 쓸모가 없겠지만, 부정한 대상이라면 동격이라도 어렵지 않게 이길 수 있는 차이가 날 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프의 질서와 순리, 신성 보정, 초월자 전투 시 이점 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../준초월자/facts.html">준초월자</a>, <a href="../체급/facts.html">체급</a>, <a href="../조율 성법/facts.html">조율 성법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568018643" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568018643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 특화 분야에 따라 준초월자가 초월자보다 더 강할 수도 있나요? 예를 들어 전투 특화 준초월자랑 조율 성법 초월자가 1대1로 붙는다던가.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그것 자체는 가능하죠. 다만 초월자라면 준초월자 정도는 체급으로 이길 수 있으니 조율이라도 본인한테 버프 걸고 패버릴 수 있지 않을까 싶습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 준초월자와 초월자의 전투력 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../마수화/facts.html">마수화</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법/facts.html">마법</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../이능 무력화/facts.html">이능 무력화</a>, <a href="../신비거부/facts.html">신비거부</a>, <a href="../전투 시스템/facts.html">전투 시스템</a>, <a href="../능력 비교/facts.html">능력 비교</a>, <a href="../전략적 전투/facts.html">전략적 전투</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../체급 싸움/facts.html">체급 싸움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578619036" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578619036</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신기하네요 성법의 이능 무력화가
+신비거부에 안통해서 할만할거 같았는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>성법이 가장 상대하기 편할 리가........역시 마법이 제일 편하겠죠. 제일 어려운 건 오러와 무공, 정령술과 성법은 이 사이라고 할 수 있겠습니다.
+
+마법은 단순 물량과 화력전, 비장의 한 수들을 시의적절하게 사용해서 전략적인 전투를 해야 할 겁니다.
+뭘 쓰냐, 보다는 어떻게 싸우냐가 더 적절하죠.
+
+무공이랑 오러는.....얘는 뭐 없습니다. 그냥 똑같이 싸우면 되요. 오러나 내공 소모가 다소 많아질 수는 있습니다! 원거리 공격의 효율이 크게 떨어질 테고, 오러 블레이드나 강기가 자주 깨질 테니 계속 재보충해줘야 하겠죠.
+
+정령술은 계통/빌드마다 다르겠지만 마수화 재생력이라면 오러랑 별 차이가 없을 테고, 정령사라면 마법과 같이 불리해지니 전략이 필요할 겁니다. 테이밍이라면 신비보다는 지휘력이 더 중요해지겠죠.
+
+성법은 체급 싸움이 될 겁니다. 성법의 가장 큰 특징이 하나 사라지긴 했지만, 이거 자체의 위력도 무시할 수는 없으니깐요.
+
+오토마톤은.....그냥 잘 하시면 됩니다! 딱 보시면 알겠지만 제가 말한 것의 반대로 하시면 해법이 나옵니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 이능 무력화에 대한 *censoredUsername*의 질문에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

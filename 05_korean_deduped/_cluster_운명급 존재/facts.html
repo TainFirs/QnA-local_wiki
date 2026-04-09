@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">운명급 존재  ·  운명급 이상 존재</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../소환/facts.html">소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579657300" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579657300</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 신단수는 세계수랑 동급의 존재로 알고 있는데 신단수를 제물로 운명급 존재를 소환해도 20초 정도 유지되나요? 아니면 세계수에 비해 성장이 부족해서 더 짧을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재 세계수에 비하면 비교도 안 되죠......현재 세계수는 뿌리는 몇만 년, 잎과 줄기는 몇천 년은 된 신목이라.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신단수와 세계수의 비교, 그리고 신단수를 제물로 한 운명급 존재 소환 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../반동/facts.html">반동</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../정신적 부담/facts.html">정신적 부담</a>, <a href="../마력 부담/facts.html">마력 부담</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579657300" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579657300</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 운명급 존재 소환해서 힘쓰는데 반동 오는 게 어떤 식의 반동인가요? 육체적으로 피드백? 아니면 마력이 엄청나게 빨려 나가는 느낌인가요? 전자라면 내구, 후자라면 마력 스탯이 높으면 운명급 존재가 좀 더 제약 없이 싸울 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정신적 부담과 마력 부담입니다. 민첩과 마력의 영역이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 존재 소환 시 발생하는 반동의 종류와 스탯과의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../두억시니 금쇄봉/facts.html">두억시니 금쇄봉</a>, <a href="../청개구리 가차쇼/facts.html">청개구리 가차쇼</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581865413" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581865413</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 두억시니 금쇄봉 가치가 어느 정도인가요? 인공 승화제 청개구리 가차쇼로 얻을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 창조력 8? 운명급 존재의 주류 무기인데, 그건 어렵죠........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../초환마법/facts.html">초환마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../악신/facts.html">악신</a>, <a href="../계약/facts.html">계약</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../신도수/facts.html">신도수</a>, <a href="../영혼 제물/facts.html">영혼 제물</a>, <a href="../꼭두각시/facts.html">꼭두각시</a>, <a href="../직통패스/facts.html">직통패스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582132781" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582132781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 자신을 매개로 인보케이션 통로를 연다. 초환마법을 통해 차원간 연결을 뚫는 것은 시전자.
+
+2. 계약을 맺는다. 계약대상이 존재하지 않는 허신이 아니라, 실존하는 운명급 존재이며, 직통패스가 시전자를 통해 열렸기때문에 그 영향력이 매우 강하다. 운명급 악신에게는 신도수 +1 정도의 소소한 신성획득또한 가능...
+
+시전자가 죽으면 직통패스가 닫혀 영향력이 극히 미미해지는것도 이때문
+
+3. 악신답게 살의를 띈공격에 반응하여 성법과 마찬가지로 영혼에 영향을 미친다.
+
+4. 공물로 바칠만한 영혼의 상태가 된다면 영혼을 제물로 따잇!
+
+5. 악신에게 바쳐진 제물은 악신의 꼭두각시가 된다.
+
+
+대충 이런 느낌...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐 그런 구조라면야..................상대가 어떤 효과를 받을지도 조정하셔야 하겠지만, 그건 따로 상상해보시는 것이 제맛이죠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악마 소환 마법의 메커니즘에 대한 상세한 설명을 제시하고, *censoredUsername*의 피드백을 구하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../차원벽/facts.html">차원벽</a>, <a href="../간섭/facts.html">간섭</a>, <a href="../자원/facts.html">자원</a>, <a href="../게임 세계관/facts.html">게임 세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589598762" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589598762</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인보케이션을 통해 계약하는 운명급 존재들은 차원벽에 가로막혀있긴하나, 그 너머 제한적 간섭을 하고, 자원도 가져올 수 있다면, 간섭하고 싶어할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대부분 당연히 그러겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션을 통한 운명급 존재들의 간섭 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../우주 과학/facts.html">우주 과학</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../삼재검법/facts.html">삼재검법</a>, <a href="../동대륙 괴이대침공/facts.html">동대륙 괴이대침공</a>, <a href="../루머/facts.html">루머</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607870545" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607870545</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사실 괴이가 우주 과학 발전 말고도 운명급 존재의 탄생 기미가 보이는 것에도 발작해서 삼재검법의 창시자를 죽이기 위해 동대륙 괴이대침공이 일어났다.. 는 루머를 떠올리고 있었습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 루머군요. 그런 거 아니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 삼재검법 창시자 사망과 괴이대침공의 연관성에 대한 루머에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../거래/facts.html">거래</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../자아의 거울/facts.html">자아의 거울</a>, <a href="../제안/facts.html">제안</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609304712" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609304712</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 운명급 존재들에게 자아의 거울파편으로 거래 제안을 하면 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그걸로 어떻게 제안을?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 다양한 설정에 대한 질문들입니다. 질문이 번호 목록 형식으로 구성되어 있으며, *censoredUsername*의 답변도 번호에 맞춰 제공됩니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../계약/facts.html">계약</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../마법/facts.html">마법</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../적/facts.html">적</a>, <a href="../긴급계약/facts.html">긴급계약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625872350" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625872350</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠 그러면 자신과 이미 계약을 맺은 운명급 존재랑 적이랑 강제로 긴급계약시켜서, 운명급 존재가 상대의 영혼을 쏙 빨아가도록 만드는 마법도 꿈은 아닐까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 존재를 이용한 마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../선택지 시스템/facts.html">선택지 시스템</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../선택지 개수/facts.html">선택지 개수</a>, <a href="../성행위/facts.html">성행위</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../비침참/facts.html">비침참</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../샬리트/facts.html">샬리트</a>, <a href="../원숭이 손/facts.html">원숭이 손</a>, <a href="../예외/facts.html">예외</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627614835" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627614835</a></div>
+      <div class="meta-line">날짜: 2024년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 선택지 시스템 그거 난이도에 따라 선택지가 최대 천개 까지 늘어날 뿐이지 그 천개 전부 옳은 선택을 함 성행위 진행 가능하겠죠? 그게 비침참 증오든 도로시든 샬리트 같은 운명급 존재든? 운명급은 아닌가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그거야 그렇긴 합니다만, 그 정도의 상황이라면 원숭이 손이 될 수도 있습니다.
+
+그리고 운명적인 존재들은 예외.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선택지 시스템의 난이도와 성행위 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../시간/facts.html">시간</a>, <a href="../N.E.T/facts.html">N.E.T</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777125430" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777125430</a></div>
+      <div class="meta-line">날짜: 2025년 10월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 10억년은 운명급 존재에게 어느정도의 시간인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>누구냐에 따라 다릅니다. 성격이 제각각이라......대표적으로 N.E.T 같은 존재에겐 그냥 100000000이라는 숫자의 나열이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 존재에게 10억년이라는 시간의 의미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../이데아 차원/facts.html">이데아 차원</a>, <a href="../외적 존재/facts.html">외적 존재</a>, <a href="../계약 마법/facts.html">계약 마법</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../인보케이션 마법/facts.html">인보케이션 마법</a>, <a href="../크로우 크루아흐/facts.html">크로우 크루아흐</a>, <a href="../외신/facts.html">외신</a>, <a href="../2.0 업데이트/facts.html">2.0 업데이트</a>, <a href="../운명급 존재/facts.html">운명급 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827143054" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827143054</a></div>
+      <div class="meta-line">날짜: 2025년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3 2번의 연장선인데 비현현을 하며 이데아 차원 외적 존재의 개입에 대해 진지하게 고려해야 하는 걸까요? 일반적인 계약 마법을 통한 걸 제외하고서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비현실적 현실 CYOA에선 신경 쓸 부분은 아닙니다. 
+
+딱 두 가지 예외가 있는데, 하나는 영생교. 또 하나는 강력한 인보케이션 마법사를 적대할 때입니다. 예컨데 증오라든가......이쯤 된다면 큰 대가를 감수하고라도 외차원의 뭔가를 불러들일 수는 있죠. 근데 외신을 강림시킨다거나, 그런 건 아예 안 될 테고.......아무리 증오라도 저런 존재라면 편린도 감당하기 힘들 거예요.
+
+후자로써 큰 위협이 되는 상황은, 증오가 크로우 크루아흐의 그림자 정도를 불러내는 일이겠네요. 계약자니까 가능은 합니다. 그 대가가 너무나 막대해서 현실적으론 아주 어려울 뿐인 거시야. 머....이 부분은 2.0의 얘기고 현재로써도 이후로써도 이 외엔 고려 안 해도 댑니다. 운명급 존재가 갑자기 튀어나와서 다 멸망시켰다!는 일어나지 않는다는 뜻.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계 멸망 가능성과 관련된 외적 존재의 개입 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../이즐티/facts.html">이즐티</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../운명급 존재/facts.html">운명급 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833544274" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833544274</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 어린 세계수면 귀한건데 이즐티 말고 신단수를 탐낼 운명급 존재가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>많습니다. 정확히는 힘에만 관심 있는 몇몇 빼곤 대부분 관심을 가질만 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수와 이즐티 외에 신단수를 탐낼 존재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../사기/facts.html">사기</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../신화 속 신/facts.html">신화 속 신</a>, <a href="../능력/facts.html">능력</a>, <a href="../위험 대상/facts.html">위험 대상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833544274" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833544274</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 운명급 존재한테 사기치는거 가능한가요? 신화 속 신을 속인 영웅 마냥 관련 능력이나 그런거 없는 존재한테.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>할 수도 있죠. 그게 작은 장난 수준일지, 진짜 사기일 수도 있고, 상대가 알면서 넘어가줄 수도, 진짜 사기를 당해줄 수도 있습니다. 하지만 뭐가 되었든 위험 대상들에겐 하지 않는 게 좋을 확률이 높습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 존재에게 사기치는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../피/facts.html">피</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861816025" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861816025</a></div>
+      <div class="meta-line">날짜: 2026년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인보케이션으로 운명급 존재의 피를 받아 혈마법 쓰면 어떻게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 존재의 피를 이용한 혈마법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../자까/facts.html">자까</a>, <a href="../아뮤래도/facts.html">아뮤래도</a>, <a href="../평행 세계/facts.html">평행 세계</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../이야기/facts.html">이야기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_874590463" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_874590463</a></div>
+      <div class="meta-line">날짜: 2026년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약에 자까가 평행 세계의 이데아를 만들었다고 치면 아뮤래도 한 평행 세계에서 다른 평행 세계로 넘어갈 수 있는 존재는 운명급 존재려나요? 아니면 자까가 평행 세계를 어찌 만들었냐에 따라 좀 다르려나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 평행세계 같은 건 없다는 느낌입니다잇. 진정한 의미의 평행세계 말이에오. 그렇지만 그러한 이야기들을 따져본다면......급이 중요한 문제는 아닙니다. 이야기의 문제죠. 그런 건 아마 아냐도 못하지 않을까 싶네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까가 평행 세계 이데아를 만들었을 경우, 평행 세계 이동 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../작가/facts.html">작가</a>, <a href="../권능/facts.html">권능</a>, <a href="../강탈/facts.html">강탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_677034308" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_677034308</a></div>
+      <div class="meta-line">날짜: 2025년 03월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 운명급 존재면 작가의 권능을 강탈할 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 못 한다고 봐도 무방합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가의 권능과 운명급 존재의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_699096996" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_699096996</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 운명급 존재가 탄생하면 아냐는 어떤 반응일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아마 쵸붕이일 테니, 기뻐해줄 수도 있겠죠. 다른 존재라면, 놀라워하거나 슬퍼하겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../현실조작/facts.html">현실조작</a>, <a href="../서술 간섭/facts.html">서술 간섭</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_755032063" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_755032063</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 운명급 존재들은, 작가가 아니여도 서술을 건드려 현실조작이 가능?
+
+아니면 현실조작이 가능은 해도 서술을 건드리는건 불가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 현실을 조작하는 행위가 가능하냐를 따진다면 각자의 방식으로 충분히 가능하고도 남을 겁니다. 하지만 정확히 서술을 조작하는 일이 가능하냐?라고 묻는다면 절대 불가능.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../야마타노 오로치/facts.html">야마타노 오로치</a>, <a href="../두억시니/facts.html">두억시니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769975486" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769975486</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-1. 인보케이션에 운명급 존재들도 좋아할까요? 그럼 누가 누가 가장 즐길까요? 야마타노 오로치?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좋아할만 하죠 충분히. 오로치도 좋아하겠지만, 두억시니도 좋아할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션에 운명급 존재들이 좋아할지, 특히 야마타노 오로치가 가장 즐길지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../친해지기/facts.html">친해지기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769975486" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769975486</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 인보케이션의 운명급 존재들과 사람대 사람으로 친해질 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 상대 성격이 어느 정도 괜찮아야 성립될 수 있고, 그런 상대라면 쵸붕이 하기 나름이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션의 운명급 존재들과 사람 대 사람으로 친해질 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../계파/facts.html">계파</a>, <a href="../계약/facts.html">계약</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../샬리트/facts.html">샬리트</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563389391" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563389391</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 인보케이션 계파의 계약 부분에 나오는 운명급 존재들의 강함 순서는 어떻게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 서클 순으로 보시면 됩니다! 다만 샬리트는 반 서클 정도 내리셔야 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 계파의 운명급 존재들의 강함 순서에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../샬리트/facts.html">샬리트</a>, <a href="../크로우 크루아흐/facts.html">크로우 크루아흐</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../운명급 이상 존재/facts.html">운명급 이상 존재</a>, <a href="../이계의 악신/facts.html">이계의 악신</a>, <a href="../나이/facts.html">나이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567464597" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567464597</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 인보케이션에 소개된 운명급 이상 존재들 중에서 나이가 가장 많은 애가 누군가요? Top3 정도만 이라도..
+딱봐도 최고참 이계의 악신 제외</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 샬리트가 아마 가장 나이가 많을 겁니다. 최소 억 단위. 그 다음은......크로우 크루아흐랑 라미엘이겠죠.</p>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

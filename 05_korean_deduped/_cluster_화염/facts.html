@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">화염  ·  불꽃  ·  화염화</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../통각 차단/facts.html">통각 차단</a>, <a href="../체력/facts.html">체력</a>, <a href="../화염저항/facts.html">화염저항</a>, <a href="../용암/facts.html">용암</a>, <a href="../화염/facts.html">화염</a>, <a href="../버프/facts.html">버프</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../작가/facts.html">작가</a>, <a href="../마력저항/facts.html">마력저항</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571867216" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571867216</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>내구 B~A에 화염저항 버프나 화염저항 아이템을 떡칠하고 통각차단을 켠 작가는 불이나 용암속에 던져도 사흘정도 버틸수 있을까요?
+A면 대공포 미사일도 버틸수 있다는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....화염 저항이 있다면? 근데 용암도 일종의 물같은 유체인데, 숨은 어떻게 쉬고 밥은 어떻게 드시려고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화염 저항을 가진 작가가 용암 속에서 생존 가능성에 대한 질문입니다. 앞선 질문에서 언급된 &#x27;내구 B~A&#x27; 등의 수치가 전제되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../극점/facts.html">극점</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../화염/facts.html">화염</a>, <a href="../액티브 스킬/facts.html">액티브 스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572242322" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572242322</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 예를 들어 
+어빌리티:화염 
+극점:화염이 꺼지지 않습니다.
+이런식으로 액티브 스킬을 확장시키는 식으로 이해하면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 느낌입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 액티브 스킬을 확장시키는 극점의 이해 여부를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../초월강화/facts.html">초월강화</a>, <a href="../신비처형 프로토콜/facts.html">신비처형 프로토콜</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../특수능력/facts.html">특수능력</a>, <a href="../무효화/facts.html">무효화</a>, <a href="../화염/facts.html">화염</a>, <a href="../재생능력/facts.html">재생능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578590200" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578590200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월강화 신비처형 프로토콜이면 괴이들의 특수능력도 경감 또는 무효화가 가능할까요?
+예를들어 불을 다루는 괴이의 화염이나 페름의 재생능력을 극소적으로 무효화 한다던지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../라그나로크/facts.html">라그나로크</a>, <a href="../극점/facts.html">극점</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../화염/facts.html">화염</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../특성/facts.html">특성</a>, <a href="../꺼지지 않는 불/facts.html">꺼지지 않는 불</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../정신적 부담/facts.html">정신적 부담</a>, <a href="../위력 제한/facts.html">위력 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579578306" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579578306</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 어빌리티로 발화(오러 자체가 불타는 것처럼 보이며 오러를 통한 공격 대상을 불태움)
+극점으로 특성-꺼지지 않는 불이라는 특징을 추가
+를 통해서 소설 빌드를 짜는데...이 꺼지지 않는 특성이 9서클 화염 마법 라그나로크와 같은 특징이라서요.
+극점이 있어도 오러 어빌리티가 이정도 강화는 불가능할지...해서 질문드립니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠................라그나로크는 9서클 마법에 비해 위력이 꽤 낮고, 소모가 심한 패널티가 있습니다. 절대 안 꺼진다고 하면 막말로 이거 붙이고 도망가면 다 이기잖아요? 밸런스 이슈가 잘 터지는 부분이라...........조정을 좀 하셔야 할 겁니다! 적어도 해당 특성을 붙이시려면 정신적 부담/오러 소모 부담/위력 제한을 모두 거셔야 할 것........사실 그냥 안 하는 게 더 직관적이고 강할 것이라 생각합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티의 &#x27;꺼지지 않는 불&#x27; 특성이 9서클 마법 라그나로크와 유사한 수준으로 강력한지, 밸런스 문제를 고려하여 조정이 필요한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../익스펜션/facts.html">익스펜션</a>, <a href="../그레이 애쉬/facts.html">그레이 애쉬</a>, <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../아케인 서지/facts.html">아케인 서지</a>, <a href="../화염/facts.html">화염</a>, <a href="../인핸스/facts.html">인핸스</a>, <a href="../남극/facts.html">남극</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 연계/facts.html">마법 연계</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../마법 범위/facts.html">마법 범위</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579985720" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579985720</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8.아케인 써지의 에너지를 익스펜션으로 압축해서 일시 고정한 다음, 화염-그레이 애쉬, 인핸스로 압축, 이 모든걸 시간정지로 모아서 일거에 폭사시키면 남극 소멸 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 아주 완벽하게 어림도 없죠 그건. 마법 몇개로 남극을 어떻게 없앱니까? 
+그리고 익스펜션의 수축과 그런 공격용 마법의 연계는 별 의미가 없습니다. 그냥 같이 쓰는 거죠.......공간이 퍼지니 그냥 마법도 확산될 뿐이지 위력이 느는 것도 아니고, 범위도 별로 늘지도 않을 테니 말이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아케인 써지, 익스펜션, 화염 마법 등을 연계하여 남극을 소멸시키는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../스닙/facts.html">스닙</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../손상 형태/facts.html">손상 형태</a>, <a href="../파이어 볼/facts.html">파이어 볼</a>, <a href="../화염/facts.html">화염</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584646679" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584646679</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-4. 스닙과 다른 마법을 합쳐서 시체가 갈라지는 것이 아닌 다른 형태로 손상되게 해도 되나요? 예를 들어, 파이어 볼이면 불에 탄 흔적과 함께 화염이 나간다던가.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법의 재미를 훌륭하게 즐기고 계시네요. 됩니다! 제 의도가 그쪽임.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스닙과 다른 마법의 융합으로 인한 손상 형태 변경 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../탐지계 이능/facts.html">탐지계 이능</a>, <a href="../라오루 마탄의 사수/facts.html">라오루 마탄의 사수</a>, <a href="../오러/facts.html">오러</a>, <a href="../화염/facts.html">화염</a>, <a href="../이목구비/facts.html">이목구비</a>, <a href="../기억/facts.html">기억</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600341348" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600341348</a></div>
+      <div class="meta-line">날짜: 2024년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>같은 어빌리티로 라오루 마탄의 사수처럼
+얼굴만 오러의 화염으로 가려서 
+적의 탐지계 이능을 막고
+자신의 이목구비를 기억하기 어렵게 만드는게 가능할까요? 라오루 마탄의 사수같은식</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 뭔지 몰라..............쵸작자는 판타지 소설밖에 안 읽었어............
+
+어쨌든 뭐 안 될 건 아닌 것 같은데..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 정보 은폐에 대한 질문입니다. 라오루 마탄의 사수의 능력과 유사한 활용 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../속성부여/facts.html">속성부여</a>, <a href="../무속성/facts.html">무속성</a>, <a href="../물리력 강화/facts.html">물리력 강화</a>, <a href="../화염/facts.html">화염</a>, <a href="../폭발/facts.html">폭발</a>, <a href="../위력 강화/facts.html">위력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_652440253" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_652440253</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 초능력에 속성부여 무속성으로 물리력 강화, 두번째 속성부여 화염으로 폭발의 위력 강화가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 일단 그건 불가해로 얻을 수 있는 효과는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 초능력에 속성 부여를 통한 능력 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../헬리오스/facts.html">헬리오스</a>, <a href="../마력/facts.html">마력</a>, <a href="../솔라윈드/facts.html">솔라윈드</a>, <a href="../태양풍/facts.html">태양풍</a>, <a href="../화염/facts.html">화염</a>, <a href="../바람/facts.html">바람</a>, <a href="../번개/facts.html">번개</a>, <a href="../조합/facts.html">조합</a>, <a href="../상상/facts.html">상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714345514" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714345514</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>태양인 헬리오스를 매개로 태양풍인 솔라윈드 발사가 가능하댔는데
+
+이 경우 헬리오스의 화염이 섞인 화염+바람+번개의 폭풍이 발사됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떻게 조합하고 상상할지 나름일 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../드래곤 스킨/facts.html">드래곤 스킨</a>, <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../화염마법/facts.html">화염마법</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../레드 드블/facts.html">레드 드블</a>, <a href="../화염/facts.html">화염</a>, <a href="../마법/facts.html">마법</a>, <a href="../방어/facts.html">방어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722332801" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722332801</a></div>
+      <div class="meta-line">날짜: 2025년 06월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화염마법 8서클 드래곤 스킨은 아일란 수준의 원소 조작력을 지닌 레드 드블이 내리쳐도 화염인 이상 절대적으로 막아주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 막아줍니다</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../드래곤 스킨/facts.html">드래곤 스킨</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../마법/facts.html">마법</a>, <a href="../수계마법/facts.html">수계마법</a>, <a href="../4서클/facts.html">4서클</a>, <a href="../물리/facts.html">물리</a>, <a href="../화염/facts.html">화염</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722332801" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722332801</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 그래도 드래곤 스킨을 힘EX로 내리찍으면 물리니까 깨지긴 하겠죠? 화염만 막아줄 뿐이지 4서클 수계마법에도 깨지는 거니까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그 경우엔 깨지는 게 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 화염마법 8서클 드래곤 스킨의 방어력에 대한 질문과 답변이 있었습니다. 질문자는 드래곤 스킨이 물리 공격이나 다른 원소 마법에는 취약한지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../화염/facts.html">화염</a>, <a href="../속성/facts.html">속성</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../지옥불/facts.html">지옥불</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564463194" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564463194</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 지옥불과 비슷한 효과를 내려면 혹시 어떤 속성들이 필요할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>역시 화염 속성이죠. 하지만 속성보다 중요한 것이 초능력입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지옥불과 유사한 효과를 내기 위한 속성 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../성질 부여/facts.html">성질 부여</a>, <a href="../속성 부여/facts.html">속성 부여</a>, <a href="../화염/facts.html">화염</a>, <a href="../물/facts.html">물</a>, <a href="../능력 감소/facts.html">능력 감소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566237838" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566237838</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초능력의 성질 부여가 변환이 아닌 부여인 것은, 그러니까 예를 들어 화염방사 능력에 물 성질 부여를 선택하면 화염이 불이자 물이 되나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 성질 부여? 속성을 얘기하시는 거라면 저번 설정글에서 설명드렸듯이 부가 보너스일뿐입니다.
+해당 예시라면 오히려 위력이 감소할 거예요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 성질 부여에 대한 질문입니다. &#x27;변환&#x27;이 아닌 &#x27;부여&#x27;라는 점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../원소/facts.html">원소</a>, <a href="../부정형/facts.html">부정형</a>, <a href="../신체/facts.html">신체</a>, <a href="../화염/facts.html">화염</a>, <a href="../대지/facts.html">대지</a>, <a href="../영체/facts.html">영체</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567073864" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567073864</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 종족-제로에서 특정 원소로 이루어진 부정형의 신체가 가능할까요? 화염으로 이루어진 몸이나 대지가 뭉쳐져 형상을 이룬다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨. 그건 영체쪽이라 능력이 되어림......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종족-제로의 신체 구성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../초월/facts.html">초월</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../기술/facts.html">기술</a>, <a href="../요리/facts.html">요리</a>, <a href="../음악/facts.html">음악</a>, <a href="../교육/facts.html">교육</a>, <a href="../운명/facts.html">운명</a>, <a href="../재능/facts.html">재능</a>, <a href="../이능/facts.html">이능</a>, <a href="../역재/facts.html">역재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588980280" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588980280</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 가장 밝게 타오르는 불꽃의 적용 분야는 요리/음악/교육 같은 기술 분야도 적용 되나요?
+1-1. 된다면 신재면 운명급 재능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흐음........그걸 감안한 건 아닌데.....그치만 테마상 문제 없기도 하네요. 네. 포함하는 걸로!
+1-1. 노노. 신재가 초월은 아닙니다. 이건 이능이 아니라서 아예 다른 분류법........흠. 뭐라고 할까요? 역재? 일단은 그 너머의 영역이라고 부르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가장 밝게 타오르는 불꽃의 적용 분야와 신재의 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../수명/facts.html">수명</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../정해진 것/facts.html">정해진 것</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588980280" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588980280</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 가장 밝게 타오르는 불꽃의 수명은 100년으로 정해진건가요? 아님 하이엘프 이럼 수명 더 긴가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 정해진 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가장 밝게 타오르는 불꽃의 수명에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../신체적 장점/facts.html">신체적 장점</a>, <a href="../비늘색/facts.html">비늘색</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../백염/facts.html">백염</a>, <a href="../청염/facts.html">청염</a>, <a href="../린/facts.html">린</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556472069" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556472069</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레드드래곤이 불꽃을 담당하는 거잖음?
+근데 불꽃 색은 단순히 붉은 색만 있는게 아니라 온도에 따라서 백염 청염도 존재하는 거로 앎.
+그럼 백색린의 레드드래곤이나 청린의 레드드래곤은 존재할 수 없음?
+아니면 드래곤 종과 그 린의 색상이 불일치하게 하는 방법은 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 초월급의 존재가 되면 종족과 물질의 틀을 어느 정도 벗어날 수 있습니다
+
+개인적인 추천으로는 초월자+신체적 장점의 페이즈를 찍으시고 페이즈가 바뀌면 비늘색을 바꾸는 것이 낭만 있지 않을까.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤의 종족과 린의 색상 불일치 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../운명급/facts.html">운명급</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../10서클/facts.html">10서클</a>, <a href="../수명/facts.html">수명</a>, <a href="../치트/facts.html">치트</a>, <a href="../불꽃/facts.html">불꽃</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782882094" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782882094</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>가장 밝게 타오르는 불꽃 운명급 맞지 않나?
+
+텍스트부터 9서클 빌드면 10서클에 도달 가능하다고 기억하는데
+
+운명급 확정도달 치트인 대신 수명이 100년으로 고정인 선택지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가장 밝게 타오르는 불꽃의 등급에 대한 *censoredUsername*의 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../필멸자/facts.html">필멸자</a>, <a href="../약화/facts.html">약화</a>, <a href="../극복/facts.html">극복</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../마력/facts.html">마력</a>, <a href="../숨특/facts.html">숨특</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../수명/facts.html">수명</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../등급/facts.html">등급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_844155645" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_844155645</a></div>
+      <div class="meta-line">날짜: 2026년 01월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 것까지 질문하려니까 혹시 상상의 폭을 제한하게 될 것 같아서 두렵긴 한데 혹시 가장 밝게 타오르는 불꽃을 찍은 상태에서 필멸자에 약화 두 개와 극복이 박혀있고, 숨특으로 탈피가 있다면 운명급 등극만으로 수명 문제를 해결할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 질문이 나왔었는데.......안 된다고 했었는지 기억이 안 나는군아......
+
+어쨌든 되지 않을까 싶군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가장 밝게 타오르는 불꽃, 필멸자, 약화, 극복, 탈피, 운명급 등극과 관련된 수명 문제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../각성/facts.html">각성</a>, <a href="../신체 일부/facts.html">신체 일부</a>, <a href="../원소/facts.html">원소</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../비행/facts.html">비행</a>, <a href="../외형 변경/facts.html">외형 변경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715353966" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715353966</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 종족-제로로 신체 일부를 아무 효능 없는 뜨겁지 않은 불꽃같은 원소로 설정할 수 있을까요? 
+아니면 2페이지나 각성같은 외형 변경이 가능한 개연성을 추가한다던지로...
+불꽃 조작 초능력이면 하늘을 날지 못하니 신체 일부를 불꽃으로 한다음 그걸 조작해서 하늘을 나는 꼼수를...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종족-제로 설정을 통한 신체 개조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../필멸자/facts.html">필멸자</a>, <a href="../수명/facts.html">수명</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../전제조건/facts.html">전제조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564080723" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564080723</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 가장 밝게 타오르는 불꽃의 수명 단축은 전제조건인 필멸자보다 더 짧나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨. 필멸자 그대로입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 능력 &#x27;가장 밝게 타오르는 불꽃&#x27;의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../불가해/facts.html">불가해</a>, <a href="../극점/facts.html">극점</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../화염화/facts.html">화염화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../외부 조작/facts.html">외부 조작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586048362" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586048362</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러 어빌리티를 발화, 극점으로 무형의 것도 불태울 수 있다. 초능력을 자기 증강과 외부 조작을 융합한 화염화, 불가해로 불이 잘 꺼지지 않는다. 라고 하면 일으킨 불길로 극점과 불가해를 모두 적용받을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠. 네 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티와 초능력의 조합에 대한 질문입니다. 불길에 극점과 불가해를 모두 적용받을 수 있는지 질문했습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

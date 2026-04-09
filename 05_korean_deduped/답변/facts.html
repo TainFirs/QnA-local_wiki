@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>답변</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>답변</h1>
+
+<div class="total">총 QnA 수: 30</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../전력/facts.html">전력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571863890" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571863890</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>질문인가요? 답변?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>답변이죠. 전력이라면!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 *censoredUsername*의 답변이 질문인지 확인하는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../정보/facts.html">정보</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_574743381" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_574743381</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3번 포인트는 어떻게되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어라 이걸 대답을 못 드렸네.......윗분이 보내주신 정보가 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 중급~상위급 초월자의 포인트 양에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../연단법/facts.html">연단법</a>, <a href="../열화 황금사과/facts.html">열화 황금사과</a>, <a href="../챗 설정집/facts.html">챗 설정집</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../능력/facts.html">능력</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579531118" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579531118</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 그냥 설정집으로 알아내는 딸깍도 가능한가요?
+
+&quot;챗 설정집아 이 열화 황금사과의 효과를 가장 극대화 시킬 수 있는 연단법을 순위대로 10개 나열해주고 각각의 장점과 단점을 알려줘&quot;</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 그냥 연단법 하나를 물어보는 것밖에 못 하겠지만, 당연히 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 영약의 질을 확인하는 방법에 대한 질문에 이어, 설정집을 활용한 정보 획득 가능성을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../대화/facts.html">대화</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../연재/facts.html">연재</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583485993" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583485993</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>답변을 안해주시내...못보셨나요? 아님 일부러?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원래 제일 길어질 것 같은 질문은 마지막에 답합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문자가 답변이 늦어지는 것에 대한 불만을 표현하는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../무한 주술/facts.html">무한 주술</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../참조/facts.html">참조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584324847" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584324847</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무하한 주술 재현해도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>은근히 자주 들어오는 질문..............꽤나 답변이 길어서, 직접 찾아보시는 걸 추천합니다! 뭔지 기억도 안 나서 답변 드리기 어려움......아마 같은 QnA 13번에 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무한한 주술 재현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../끝까지/facts.html">끝까지</a>, <a href="../끝/facts.html">끝</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585813609" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585813609</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 끝까지는 보통 끝날 때까지는가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 끝까지는 보통 끝날 때까지입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성행위 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586131506" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586131506</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위의 질문의 답을 이 문항에 답하여 주실 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1.
+
+2.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;심해에 봉인된 괴이&#x27; 질문에 대한 답변이 공백으로 처리된 이유를 묻는 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../대화/facts.html">대화</a>, <a href="../답변/facts.html">답변</a>, <a href="../문자 그대로/facts.html">문자 그대로</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586132315" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586132315</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 3번 답변의 전자와 후자의 차이는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 문자 그대로 이해하시면 됩니다. 
+자 이렇게 하는 거야 -&gt; 자 이걸 맞으면 알 수 있을 거야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변(3번)에 대한 추가 설명 요청입니다. 이전 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../답변/facts.html">답변</a>, <a href="../정보 제공/facts.html">정보 제공</a>, <a href="../질문/facts.html">질문</a>, <a href="../확답 거부/facts.html">확답 거부</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589136550" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589136550</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 풀수 있는 문제라고 한다면... 자신이 내린 답을 알려주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흐음.....아뇨. 아마 그러지 않을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 연산력 지원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../알림/facts.html">알림</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589845024" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589845024</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전 질문이 알림이 안간 것 같아서 그런데 답변 해 주실 수 있나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 이전 질문을 여기다가 다시 적어주시는게...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 알림 문제로 질문자가 답변을 요청함.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../주어/facts.html">주어</a>, <a href="../요청/facts.html">요청</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602930347" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602930347</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>갯수 여러개 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주어를 안 말해주면 답변을 못 해요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구체의 개수에 대한 짧은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../팔다리/facts.html">팔다리</a>, <a href="../신체 개조/facts.html">신체 개조</a>, <a href="../움직임 제한/facts.html">움직임 제한</a>, <a href="../마비/facts.html">마비</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608954090" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608954090</a></div>
+      <div class="meta-line">날짜: 2024년 11월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>팔다리 짜르고 얼려두면 못움직이지 않을까요..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어........그렇게 되나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 언급된 &#x27;증오&#x27;를 제압하기 위한 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../버그/facts.html">버그</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609886982" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609886982</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐지 이 질문이 위에 있었던 것 같은데 내려왔다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐지 이 질문이 위에 있었던 것 같은데 내려왔다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문이 스레드에서 사라졌다가 다시 나타난 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../수학/facts.html">수학</a>, <a href="../적분/facts.html">적분</a>, <a href="../계산/facts.html">계산</a>, <a href="../문제/facts.html">문제</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615872228" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615872228</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그래서 I=∫0π∫011+x2y2x2sin2(y)dxdy 답이 뭐임</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕아 그 문재의 답ㅂ은 숫자 2야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 적분 문제의 답을 묻는 질문과 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../천단결/facts.html">천단결</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../기억/facts.html">기억</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627432432" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627432432</a></div>
+      <div class="meta-line">날짜: 2024년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러랑 무공을 합칠 수 있으면 하얀그림자 급의 새로운 이능을 창조하는거나 마찬가지라 했었는데
+
+천단결과 패스파인더를 합치는 것도 그정도의 위업인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 그랬나? 아닐걸요? 아닌가 그랬던가.............?
+그런 말을 했는지 기억이 안 남.........
+
+혹시 답변 좀 보여주실 수 있음.......? 맥락이 중요한데.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 무공의 조합에 대한 이전 언급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../제작자/facts.html">제작자</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_639893420" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_639893420</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>질문이 있다면 어떻게 해야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>질문이 있다면 망설이지 말고 올려둬주세요. 제작자가 돌아온 이후에 빠르게 답변하겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 이유로 잠시 QnA 관리가 불가해졌기에 QnA가 임시 휴업에 다시 들어갑니다...........
+플레이 해준 모든 쵸붕이들에게 죄송.....질문이 읶다면 망설이지 말고 올려둬주세요......제작자가 돌아온 이후에 빠르게 답변하겠습니다......... https://arca.live/b/cyoa/126148566</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../핀트/facts.html">핀트</a>, <a href="../엇갈림/facts.html">엇갈림</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650645234" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650645234</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 어디서 핀트가 엇갈렸는지 알겠다
+그러니까 저 셋이 &#x27;각각&#x27; 그만큼 걸린다는 게 아니라, 저 셋 &#x27;전부 다&#x27; 극복하는데 그만큼 걸린다는 답변 같다는 거
+이 소리가 아니었다면 뭐...답변 기다려야지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 어디서 핀트가 엇갈렸는지 알겠다
+그러니까 저 셋이 &#x27;각각&#x27; 그만큼 걸린다는 게 아니라, 저 셋 &#x27;전부 다&#x27; 극복하는데 그만큼 걸린다는 답변 같다는 거
+이 소리가 아니었다면 뭐...답변 기다려야지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세 가지 단어의 극복 기간에 대한 오해를 풀기 위한 위더의 추론입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../참격/facts.html">참격</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../사거리/facts.html">사거리</a>, <a href="../공격 범위/facts.html">공격 범위</a>, <a href="../원거리 공격/facts.html">원거리 공격</a>, <a href="../오러 극대검/facts.html">오러 극대검</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_780445714" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_780445714</a></div>
+      <div class="meta-line">날짜: 2025년 10월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무공은 원거리, 원거리라고 해도 총이나 활정도의 원거리를 바라는건 아니고, 오러가 아우라로 1km짜리 극대검 만들거나 오러 자체를 참격으로 날리는것처럼, 오러 검술 정도의 범위를 공격하는건 불가능?
+
+죽음은 어디있어도 찾아오며 피하지 못한다로 필중의 공격하는 경우에도 키로미터 단위의 거리는 공격 못함?
+
+스킬이 아니니 사거리같은건 굳이 신경쓸 필요 없다고는 했었지만, 오러랑 같은 근거리가 메인인 이능인데, 1km짜리 오러극대검이나 오러 참격처럼 어느정도 원거리를 커버 가능한 오러랑 달리 무공을 통한 원거리 공격은 부정하는 경우가 많고
+
+그와 달리 무공으로 검을 휘둘러 하늘까지 닿는 참격을 날려 구름을 흩어버리는건 가능하다는 답변이 와서, 하늘까지 참격이 닿는건 사거리가 굉장히 넓다는건데... 무공의 공격 범위가 어떤 느낌인지 잘 느껴지지 않은...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>강조된 게 아니라 쵸붕이들이 자꾸 사거리 얘기를 하니까 일반적으로 말할 수밖에 없다는 거시야.....애초에 그냥 빌드 자체적으로 보면 되지 굳이 나눌 문제가 아닙니다. 그냥 신경 쓰지 않으면 됩니다. 그냥 느끼세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 사거리와 범위에 대한 질문과, 오러와의 비교, 그리고 답변자의 답변에 대한 불만 등이 포함된 복합적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../드립/facts.html">드립</a>, <a href="../카를/facts.html">카를</a>, <a href="../음식/facts.html">음식</a>, <a href="../해산물/facts.html">해산물</a>, <a href="../패스트 푸드/facts.html">패스트 푸드</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_826893996" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_826893996</a></div>
+      <div class="meta-line">날짜: 2025년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 저번 세가장문인 처럼 대놓고 드립인거 아닌 이상은 qna에서 드립은 첨가제 정도로만 들어갔으면 좋겠사와요...가끔 답변 받고 혼동오거나 대답 못받거나 하면 별것도 아닌거에 삐지게 되는 데스와...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이자식이게드립이아니었다고?
+이건 정말로 5달만의 정상적인 카를 질문이군아.....
+
+싫어하는 건 해산물이 아닌가 싶네오. 특히 비린내나 해산물 특유의 생식을 좋아하지 않을 것 같군아....
+좋아하는 음식은 패스트 푸드. 그야 빠르고, 먹기 편하고 마싯어서</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QnA에서 드립의 정도에 대한 의견을 제시하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_858725884" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_858725884</a></div>
+      <div class="meta-line">날짜: 2026년 02월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 원하는거 하나 만들라는게 이런의미가 아니란말인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20251228sac/d11775b6a8756de95635b9649b4d626ad1f8fc2b9c826ef6ed53cadbde081c91.png?expires=1777597200&amp;key=ogLDAhyiIubu2vPsCy6fUg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 제작에 대한 이전 대화에 이어서, &#x27;원하는 것 하나 만들라&#x27;는 *censoredUsername*의 답변에 대한 *censoredUsername*의 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../오류/facts.html">오류</a>, <a href="../버그/facts.html">버그</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712777005" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712777005</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>질문이랑 답변이랑 번호가 안 맞아...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>질문이랑 답변이랑 번호가 안 맞아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변의 번호가 질문과 일치하지 않는다는 지적입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722291457" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722291457</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 왜 이건 사실이잔아!!!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250529sac/e2daf6bb8f3407e978e7918dee299043f93fe4b8d56f2a4d614152fd47961f81.png?expires=1777597200&amp;key=kJWpSiX_gQ0jD_xKFWiAkg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 로황의 능력에 대한 반응에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../수정됨/facts.html">수정됨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736680877" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736680877</a></div>
+      <div class="meta-line">날짜: 2025년 07월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아 중간에 질문이 달라졌는데 달라진 질문 기준 답변이실까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....뭐 다시 봐도 딱히 답변과 질문이 상충되진 않네오 그대로 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 답변이 맞는지 확인하는 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../boolean값/facts.html">boolean값</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743078807" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743078807</a></div>
+      <div class="meta-line">날짜: 2025년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>boolean값으로 대답해주십쇼</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230512sac/3f870368f3fb9896840180e71816a52f32fdb57326e137b06842fca2ff6e5ead.png?expires=1777597200&amp;key=UxhBfZ5KuhawPpEyNFTl-g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 명확한 답변을 요청합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../수치/facts.html">수치</a>, <a href="../기억/facts.html">기억</a>, <a href="../답변/facts.html">답변</a>, <a href="../수치 조절/facts.html">수치 조절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_751369805" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_751369805</a></div>
+      <div class="meta-line">날짜: 2025년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 강화폭이 미친수준인걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 수치적인 건 넣어두는 걸로 하고..............흠.....사실 답변한 기억이 안 나는걸..............?
+그냥 그 수치는 이전 답변인 걸로 하고, 이젠 그냥 열어버리는 게 낫겠군.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신이 신도 1조 명을 달성했을 때 운명급 등급에 도달할 수 있는지와 그 수치적 근거에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../대화/facts.html">대화</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766722896" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766722896</a></div>
+      <div class="meta-line">날짜: 2025년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감사합니다. 이 질문은 일단 지울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에이 뭐 굳이.....그냥 냅두면 된다는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 후, 질문 삭제 여부에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../꿈/facts.html">꿈</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../메타/facts.html">메타</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562820274" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562820274</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아아니 댓글 다시 살펴봐도 그런 내용이 없네, 꿈에서 봤나...이상한 질문해서 죄송합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230404sac/93c481f2bff8874ee424947846ed2046d0540bd59ba5728d7dd888007bb1f7f7.png?expires=1777597200&amp;key=izSUKVTRl5DN-_YQMXRj7g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 해명 및 사과입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565258190" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565258190</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 이 질문 답변 받을 수 있을까요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 해드렸습니다~!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: https://arca.live/b/cyoa/113123367/565241078#c_565241078 에 대한 답변을 요청하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../QnA/facts.html">QnA</a>, <a href="../질문/facts.html">질문</a>, <a href="../답변/facts.html">답변</a>, <a href="../QnA-6/facts.html">QnA-6</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567404483" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567404483</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐라고 쳐야 나오나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이게 다르게 대답하면 안 되서.....QnA-6에 같은 질문이 있습니다. 확인해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 질문으로, 어떤 키워드를 검색해야 원하는 정보를 얻을 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../답변/facts.html">답변</a>, <a href="../감사/facts.html">감사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569487306" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569487306</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>답변 감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>답변 감사합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 감사 인사입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

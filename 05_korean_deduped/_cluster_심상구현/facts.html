@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">심상구현  ·  심상 효과  ·  심상 구현  ·  심상 마법  ·  심상 수련  ·  심상구현화</div>
+<div class="total">총 QnA 수: 9</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../심상구현/facts.html">심상구현</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../무공/facts.html">무공</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월기도/facts.html">초월기도</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../거목/facts.html">거목</a>, <a href="../좌표 포착/facts.html">좌표 포착</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562346961" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562346961</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하늘(공간)의 깨달음으로 신단수의 좌표를 포착하고 거목의 깨달음을 통해 신단수가 성장한 가능성을 구현하는 심상구현 초능력+무공+정령술을 뒤섞은 초월기도 꿈이 아니다...!
+
+무공으로도 초월해서 세계의 깨달음을 얻으면 진짜 세계수 취급도 가능할 것 같은데 비용이 좀 비쌀것 같네요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..............창의력만 많이 붓는다면 가능할지도!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신단수와 관련된 초월기도 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../심상구현/facts.html">심상구현</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../현실왜곡/facts.html">현실왜곡</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562346961" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562346961</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇군요...
+
+심상구현 초능력은 자기 증강계열인가요? 아니면 현실왜곡이나 초능조율 계열인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능 조율!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상구현 초능력의 계열에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../심상구현/facts.html">심상구현</a>, <a href="../심상수납/facts.html">심상수납</a>, <a href="../후천적 초능력/facts.html">후천적 초능력</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../초능력 계통/facts.html">초능력 계통</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567296568" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567296568</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>후천적으로 부가초능?이던가? 그런 식으로 다른 계통의 초능력을 개화할 수 있나요?
+
+심상구현은 일단 초능조율 계통인데 심상수납(가칭)은 무슨 계통인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네!
+
+2. 말씀하신 대로라면 그냥 같은 초능력의 응용 버전이라 보셔야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 후천적인 초능력 개화 가능성과 심상수납의 초능력 계통에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../공감/facts.html">공감</a>, <a href="../심상/facts.html">심상</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../타인의 심상/facts.html">타인의 심상</a>, <a href="../심상 효과/facts.html">심상 효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_658126028" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_658126028</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 무공에서 타인의 깨달음이나 심상을 그대로 공감하며 이해하거나 배껴서 자신의 심상으로 만들면 심상의 효과도 완전히 똑같을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 그럴 수도 있지만, 아닐 수도 있죠. 이건 쵸붕이의 이야기에 달린 부분인데..........
+타인의 이야기를 해석하는 건 자신이고, 받아들이는 것도 자신이니, 결과적으로는 다른 심상이 될 수도 있죠.
+아니 사실 다른 심상이 되는 게 99.9% 정상이랍니다. 본질적으로 다른 존재이니, 그건 많이, 또는 아주 어려운 일이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공에서 타인의 심상을 모방했을 때 심상 효과가 동일한지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../심상/facts.html">심상</a>, <a href="../심상 기반/facts.html">심상 기반</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../심상 효과/facts.html">심상 효과</a>, <a href="../심상 연계/facts.html">심상 연계</a>, <a href="../룰치킨/facts.html">룰치킨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_684952272" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_684952272</a></div>
+      <div class="meta-line">날짜: 2025년 04월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대충 무공 이런식으로 쓰는데 문제 없겠죠? 뭔가 심상 기반이나 혼원일기공으로 싸운다든가. 심상 하나에 다양한 효과(해석)가 있다든가 심상 각자의 효과를 유지하며 심상의 연계로 새로운 효과가 생긴다는가의 부분이 좀 걸려서요. https://arca.live/b/cyoa/133925481?p=1</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>머리가 잘 안 돌아가지만, 뭐 문제는 없어 보이는군요.....룰치킨만 안 치면 문제 없읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 기반 무공 시스템의 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../심상 구현/facts.html">심상 구현</a>, <a href="../무술/facts.html">무술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583059654" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583059654</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.비현현에서 무공은 체계적인 무술이라기보다는 심상을 구현하는 이능에 가까운걸로 알고있는데 맞는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 반은 맞고, 반은 틀립니다. 체계적인 무술이라고 할 수 있지만, 근간이 다르달까요.
+몸으로 표현하기 때문에 무술은 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 본질에 대한 질문입니다. 무공이 체계적인 무술인지에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 경지/facts.html">마법 경지</a>, <a href="../이데아 마법/facts.html">이데아 마법</a>, <a href="../무술/facts.html">무술</a>, <a href="../무투 마법/facts.html">무투 마법</a>, <a href="../정령 마법/facts.html">정령 마법</a>, <a href="../심상 마법/facts.html">심상 마법</a>, <a href="../마법 학파/facts.html">마법 학파</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../제국/facts.html">제국</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785334523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785334523</a></div>
+      <div class="meta-line">날짜: 2025년 10월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아니 한명 빠진다고 국가 정책이 흔들리는 거면...
+총탑주는 운영 신재라도 되는것..?
+
+그나저나 어떻게 일을 하면서 마법 경지를 올리는..?
+이것이 이데아 마법 재능 원탑??
+
+이정도면 무술을 가르치면 그 지식으로 무투 마법 같은거 만들고 정령술 지식을 가르치면 정령 마법 만들고 무공 가르치면 심상 마법 같은걸 만들겠어... 
+
+새로운 마법 학파를 만드는건 어렵다지만 왠지 총탑주면 다른 이능의 원리만 쏙 빼서 마법으로 만들 수 있을 것 같군아..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자니까 당연히 제국의 기둥으로써 중책을 싹 다 맡고 있는 셈이죠.
+
+총탑주는 소설 주인공 같은 놈이라 성장이 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 역할과 능력, 그리고 마법 개발 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../무공/facts.html">무공</a>, <a href="../심상 수련/facts.html">심상 수련</a>, <a href="../수련/facts.html">수련</a>, <a href="../연속 수련/facts.html">연속 수련</a>, <a href="../300년/facts.html">300년</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589282575" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589282575</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 없다면 다른 외부적 위험/식사 등의 문제가 없을때 무공 심상 수련 연속 300년 같은것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 하면 정신 터져서 쥬글듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무아지경 지속시간에 대한 후속 질문으로, 300년 연속 수련 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../골목의 깨달음/facts.html">골목의 깨달음</a>, <a href="../세계의 깨달음/facts.html">세계의 깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../심상구현화/facts.html">심상구현화</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../시공간 간섭/facts.html">시공간 간섭</a>, <a href="../경계 인식/facts.html">경계 인식</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../얽힘/facts.html">얽힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571824125" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571824125</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 깨달음들이나 초능력은 가능한 범위일까요?
+
+-골목의 깨달음(심화)-
+골목은 영역과 영역 사이의 경계이다.
+그렇기에 골목이란 경계를 나누는 가장 큰 선일지니.
+[무공을 사용할때 만물의 경계를 쉽게 인지하고 간섭하며 또한 만들어 낼 수 있다.]
+
+
+-세계의 깨달음(얽힘)-
+세世는 시간의 중첩을, 계界는 공간의 중첩을 나타낸다.
+세계世界란 곧 수많은 시간과 공간의 집합 일지니.
+[무공이 시공간에 직접적으로 간섭할 수 있다.]
+
+
+심상구현화(가칭) (초능조율)
+심상이 현실에 대한 직접적인 간섭을 가능하게 하는 초능력.
+무공이나 예술 등에 자신의 심상을 더욱 뚜렷하게 표현하게 도와주거나 심상 그 자체를 일시적으로 현실에 구현 시킬 수 있다.
+또한 심상을 현실로 구현하는 과정을 역으로 진행하여 본인보다 격이 낮은 현실의 물건을 심상에 편입시키는 식으로 일종의 아공간 형태로 사용 가능하다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다 상관 없는데, 세계의 깨달음에는 얽힘을 사용할 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 및 깨달음의 가능 범위에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

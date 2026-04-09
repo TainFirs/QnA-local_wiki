@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">흡수  ·  흡수율  ·  흡수형</div>
+<div class="total">총 QnA 수: 60</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../스킬 인젝션/facts.html">스킬 인젝션</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../무공/facts.html">무공</a>, <a href="../심상/facts.html">심상</a>, <a href="../지식/facts.html">지식</a>, <a href="../깨달음/facts.html">깨달음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572311915" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572311915</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 스킬 인젝션으로 무공쓰는애 뇌 먹으면 그 친구가 쓰던 심상까지 흡수되나요?
+
+무공 같은 걸 배워서 강해질 수도 있지.
+이 대사를 보면 무공을 배울수는 있는거 같은데
+
+그렇다면 먹고 바로 심상 얻어서 진보가 있으면 발동되는 환골탈태&lt;&lt; 기대가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어느 정도는 가능합니다! 다만 지식으로써 입력되어서, 즉시 깨달음 획득! 은 힘들 거예요. 곱씹을 시간이 꽤 필요하겠죠!
+
+그러니까 아쉽게도 바로 환골탈태는 불가능......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스킬 인젝션과 무공 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../카운터/facts.html">카운터</a>, <a href="../해체/facts.html">해체</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../성법/facts.html">성법</a>, <a href="../흡성대법/facts.html">흡성대법</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576648524" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576648524</a></div>
+      <div class="meta-line">날짜: 2024년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어느정도 깊은 깨달음과 높은 마력스탯을 기반으로 한다면, 초월급 성법도 해체하고 흡수하는 식으로 카운터 칠수 있을까요?
+
+성법이 혼돈특공은 있지만, 혼돈내성은 크게 없는듯하여(흑마법에 대한 내성은 있지만...)
+흡성대법으로 먼저 성법에 변질을 줘서 그 성질을 흩는것이 가능한가 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.....그건 아주 쉽지 않겠네요. 불가능은 아닙니다! 그러나 약간 단검을 들고 검 든 사람이랑 &#x27;누가 더 완벽한 검술을 펼치는지 대결이다!&#x27;라는 느낌.......성법은 원체 이쪽 특화라 쉽지 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼원일기공으로 성법을 해체하고 흡수하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../별의 눈물/facts.html">별의 눈물</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../동력/facts.html">동력</a>, <a href="../물/facts.html">물</a>, <a href="../호수/facts.html">호수</a>, <a href="../욕조/facts.html">욕조</a>, <a href="../물 공급/facts.html">물 공급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579094840" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579094840</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>별의 눈물이 물을 흡수하면서 동력으로 바꾸는거면
+
+꼭 호수크기의 물에 담글 필요없이 욕조에 같은곳에서 물만 게속 공급해줘도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 별의 눈물의 동력원 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../부가 초능/facts.html">부가 초능</a>, <a href="../마력/facts.html">마력</a>, <a href="../불로/facts.html">불로</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../발화/facts.html">발화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기증강계/facts.html">자기증강계</a>, <a href="../회복/facts.html">회복</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../회복력/facts.html">회복력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579526577" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579526577</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 발화 초능력의 부가 초능력으로 자기증강계 발화-회복 주위에 불이 많으면 회복한다 가능한가요? (마력, 정신력)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 불이 많으면 회복한다? 불을 흡수해서 회복한다 정도로 하죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../양의심공/facts.html">양의심공</a>, <a href="../융합/facts.html">융합</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../영명형결/facts.html">영명형결</a>, <a href="../반사/facts.html">반사</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581730863" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581730863</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 혼원일기공은 흡수, 영명형결은 반사로 공격을 자신에게로 받아들이는 성질과 공격을 상대에게로 받아치는 성질로 상반되어 보이는데 양의심공으로 융합 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 방향의 문제지 딱히 상반되는 느낌은 아닌데......그런 느낌으로 보자면 모방하여 자신의 것으로 삼는 영명형결과 흡수하여 자신의 것으로 삼는 혼원일기공이 같아져버림.......조금 더 상반되는 것이여야 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼원일기공과 영명형결의 융합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../신/facts.html">신</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../심상/facts.html">심상</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../베타급 초능력/facts.html">베타급 초능력</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../성법/facts.html">성법</a>, <a href="../태고회귀주의/facts.html">태고회귀주의</a>, <a href="../무공/facts.html">무공</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../생사경/facts.html">생사경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588629232" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588629232</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 2.0 이 나오고... 사건과 인연, 단점에서 보다많은 포인트를 땡길수있다면 태극지체랑 베타급 초능력정도 더 집고싶군요...
+
+
+그런데 모든 심상을 가질경우, 그 심상들을 자신이 중점으로 둔 심상 밑에 흡수시키는게 가능할까요?
+
+막 길게 설명하는게 좀 거시기하긴하지만, 이런식으로요
+
+혼원일기공(혼돈베이스)과 흑룡멸천(빛..어둠... 혼돈의 짭페리트) 마라역천 모두 혼돈의 심상 베이스에, 혼돈심상은 성법에서 말하는 빛이 있으라 이전의 혼돈의 세계. 태초의 순수한 힘쪽으로 설정.
+세계의 깨달음으로 신에의해 빛과 어둠이 나뉘기전, 혼돈의 힘뿐이던 세계를 설정하고, 모든심상을 모아서(가지고는 있는겁니다) 삼라만상을 태고의 혼돈으로 되돌린다는 식으로 혼돈계통의 파워를 올리는게 가능할까요?
+
+마라역천으로 귾대 신&lt;&lt;&lt; 혼돈원툴시대에 있던 넘인대... 걔도 나처럼 혼돈타입 아닒...? 해서 혼돈에 속하는 자신도 신과 비슷한 신성획득으로 성법약점 돌파...
+
+대충 이런 느낌 이랄까...
+심상이 대충 태고회귀주의? 블랙홀같은 느낌으로... 합쳐질수있나 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 놓쳤네.......
+
+오. 저는 좋은 방향성이라고 생각하는걸요? 어찌보면 세계의 깨달음을 잘 활용하는 방법이기도 하고요...........충분히 가능할만합니다. 근데, 이거 난이도가 장난 아니겠네요......이런 무공이라면 대성했을 때 진짜 생사경에 도달할지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 흡수 및 혼돈 기반 무공에 대한 질문입니다. 앞선 대화에서 심상과 혼돈의 힘에 대한 설정이 논의되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../서술 삭제/facts.html">서술 삭제</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../필력/facts.html">필력</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../피/facts.html">피</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. 필력 &#x27;서술 삭제&#x27;를 사용하면 괴이의 피에서 흡수에 방해되는 요소나 없는게 더 나은 요소만 없앨 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>괴이가 가진 힘의 원천 자체가 유해하기에 그것은 불가능하다..........
+그치만 쵸붕이는 작가이기 때문에 좀 덜 유해할 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;서술 삭제&#x27; 필력을 이용한 괴이의 피 정제 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../대양지체/facts.html">대양지체</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../정화/facts.html">정화</a>, <a href="../무공/facts.html">무공</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607944085" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607944085</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 무공 특전 &#x27;대양지체&#x27;가 있다면 초월 마법 &#x27;피의 운명&#x27;으로 각종 수단을 써서 정화한 괴이의 피에서 스탯을 흡수하는데 도움이 될까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>OF COURSE</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이의 피에서 스탯 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../히든 스텟/facts.html">히든 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613581042" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613581042</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 피의 운명을 통한 스텟 흡수로 히든 스텟도 흡수할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>된다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명과 히든 스텟 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../아깝내/facts.html">아깝내</a>, <a href="../창조/facts.html">창조</a>, <a href="../물질/facts.html">물질</a>, <a href="../공중섬/facts.html">공중섬</a>, <a href="../싸움/facts.html">싸움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615830712" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615830712</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아깝내 창조한 물질 공중섬으로 만들어서 들고다니다가
+위기의 순간 전부 흡수하며 싸우는거 생각했는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 그럴 줄 알고 말한 것이지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창조한 물질을 활용한 전투 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../초월의 영역/facts.html">초월의 영역</a>, <a href="../성장력/facts.html">성장력</a>, <a href="../스텟/facts.html">스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616110748" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616110748</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월의 영역의 성장력은 피의 운명의 스텟 흡수에도 영향을 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아 그렇게 되나.......
+
+2. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 영역 성장력이 피의 운명 스텟 흡수에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능/facts.html">이능</a>, <a href="../제어권/facts.html">제어권</a>, <a href="../적대/facts.html">적대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626336827" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626336827</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 성법 자체는 질서에 가까운 거 같은데, 성법의 이능 방해는 같은 성법에 반감될지언정 어느 정도는 먹히나요? 아니면 같은 성법에는 하나도 안 통하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 서로 적대한다면 서로 반발하겠습니다만, 
+같은 힘이니만큼 제어권 싸움의 양상이 된다면 경우에 따라 한쪽에 흡수될 수도 있긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 이능 방해의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../신체 조작/facts.html">신체 조작</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../생명체 개조/facts.html">생명체 개조</a>, <a href="../기계 생명체/facts.html">기계 생명체</a>, <a href="../식물 지성/facts.html">식물 지성</a>, <a href="../초월적 능력/facts.html">초월적 능력</a>, <a href="../화약/facts.html">화약</a>, <a href="../해바라기/facts.html">해바라기</a>, <a href="../쥐/facts.html">쥐</a>, <a href="../새/facts.html">새</a>, <a href="../정령술사 윤리/facts.html">정령술사 윤리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628433317" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628433317</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정령술로
+ 땅의 지력을 전부 빨아먹어서 빔 쏘는 해바라기
+신체조작을 부여해 고기 반죽 처럼 쓸 수 있는 쥐 무리
+무언가를 먹고 그걸 생명력으로 비축하는 동식물들 (흡수용)
+화약을 먹고 응축해 터지는 새들 (초월자 평타 수준으로)
+기계공학과 연계한 전투 기계 생명들
+자판기 혹은 공장의 기능을 하는 지성을 부여 받은 식물
+
+이런거 가능할까요?
+그리고 이렇게(생명을 반쯤 무기, 도구 취급하는 개조) 쓰면 다른 정령술사한테 욕먹을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무친놈이잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>땅의 지력을 전부 빨아먹어서 빔 쏘는 해바라기, 신체조작을 부여해 고기 반죽처럼 쓸 수 있는 쥐 무리 등 개조 정령술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../능력/facts.html">능력</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628433317" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628433317</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 흡수는 요? 애들 모아다가 흡수하면서 싸우는 건 정도죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 있을 수도 있는 일이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>흡수형 개조 정령술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../힘/facts.html">힘</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../격차/facts.html">격차</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634742104" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634742104</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 운명 스탯 흡수는 자기보다 약한 대상 상대로는 불가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 되는데 격의 차이가 크면 의미가 없을 정도로 조금만 성장해서 그렇습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명 스킬의 스탯 흡수 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../공청석유/facts.html">공청석유</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../황금사과/facts.html">황금사과</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../효과/facts.html">효과</a>, <a href="../설정/facts.html">설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636751638" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636751638</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 황금사과나 공청석유는 여러개 있어도 한번만 효과 보나요?
+
+공청석유 하나 20년 걸려서 다 흡수하고 또 먹어도 불가?
+
+청개구리로 황금사과가 여러개 나와도 한번만 효과 적용?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이것도 설정을 한 번 정립을 해야 하는데.....일단 현재로썬 공청석유가 예외적으로 두 번, 다른 건 한 번이라고 보자!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금사과와 공청석유의 효과 횟수에 대한 질문입니다. 특히 공청석유를 반복 섭취할 경우의 효과에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../영체/facts.html">영체</a>, <a href="../성화/facts.html">성화</a>, <a href="../물리적 영향/facts.html">물리적 영향</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636825644" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636825644</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영체는 구울이 못 잡아먹는다고 하셨는데, 성화로 그슬려서 물리적인 영향을 받는 막을 만들면 먹어서 흡수할 수 있을까요?
+만약 된다면, 마력만 흡수되고 영혼은 빠져나올까요, 아니면 영혼까지 사라질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 그런 건 안 된다. 그건 흡성대법 정도는 되는 기술이 있어야.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 영체를 먹을 수 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../공간 장악/facts.html">공간 장악</a>, <a href="../융합/facts.html">융합</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../내구 강화/facts.html">내구 강화</a>, <a href="../불 원소 조종/facts.html">불 원소 조종</a>, <a href="../타인의 초능력/facts.html">타인의 초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653125577" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653125577</a></div>
+      <div class="meta-line">날짜: 2025년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-3. 위 초능력 2차 각성이랑 공간 장악으로 공간 자체와 잠시 융합함. 어떻게 될까요?
+
+일단 저는 공간에 간섭 가능한 수준의 공격을 제외하곤 무시하고 융합한 공간 전채를 날리지 않는한 공간의 재생력에 거의 죽지 않는 정도에 작가가 융합해 작가가 섞인 만큼 좀 어떤 부분(피해 무시, 재생)에서는 약화 되고 어떤 부분(작가의 내구)은 강화되는 식으로 생각하고 있는데 이렇게 될까요? 물론 무적은 아니고 잠시 합체마냥 불안정하게 융합하는 식으로 일정 이상 피해를 받거나 특별한 방법으로 융합을 끊을 수 있을거라 생각합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-3. 그건 너무 개념적이잔아...타인의 초능력을 쓸 수 있는 게 주 포커싱인데, 흡수라는 능력이라고 그거 그대로 접근하면 안 되죠. 불 원소 조종 능력은 고열의 불로 싸워야지, 불로 시간을 태워서 시간 정지를 일으키는 거랑 같은 맥락이 되버립니다. 적어도 이 형태로는 완전 불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간과의 융합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../능력 삼킴/facts.html">능력 삼킴</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../제작자/facts.html">제작자</a>, <a href="../능력 제한/facts.html">능력 제한</a>, <a href="../능력 한계/facts.html">능력 한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653125577" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653125577</a></div>
+      <div class="meta-line">날짜: 2025년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-4. 위 초능력으로 괴이와 융합함 어떻게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-4. 아니 근데 이게 초능력하고만 융합하는 게 아니라, 그냥 흡수해서 상대 능력을 다 삼키는 계열의 능력인가요? 그러면 이건 성능적으로 굉장히 어려워지는데..........밸런스상 제약이니 한계가 더더욱 복잡해집니다만.........그리고 약간이라도 풀어줘도 사기가 되버려......밸런스를 잡아야 하는 제작자로써는 긍정적으로 답하는 게 불가능한 초능력입니다. 일단 이건 안 된다고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이와의 융합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../부작용/facts.html">부작용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657988398" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657988398</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 피의 운명으로 괴이의 피를 먹으면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>13. 몸에 안 좋습니다. 다만 흡수도 되죠. 장기적으로는 매우 안 좋은 결과를 가져올 수 있으니 주의해야 함......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명과 괴이의 피에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../술식/facts.html">술식</a>, <a href="../증오 술식/facts.html">증오 술식</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664150289" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664150289</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 S/Ex면 피의 운명으로 증오 술식 흡수할 때, 운좋게 모든 술식을 흡수할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아예 불가능한 건 안 됩니다. 불가능에 가까운 거라면 몰라............근데.....생각해보니 술식까지야 가능하죠. 또 모든 스탯 포함인줄........가능할 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 S/Ex로 피의 운명으로 증오 술식을 흡수할 때 모든 술식을 흡수할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력스탯/facts.html">마력스탯</a>, <a href="../서클/facts.html">서클</a>, <a href="../증오의 술식/facts.html">증오의 술식</a>, <a href="../술식/facts.html">술식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_665019878" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_665019878</a></div>
+      <div class="meta-line">날짜: 2025년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 운명으로 마법술식 흡수해서 서클이 견고해지는 것으로 상승하는 마력스탯과, 그냥 흡수하는 마력스탯은 별개?
+
+증오의 술식을 잔뜩 흡수하면, 흡수한 스탯과는 별개로 흡수한 술식들에 의해 서클이 견고해지면서 마력스탯이 상승할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>별개죠. 물론 그것도 맞고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법술식 흡수를 통한 마력 스탯 상승 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../스탯 흡수/facts.html">스탯 흡수</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../마법술식/facts.html">마법술식</a>, <a href="../격하의 대상/facts.html">격하의 대상</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666385923" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666385923</a></div>
+      <div class="meta-line">날짜: 2025년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 피의 운명은 스탯 흡수가 동격일 때 흡수할 수 있는거지, 스탯이 아니라 무기술, 마법술식 이런건 격하의 대상한테서도 흡수 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명 스킬의 흡수 조건에 대한 질문입니다. 스탯 외의 다른 능력치 흡수 가능 여부를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../소울서커/facts.html">소울서커</a>, <a href="../스킬인젝션/facts.html">스킬인젝션</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../지식/facts.html">지식</a>, <a href="../정보/facts.html">정보</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774087994" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774087994</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 운명은 지식과 스탯을 일부 운으로 흡수하는 것인데, 지식/정보의 추출에 특화된 소울서커와는 결이 다르지 않나하여 여쭙니다. 오히려 스킬인젝션 상위 호환느낌으로 남김없이 먹는 느낌으로 생각한 것이였는데... 어찌 다를까요??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨 결이 같읍니다. 이름에서 약간 뉘앙스가 전해졌을지 모르겠는데....결국 이건 상대의 본질을 흡수하는 능력입니다. 쉽게 얘기해서 영혼 관련이 맞네오. 때문에 이미 흡수해서 빈 걸 다시 흡수하긴 어려울 겁니다. 겹친다고 했던 건 이런 거시다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소울서커와 피의 운명의 관계에 대한 질문입니다. *censoredUsername*은 소울서커가 지식 추출에 특화되어 있고 피의 운명은 운으로 흡수하는 방식이라 다르다고 생각했지만, *censoredUsername*은 둘 다 상대의 본질을 흡수하는 능력이라고 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../혼백/facts.html">혼백</a>, <a href="../육체 흡수/facts.html">육체 흡수</a>, <a href="../막힘/facts.html">막힘</a>, <a href="../능력 봉인/facts.html">능력 봉인</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774087994" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774087994</a></div>
+      <div class="meta-line">날짜: 2025년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>살아있는 상태에서 혼백을 흡수하고, 죽어있는 대상에게 육을 흡수한다… 이게 막혀있을쥴이야…</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230517sac/46744518da0381e0540f6014f88c7f69e5f3b6afc58f24e8ca497fd27a16feb8.png?expires=1777597200&amp;key=iFSAxH6iIoXwmGfTJ-eN_g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소울서커와 피의 운명의 흡수 방식에 대한 *censoredUsername*의 깨달음을 표현하는 질문에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../능력/facts.html">능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../지식/facts.html">지식</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_840961549" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_840961549</a></div>
+      <div class="meta-line">날짜: 2026년 01월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 저 너머의 가능성으로 불러온 가능성이 피의 운명을 쓰면 흡수한 능력과 스탯은 원래로 되돌아갈 때 사라지고 지식 정도만 남는 기 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 쓴다고 보는 게 맞습니다. 잠시 드리워지는 그림자 같은 것이니...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 저 너머의 가능성으로 불러온 능력과 피의 운명 사용 시 능력 손실에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../매개체/facts.html">매개체</a>, <a href="../극복/facts.html">극복</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../소울 아티팩트/facts.html">소울 아티팩트</a>, <a href="../법전/facts.html">법전</a>, <a href="../초반 약체화/facts.html">초반 약체화</a>, <a href="../성법/facts.html">성법</a>, <a href="../치유/facts.html">치유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=17#c_876440795" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=17#c_876440795</a></div>
+      <div class="meta-line">날짜: 2026년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 소울 아티팩트, 매개체에 극복을 넣는 방법 있을까요 법전을 매개체로 써서 초반약할 때 매우 단단한 방패(깨지면 죽음)로 쓰다가 나중에 현인신이나 그와 비슷하게 강해지면 흡수하는 느낌으로요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 극복을 넣는 방법이라는 게 극복을 선택하고 단점을 없앨 수 있는 법을 묻는 거라면.....흠. 어려운 주제군아.....열려 있으니 자유롭게 상상하는 걸로 하지.....다만 다른 장단점처럼 성법의 치유 등으로 극복하긴 어렵습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소울 아티팩트와 매개체에 &#x27;극복&#x27; 능력을 부여하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../오러 사용자/facts.html">오러 사용자</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../무의 깊이/facts.html">무의 깊이</a>, <a href="../무의 넓이/facts.html">무의 넓이</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670214142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670214142</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 운명으로 오러 사용자 피 흡수하면, 단순히 무기술만 흡수해서 무기술의 넓이만 넓어지는게 아니라 깊이도 깊어짐? 아니면 넓이만 넓어지는거라 무의 깊이를 더하려면 스스로 노력해야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>깊이도 넓어지죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명의 능력 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../오러/facts.html">오러</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../마법/facts.html">마법</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../술식/facts.html">술식</a>, <a href="../익스플로전/facts.html">익스플로전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_705804066" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_705804066</a></div>
+      <div class="meta-line">날짜: 2025년 05월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>예전에 피의 운명으로 오러 유저들 피 마시면, 무기술 종류도 늘어나고 무의 깊이도 깊어진댔는데
+
+마법은 어떻게 적용됨?
+
+예를 들어, 작가가 익스플로전 마스터한 상태에서 익스플로전 쓰는 마법사의 술식을 흡수하면
+
+1. 익스플로전 숙련도는 이미 만렙이라 익스플로전 위력은 그대로고 서클만 견고해진다
+
+2. 익스플로전 술식이 강해지고 서클도 견고해진다
+
+어느쪽?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>배움에는 끝이 없다고 후자랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명으로 오러 유저의 피를 흡수했을 때 마법 숙련도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../불마법 익스플로전/facts.html">불마법 익스플로전</a>, <a href="../효과 중첩/facts.html">효과 중첩</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706074048" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706074048</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 피의 운명으로 같은 상대의 피를 여러번 마시면 효과 중첩됨?
+
+예를 들어 죽인 상대한테서 불마법 익스플로전을 흡수하고, 피 남겨둔거로 또 한번 피의 운명 걸어서 마시면 익스플로전이 더 강해진다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어느 정도까지는.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명 스킬의 중첩 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../술식/facts.html">술식</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../운/facts.html">운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706074048" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706074048</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 예전에 피의 운명 + 행운 S 조합으로 증오의 모든 술식 흡수 가능하댔는데
+
+피의 운명으로 얼마나 많은 술식/무기술을 흡수하는가는 운 요소가 큼?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>운이 영향을 주는 거지 운빨로 먹는 건 아니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명과 행운 S 조합으로 술식을 흡수하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../술식/facts.html">술식</a>, <a href="../서클/facts.html">서클</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../익스플로전 술식/facts.html">익스플로전 술식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706087878" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706087878</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 피의 운명으로 술식 흡수한게 겹치면 그 술식이 강해진댔는데
+
+그러면 8서클 술식이 9서클 술식보다 강해질 수도 있음?
+
+익스플로전 술식 50번 흡수했더니 9서클보다 익스플로전이 강해졌다같은
+
+아니면 서클 견고해지면서 초월마법도 강해지니 아무리 그래도 9서클 마법은 못이김?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 하기에 따라 할 수도 있겠지만, 적어도 그게 피 마신다고 될 일은 아니다.........그건 상대의 능력을 흡수하는 거지, 상대가 가진 속성만큼의 힘을 무한정 얻는 게 아니라고.........A에 대해 알고 있는 상대의 피를 흡수하면 최대한 쳐줘도 상대가 A에 대해 알고 있는 만큼 흡수하지, A에 대한 정보가 계속 흡수되서 A의 초월자가 되는 게 아니라는 것............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명으로 술식을 흡수하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../술식/facts.html">술식</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../죽인 상대/facts.html">죽인 상대</a>, <a href="../열화/facts.html">열화</a>, <a href="../운/facts.html">운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706087878" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706087878</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 피의 운명으로 무기술이나 술식 흡수하면, 죽인 상대의 숙련도까지 그대로 복사함?
+
+아니면 좀 열화해서? 아니면 이것도 운?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그대로는 아니죠. 기본적으로</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명으로 무기술이나 술식을 흡수할 때 숙련도 복사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../정신/facts.html">정신</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../소울서커/facts.html">소울서커</a>, <a href="../초능/facts.html">초능</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../자기강화/facts.html">자기강화</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../영혼 흡수/facts.html">영혼 흡수</a>, <a href="../혼원일기공/facts.html">혼원일기공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709723511" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709723511</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>예~전에 여쭤봤던, 소울서커 초능&lt;&lt;자기강화 계통인가요, 아니면 외부조작 계통인가요?
+
+포인트상으로 같긴하다만… 아무튼 앱실론이면 낭낭하게 된다하셨었는데
+
+1. 무력화 된 이의 영혼을 흡수한다
+2. 흡수한 영혼을 분석하여 지식과 경험을 추출하여 자신의 것으로 소화시킨다
+3. 흡수한 영혼을 코스트로 혼원일기공 사용이 가능하다
+4. 흡수속도는 정신, 민첩스탯을 따른다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능 조율이랍니다. 외부 조작은 보다 물리적이고, 자기 강화는 자기 자신이 주가 되거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>소울서커 초능의 계통에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../힘/facts.html">힘</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../쏘울써커/facts.html">쏘울써커</a>, <a href="../공존/facts.html">공존</a>, <a href="../능력/facts.html">능력</a>, <a href="../지식/facts.html">지식</a>, <a href="../조종/facts.html">조종</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709723511" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709723511</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아무튼 쏘울써커로 흡수한 영혼이랑 공존 가능한가요?
+
+두번째 나 처럼…</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영혼의 지식이나 힘이 유지되는 정도, 어느 정도 조종할 수 있는지에 따라 다르겠지만, 가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>소울서커로 흡수한 영혼과 공존 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../데몬코어/facts.html">데몬코어</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726867052" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726867052</a></div>
+      <div class="meta-line">날짜: 2025년 06월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 갑자기 궁금해지는데, 루시퍼의 데몬코어를 쵸붕이가 마력을 주입하지 않고 &#x27;어떻게든&#x27; 먹어서 삼켜버리면 무슨 일이 일어남?
+(갈아서 마시거나 물약으로 만들어버리거나 슬라임, 폴리모프 푼 드래곤과 같은 종족이 통째로 삼켜버리는 것을 가정함.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 아무 일도 없는 거죠.........잘 자 콘이나 달아야 하는 것</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼의 데몬코어를 쵸붕이가 마력을 주입하지 않고 삼켰을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../플라스크/facts.html">플라스크</a>, <a href="../보관/facts.html">보관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728607757" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728607757</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술 흡수에, 생명력을 특수하게 보관하는 방법이 안나오는데
+
+특수하게 보관하는 방법에는 뭐가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 연금술로 개발한 특수 플라스크라든지.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 흡수 시 생명력의 특수 보관 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../라이프 드레인/facts.html">라이프 드레인</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../생명력 강탈/facts.html">생명력 강탈</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../6서클/facts.html">6서클</a>, <a href="../4위계/facts.html">4위계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765101142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765101142</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월하면 추가기능 생기는게 무슨뜻이야?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>강탈하는게 흑마법계통은 맞는데, 그게 생명력을 강탈하는건 아니고, 피흡마법이 라이프드레인 하나밖에 없는데 피흡전문이라고 하는건 억지임
+
+초월하면 추가기능 생긴다는건 내 착각
+
+생명력을 활용하는 방법이 추가되는거를 착각함
+
+그리고 이거 말대로 흡수는 4위계, 라이프드레인은 6서클이긴 한데
+
+위에 말한것처럼, 그럼 한번에 흡수하는 생명력 총량이 라이프드레인이 높은 식의 위력 차이가 있을거고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 후 생명력 활용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../초월/facts.html">초월</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../생명력 수급/facts.html">생명력 수급</a>, <a href="../플라스크/facts.html">플라스크</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../라이프스톡/facts.html">라이프스톡</a>, <a href="../2.0/facts.html">2.0</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765201383" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765201383</a></div>
+      <div class="meta-line">날짜: 2025년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 생명력을 수급하는 방법은 흡수로 생명력 빨아들이고 연금술로 만드는 특별 플라스크에 보관하기, 초월하고 라이프스톡으로 자연의 힘을 생명력으로 변환하기 2가지 뿐인데
+
+전자는 플라스크를 잔뜩 들고다녀야 하고, 플라스크를 구하지 못하면 수급에 차질이 생기고
+
+후자는 초월해야 생기고 그 전까지는 못쓰는데
+
+2.0에는 다른 방식으로 생명력을 수급할 방법이 생김?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 그 또한 마찬가지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생명력 수급 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../복제/facts.html">복제</a>, <a href="../소환/facts.html">소환</a>, <a href="../전이/facts.html">전이</a>, <a href="../미스테리/facts.html">미스테리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285620</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 청개구리는 원본이 있는 물건을 복제해서 뱉기도 하고 원본 물건을 그대로 소환하기도 하는 것 같은데 무슨 기준인가요? 반대로 먹인 물건도 흡수할 뿐 아니라 어딘가로 전이시키기도 하는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 기준은 없다! 그럴 수도 있고 아닐 수도 있습니다. 미스테리죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리의 능력 발동 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../가상의 신/facts.html">가상의 신</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관 개념/facts.html">세계관 개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557676908" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557676908</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>커스텀에서 말하는 신을 일종의 바지사장으로 만들어서, 그 가상의 신에게 믿음이 모이지만 실제로 신은 자기 자신인 그런 것도 가능한가요? 나중에 현인신으로 그 가상의 신을 흡수해서 스스로가 신이 되는거죠.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 안 될 건 없지만, 신이 그걸 허락할 리가 없지 않을까 싶네요. 신은 바보가 아니거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신을 바지사장으로 만들고 현인신으로 흡수하여 스스로 신이 되는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../영식/facts.html">영식</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../마력/facts.html">마력</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../탁기/facts.html">탁기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558788506" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558788506</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 그림자 비술의 영식으로 괴이의 영혼을 그림자에 먹일 수 있나요? 죽기 전에 그림자로 감싸서 산 채로 영혼을 쪽쪽 빨아먹는다던가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 죽기 전에 흡수라면 가능할 겁니다. 다만 탁기가 아주 영에 가득차 있을 테니, 적당히 조절하시는 걸 추천합니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술로 괴이의 영혼을 흡수하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../삶/facts.html">삶</a>, <a href="../초월/facts.html">초월</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../무공/facts.html">무공</a>, <a href="../마공/facts.html">마공</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../이능/facts.html">이능</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../능력/facts.html">능력</a>, <a href="../초월기/facts.html">초월기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_561172270" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_561172270</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월급 뱀파이어의 피의 운명에 무공 - 마공에서 혼돈, 삶, 죽음의 심상을 초월까지 고르고 조화심결과 혼원일기공을 사용한다면 타인의 이능과 마력을 강탈하는 능력을 극대화한 초월기 같은거도 만들 수 있을까요?
+
+가능하다면 타인을 죽이고 흡수했을때 어느정도의 능력을 빼았을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 완전은 아니더라도 흡수 자체는 안 될 게 없는 것 같네요.
+
+일단 대부분은 빼먹을 수 있지 않나.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 뱀파이어의 능력 조합 및 능력 흡수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../생명력/facts.html">생명력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563777592" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563777592</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 혼원일기공으로 마력말고 정신력이나 생명력도 흡수할수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../흡수 속도/facts.html">흡수 속도</a>, <a href="../흡수 용량/facts.html">흡수 용량</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563777592" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563777592</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 혼원일기공의 흡수속도나 흡수용량은 어느정도 인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이쪽까지는 구체적으로 정하지 않았습니다만.......체력, 마력, 민첩이 모두 높다면 아주 빠를 겁니다.
+웬만한 마법 정도는 닿는 순간 흡수되어 반감되고, 그 버벅거림의 시간동안 또 흡수당해 사라지는.......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../증오/facts.html">증오</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../마나/facts.html">마나</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563777592" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563777592</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 증오의 마력을 흡수한다면 전부 흡수할때까지 얼마나 걸리까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......꼬박 하루.....? 얘가 마나량이 워낙 많아서.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼원일기공의 흡수 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../방어/facts.html">방어</a>, <a href="../마법/facts.html">마법</a>, <a href="../무형/facts.html">무형</a>, <a href="../속도/facts.html">속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563777592" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563777592</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.혼원일기공으로 타나토포비아를 흡수해서 방어하는 것이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 그건 일종의 극도로 빠른 메스 같은 마법이에요. 찰나의 순간에 다가와서, 슥, 하고 목을 베어버린달까요.....
+이론상 불가능은 아니지만, 기본적으로 무형에 속도가 아주 빨라서.......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../제육감/facts.html">제육감</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563777592" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563777592</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 제육감과 감각 S급 이상과 민첩이 EX급 정도면 반응해서 흡수하는게 가능하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 반응이 아니라 빨아들일 시간도, 성질도 안 되는 것입니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../마력/facts.html">마력</a>, <a href="../카운터/facts.html">카운터</a>, <a href="../오러어빌리티/facts.html">오러어빌리티</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../능력/facts.html">능력</a>, <a href="../악용/facts.html">악용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565563351" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565563351</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러어빌리티-흡수-: 자신이 상대의 공격을 완전히 막거나 흘려보냈을때 상대공격의 충격이나 마력을 일부 흡수해 자신의 마력을 회복한다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠........흡수해서 다른 곳에 실고 카운터를 날린다, 는 얼마든지 가능하지만 마력 회복....? 이건 애매한걸요.....악용법이 많아 보여서요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러어빌리티의 가능성을 묻는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../강화/facts.html">강화</a>, <a href="../증오/facts.html">증오</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../빈사/facts.html">빈사</a>, <a href="../우정/facts.html">우정</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../대사/facts.html">대사</a>, <a href="../미친 빌드/facts.html">미친 빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567186111" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567186111</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초능력으로 빈사상태의 아군이나 적군을 흡수해서 자신을 강화하는게 가능한가요?
+
+증오랑 싸우다가 빈사상태에 처한 아군을 (예시: 싱클레어) 갈아먹은 다음
+싱클레어는 죽지 않았어!! 나와 하나되어서 살아가!! 같은 대사나
+싱클레어는 이런 맛이구나... 같은 대사나
+넌 나와 싱클레어의 우정과 사랑을 넘어설 수 없어!
+처럼 주인공 같은 멋진 대사를 쳐보고 싶어서 그래요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 미친 빌드군요......대체 어떤 초능력입니까 그 흉물은..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 아군을 흡수하는 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../무력화/facts.html">무력화</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../버프/facts.html">버프</a>, <a href="../흡정마공/facts.html">흡정마공</a>, <a href="../인명경시/facts.html">인명경시</a>, <a href="../사기/facts.html">사기</a>, <a href="../격하/facts.html">격하</a>, <a href="../동급/facts.html">동급</a>, <a href="../강한 상대/facts.html">강한 상대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567979153" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567979153</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초능력으로 무력화된 적을 갈아마시고 일시적으로 파워업하는 빌드를 구상하는 중인데
+이걸 응용해서 흡정마공 느낌으로 일시적 버프를 받지 않고 흡수한 대상의 스탯에 비례해서 자신의 스탯을 반영구적으로 버프하는게 가능한가요?
+얻는 스탯은 상대방 스탯의 1% 정도로 하면 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠.......그거 사람 죄다 갈아마시면 너무 사기가 아닌지.....? 인명경시로 가면 괴물이 나올 것 같은데......뭐, 문제는 없습니다! 다만 격하의 상대라면 더 줄고, 동급이나 강한 상대라면 한 3%까지 가도 문제는 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 적을 흡수하여 스탯을 영구적으로 버프하는 빌드에 대한 질문입니다. 흡수율에 대한 구체적인 수치(1%, 3%)가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../식물가/facts.html">식물가</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../4위계/facts.html">4위계</a>, <a href="../생명체/facts.html">생명체</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../동물/facts.html">동물</a>, <a href="../효율/facts.html">효율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569042765" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569042765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술 4위계 흡수의 범위는 어느정도인가요? 정확히는 해당되는 &#x27;생명체&#x27;의 범위는 지성체에 한정된걸까요? 아니면 지성없는 동물이나 식물등 살아있고 생명력을 가졌다면 전부 해당되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.....기본적으로는 동물이나 사람 등에 해당합니다. 식물에도 사용이 가능하지만 동물에 비한다면 효율이 좋지 않을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 흡수 능력의 대상 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569042765" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569042765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흡수는 별다른 상위의 권능이 없는데 이 능력도 정령술이 강해짐에 따라 같이 강화되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 같이 강해지긴 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 흡수 능력의 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../쌍초월/facts.html">쌍초월</a>, <a href="../거머리/facts.html">거머리</a>, <a href="../육체/facts.html">육체</a>, <a href="../혈액/facts.html">혈액</a>, <a href="../보관/facts.html">보관</a>, <a href="../플라스크/facts.html">플라스크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569042765" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569042765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흡수로 얻은 생명력은 특수하게 보관처리 하지 않으면 금방 사라진다고 하는데 태극지체 혈마법 정령술 쌍초월 거머리의 육체(혈액)는 특수한 보관이라고 취급할 수 있는걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 플수 처리된 플라스크에 보관하세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흡수한 생명력 보관과 특정 캐릭터의 육체에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../죽은 자의 피/facts.html">죽은 자의 피</a>, <a href="../흡수율/facts.html">흡수율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초월 마법 &#x27;피의 운명&#x27;을 죽은 자의 피에 걸어 마실때 피를 조금 뽑아 걸어 마시는 것과 모든 피에 걸어 마시는 것에 차이가 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흡수율에 한계가 있긴 하니, 일정 이상이라면 별반 차이는 없을 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;피의 운명&#x27; 마법 사용 시 피의 양에 따른 효과 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../발동 조건/facts.html">발동 조건</a>, <a href="../흡수율/facts.html">흡수율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631290815" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631290815</a></div>
+      <div class="meta-line">날짜: 2024년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 운명은 여러명의 피가 섞여도 발동되나요? 흡수율이 안좋아지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 경우는 발동되지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../흡수율/facts.html">흡수율</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632087842" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632087842</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혈마법 피의 운명은 시전자와 피의 원주인의 격차가 적을 수록 흡수율이 올라감?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 이건 무슨 질문이니 쵸붕아? 몰루겠다........그러니까 이건 쵸부이가 빌드를 잘 짜면 되는 게....아닐까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 &#x27;피의 운명&#x27;의 흡수율에 영향을 주는 요소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../격/facts.html">격</a>, <a href="../흡수율/facts.html">흡수율</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../스탯 상승/facts.html">스탯 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657988398" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657988398</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 피의 운명으로 얻는 스탯 상승은 수준이 비슷해야 한다 했는데 이 기준은 격인가요 스탯인가요? 한마디로 초월자라도 힘F-면 자신 보다 낮은 격의 힘이 센 존재의 피를 먹으면 힘이 일부 상승하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 둘 다랍니다. 다만 격의 차이가 심하면 흡수률이 크게 감소할 겁니다. 사실 힘F 초월자가 강한 힘을 가진 초인 수준의 존재의 피를 섭취해도 힘이 오르긴 할 겁니다. 힘이 D~C 정도만 되어도 거의 안 올라갈 정도로 흡수률이 적어져서 그렇지..........하지만 F-라면 고정이니 뭔 짓을 해도 힘이 오르진 않는다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명 스탯 상승 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../개조/facts.html">개조</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../동충하초/facts.html">동충하초</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../기억 흡수/facts.html">기억 흡수</a>, <a href="../체술/facts.html">체술</a>, <a href="../시체/facts.html">시체</a>, <a href="../스탯 상승 없음/facts.html">스탯 상승 없음</a>, <a href="../흡수율/facts.html">흡수율</a>, <a href="../기억 혼동/facts.html">기억 혼동</a>, <a href="../기생/facts.html">기생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723687325" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723687325</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술로 동충하초를 개조해서, 시체에 기생해서 근육이 기억하는 움직임과 뇌의 기억을 흡수해서 자라나고, 그렇게 자라는 동충하초를 먹으면 시체 원주인의 기억, 체술 등을 흡수 가능한, 피의 운명 정령술 동충하초 버전 만들 수 있음?
+
+시체의 체술이 뛰어날 수록, 그러니까 흡수해야할게 많을 수록 더 많은 버섯이 자라고, 한번에 너무 많이 먹으면 시체 원주인의 기억과 자신의 기억의 혼동이 올 수 있어서 천천히 섭취해야 하는 단점이 있고
+
+스탯 상승 없음, 흡수할 수 있는건 무기술에 한정되고, 바로 쓰지는 못하고 어느정도 몸으로 활용하면서 익숙해지는 시간이 필요하지만
+
+몸을 움직이는 무기술에 한정해 피의 운명보다 흡수율이 높은 동충하초
+
+가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 뭐.......되는 걸로 하죠 뭐</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술과 동충하초를 이용한 기억 및 체술 흡수 능력 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../바알대공/facts.html">바알대공</a>, <a href="../카운터오러/facts.html">카운터오러</a>, <a href="../흡성대법/facts.html">흡성대법</a>, <a href="../오러/facts.html">오러</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../흡수형/facts.html">흡수형</a>, <a href="../상성/facts.html">상성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587664308" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587664308</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>바알대공의 카운터오러(오러특징. 특정한 무기술이 아님. 흡수형)와 흡성대법(무초식. 흡수형)은 상성이 좋은 기술들일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그거. 그다지 좋은 건 아닙니다! 카운터 오러는 흡수 못지 않게 유보의 의미도 강하고, 결국 본질은 다시 내뱉는 것이기 때문이죠. 흡성대법은 흡수가 결과, 카운터 오러는 내뱉는 것이 결과라고 할 수 있겠습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바알대공의 카운터오러와 흡성대법의 상성 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

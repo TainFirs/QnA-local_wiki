@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">탐지  ·  탐지기</div>
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../감각/facts.html">감각</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../탐지/facts.html">탐지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573447958" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573447958</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>괴이한태 빛마법이 잘 안 통할 거 같은데 어느정도 도움이 될까요?
+괴이들 보면 감각 자체가 일반적인 지성체랑 다른 거 같기도 하고 살아있는 것 자체를 탐지할 수 있는 것 같기도 해서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>큰 무리 없이 통할 테니 걱정 마세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이의 특성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../요리/facts.html">요리</a>, <a href="../인육/facts.html">인육</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../거짓말/facts.html">거짓말</a>, <a href="../재료/facts.html">재료</a>, <a href="../외형/facts.html">외형</a>, <a href="../냄새/facts.html">냄새</a>, <a href="../탐지/facts.html">탐지</a>, <a href="../위험/facts.html">위험</a>, <a href="../생존/facts.html">생존</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579566479" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579566479</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 요리 신재면 도로시가 먹기 전에는 인육이라는 걸 모를 정도의 요리를(외형이나 냄새 등을 속이는 게) 만드는 게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그거야........그러나 재료를 먼저 물어보고 먹는 편이라, 괜히 거짓말했다가 들키면 지옥갑니다(물리적으로)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요리사가 인육 요리를 만들 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../약화 물질/facts.html">약화 물질</a>, <a href="../감각/facts.html">감각</a>, <a href="../카르고나이트/facts.html">카르고나이트</a>, <a href="../에스더/facts.html">에스더</a>, <a href="../탐지/facts.html">탐지</a>, <a href="../발굴/facts.html">발굴</a>, <a href="../스탯 영향/facts.html">스탯 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603544351" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603544351</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 약화 물질 단점이 있으면 근처(대략 몇백미터)에 그 물질이 있는지 파악할 수 있다는 데 그러면 약화 물질(카르고나이트or에스더 )단점으로 카르고나이트나 에스더를 탐지해서 발굴하는게 가능할까요?
+약화 물질의 탐지 범위는 감각 스텟에 영향을 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네 되겠군요. 근데 딱히 영향은 안 받을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 약화 물질의 단점과 탐지 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../은폐막/facts.html">은폐막</a>, <a href="../초월/facts.html">초월</a>, <a href="../탐지/facts.html">탐지</a>, <a href="../아일란 절대 영역/facts.html">아일란 절대 영역</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639567574" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639567574</a></div>
+      <div class="meta-line">날짜: 2025년 01월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>은폐막 초월 강화면 탐지를 거의 불가능하게 할 수 있겠죠? 아일란 절대 영역 수준 아님 불가능한 수준으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월적인 은폐죠. 다만 수준이 어느 정도인지는 정하기 어렵습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 은폐막 초월 강화의 탐지 불가능 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../드론/facts.html">드론</a>, <a href="../탐지/facts.html">탐지</a>, <a href="../본체/facts.html">본체</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../카메라/facts.html">카메라</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 부착형 드론의 탐지는 어떤 식인가요? 본체의 감각 기관 판정으로 본체 감각 스탯 대비? 아님 그냥 카메라 달린 드론 같은 식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 기본형은 후자가 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 부착형 드론의 탐지 방식에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../감지/facts.html">감지</a>, <a href="../마력/facts.html">마력</a>, <a href="../무닌/facts.html">무닌</a>, <a href="../천리안/facts.html">천리안</a>, <a href="../탐지/facts.html">탐지</a>, <a href="../권능/facts.html">권능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_642734564" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_642734564</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무닌의 천리안 탐지는 감지가 되나요? 권능이라 탐지나 감지가 힘든가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무닌의 천리안 탐지는 감지가 어렵습니다. 권능이라 탐지나 감지가 힘듭니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무닌의 천리안 탐지 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../보구/facts.html">보구</a>, <a href="../탐지/facts.html">탐지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821189331" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821189331</a></div>
+      <div class="meta-line">날짜: 2025년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 감각EX로 잘 탐지하면서 수상한 곳 뒤지다 봄 보구를 여러개 찾는게 가능한 일일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 하나 정도는 찾을 수 있을지 모르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감각EX 능력으로 보구를 탐색하는 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../남극/facts.html">남극</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_580063652" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_580063652</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>남극 갔다가 돌아와서 남극이 탐지기 청개구리한테 주면 어느정도 아이템이 나오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>나름 특주품인데, 타게팅되어 있어서 아주 가치 있는 물건은 아닙니다. 외신 탐지기 같은 거라....
+
+창의력 10 정도가 아닐까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐사 후 얻은 아이템의 가치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../괴이 탐지기/facts.html">괴이 탐지기</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../범위/facts.html">범위</a>, <a href="../수km/facts.html">수km</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581826370" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581826370</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.일반 괴이탐지기는 범위가 얼마나 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 기본 수km 정도입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이탐지기의 탐지 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../미션/facts.html">미션</a>, <a href="../남극탐험/facts.html">남극탐험</a>, <a href="../올스탯/facts.html">올스탯</a>, <a href="../A급/facts.html">A급</a>, <a href="../S급/facts.html">S급</a>, <a href="../위험/facts.html">위험</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556394711" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556394711</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>미션에서 남극탐험에서 무조건 도망치라고 하는데 올스탯A~S급이어도 위험할 정도여서 그런건가요 아님 다른 무언가가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>올스탯 A~S급이라면 어느 정도는 괜찮지만 위험할 만한 괴이가 몇 있긴 합니다
+
+그리고 아냐가 준 탐지기가 울리면 무조건 도망가야 합니다 최상위급의 초월자도 예외 없음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐험 미션의 난이도와 아냐가 준 탐지기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../남극 탐사/facts.html">남극 탐사</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../성공 판정/facts.html">성공 판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611094016" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611094016</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>남극 탐사의 경우, 탐지기 울려서 도망쳐서 무사히 살아 돌아와도 성공 판정인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단은 그렇다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐사 성공 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../플롯 아머/facts.html">플롯 아머</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../생존/facts.html">생존</a>, <a href="../도망/facts.html">도망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611094016" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611094016</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>탐지기 올리자마자 플롯 아머 쓰면 살아 돌아가는것 까지 보장해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>플롯 아머 뚫릴 수도 있으니 전력으로 도망가시길.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐사 중 플롯 아머 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../남극 탐험대/facts.html">남극 탐험대</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../미션/facts.html">미션</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../장비/facts.html">장비</a>, <a href="../미션 포기/facts.html">미션 포기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625882009" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625882009</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 미션 - 남극 탐험대 선택 후 미션 시작 전에 아냐 특제 탐지기가 사고로 부서진다면 그건 미션 수행을 포기할 만한 어쩔 수 없는 이유가 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 그건 스스로 불러온 재앙........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../혐오/facts.html">혐오</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../미션 남극탐험대/facts.html">미션 남극탐험대</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../공격성/facts.html">공격성</a>, <a href="../선택/facts.html">선택</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692040280" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692040280</a></div>
+      <div class="meta-line">날짜: 2025년 04월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 혐오 대상을 괴이로 했을 때 미션 남극탐험대 찍으면 탐지기 울릴 경우 죽는거 알아도 눈 돌아가서 때려잡으러 갈 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....해석하기 따라서 그러지 말라는 법도 없읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합과 행동 강제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

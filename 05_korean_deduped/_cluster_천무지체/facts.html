@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">천무지체  ·  천무지제</div>
+<div class="total">총 QnA 수: 60</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../부여/facts.html">부여</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../무공/facts.html">무공</a>, <a href="../땅마법/facts.html">땅마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정렁술/facts.html">정렁술</a>, <a href="../오러/facts.html">오러</a>, <a href="../이계의 무술/facts.html">이계의 무술</a>, <a href="../능력/facts.html">능력</a>, <a href="../재능/facts.html">재능</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571459220" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571459220</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>각종 실전됨 서술된 무공들 태극지체 천무지체등등 타고난 신체조건 땅마법 결계술(실전된 주술) 정렁술 부여(극히 일부만 가능한 재능) 정령술 자연의 대리인(원래는 안되는거 찬양하라 갓.아.냐) 이것들말고 또 뭐 있었던가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>더 많습니다! 몇몇 장점/숨겨진 개연성/단점, 오러의 이계의 무술, 무공의 이계의 무공, 정령술의 정령화 등등...찾아보면 더 많을 듯?</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../무공/facts.html">무공</a>, <a href="../심법/facts.html">심법</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../절정 경지/facts.html">절정 경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573704914" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573704914</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.무공은 심법의 경우 아냐가 알아서 만들어 준다고 하는데 이거 무공 안 배우고 절정 경지도 안 찍고 천무지체나 화안금정만 딸깍한 경우에도 심법을 만들어 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 심법 획득 조건에 대한 질문입니다. 절정 경지 여부에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../화안금정/facts.html">화안금정</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../무공/facts.html">무공</a>, <a href="../재능/facts.html">재능</a>, <a href="../무공 재능/facts.html">무공 재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575775051" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575775051</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>24. 화안금정, 천무지체 둘다 가지고 있으면 이데아 역대 무공 재능으로 몇 손가락에 드나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무공 재능은 분야가 다양합니다! 체력도, 오성도, 성향도, 심지어 운까지......그거 두 개로는 대답하기 힘들죠.
+그러나 저거 두 개만 해도 어마어마한 특전이긴 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정과 천무지체를 가진 경우의 무공 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체조작/facts.html">신체조작</a>, <a href="../육체 변형/facts.html">육체 변형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579503854" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579503854</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술의 신체조작등으로 육체의 성질을 바꾸는 활용이 가능할까요? 천무지체가 후천적으로 된다던지....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 놉! 불가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법사 서클의 가시성과 정령술의 신체조작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마도공학 기체/facts.html">마도공학 기체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../초월강화/facts.html">초월강화</a>, <a href="../이능/facts.html">이능</a>, <a href="../적성/facts.html">적성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582246464" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582246464</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월강화 마도공학 기체정도면 해당 이능에서는 엄첨난 수준의 적성을 보장해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 천무지체쯤은 되겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월강화 마도공학 기체의 적성 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마도공학 기체/facts.html">마도공학 기체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../초월강화/facts.html">초월강화</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../마나하트/facts.html">마나하트</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../오러하트/facts.html">오러하트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582246464" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582246464</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 초월강화 마도공학 기체(오러or무공)에다가 천무지체까지 곁드리면 시너지가 상당하겠군요
+
+동력원-마나하트는 드래곤하트를 모방한 물건이라는 데 이녀석은 오러하트의 단점 무시를 못하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월강화 마도공학 기체와 천무지체의 시너지, 마나하트와 오러하트의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../NET/facts.html">NET</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582550810" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582550810</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 창조력이 필요한 태극지체나 천무지체등도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>NET 수준이라면.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤이 창조력이 필요한 체질을 습득할 수 있는지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../초월강화 마도기체/facts.html">초월강화 마도기체</a>, <a href="../오러/facts.html">오러</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583595108" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583595108</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 초월강화 마도기체(오러)+천무지체는 시너지가 좋은가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 그렇죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마도기체와 천무지체의 시너지 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../공모전/facts.html">공모전</a>, <a href="../체질/facts.html">체질</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../2.0 업데이트/facts.html">2.0 업데이트</a>, <a href="../인연/facts.html">인연</a>, <a href="../조정/facts.html">조정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587023707" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587023707</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뒤늦은 질문이긴 한데 공모전에 당선된 인물들을 보면 천무지체나 태극지체같은 희귀 체질이 꽤나 있는데 2.0 업데이트가 되면서 해당 인연들이 올라갈때 수정되나요. 아니면 그대로 유지되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 그렇게 많았나요? 일단 대부분 조정될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2.0 업데이트 이후 희귀 체질 인연의 조정 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../너프/facts.html">너프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587023707" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587023707</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>태극지체가 4, 천무지체가 3 정도 되던것 같습니다
+엄청 많은건 아닌데 꽤 있는편이라고 할 수 있겠군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>너프 펀치!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 희귀 체질의 개수에 대한 언급에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../머슬 메모리/facts.html">머슬 메모리</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../마도공학 기체-오러/facts.html">마도공학 기체-오러</a>, <a href="../황금 사과-오러/facts.html">황금 사과-오러</a>, <a href="../오러/facts.html">오러</a>, <a href="../재능/facts.html">재능</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588762961" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588762961</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천무지체, 화안금정, 마도공학 기체-오러(기능 강화-초월), 황금 사과-오러, 타고난 제자, 머슬 메모리 이것들이면 오러에 한에서는 고금제일 수준의 재능인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 오러와 무공 쪽에 특화이긴 하네요. 엄청난 몸은 맞습니다! 고금제일? 그건 몰루겠네요........막 장담하기 어렵달까.......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../지체/facts.html">지체</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556310673" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556310673</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 태극지체와 무극지체를 동시에 고르면 시너지가 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 태극지체와 천무지체를 말하시는 거라면 약간 분야가 다릅니다
+태극지체는 상극의 융합, 천무지체는 말 그대로 무(武)를 펼쳐내는 신체죠.
+당연히 둘 다 고르면 좋긴하겠지만 특수한 설계가 아닌 이상 딱히 시너지는 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체와 천무지체를 동시에 선택했을 때의 시너지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../제로/facts.html">제로</a>, <a href="../성장/facts.html">성장</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../수련/facts.html">수련</a>, <a href="../이능/facts.html">이능</a>, <a href="../재능/facts.html">재능</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556520547" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556520547</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>순수한 제로의 잠재력만 고려했을때 능력치를 성장시킨다면 F에서 S까지 얼마나 걸리나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 사실 대부분의 스탯 상승은 관련된 이능의 경지가 오를 때 몸이 변하거나,
+성장 수련 과정 중에 일어납니다 그러니까 아마 관련 이능을 완전 초보 상태에서 빡세게 한다고 친다면......
+
+재능에 따라서 한 15년? 20년은 걸리지 않을까요?
+
+물론 재능이 평균 이상일 때 기준이고, 천무지체 같은 게 있다면 훨씬 쉽겠죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로의 능력치 성장 기간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../극양지체/facts.html">극양지체</a>, <a href="../극음지체/facts.html">극음지체</a>, <a href="../대양지체/facts.html">대양지체</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../지체/facts.html">지체</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603448486" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603448486</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 극양지체, 극음지체 또는 대양지체, 태극지체는 천무지체와 같이 선택하면 시너지 좋아서 지체의 효과가 강화될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉! 이 사이엔 별 관련성이 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>질문 목록의 여섯 번째 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../대양지체/facts.html">대양지체</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603810941" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603810941</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아 역사상 대양지체, 태극지체, 천무지체를 모두 가지고 있는 인물은 얼마나 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1명은 있었을지도.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 특정 능력(지체) 보유자에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../양패구상/facts.html">양패구상</a>, <a href="../심득지안/facts.html">심득지안</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../은총/facts.html">은총</a>, <a href="../이능/facts.html">이능</a>, <a href="../부여잔아/facts.html">부여잔아</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606774032" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606774032</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 양패구상, 심득지안, 천무지체를 은총으로 부여할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 생각해보니 은총은 이능 부여잔아...! 그것들은 이능이 아닐뿐더러, 애초에 부여할 급이 안 된다.
+쵸붕이가 천무지체의 극 상위호환을 가지고 있는 게 아니라면 말이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 은총, 양패구상, 심득지안, 천무지체에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606839763" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606839763</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 천무지체인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 천무지체인지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../이능/facts.html">이능</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../무력/facts.html">무력</a>, <a href="../오러/facts.html">오러</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러 숙련/facts.html">오러 숙련</a>, <a href="../EX/facts.html">EX</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607097530" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607097530</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 한 이능 파트의 대부분을 선택하고 초월기도 2-3개 선택, 주요 스텟을 EX+++ 이상으로 만들면 잠재력 포인트는 1500 이하로도 가능한데 실질적인 무력은 상위-최상위 초월자 일까요?
+
+오러로 따지면 천무지체 + 창조력 검술 1개, 무기술, 오러 숙련 선택지 거의 전부, 스텟 감각 제외 EX 이상 이런식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월기를 세 개나 고른다고............? 선택지가 하나인데 어떻게.........
+근데 아닙니다. 그 부분은 차후 정정될 예정. 이제 더 명확해질 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 파트 선택, 초월기 선택, 스텟 투자에 따른 잠재력 포인트 및 무력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../실전 체득/facts.html">실전 체득</a>, <a href="../귀칼/facts.html">귀칼</a>, <a href="../탄지로/facts.html">탄지로</a>, <a href="../무잔/facts.html">무잔</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615341958" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615341958</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 주인공이 제로+천무지체로 아카데미에 입학해서 배운다면 5년만에 사건 다 주요발동 시켜도 크게 영향력을 행사할수있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 주인공을 기준으로 한다면, 글쎄.......다만 이건 분명히 하겠다! 주인공을 선택한 순간부터 인생 난이도가 좀.....올라감.
+어쨌든 5년 내에 어떤 일이 있었느냐에 따라 빠르게 강해질 수도 있으니, 가능성은 열린셈.....
+
+근데 주인공이라면 아카데미아에서 배우는 게 아니라, 실전에서 체득하게 될듯......
+약간 귀칼의 탄지로가 되는 느낌이랄까...............일반인이었던 내가 2년만에 무잔이랑 현피를 뜨고 있다고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공의 성장 속도와 아카데미에서의 학습 방식에 대한 질문입니다. &#x27;제로+천무지체&#x27;라는 특정 시작 설정이 전제되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../머슬 메모리/facts.html">머슬 메모리</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../성장/facts.html">성장</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../전투 신재/facts.html">전투 신재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615820907" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615820907</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 제로에 천무지체에 전투(신재) 그외 성장에 도움되는 개연성들(타고난제자, 머슬메모리 등) 을 많이 주워담는다면 대충 A~EX급 복구에 걸리는 시간이 어느정도 단축이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 천무지체와 전투 신재는 신체의 성장과 별 상관이 없습니다.......아, 그러니까 적어도 단순한 힘, 내구에 있어서는 말이죠.
+머슬 메모리는 당연히 100% 효과를 발휘할 수 있고, 타고난 제자 또한 잘 배우는 거지, 이미 확정된 잠재력을 당기는 것에는 약간 핀트가 맞지 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: A~EX급 복구를 위한 천무지체, 전투 신재, 타고난 제자, 머슬 메모리 등의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_621656205" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_621656205</a></div>
+      <div class="meta-line">날짜: 2024년 12월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 천무지체는 무공 안익히는 오러 단일 빌드에서도 좋음? 천무지체의 정확한 효능이 헷갈려...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 있으면 무조건 좋습니다만, 없어도 OK죠.
+무(武)에 대한 천부적인 소질, 그렇게 보시면 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../희귀도/facts.html">희귀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631290815" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631290815</a></div>
+      <div class="meta-line">날짜: 2024년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 태극지체는 얼마나 희귀한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>천무지체만큼은 아닌데, 아주 희귀하다는 건 변함이 없습니다. 한 세대에 몇명 정도가 아닐까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체의 희귀성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../마도공학 기체/facts.html">마도공학 기체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634326025" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634326025</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화이트 루츠보다 마도공학 기체 쪽이 마법적으로 우위였던 거신가...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 이게 마법의 천무지체 같은 느낌이랄까........물론 화이트 루츠랑 이거랑 뭐가 낫냐고 따지면 비등하거나 복잡해질 것 같다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마도공학 기체와 화이트 루츠의 마법적 우위를 비교하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../외형/facts.html">외형</a>, <a href="../체질/facts.html">체질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637181670" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637181670</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 천무지체 같은 것도 외형적으로 티가 나는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이건 있다고 보는 게 맞습니다. 외형은 거의 자유라 따로 명시하지는 않았지만, 선명하게 빛나는 황금빛 눈이라든지.......
+
+2. 아, 이건 아닐 겁니다. 딱히 딱 보자마자, 어! 천무지제다! 할 수 있는 건 없음........아무래도 체질의 일부이다 보니........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정과 천무지체의 외형적 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../극음지체/facts.html">극음지체</a>, <a href="../지능/facts.html">지능</a>, <a href="../생명공학/facts.html">생명공학</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체/facts.html">신체</a>, <a href="../재현/facts.html">재현</a>, <a href="../재능/facts.html">재능</a>, <a href="../문명 발전/facts.html">문명 발전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776263460" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776263460</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 지능과 재능이 충분하다면 천무지체나 태극지체, 극음지체와 같은 신체를 지닌 이들을 연구한다면 생명공학이나 정령술 등으로 재현 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 합니다. 아, 이론상 가능은 한데, 현재 수준으론 불가능입니다. 문명을 많이 발전시키세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특수한 신체를 지닌 존재들을 생명공학 또는 정령술로 재현할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../체질/facts.html">체질</a>, <a href="../재능/facts.html">재능</a>, <a href="../이능/facts.html">이능</a>, <a href="../주인공/facts.html">주인공</a>, <a href="../유지/facts.html">유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785812807" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785812807</a></div>
+      <div class="meta-line">날짜: 2025년 10월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주인공을 골라도 이능을 초월하면 그에 대한 재능은 있다고 봐도 된다고 하셨는데 그라믄.. 혹시 천무지체나 태극지체같은 체질들도 일종의 재능이라고 볼수있으니까 주인공을 골랐을때 유지가 된다고 봐도되는거신가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 유지는 아니라고 보는 게 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공을 골랐을 때 천무지체나 태극지체 같은 체질이 유지되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../소원권/facts.html">소원권</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785812807" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785812807</a></div>
+      <div class="meta-line">날짜: 2025년 10월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>소원권으로 아냐한테 창조력 1짜리 천무지체를 받아가는거시 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 이 정도는 진짜 적다는 거시야...어쨌든 그 소원권은 통상적으로 쓸 수 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소원권으로 아냐에게 창조력 1짜리 천무지체를 받아가는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무공/facts.html">무공</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../천부적인 재능/facts.html">천부적인 재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785886308" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785886308</a></div>
+      <div class="meta-line">날짜: 2025년 10월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 천무지체 효과가, 무공의 숙련도가 늘어나는 속도에 천부적인 재능과, 무공의 숙련도가 동일할 때 위력이 더 강해지는것 두가지?
+
+아니면 뭔가 더 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 굳이 형언하지 않을 테니 직접 해석하도록</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무림맹주/facts.html">무림맹주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785886308" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785886308</a></div>
+      <div class="meta-line">날짜: 2025년 10월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 현 무림맹주는 천무지체임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현 무림맹주가 천무지체인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../에테르/facts.html">에테르</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../신성/facts.html">신성</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708822667" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708822667</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>핫하 하지만 마력이 100% 신성이라 오러에 투자할 마력은 없다...! 신성마법으로는 에테르를 못쓴다고 하니 무리겠지만 대신 천무지체랑 화안금정 등등을 골라뒀지.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아, 100% 신성이라면 킹쩔 수 없군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 3번 질문에 대한 후속 질문에 대한 답변입니다. 100% 신성 마법이라는 조건이 오러 학습에 불가능함을 의미합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_729546005" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_729546005</a></div>
+      <div class="meta-line">날짜: 2025년 07월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천무지체가 오러와 무공 모두에 영향을 끼치기는 하지만 오러보다는 무공에 더 좋다던데 예외적으로 독존고검은 천무지체에 무공만큼의 효과를 기대할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체와 독존고검의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../검술/facts.html">검술</a>, <a href="../아일란급/facts.html">아일란급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_735520936" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_735520936</a></div>
+      <div class="meta-line">날짜: 2025년 07월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천무지체는 무에 대한 재능 하나론 아일란급일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐입니다. 그거 하나론 안 됩니다. 천무지체 하나로 검술에 범접하지는 못 할 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../무공/facts.html">무공</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743686356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743686356</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 전에 무에 대한 재능으론 아일란을 천무지체 하나로 못 이긴다 했는데 그럼 무공에 한정해서 하면요? 다른것들도 더 많이 골라야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 누굴 이겨..........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무 재능과 아일란과의 전투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../헬스 매니아/facts.html">헬스 매니아</a>, <a href="../머슬 메모리/facts.html">머슬 메모리</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../무의 재능/facts.html">무의 재능</a>, <a href="../그랜드 마스터/facts.html">그랜드 마스터</a>, <a href="../무기술/facts.html">무기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744051667" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744051667</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>태극지체, 천무지체, 화안금정, 헬스 매니아, 머슬 메모리, 타고난 제자, 전투 신재가 다 있으면 무의 재능으로 아일란 따잇 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거기에 그랜드 마스터가 되고, 무기술을 두 개 정도 익히면 동수가 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과의 전투 능력에 대한 질문입니다. 여러 재능과 특성을 모두 갖춘 경우의 결과를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../재능/facts.html">재능</a>, <a href="../오러/facts.html">오러</a>, <a href="../본체/facts.html">본체</a>, <a href="../비례/facts.html">비례</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746796778" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746796778</a></div>
+      <div class="meta-line">날짜: 2025년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그림자 비술의 제2인격의 재능은 본체에게서 비례하나요 ? 본체가 화안금정에 천무지체면 제2인격 또한 무술에, 페일라이더면 오러에 재능이 있다든지 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 그럴 수 있죠. 어느 정도는?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술의 제2인격의 재능이 본체의 재능에 영향을 받는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../정령술-개조/facts.html">정령술-개조</a>, <a href="../능력 수준/facts.html">능력 수준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_750073943" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_750073943</a></div>
+      <div class="meta-line">날짜: 2025년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오메가 랭크 초능력자의 초능력이 1위계 정령술-개조와 같은 능력일 경우 어느정도 수준의 이능을 부여할 수 있을까요?
+(정령술-개조처럼 한명당 한번씩만 가능)
+
+천무지체급 능력도 잘만하면 부여할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 천무지체....음........뭐 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가 랭크 초능력과 1위계 정령술-개조 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능칸/facts.html">이능칸</a>, <a href="../장점/facts.html">장점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_750073943" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_750073943</a></div>
+      <div class="meta-line">날짜: 2025년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그래서 서술 개변도 섞은건데 안되나보구만...
+천무지체는 일단 이능칸에 있어서 되는건가..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>걔는 이능이 아니지 쵸붕.....장점이라고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술 개변과 천무지체에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../웨폰 마스터/facts.html">웨폰 마스터</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../아일란식 오러 압축/facts.html">아일란식 오러 압축</a>, <a href="../알파치노 코팅/facts.html">알파치노 코팅</a>, <a href="../오러/facts.html">오러</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../이데아산/facts.html">이데아산</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../무술/facts.html">무술</a>, <a href="../비기/facts.html">비기</a>, <a href="../명인/facts.html">명인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_751594442" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_751594442</a></div>
+      <div class="meta-line">날짜: 2025년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.오러 무기술 4개 전부 기본기까지 고른 웨폰 마스터에 천무지체 +화안금정까지 있다면 설정집을 통해 이데아산 창조력 무술들의 정보를 검색하는 것으로 며칠 또는 몇 주에 한 개씩은 습득이 가능할까요 ? 아 전체적인 무술이 아니라 아일란식 오러 압축, 알파치노 코팅같은 비기에 한해서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 일단 비기를 제대로 쓰려면 전체적인 무술을 최소한 명인 수준으로는 다뤄야 한다 쵸부이.......근데 그 정도면 1년 단위까지도 안 걸릴 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 웨폰 마스터의 비기 습득 기간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../신재급/facts.html">신재급</a>, <a href="../분류/facts.html">분류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764297579" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764297579</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 천무지체는 신재급인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇게 보면 이상합니다. 천무지체는 천무지체일뿐 굳이 분류하려고 하지 마세오. 다른 것들도 그러하지. 그냥 느끼는 것이 좋다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체의 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무공창조/facts.html">무공창조</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764297579" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764297579</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 천무지체 찍으면 무공창조도 딸려오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨 그럴 리가.......선택지로 고르는 것만 못 한 게 보통입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체를 선택했을 때 무공 창조 관련 특전 획득 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무공/facts.html">무공</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../무공 창조/facts.html">무공 창조</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../무공 풀/facts.html">무공 풀</a>, <a href="../삼재 검법/facts.html">삼재 검법</a>, <a href="../무재/facts.html">무재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764297579" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764297579</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 천무지체랑 기타 무공 특전들 다 있으면 즉석에서 무공/무기술 창조 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 음.......뭐 글쎄요. 그건 이야기의 문제인데. 근데 이데아의 역사 속에서 그 정도의 무재가 존재하지 않았던 건 아닙니다. 그리고 이데아에 무공 풀을 본다면야.......그 정도는 아니죠. 뭐 무공이 일반 삼재 검법 이런 거라면 진짜 즉석에서 뽑아낼 수 있겠는데, 그게 아니면 어렵죠. 만만하게 볼 게 못 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체와 다른 무공 특전을 모두 갖췄을 때 무공/무기술 창조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../황금사과/facts.html">황금사과</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 재능/facts.html">오러 재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764350685" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764350685</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 천무지체와 황금사과를 먹는걸 비교하면 어느쪽이 더 오러 재능에 도움이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 천무지체일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 재능 향상에 더 도움이 되는 아이템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../아황/facts.html">아황</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전투신재/facts.html">전투신재</a>, <a href="../조화심결/facts.html">조화심결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765935777" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765935777</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아황처럼 오러 무공을 자유자재로 같이 쓰는 초월자가 되고 싶어요 어떻게 찍으면 될까요 일단 전투신재, 조화심결, 태극지체, 천무지체는 기본적으로 찍어씀....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 아황은 따로따로 씁니다. 초월급 오러와 무공이 둘 다 있으면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아황과 유사한 빌드 구성에 대한 질문입니다. 앞선 질문에서 언급된 능력들을 기반으로 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../화안금정/facts.html">화안금정</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../무술/facts.html">무술</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558335603" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558335603</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 화안금정과 천무지체는 무술을 익히는데 큰 도움이 되는거 같은데 무공보다 오러의 무술과 시너지가 크나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨. 화안금정은 무공에 더 효과가 좋습니다. 어떤 심상이 담긴 건지 보게 해주는 것이니깐요.
+천무지체는 둘 모두에게 유효하나, 무공에 더 효과가 좋을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정과 천무지체의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../이능/facts.html">이능</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../적성/facts.html">적성</a>, <a href="../운동계열/facts.html">운동계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558748958" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558748958</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천무지체가 있다면 일단 운동계열 이능(오러, 무공)에 대한 적성은 보장되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네. 적성은 보장될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체의 능력과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../인간/facts.html">인간</a>, <a href="../월영/facts.html">월영</a>, <a href="../만류귀종/facts.html">만류귀종</a>, <a href="../일반인/facts.html">일반인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562850585" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562850585</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.만류귀종이란 얘기도 있고 애초에 월영 캐릭 자체가 뭔가 아슬아슬하게 모자라서 못 이루고 있다는 느낌이라 오히려 다른 방향에서의 시선이 필요할지도 모르겠다는 생각이 들었습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 흠.....같은 무인이 아니라면 그 시각을 이해하기가 힘들어서 일반인이랑 비슷할 겁니다.
+다만 천무지체 같은 게 있는 일반인이랑 말이 다르겠지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월영에게 깨우침을 주는 방법에 대한 추가적인 의견 및 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../제로/facts.html">제로</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../헬스 매니아/facts.html">헬스 매니아</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../초월/facts.html">초월</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../초중급자/facts.html">초중급자</a>, <a href="../벽/facts.html">벽</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../노력/facts.html">노력</a>, <a href="../실전 경험/facts.html">실전 경험</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../성장 루트/facts.html">성장 루트</a>, <a href="../이능의 경지/facts.html">이능의 경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562859511" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562859511</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 1이 맞다면 모든 능력치 F인 백지 상태로 성장성에 직 간접적으로 보정받는 모든 장점들 ( ex) 제로, 타고난 제자, 헬스 매니아, 천무지체 등등) 고르고 성격이 록리처럼 노력에 미친 사람이 되었다고 가정했을때 한우물만 20년동안 판다면 어느정도까지 성장가능하다고 보시나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>우선 능력치를 올리는 것에 가장 좋은 것은 이능의 경지가 올라가는 것입니다. 
+저 정도로 열심히 하고 재능에 잠재력도 있다면 대략 초중급자의 단계까지는 확정적으로 갈 수 있다고 봐도 되겠죠. 
+
+다만 그 이후는 장담할 수 없습니다. 
+일정 경지 이상부터는 필수적으로 벽을 마주치게 되고, 이 벽을 넘지 못 한다면 잠재력이 얼마나 높든 좌절하게 되는 것이니깐요. 때문에 이 관련 질문이 들어온다면 저는 항상 이렇게 대답해드립니다.
+적절한 실전 경험, 깨달음, 노력이 합쳐진다면 어쩌면 초월할 수 있을지도 모르지만, 그렇지 않을 수도 있다, 라고요.
+&#x27;이런 잠재력으로 몇년 노력하면 이런 힘을 가질 수 있어요&#x27;가 되어 버리면 성장 루트가 고착화되거든요. 그래서 확답을 못 드립니다.
+다만 말씀하신 정도의 잠재력이라면, 재능과 노력, 겪게 되는 경험에 따라 초월의 문턱을 두드릴 수 있을지도 모릅니다.
+물론 그 과정이 험난한 건 어쩔 수 없지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력치 F 상태에서 20년 수련 시 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../무공/facts.html">무공</a>, <a href="../무술/facts.html">무술</a>, <a href="../재능/facts.html">재능</a>, <a href="../본질 구현/facts.html">본질 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563561614" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563561614</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무공의 천무지체가 무술에도 영향준다고 알고 있는데 무술에 있는 특성만으로 천무지체와 같은수준의 재능을 얻으려면 어느정도로 투자해야하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 얻을 겁니다. 본질 구현은 천무지체만의 특성이라서요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../체질/facts.html">체질</a>, <a href="../무술/facts.html">무술</a>, <a href="../오러/facts.html">오러</a>, <a href="../재능/facts.html">재능</a>, <a href="../무의 본질/facts.html">무의 본질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563561614" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563561614</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 천무지체는 무술과 오러쪽에서도 최정상급의 재능이라고 보면 되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 천무지체는 무술 재능 같은 게 아닙니다. 말 그대로 체질이죠.
+
+정확히는 분야가 다르달까요.......무술에 재능이 아니라, 무의 본질을 담는 것에 재능이 생긴다고 해야 하나.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체의 재능에 대한 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../무술/facts.html">무술</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563561614" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563561614</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 천무지체는 무술과 오러쪽에는 딱히 영향을 주지 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무술 한정 도움이 되긴 합니다!
+
+다만 무공만큼의 도움은 안 된다고 보시는 게 맞을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체가 무술과 오러에 미치는 영향에 대한 질문입니다. 앞선 답변에서 천무지체가 &#x27;무술 재능&#x27;이 아니라는 점을 언급한 후의 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../타고난 스승/facts.html">타고난 스승</a>, <a href="../초월/facts.html">초월</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../의식 공유/facts.html">의식 공유</a>, <a href="../절정/facts.html">절정</a>, <a href="../초절정/facts.html">초절정</a>, <a href="../무공/facts.html">무공</a>, <a href="../비급서/facts.html">비급서</a>, <a href="../고수 양성/facts.html">고수 양성</a>, <a href="../역량/facts.html">역량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563566386" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563566386</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천무지체 + 무공 초월 + 삼라만상의 비급서 + 타고난 제자&amp;스승 + 의식 공유
+
+이 조합으로 잘하면 적당한 무공들 골라서 익히고 가르치고 해서 절정, 초절정 고수 부대 양성 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......가능할지도요?
+
+다만 벽을 넘는 것은 본인의 역량입니다. 아무나 경지를 올려줄 수는 없을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체, 무공 초월 등 특정 능력 조합으로 고수 양성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../초절정/facts.html">초절정</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../제자/facts.html">제자</a>, <a href="../합격진/facts.html">합격진</a>, <a href="../심상 공유/facts.html">심상 공유</a>, <a href="../주입식 교육/facts.html">주입식 교육</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563566386" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563566386</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>과연... 한 100명 정도 잡고 천무지체 초월자 스승이 개인맞춤형 심상 공유 주입식 교육 해주면 1명 정도는 초절정 가겠지...
+
+초절정 제자들 데리고 합격진 어케 참냐고 ㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 싹이 보이는 애들 중 한 명 정도는 좋은 성과를 얻을지도........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 100명의 제자를 대상으로 천무지체 초월자 스승의 교육을 통해 초절정 고수를 양성할 수 있는지에 대한 후속 질문입니다. &#x27;1명&#x27;이라는 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563731319" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563731319</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 천무지체는 어느정도로 출현했나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>한 세대에 많아봤자 셋입니다. 현재는 둘!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 천무지체 출현 빈도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무림맹주/facts.html">무림맹주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563842921" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563842921</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 현 무림맹주는 천무지체인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 질문을 묶어서 번호 목록으로 질문한 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../체력/facts.html">체력</a>, <a href="../무공/facts.html">무공</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../무공 경지/facts.html">무공 경지</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../힘순찐/facts.html">힘순찐</a>, <a href="../수련/facts.html">수련</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../A급/facts.html">A급</a>, <a href="../S급/facts.html">S급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564515279" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564515279</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제 빌드는 환골탈태랑 천무지체 등 무공 관련 특전을 이것저것 들고있으면서 무공 경지는 절정따리인 허접 9서클 마법사가 아카데미에 입학해서 무공을 수련하는 힘순찐 아카데미아물입니다.
+평온함 켜고 따로 큰 이벤트 없이 수련하면서 무공 경지를 끌어올리고 환골탈태로 능력치를 향상시킨다고 했을 때
+힘 F 내구 F 체력 C라는 완전 허접 능력치가(다른 능력치는 준수함) 아카데미 입학 전 1년, 아카데미 재학 중 6년, 도합 7년 동안 대충 어느 정도 오르는 게 자연스러울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>글쎄요.............이런 부분은 제가 구체적으로 답변해드리지 않는 부분입니다만........................흠.
+
+일단 경지는 높으니 경지가 오르는 것보단 수련이 메인이 될 텐데, 이렇다면 S급 이상의 높은 능력치가 되기는 힘들 겁니다.
+또한 이능이 마법/무공으로 힘이 의외로 중요하지 않은 이능이기도 하고요......제 생각에 A급 이상도 힘들 것 같습니다! 물론 하기에 따라서 더 오를 수도 있지만요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘 F, 내구 F, 체력 C의 허접한 능력치를 가진 9서클 마법사의 7년 수련에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../무공/facts.html">무공</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564830090" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564830090</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 무공을 익힐때 천무지체와 화안금정 중 어느것이 더 도움될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>보고 배우는 거라면 화안금정, 본인의 무를 극대화하고 싶다면 천무지체입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 연마에 도움이 되는 아이템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../최고의 독자/facts.html">최고의 독자</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../무공/facts.html">무공</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../심득/facts.html">심득</a>, <a href="../기억/facts.html">기억</a>, <a href="../대성/facts.html">대성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564839928" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564839928</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.기연 5번, 천무지체, 화안금정, 최고의 독자, 무아지경이면 그 원작자의 심득을 익히고 무공의 숙련도에 대해서는 바로 대성 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그럴 리가요. 기억 본다고 다 대성하면 세상에 낙제생이 어디 있겠습니까?
+결국은 남의 기억이니, 도움이 되는 정도에 그칠 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기연과 수련법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../신/facts.html">신</a>, <a href="../빌드 펀치/facts.html">빌드 펀치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568901441" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568901441</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천무지체는 신이야...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니까 천무지체 빌드 펀치가 되어줘.
+써준다는 거지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체에 대한 감탄 후, 빌드 요청입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../무인/facts.html">무인</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568901441" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568901441</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이미 천무지체 가진 무인 빌드는 여러번 끄적였는데용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>빌드보다 좋은 것은 더 많은 빌드.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천무지체 빌드에 대한 언급에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../화안금정/facts.html">화안금정</a>, <a href="../마력/facts.html">마력</a>, <a href="../천무지제/facts.html">천무지제</a>, <a href="../체질/facts.html">체질</a>, <a href="../외형/facts.html">외형</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637181670" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637181670</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화안금정은 가지고 있는 걸로 티가 나는 무언가가 존재하나요? 아니면 티는 안나고 본인만 아는 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이건 있다고 보는 게 맞습니다. 외형은 거의 자유라 따로 명시하지는 않았지만, 선명하게 빛나는 황금빛 눈이라든지.......
+
+2. 아, 이건 아닐 겁니다. 딱히 딱 보자마자, 어! 천무지제다! 할 수 있는 건 없음........아무래도 체질의 일부이다 보니........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화안금정과 천무지체의 외형적 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

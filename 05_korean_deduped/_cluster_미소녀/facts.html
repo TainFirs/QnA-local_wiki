@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">미소녀  ·  미소녀 여고생  ·  미소녀 수집  ·  미소녀 씹덕겜</div>
+<div class="total">총 QnA 수: 23</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../미소녀/facts.html">미소녀</a>, <a href="../씹덕/facts.html">씹덕</a>, <a href="../게임/facts.html">게임</a>, <a href="../인기/facts.html">인기</a>, <a href="../소녀전선/facts.html">소녀전선</a>, <a href="../장르/facts.html">장르</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573275739" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573275739</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 미소녀씹덕겜도 있다면 그게 유명한가요? 아니면 그냥 소녀전선 이전의 개씹하꼬 그먼씹 장르마냥 인기가 거의 없다시피 한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 다 있다는 말은 각 분야마다 유명하고 메이저한 게임이 하나씩 있다는 뜻입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 미소녀 씹덕 게임 인지도, 엔터테인먼트 성별 치중, 대륙별 차이, 초월자 관련 검열에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../클리셰/facts.html">클리셰</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../갸루/facts.html">갸루</a>, <a href="../JK/facts.html">JK</a>, <a href="../무림맹주/facts.html">무림맹주</a>, <a href="../캐릭터성/facts.html">캐릭터성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573600976" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573600976</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>클리셰를 벗어났다는건 미소녀 갸루 JK 무림맹주라는 가능성이!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 좋은 캐릭터성인데?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미소녀 갸루 JK 무림맹주 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../쵸작자/facts.html">쵸작자</a>, <a href="../악덕 삼단논법/facts.html">악덕 삼단논법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586624544" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586624544</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐 미소녀에는 개쩌는쵸아를제작가능하다,비현현쵸작자도 개쩌는쵸아를만들수있다 고로 쵸작자는 미소녀다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>응? 이 무슨 악덕 삼단논법!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 주장에 대한 *censoredUsername*의 반박입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../미소녀/facts.html">미소녀</a>, <a href="../제이슨/facts.html">제이슨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608503298" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608503298</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>미소녀 제이슨 못참지 바로 하러갑니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>취취취 하하하 취취 하하하하하</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../사이보그/facts.html">사이보그</a>, <a href="../외형/facts.html">외형</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../로망/facts.html">로망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621021134" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621021134</a></div>
+      <div class="meta-line">날짜: 2024년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅋ 개인적으로 사이보그 선택했으면
+저정도로 외형은 로망이라고 생각합니다 안그런가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어허. 풍류를 모르는 쵸붕이일세.
+
+무조건 매력 EX 미소녀가 최고입니다. 알겠습니까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사이보그 외형 로망에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../히키코모리/facts.html">히키코모리</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../정사/facts.html">정사</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631747214" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631747214</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅋ 아냐 닮은 히키코모리 미소녀가 내 이데아에선 정사임 ㅅㄱ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/47dab63ed6b881b16f67ffd819addc08234809ea52b9b406d0c895a6af9bd3d0.mp4?expires=1777597200&amp;key=LPz6jZcbD09FVr98TZMkLg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐와 닮은 히키코모리 미소녀에 대한 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../인간/facts.html">인간</a>, <a href="../체형/facts.html">체형</a>, <a href="../미소년/facts.html">미소년</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../빈유/facts.html">빈유</a>, <a href="../교복/facts.html">교복</a>, <a href="../외모/facts.html">외모</a>, <a href="../곡선/facts.html">곡선</a>, <a href="../일직선/facts.html">일직선</a>, <a href="../가볍고 늘씬함/facts.html">가볍고 늘씬함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637922100" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637922100</a></div>
+      <div class="meta-line">날짜: 2025년 01월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠 근데 곡선이 있으면 옷태가 안 산달까... 2d보정 받아도 안되는건 안되더라
+물론 중간크기 판정 골반 정도면 그렇게까지 무리는 아니겠지만
+그리고 가볍고 늘씬하다&lt;&lt;엥 이거 내가 말한 길다란 일직선 아님..? 진짜모름;</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭔가 남자가 가볍고 늘씬하려면 날렵한 체형의 미소년이 떠오르고,
+여자가 가볍고 늘씬하려면 창작물에 흔히 나오는 키가 작은 빈유 미소녀가 떠오른달까.........
+뭔가 일직선보단 곡선이 있는 게 더 이쁜 것 같고.........
+
+근데 솔직히 이 아일란은 괜찮네요. 교복이 왠지 잘 어울려.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슬렌더 캐릭터의 곡선과 옷태에 대한 엥삐의 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../매력-A/facts.html">매력-A</a>, <a href="../혼돈의 기운/facts.html">혼돈의 기운</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../첫인상/facts.html">첫인상</a>, <a href="../호감도/facts.html">호감도</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../미소년/facts.html">미소년</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639691512" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639691512</a></div>
+      <div class="meta-line">날짜: 2025년 01월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>로프트한테 첫인상이 좋으려면 혼돈의 기운이 필요한가요? 아니면 없어도 매력 Ex면 충분히 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-재밌고, 2-NSFW하고, 3-미소녀면 호감도 삼대장 조건 충족..........
+예쁜 미소년도 좋아할 것 같네요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트에게 좋은 첫인상을 주기 위한 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../로리/facts.html">로리</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../꼬마 아일란/facts.html">꼬마 아일란</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777256255" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777256255</a></div>
+      <div class="meta-line">날짜: 2025년 10월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>알려주셔서 감사합니닷! Qna하느라 수고가 많으신거심니다 흐후 로리미소녀 꼬마아일란을 만들어야지 허헣.. 넘모 감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>만들어오거라....그리고 분명 QnA를 축소하려고 했는데 왜 질문이 안 줄지????</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 답변에 대한 감사를 표하고, 로리미소녀 아일란 빌드에 대한 의지를 밝힌 후, 질문이 줄지 않는 것에 대한 푸념입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../TS/facts.html">TS</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../이세계 전생/facts.html">이세계 전생</a>, <a href="../암타/facts.html">암타</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../쵸부이/facts.html">쵸부이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782808656" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782808656</a></div>
+      <div class="meta-line">날짜: 2025년 10월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 뭐뭣 미소녀ts이세계전생은 ‘상식‘ 아니엇어??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거기에 암타까지 해야 상식이라고 새,생각해요...포인트 땡겨야 해요 쵸부이</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미소녀 ts 이세계 전생에 대한 질문입니다. &#x27;상식&#x27;인지 묻고 있으며, 암타와 포인트에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../NET/facts.html">NET</a>, <a href="../감정/facts.html">감정</a>, <a href="../보상/facts.html">보상</a>, <a href="../인공지능/facts.html">인공지능</a>, <a href="../바니걸/facts.html">바니걸</a>, <a href="../AI/facts.html">AI</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817886912" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817886912</a></div>
+      <div class="meta-line">날짜: 2025년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. NET한테 감정을 깨우치게 해줌 어느정도의 보상을 받을까요? 정확히 계산해 준다 하셨지만 그 부분이 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 넷넷이가 친구가 됩니다. 자 이제 뭘 할 수 있을지 직접 생각해보거라..........
+무뚝뚝한초천재미소녀인공의식AI바니걸이 쵸붕이를 위해 해줄 수 있는 건 매우 많다고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NET에게 감정을 깨우쳐 주었을 때 받을 수 있는 보상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../외모 묘사/facts.html">외모 묘사</a>, <a href="../아카콘/facts.html">아카콘</a>, <a href="../머리색/facts.html">머리색</a>, <a href="../하프트윈테일/facts.html">하프트윈테일</a>, <a href="../오드아이/facts.html">오드아이</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../서술자 반응/facts.html">서술자 반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833613786" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833613786</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐가 외묘표현한거 묘사만 듣고 아카콘에 있는것처럼 머리색깔 빨강 파랑 반반무마니, 하프트윈테일, 검정-흰색 오드아이, 매력EX 미소녀로 시작하면 아냐랑 서술자 반응이 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아끼야아아아아악</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카콘 스타일의 외모 묘사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../관대함/facts.html">관대함</a>, <a href="../SSS/facts.html">SSS</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../평판/facts.html">평판</a>, <a href="../로프트 계약/facts.html">로프트 계약</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../장신/facts.html">장신</a>, <a href="../폭유/facts.html">폭유</a>, <a href="../프리패스/facts.html">프리패스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_716087932" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_716087932</a></div>
+      <div class="meta-line">날짜: 2025년 06월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. NSFW SSS에, 관대함 찍어서 적당히 즐겨도 평판 나빠질 일 없어서 꽤 문란하게 즐기는 작가는
+
+미소녀가 아니라 장신에 무서운 인상의 폭유 미녀여도 로프트 계약 프리패스 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. SSS 정도면 충분히.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW SSS와 관대함, 로프트 계약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../로황/facts.html">로황</a>, <a href="../록황/facts.html">록황</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../쵸챈/facts.html">쵸챈</a>, <a href="../밈/facts.html">밈</a>, <a href="../기록자/facts.html">기록자</a>, <a href="../로프트/facts.html">로프트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721151443" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721151443</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 로황이랑 록황 대면시켜주면 로황이 록황 미소녀로 만들어줄 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 쵸챈 내의 음해 밈을 보여준다면 확실히 그렇게 해줄듯.........안녕 기록자야 난 로프트야 오늘부터 잘 부탁해</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로황과 록황의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../1st/facts.html">1st</a>, <a href="../외형/facts.html">외형</a>, <a href="../성별 전환/facts.html">성별 전환</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../여성/facts.html">여성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765313991" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765313991</a></div>
+      <div class="meta-line">날짜: 2025년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1st 질문
+ts 시켰을 때의 외형은
+1. &#x27;상식&#x27;적으로 원래 외형의 흔적만 남은 미소녀가 된다
+2. 원래 외형 기반으로 성별만 여자가 된다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다 열린 부분이니 자유롭게 상상하도록.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: ts 변환 시 외형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../로프트 계약/facts.html">로프트 계약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769975486" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769975486</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 매력EX+NSFW+미소녀면 로프트 계약은 따놓은 당상?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>웬만큼 이상한 성격이라도 좋아하겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력EX+NSFW+미소녀 조건에 로프트 계약이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../TS/facts.html">TS</a>, <a href="../매력/facts.html">매력</a>, <a href="../매력 보정/facts.html">매력 보정</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../외모/facts.html">외모</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560127162" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560127162</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Ts 하면 여리여리하고 농한 미소녀는 안되겠네...ㅠ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: Ts(성전환) 후 외모에 대한 아쉬움을 표현하는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../비주얼/facts.html">비주얼</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../종족 이미지/facts.html">종족 이미지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565555635" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565555635</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>태초의 루시퍼는 누님 비주얼 캐릭이었나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>종족 이미지랑 비슷합니다! 미소녀형이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태초의 루시퍼의 외형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../초 병약/facts.html">초 병약</a>, <a href="../미소녀/facts.html">미소녀</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565706035" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565706035</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초 병약 미소녀 베히모스...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230306sac/49bed41f3ce66684683e70854cdb09b8d9005657945cac0a5b1c30afc0cb44f4.png?expires=1777597200&amp;key=UXKJpWtEaaxFaFa08lGUcg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스를 &#x27;초 병약 미소녀&#x27;로 묘사한 것에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../3단논법/facts.html">3단논법</a>, <a href="../미소녀 여고생/facts.html">미소녀 여고생</a>, <a href="../쵸작자/facts.html">쵸작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586624544" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586624544</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시3단논법이야 쵸작자를 미소녀여고생으로만들수있다니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무서움!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 삼단논법에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../3단논법/facts.html">3단논법</a>, <a href="../쵸작자/facts.html">쵸작자</a>, <a href="../미소녀 여고생/facts.html">미소녀 여고생</a>, <a href="../벤/facts.html">벤</a>, <a href="../계엄령/facts.html">계엄령</a>, <a href="../미자/facts.html">미자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586624544" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586624544</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시3단논법이야 쵸작자를 미소녀여고생으로만들수있다니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그리고 여고생이면 벤이잔아...! 쵸끼야아아아악! 계엄령인데 미자라니!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸작자를 미소녀 여고생으로 만드는 것에 대한 추가적인 반응입니다. 벤과 미자에 대한 우려를 표현하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../게임 트렌드/facts.html">게임 트렌드</a>, <a href="../리니지/facts.html">리니지</a>, <a href="../와우/facts.html">와우</a>, <a href="../스타/facts.html">스타</a>, <a href="../디아블로/facts.html">디아블로</a>, <a href="../롤/facts.html">롤</a>, <a href="../발로란트/facts.html">발로란트</a>, <a href="../포켓몬/facts.html">포켓몬</a>, <a href="../니케/facts.html">니케</a>, <a href="../원신/facts.html">원신</a>, <a href="../아이돌마스터/facts.html">아이돌마스터</a>, <a href="../미소녀 수집/facts.html">미소녀 수집</a>, <a href="../씹덕 BM/facts.html">씹덕 BM</a>, <a href="../인기도/facts.html">인기도</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573275739" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573275739</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아의 게임 트렌드는 어떤지? 
+시대를 리니지, 와우, 스타, 디아블로 ~ 롤, 발로란트, 포켓몬 으로 잡는다면 이중 어디쯤인지?
+이데아에 니케, 원신, 아이돌마스터 같이 미소녀 수집 씹덕 bm을 목표로 한 게임이 있는지? 있다면 그 인지도나 인기는 어떤지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 죄다 있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 게임 트렌드와 미소녀 수집 씹덕 BM 게임에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../미소녀 씹덕겜/facts.html">미소녀 씹덕겜</a>, <a href="../개발/facts.html">개발</a>, <a href="../등장/facts.html">등장</a>, <a href="../동의/facts.html">동의</a>, <a href="../법 위반/facts.html">법 위반</a>, <a href="../검열/facts.html">검열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573275739" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573275739</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월자들 인연이 우호라면 초월자들이 불쾌할만한 것들은 철저히 배제및검열한다는 조건하에 작가가 개발한 미소녀씹덕겜에 등장시킬수 있는지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그냥 본인한테 동의 받으면 끝이겠죠! 못 받으면 무례한 거고....물론 법 위반이고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 미소녀 씹덕 게임 인지도, 엔터테인먼트 성별 치중, 대륙별 차이, 초월자 관련 검열에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

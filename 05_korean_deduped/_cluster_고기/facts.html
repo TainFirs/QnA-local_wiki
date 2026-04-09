@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">고기  ·  고기집</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../아벨/facts.html">아벨</a>, <a href="../음식/facts.html">음식</a>, <a href="../소고기/facts.html">소고기</a>, <a href="../고기/facts.html">고기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584545425" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584545425</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아벨이 좋아하는 음식은 무엇인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어 이거...........저번에 나온 질문이었나? 흠.......아 아니였던 것 같네요.
+
+아벨은.....고기를 좋아합니다. 자주 못 먹거든요. 그리고 소고기를 특히. 왜냐면 맛있잔아?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨의 음식 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../크리에이션/facts.html">크리에이션</a>, <a href="../유기물/facts.html">유기물</a>, <a href="../목재/facts.html">목재</a>, <a href="../가죽/facts.html">가죽</a>, <a href="../곡물/facts.html">곡물</a>, <a href="../고기/facts.html">고기</a>, <a href="../과일/facts.html">과일</a>, <a href="../제작/facts.html">제작</a>, <a href="../음식/facts.html">음식</a>, <a href="../맛/facts.html">맛</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588329208" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588329208</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 크리에이션으로 유기물, 그러니까 목재나 가죽, 곡물, 고기, 과일 같은 것들도 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네. 됩니다. 근데 맛이 좀 없을 거예요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리에이션 능력의 창조 가능 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../음식/facts.html">음식</a>, <a href="../미각/facts.html">미각</a>, <a href="../고기/facts.html">고기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602848354" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602848354</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.구울이 고기를 탐하는 이유가 마력 때문인데, 그럼 마력은 풍부하지만 일반인에게는 별 맛이 안 느껴지는 음식이나 물건이 맛있게 느껴질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럴 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울의 마력 감각과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../보관/facts.html">보관</a>, <a href="../뼈/facts.html">뼈</a>, <a href="../고기/facts.html">고기</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605105917" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605105917</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아공간 뼈, 고기, 피 따로따로 보관할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인이 분류하신다면 그렇게 될 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 내 아이템 분류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../이능/facts.html">이능</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령술 생물/facts.html">정령술 생물</a>, <a href="../고기/facts.html">고기</a>, <a href="../마법적 물체/facts.html">마법적 물체</a>, <a href="../소화/facts.html">소화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607460767" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607460767</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.구울이 흑마법의 다크니스 텐타클, 글루미 쏜부쉬, 빛마법의 환상 실체화로 만들어진 물체 등 이능으로 생성된 물체를 먹어도 마력이 회복될까요? 동물 고기는 먹어봤자 배가 별로 안찰까요? 정령술로 만들어진 생물은 회복효율이 좋을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 고기 한정이라 마법적인 물체를 소화할 수 있는 건 아닙니다! 그러니 안 된다고 보면 되겠군요.
+그리고 정령술의 영향을 받은 생물은 마력이 아주 풍부하긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능으로 생성된 물체를 먹었을 때 마력 회복 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../편식/facts.html">편식</a>, <a href="../고기/facts.html">고기</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../식물성 고기/facts.html">식물성 고기</a>, <a href="../신체적 단점/facts.html">신체적 단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612296273" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612296273</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 - 2. 신체적 단점 - 편식으로 고기종류 전반을 선택해도 정령술로 식물성?고기를 만든다면 괜찮을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 에이. 그래도 고기는 고기죠. 뭔가 확 다른 게 있어야 하지 않을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 편식과 정령술을 이용한 식물성 고기 창조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../편식/facts.html">편식</a>, <a href="../비건/facts.html">비건</a>, <a href="../고기/facts.html">고기</a>, <a href="../식단/facts.html">식단</a>, <a href="../혁명/facts.html">혁명</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612296273" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612296273</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 - 2. 편식 대상이 &#x27;살아있는&#x27; 고기라면요? 비건식의 혁명을 일으킬 수 있을 것 같은데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220825sac2/58f851e6aff0cc194e4665b2a2ce34f6bc34ffe02cebe78f93a1e62a6407936f.jpg?expires=1777597200&amp;key=EVBbHqHV0jSdE1-kRT0Lkw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 살아있는 고기에 대한 편식과 비건식 혁명에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../거인/facts.html">거인</a>, <a href="../마력/facts.html">마력</a>, <a href="../환수/facts.html">환수</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../고기/facts.html">고기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615957402" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615957402</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&#x27;마력이 있는&#x27; 고기보다는 마력이 있는 &#x27;고기&#x27;가 더 중요한 건가...그렇다면 명확한 형태가 있는 괴이나 베히모스 같은 거인의 경우는 적용될까요? 단독으로 청소부 역할이 가능할 정도로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것은 고기가 맞을 테니 가능은 한데........그 정도로 먹을 수 있을지는 미지수인 것...............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 이후, 괴이나 베히모스 같은 거인의 경우에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../슬라임/facts.html">슬라임</a>, <a href="../고기/facts.html">고기</a>, <a href="../판정/facts.html">판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615957402" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615957402</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 슬라임도 고기 판정이 아닌 건 조금 의외네요, 흔히 생각하는 고기와는 많이 동떨어졌긴 하지만...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>넘모 동떨어져서 좀.............일단 액체고................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슬라임이 고기 판정을 받지 못하는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../미식/facts.html">미식</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../고기/facts.html">고기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_630922181" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_630922181</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>궁금한게 생겼는데, 드래곤이나 
+드래곤 블러드의 고기는 맛있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241027sac/e6e986bd2959beaa3003d6b6204dad012c621c5dfcadac97cb7fa504308a267b.mp4?expires=1777597200&amp;key=KR9uVcfmlrpBmi5EDwtRTA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤이나 드래곤 블러드의 고기 맛에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../고기/facts.html">고기</a>, <a href="../음식/facts.html">음식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636825644" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636825644</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흑마법사 고기는요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이거보단 훨씬 맛있을 겁니다......음. 표현이 좀 이상하긴 하지만..............?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법사 고기의 맛에 대한 질문입니다. 앞선 질문에서 괴이 고기의 맛이 양잿물맛이라고 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../섭취/facts.html">섭취</a>, <a href="../위장/facts.html">위장</a>, <a href="../재생/facts.html">재생</a>, <a href="../고기/facts.html">고기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_733356320" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_733356320</a></div>
+      <div class="meta-line">날짜: 2025년 07월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 구울의 고기 섭취를 통한 마력 회복은 위장을 통해서만 인정될까요, 아니면 슬라임이 섭식하듯 몸에 상처를 내고 고기 조각을 넣고 재생시켰을 때도 섭취한 걸로 쳐줄까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 입으로 씹고, 목으로 넘겨서, 배에 넣는다만 만족한다면 가능할 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울의 마력 회복 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../음식/facts.html">음식</a>, <a href="../고기/facts.html">고기</a>, <a href="../식단/facts.html">식단</a>, <a href="../배고픔/facts.html">배고픔</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_749990548" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_749990548</a></div>
+      <div class="meta-line">날짜: 2025년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 동물 고기만으로 버티려면 정말 많이 먹어야할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 그럴 거예요. 심하면 먹는 순간 잠시만 배가 차는 느낌이랄까....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 동물 고기만 섭취할 경우의 포만감에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../고기/facts.html">고기</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../수율/facts.html">수율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_749990548" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_749990548</a></div>
+      <div class="meta-line">날짜: 2025년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.언급된 고기(?)끼리 효율 순위를 매기면 어떨까요? 직관적으로 연상되는 대략적인 느낌으로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>고?기
+
+제일 낮은 건 동물이고, 지성체는 종류가 하도 많으니 하나로 묶으면 의미가 없어집니다. 가장 보편적인 인간으로 따진다면 언데드보다 수율이 안 좋을 거예요. 하지만 엘프쯤 올라가면 하급 언데드보단 훨씬 수?율이 좋을지도.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 생명체의 마력 수율 순위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../크리에이션/facts.html">크리에이션</a>, <a href="../고기/facts.html">고기</a>, <a href="../배양육/facts.html">배양육</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767284774" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767284774</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 크리에이션으로 만드는 고기가 맛없는 건 어째서일까요? 배양육이 맛이 없는 것처럼 말 그대로 고기 부분만을 만들어내서 맛이 없는 걸까요? 아니면 크리에이션 성능이 조금 구려서 창조물에 하자가 있는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법이라 그렇습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리에이션으로 만들어진 고기의 맛에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../크리에이션/facts.html">크리에이션</a>, <a href="../고기/facts.html">고기</a>, <a href="../배양육/facts.html">배양육</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414342" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414342</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q. 크리에이션으로 만드는 고기가 맛없는 건 어째서일까요? 배양육이 맛이 없는 것처럼 말 그대로 고기 부분만을 만들어내서 맛이 없는 걸까요? 아니면 크리에이션 성능이 조금 구려서 창조물에 하자가 있는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법이라 그렇습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리에이션으로 만들어진 고기의 맛에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../마법의 한계/facts.html">마법의 한계</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../고기/facts.html">고기</a>, <a href="../개념/facts.html">개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414342" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414342</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 마법의 한계란 걸까요? 그러면 맛있는 고기를 만드는 마법이란 건 개념적으로 불가능한 거군요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그뜻이 아니다....아까부터 묘하게 뭔가 어긋나던데, 이제 보니 쵸붕이는 농담도 진담으로 받는군아....이제부턴 진담으로만 말해야...
+
+어쨌든, 그게 아니라 그냥 그런 마법이라는 뜻입니다. 가능할 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리에이션으로 만들어진 고기의 맛에 대한 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../고기/facts.html">고기</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../동물/facts.html">동물</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558184481" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558184481</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 1번에서 &#x27;고기&#x27;는 동물이나 괴이의 고기도 괜찮나요, 아니면 지성체의 고기 한정인가요. 그리고 피도 괜찮나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>피는 안 됩니다. 동물이나 괴이도 괜찮습니다만, 구울이 살아있는 존재의 고기를 먹는 이유는 마력 회복 때문입니다.
+사람이나 지성체의 고기가 마력 회복률이 가장 좋고 맛있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 먹는 고기의 종류와 마력 회복에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../허기/facts.html">허기</a>, <a href="../고기/facts.html">고기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558184481" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558184481</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 허기를 채우려면 고기를 어느정도 먹어야하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마력이 충분한 존재라면 한입만 먹어도 꽤나 찰 거예요. 아니라면 몇십명은..................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 허기를 채우기 위해 먹어야 하는 고기의 양에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../예민/facts.html">예민</a>, <a href="../아랑/facts.html">아랑</a>, <a href="../만월/facts.html">만월</a>, <a href="../고통/facts.html">고통</a>, <a href="../난폭/facts.html">난폭</a>, <a href="../고기/facts.html">고기</a>, <a href="../강박/facts.html">강박</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565276985" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565276985</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아...랑은 그저 만월만 되면 고통받아야 하는가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어차피 좀 난폭해지거나, 예민한 수준에 그칠 거라 괜찮습니다! 물론 신선한 고기를 먹고 싶다는 강박에 시달리긴 하겠지만요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라이칸스로프 랑의 만월광증에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../정신력/facts.html">정신력</a>, <a href="../고기/facts.html">고기</a>, <a href="../랑/facts.html">랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565276985" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565276985</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>...정육점에서 신선한 고기 사오는걸로 해결이 될까요?
+
+그보다 랑 정신력 f잖아...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 신선한 고기로도 큰 도움이 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 랑의 만월광증에 신선한 고기가 도움이 되는지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../고기집/facts.html">고기집</a>, <a href="../동물only/facts.html">동물only</a>, <a href="../싸이코/facts.html">싸이코</a>, <a href="../양들의 침묵/facts.html">양들의 침묵</a>, <a href="../시장님/facts.html">시장님</a>, <a href="../영업정지/facts.html">영업정지</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564080405" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564080405</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 음? 싸이코면 양들의 침묵 정도는 찍어줘야 하는게 아니었던거신가? 그럼 수상하긴 해도 쨌든 결백한 동물only 고기집 노선으로 가야겄네요
+쵸큼 심심하지만... 빡친 시장님한테 영업정지 당하는거보단 심심한게 나으니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230220sac2/07bd006e3fc4ae512cc9e62c57916d4922565fc86523fa960366d40a93630999.png?expires=1777597200&amp;key=EqO_ziIL83xEgxgfE5X4Aw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동물only 고기집 노선에 대한 언급에 *censoredUsername*이 이미지로 반응했습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

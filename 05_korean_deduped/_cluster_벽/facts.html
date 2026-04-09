@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">벽  ·  성벽</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../벽/facts.html">벽</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572424001" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572424001</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>S와 EX 사이의 벽이 굉장히 두꺼운 것 같은데 행운 S에서 충분한 시간 동안 F로 인과 제어한다면 일시적으로 EX의 벽을 뚫을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠.......시간이 충분하다면요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력치 S에서 EX로의 도약 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../성장/facts.html">성장</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../벽/facts.html">벽</a>, <a href="../일반인/facts.html">일반인</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../하위 초월자/facts.html">하위 초월자</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582208479" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582208479</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 비초월 언데드를 아무리 성장시켜도 초월은 못 한다고 하셨는데,  초월의 벽만 안 건들면 일반인-&gt;준초월이나 하위 초월자-&gt;최상위 초월자는 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가불가는 맞습니다. 그걸 어떻게 할 거냐? 는 다른 문제지만 말이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 성장 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../종족/facts.html">종족</a>, <a href="../벽/facts.html">벽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589932146" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589932146</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 인간이 가장 벽을 넘기 쉽다는데 반대로 벽을 넘기 어려운 종족이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 드래곤.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종족별로 벽을 넘기 쉬운 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../벽/facts.html">벽</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_658263435" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_658263435</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Ex 이상 스탯에 강화치 붙이는거랑, S에서 Ex 벽 뚫는 것 중에 뭐가 더 힘들고 오래걸림?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 후자!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 성장과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../운명급/facts.html">운명급</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../크로우/facts.html">크로우</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../작가/facts.html">작가</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../재능/facts.html">재능</a>, <a href="../수련/facts.html">수련</a>, <a href="../벽/facts.html">벽</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801477009" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801477009</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 운명급이 되면 진신급 이전까지는 사실상 재능도 무한이라 끝없이 강해지는게 가능할것 같은데, 인보케이션 운명급 중 가장 나이가 적은 편인 라미엘과 크로우가 최강이고, 그보다 나이가 많으면서 수련을 게을리하지도 않았을 독고지아같은 운명급이, 아직 10억년 작가나 로프트같은 운명급 최상위에 도달하지 못한 이유는 무엇?
+
+운명급 &gt; 운명급 최상위의 벽이 초월급 &gt; 운명급의 벽만큼이나 높고 넘기 불가능에 가까움?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거야 각자가 가진 이야기의 문제죠 머,,,</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급의 성장 한계와 최상위 운명급에 도달하지 못한 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../급/facts.html">급</a>, <a href="../격/facts.html">격</a>, <a href="../벽/facts.html">벽</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../특별한 사건/facts.html">특별한 사건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715724799" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715724799</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자의 급과 격을 올리는 것도 벽을 뚫어야 함?
+
+1800부터 최상위인데, 1799 &gt; 1800의 상위-최상위의 벽을 뚫기 위해서는 무언가 깨달음이나 특별한 사건이 필요하다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자의 급과 격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../이능/facts.html">이능</a>, <a href="../벽/facts.html">벽</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../체급/facts.html">체급</a>, <a href="../오러/facts.html">오러</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715724799" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715724799</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여러 이능을 다중으로 익혔을 때
+
+그 이능에도 벽이 각각 적용됨?
+
+스탯+개연성 자체체급 700, 오러 500, 초능력 900으로 2100일 때
+
+체급 + 오러 1400으로 중하위인게 중위로 가기 위해서 벽을 뚫어야 하고
+
+자체체급 + 초능력 1600으로 중상위인가 할 때 상위로 가기 위해 벽을 뚫어야 하는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수치적이고 현학적이고 지루하군아......
+
+&#x27;명확한 성장&#x27;을 이루려면 어떤 형태로든 벽을 마주하기 마련일 겁니다. 꼭 일반적인 벽의 형태는 아니지만, 뭐든 이루려면 스스로를 뛰어넘어야 하는 법........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다중 이능과 스탯, 개연성, 오러, 초능력 수치에 따른 벽의 적용 여부에 대한 질문입니다. 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../성장/facts.html">성장</a>, <a href="../영약/facts.html">영약</a>, <a href="../벽/facts.html">벽</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../소화/facts.html">소화</a>, <a href="../기운/facts.html">기운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715792744" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715792744</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위 질문에서 1799&gt;1800 1 차이로 급이 나뉘는 것도 벽을 뚫어야 한다던데
+
+그 벽을 이 영약으로 충당해서 뛰어넘는게 가능함?
+
+아니면 비초월에서는 아무리 영약을 먹어도 S+++++.999999...에서 멈추는 것처럼, 벽이 막힌 상태에서 영약으로 벽을 넘으려 하면 제대로 소화하지 못하고 영약의 기운을 낭비하게 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다만 영약으로도 막힌 부분을 뚫을 수 있어요. 당연한 거시다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 1799에서 1800으로 넘어가는 벽을 영약으로 뚫을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../동반자/facts.html">동반자</a>, <a href="../초월/facts.html">초월</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../정령/facts.html">정령</a>, <a href="../벽/facts.html">벽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722493373" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722493373</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 작가가 최상위 초월자에 동반자로 정령과 함께하면, 정령도 곧바로 초월의 벽을 뚫게 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 아냐아냐. 오랫동안 교류해야 할 것..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자와 동반 정령의 초월 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../실전 경험/facts.html">실전 경험</a>, <a href="../이능의 경지/facts.html">이능의 경지</a>, <a href="../F급/facts.html">F급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../벽/facts.html">벽</a>, <a href="../스탯 상승/facts.html">스탯 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558493487" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558493487</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이데아에 전생하고나서 오직 훈련만으로 F급에서 운명급 혹은 EX급 스텟을 달성할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>굳이 창의력으로 선택하지 않아도 가능하냐, 고 물으시는 거라면 됩니다.
+하지만 훈련만으로는 불가능할 거예요. EX급이든 S급이든, 하다 못 해 A급까지도 실전 경험이 없으면 힘들 테니깐요.
+보통 스탯은 훈련 + 이능의 경지가 오르며 같이 상승합니다. 어느 정도까지는 경지가 오른다고 쳐도, 일정 이상으로는
+벽에 막히게 되어버릴 겁니다. 이 벽을 뚫으려면 거의 필수적으로 실전 경험이 필요할 거고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 스탯 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../성장/facts.html">성장</a>, <a href="../인지/facts.html">인지</a>, <a href="../가속/facts.html">가속</a>, <a href="../벽/facts.html">벽</a>, <a href="../보정/facts.html">보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561916939" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561916939</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월의 영역 성장성 인지/가속해서 벽 넘는 보정 가속 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 벽 넘는 건 보정 없음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 영역 성장성을 인지하고 가속하여 &#x27;벽&#x27;을 넘는 과정에도 가속 보정이 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../제로/facts.html">제로</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../헬스 매니아/facts.html">헬스 매니아</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../초월/facts.html">초월</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../초중급자/facts.html">초중급자</a>, <a href="../벽/facts.html">벽</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../노력/facts.html">노력</a>, <a href="../실전 경험/facts.html">실전 경험</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../성장 루트/facts.html">성장 루트</a>, <a href="../이능의 경지/facts.html">이능의 경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562859511" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562859511</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 1이 맞다면 모든 능력치 F인 백지 상태로 성장성에 직 간접적으로 보정받는 모든 장점들 ( ex) 제로, 타고난 제자, 헬스 매니아, 천무지체 등등) 고르고 성격이 록리처럼 노력에 미친 사람이 되었다고 가정했을때 한우물만 20년동안 판다면 어느정도까지 성장가능하다고 보시나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>우선 능력치를 올리는 것에 가장 좋은 것은 이능의 경지가 올라가는 것입니다. 
+저 정도로 열심히 하고 재능에 잠재력도 있다면 대략 초중급자의 단계까지는 확정적으로 갈 수 있다고 봐도 되겠죠. 
+
+다만 그 이후는 장담할 수 없습니다. 
+일정 경지 이상부터는 필수적으로 벽을 마주치게 되고, 이 벽을 넘지 못 한다면 잠재력이 얼마나 높든 좌절하게 되는 것이니깐요. 때문에 이 관련 질문이 들어온다면 저는 항상 이렇게 대답해드립니다.
+적절한 실전 경험, 깨달음, 노력이 합쳐진다면 어쩌면 초월할 수 있을지도 모르지만, 그렇지 않을 수도 있다, 라고요.
+&#x27;이런 잠재력으로 몇년 노력하면 이런 힘을 가질 수 있어요&#x27;가 되어 버리면 성장 루트가 고착화되거든요. 그래서 확답을 못 드립니다.
+다만 말씀하신 정도의 잠재력이라면, 재능과 노력, 겪게 되는 경험에 따라 초월의 문턱을 두드릴 수 있을지도 모릅니다.
+물론 그 과정이 험난한 건 어쩔 수 없지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력치 F 상태에서 20년 수련 시 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../신성/facts.html">신성</a>, <a href="../성법/facts.html">성법</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../신성 축적/facts.html">신성 축적</a>, <a href="../초월 조건/facts.html">초월 조건</a>, <a href="../벽/facts.html">벽</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568382723" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568382723</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 다른 이능과 달리 신성은 단계별이 아니라 성법선택지를 고를수록 몸에 신성이 쌓이다 충분한 신성이 쌓이면 초월이 가능한데, 초월이 가능한 상태에서 초월하지 않고 시작하면 어떻게 되나요?
+
+이데아 입성후 얼마 지나지 않아 자연적으로 초월한다거나 (당연히 성법 루트니 성법을 사용하며 신성이 계속 쌓인다는 가정)
+
+성법은 그냥 신성을 쌓기만 하면 격이올라 벽을 넘는다는 특이성이 있길래 초월도 이런게 가능한건지
+
+아냐도 초월하기에 충분한 신성이 체내에 축적되었다고 하고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그냥 초월 조건은 맞춘 거죠. 다만 벽을 자력으로 넘어야 하니, 솔직히 다른 거랑 난이도는 똑같습니다. 마법으로 치면 8서클이 된 느낌?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성 능력의 초월 조건과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../잠재력 변환/facts.html">잠재력 변환</a>, <a href="../성장성/facts.html">성장성</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../EX/facts.html">EX</a>, <a href="../벽/facts.html">벽</a>, <a href="../수련/facts.html">수련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569239059" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569239059</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>잠재력 변환한 값으로 성장성에 보태서 구매하는거죠 ㅋㅋ 포인트는 항상 부족하다..
+
+잠재력 변환도 EX가 기본 수십년이니 스텟 A정도는 성장성++, 여러 장점으로 몇년내에 되찾을 수 있을거 같고
+
+단점 잠재력 변환으로 F가 된 스텟은 기존 스텟까지 벽에 막히지 않고 수련하는대로 쭉쭉 오르는건 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>벽에는 안 막힐 겁니다. 근데 쭉쭉은.....아닐듯?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 변환 후 스텟 성장이 벽에 막히지 않는지, 그리고 성장 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../페널티/facts.html">페널티</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../성벽/facts.html">성벽</a>, <a href="../성적 미션/facts.html">성적 미션</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581778370" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581778370</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>NSFW에 제약류는 안/못 지켰을 때 페널티 언급이 없네요? 설마 성적 미션이랑 똑같이 안 좋은 성벽 생기는 건가요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 제약 위반 시 페널티에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../성벽/facts.html">성벽</a>, <a href="../하드 플레이/facts.html">하드 플레이</a>, <a href="../리미트/facts.html">리미트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_781110538" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_781110538</a></div>
+      <div class="meta-line">날짜: 2025년 10월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 대충 어떤 성벽까지 받아줄 수 있냐 이런 말읾,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 일단 상식적인 선에선 다 됩니다.
+
+2-1. 리미트.....없지 않으려나.......?
+2-3. 단순히 하드 플레이까진 전혀 문제 X.
+
+2-2. 아니 왜 번호가 바껴있대,,,,,얘는 노코멘트</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란, 크슈아, 페리, 프루에늄의 성적 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../성벽/facts.html">성벽</a>, <a href="../페티쉬/facts.html">페티쉬</a>, <a href="../인물 심리/facts.html">인물 심리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_681579651" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_681579651</a></div>
+      <div class="meta-line">날짜: 2025년 04월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 자기 성벽이라던가 페티쉬같은 것도 파악하고 있음?
+
+아니면 모름?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거의 모른다고 봐도 무방하긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 자신의 성벽이나 페티쉬를 인지하고 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../자괴감/facts.html">자괴감</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../성벽/facts.html">성벽</a>, <a href="../페티쉬/facts.html">페티쉬</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../취향/facts.html">취향</a>, <a href="../마니악/facts.html">마니악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_681579651" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_681579651</a></div>
+      <div class="meta-line">날짜: 2025년 04월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>모른다면, NSFW의 페티쉬 파악같은거로 아일란의 성벽이나 페티쉬를 작가가 발굴해서 끌어내는데, 그 성벽이나 페티쉬가 좀 많이 마니악한거면, 아일란은 나한테 이런 취향이 있었단 말인가 하고 자괴감에 빠질 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약간....가능성이 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 성벽 발굴 시 아일란의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../NSFW/facts.html">NSFW</a>, <a href="../성적 취향/facts.html">성적 취향</a>, <a href="../소프트/facts.html">소프트</a>, <a href="../하드/facts.html">하드</a>, <a href="../성벽/facts.html">성벽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562434891" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562434891</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.NSFW의 성적 취향 계열 선택지들은 그 취향을 소프트하게 가지는건가요 ? 아니면 하드하게 가지는건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어.......소프트랑 하드의 차이가 뭔가요.......?
+그냥 해당 성벽이 생기는 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 선택지의 성적 취향 강도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../메타트론/facts.html">메타트론</a>, <a href="../인연캐/facts.html">인연캐</a>, <a href="../성벽/facts.html">성벽</a>, <a href="../SFW/facts.html">SFW</a>, <a href="../취향/facts.html">취향</a>, <a href="../정사/facts.html">정사</a>, <a href="../성격/facts.html">성격</a>, <a href="../상상/facts.html">상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566103395" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566103395</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 확실히 그렇네요! 그리고 이건 물어 볼까 말까 정말 고민했는데 메타트론 포지션은 공입니까? 수입니까? 아니면 둘 다!?
+
+둘 다라면 선호하는 포지션은 어느쪽인지... 메타트론의 취향이 궁금합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아.......그건 제가 말하지 않아야 할 부분입니다............근본인 SFW인 쵸아라 인연캐의 성벽 같은 걸 말하면 분위기가 다 깨져서..........
+
+다만 반대로 보자면, 이쪽 분야는 완전히 열어둘 것이라는 뜻입니다. 직접 생각하시면 그것이 바로 정사입니다!
+성격상 뭐든지 절대 안 된다! 하는 것은 없으니 자유롭게 상상해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문이며, 메타트론 캐릭터의 성적 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

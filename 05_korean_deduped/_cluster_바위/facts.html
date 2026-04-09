@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">바위  ·  돌  ·  암석</div>
+<div class="total">총 QnA 수: 19</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../빛/facts.html">빛</a>, <a href="../별의 깨달음/facts.html">별의 깨달음</a>, <a href="../바위/facts.html">바위</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_581948729" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_581948729</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 바위+빛 해서 별의 깨달음 처럼 쓰기 되죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠........네. 그렇게 보셔도 무리 없음!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바위와 빛을 조합하여 별의 깨달음과 유사한 효과를 내는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../고목의 깨달음/facts.html">고목의 깨달음</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../엮음/facts.html">엮음</a>, <a href="../심상/facts.html">심상</a>, <a href="../바위/facts.html">바위</a>, <a href="../물/facts.html">물</a>, <a href="../흙/facts.html">흙</a>, <a href="../나무/facts.html">나무</a>, <a href="../비위의 깨달음/facts.html">비위의 깨달음</a>, <a href="../물의 깨달음/facts.html">물의 깨달음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610435929" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610435929</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 깨달음 엮음으로 하나의 심상과 다른 심상을
+엮어줄수 있을까요? 예를들어 바위는 물을 만나면
+흙이되고 거기서 나무가 자라니
+
+비위의 깨달음-엮음-물의 깨달음-엮음-고목의 깨달음
+
+이런 식으로 다수의 심상을 사용하기 쉽게
+엮어주는 연결고리가 되주는 심상을 얻는 것입니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 좋은 접근 방향이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 엮음과 관련된 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../땅/facts.html">땅</a>, <a href="../바위/facts.html">바위</a>, <a href="../능력 방식/facts.html">능력 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14-2. 염동력이고, 주로 쓰는 능력 방식이 땅을 도려내서 염동력으로 조종해 휘두르는 방식이라면, 실제 바위보다 단단한 바위같은 것들이 튀어나오는 식인건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14-2. 엥 아뇨. 그냥 땅을 파서 던지면 땅이 나와야지, 왜 땅보다 강한 뭔가가 나와야 하는 것?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심력으로 인한 초능력 위력 증가 가능성에 관한 질문(14번)에 이어지는 구체적인 능력 구현 방식에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../악마/facts.html">악마</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../바위/facts.html">바위</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 초능력 중에 인간, 악마, 바위같은 특정 대상에게 위력이 증가한다는게 있던데 이걸 초월자로 하는게 가능하냐는 의미였음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>16. 아 그거. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 강화 대상에 &#x27;초월자&#x27;를 포함할 수 있는지에 대한 구체적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../이동/facts.html">이동</a>, <a href="../얼음/facts.html">얼음</a>, <a href="../바위/facts.html">바위</a>, <a href="../바람 마법/facts.html">바람 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622947945" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622947945</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 얼음이나 바위 위에 타서 이동하는 건 안되나요?
+2-1. 그것도 불가능하면 마법창조로 새로 만드는 것도 불가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 또 새로운 발상인데.....그것도 되죠.
+바람 마법에 비하면 느리겠지만......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 마법 이동 수단 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../대상지정/facts.html">대상지정</a>, <a href="../물/facts.html">물</a>, <a href="../바위/facts.html">바위</a>, <a href="../물 원소 조작/facts.html">물 원소 조작</a>, <a href="../초능력 강화/facts.html">초능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651709120" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651709120</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 초능력-대상지정에서 대상으로 물이나 바위같은건 된다던데 그러면 물 원소 조작 초능력에서 대상 지정으로 대상을 물로 하면
+심플하게 초능력이 강화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 맞워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 대상 지정과 초능력 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../융합/facts.html">융합</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../바위/facts.html">바위</a>, <a href="../산/facts.html">산</a>, <a href="../생명/facts.html">생명</a>, <a href="../능력 과잉/facts.html">능력 과잉</a>, <a href="../능력 밸런스/facts.html">능력 밸런스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653125577" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653125577</a></div>
+      <div class="meta-line">날짜: 2025년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-5-1. 궁금한게 하나 있는데 체력 EX면 바위랑 융합되도 건강에 문제 없이 사나요? 그렇다면 산 하나랑 융합함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-5-1. 어떻게 융합하는지가 중요하죠 뭐..........그냥 동화처럼 피부에 두르는 건지, 판타스틱 4에 나오는 그 돌 친구 마냥.....아니면 아예 진짜 생물학적으로 돌이되는 건지 등등. 근데 초능력이니 이상한 거랑 합치지 않는 이상 생명 걱정은 안 하는 게 맞습니다. 그리고 대상이 산인지 돌인지 나누는 것부터 상당히 개념적이고.........이 초능력은 너무 강하고 복잡하네요. 솔직히 이건 많이 과합니다. 덜어내야 하죠. 공식으로써는 이렇게 답하겠음.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력 EX 상태에서 바위와의 융합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../바다/facts.html">바다</a>, <a href="../바람/facts.html">바람</a>, <a href="../땅/facts.html">땅</a>, <a href="../바위/facts.html">바위</a>, <a href="../속성/facts.html">속성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_663134508" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_663134508</a></div>
+      <div class="meta-line">날짜: 2025년 03월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>깨달음에 물(바다),바람.땅(바위)는 있는데 불꽃만 없어...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요......추가해야죠. 뭔가 까먹을 것 같지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 깨달음 속성 목록에 불꽃 속성이 없는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../빛/facts.html">빛</a>, <a href="../식물가/facts.html">식물가</a>, <a href="../불변/facts.html">불변</a>, <a href="../내구/facts.html">내구</a>, <a href="../원소/facts.html">원소</a>, <a href="../물/facts.html">물</a>, <a href="../바람/facts.html">바람</a>, <a href="../바위/facts.html">바위</a>, <a href="../얼음/facts.html">얼음</a>, <a href="../번개/facts.html">번개</a>, <a href="../어둠/facts.html">어둠</a>, <a href="../금속/facts.html">금속</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../소각/facts.html">소각</a>, <a href="../침식/facts.html">침식</a>, <a href="../변동/facts.html">변동</a>, <a href="../냉각/facts.html">냉각</a>, <a href="../인지/facts.html">인지</a>, <a href="../은밀/facts.html">은밀</a>, <a href="../생장/facts.html">생장</a>, <a href="../속성/facts.html">속성</a>, <a href="../해석/facts.html">해석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_812138202" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_812138202</a></div>
+      <div class="meta-line">날짜: 2025년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 각 원소별 개념에 닿았을때(정령왕 기준) 성질을
+불 - 소각
+물 - 침식. (ex: 범용적인 코큐토스)
+바람 - 변동. (ex: 케스팅 중 마나를 흐트러놓는)
+바위 - 불변
+얼음 - 냉각
+번개 - 동작? (ex: 강화? 가속?)
+빛 - 인지 (ex: 감각기관에 의존하지 않는 감각)
+어둠 - 은밀
+식물 - 생장 (ex: 사막에서 씨앗 없이 숲을)
+금속 - 내구? (ex: 바위는 변하지 않는다 이건 단단하다.)
+이렇게 생각해 봤는데 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 해석하기 나름입니다. 흠터레스팅한 부분인데, 일단 쵸붕이가 말한 건 다 된다고 보죠 머.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 각 원소별 개념에 대한 해석의 적절성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../원소조작/facts.html">원소조작</a>, <a href="../원소/facts.html">원소</a>, <a href="../물/facts.html">물</a>, <a href="../바람/facts.html">바람</a>, <a href="../땅/facts.html">땅</a>, <a href="../흙/facts.html">흙</a>, <a href="../바위/facts.html">바위</a>, <a href="../금속/facts.html">금속</a>, <a href="../범위/facts.html">범위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678252770" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678252770</a></div>
+      <div class="meta-line">날짜: 2025년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 정령술 원소조작 원소 범위가 어떻게 되나요? 불, 물, 바람 이런건 명확한데 땅이 애매해서.. 흙 바위 금속 이런식으로 나눠서 골라야되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....대충 땅으로 얼버무리셔도 됩니다. 대신 금속, 흙, 바위로 더 특정지으면 조금 더 강해진다고 봐도 되고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 원소 조작 시 &#x27;땅&#x27; 속성의 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../물/facts.html">물</a>, <a href="../바위/facts.html">바위</a>, <a href="../속성/facts.html">속성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678859857" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678859857</a></div>
+      <div class="meta-line">날짜: 2025년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 그럼 적당히 타협해서 물, 바위같은 유형의 것을 모두 태우는 건 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계의 유형 공격 범위에 대한 질문입니다. 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../마력/facts.html">마력</a>, <a href="../불로/facts.html">불로</a>, <a href="../원소/facts.html">원소</a>, <a href="../정령/facts.html">정령</a>, <a href="../원소 융합/facts.html">원소 융합</a>, <a href="../바위/facts.html">바위</a>, <a href="../용암/facts.html">용암</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728712333" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728712333</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이게, 정령을 융합시키는게 안된다는거지 원소 여러개를 융합시키는건 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떤 차이가 있는 걸로 볼지는 몰루도, 불+바위 원소를 같이 써서 용암을 날리는 걸 되는데, 용암이라는 아예 없는 원소의 개념을 만들 수는 없읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 융합과 원소 융합의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../단일 초월자/facts.html">단일 초월자</a>, <a href="../공학적 무기/facts.html">공학적 무기</a>, <a href="../마법 구현/facts.html">마법 구현</a>, <a href="../불덩이/facts.html">불덩이</a>, <a href="../바위/facts.html">바위</a>, <a href="../정배/facts.html">정배</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743416067" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743416067</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.그으런데 빛 마법 단일 초월자는 공학적 무기 구현해서 공격하는게 정배라 생각했었는데 그럼 혹시 그냥 불덩이나 바위같은거 구현해서 싸우는게 정배인건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그게 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법 단일 초월자의 공격 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../진 삼재검법/facts.html">진 삼재검법</a>, <a href="../심상/facts.html">심상</a>, <a href="../하늘/facts.html">하늘</a>, <a href="../바위/facts.html">바위</a>, <a href="../창시자의 의도/facts.html">창시자의 의도</a>, <a href="../수련/facts.html">수련</a>, <a href="../깨달음/facts.html">깨달음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_559974300" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_559974300</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진 삼재검법을 익히고 사용할때 하늘, 바위, 삶의 심상이 도움이 된다는 답변을 본 적 있는데
+반대로 저 세가지 심상을 가진 채 진 삼재검법을 수련하면서 진 삼재검법에 담긴 창시자의 의도를 통해 저 심상에서 또 다른 깨달음을 얻는것도 가능한 일인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 되죠. 하지만 아주 고된 길일 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진 삼재검법 수련과 심상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../축제의 깨달음/facts.html">축제의 깨달음</a>, <a href="../축제/facts.html">축제</a>, <a href="../물/facts.html">물</a>, <a href="../바위/facts.html">바위</a>, <a href="../어울림/facts.html">어울림</a>, <a href="../모래/facts.html">모래</a>, <a href="../녹아들음/facts.html">녹아들음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565297080" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565297080</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이런 설명에서부터 &#x27;모두가 어울리는 축제&#x27;라고 되어 있어서 축제의 깨달음이면 충분할 줄 알았는데 물과 바위 두개나 필요하다니...
+
+근데 물이라서 녹아듬은 이해가 되는데 어울림은 어떤 식으로 해서 되는건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>모래(바위)가 물에 녹아서 어울려진다고 생각해보는 거죠.....!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조화심결의 &#x27;어울림&#x27;에 대한 구체적인 메커니즘에 대한 질문입니다. 앞선 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../적탑/facts.html">적탑</a>, <a href="../청탑/facts.html">청탑</a>, <a href="../백탑/facts.html">백탑</a>, <a href="../황탑/facts.html">황탑</a>, <a href="../총탑/facts.html">총탑</a>, <a href="../물/facts.html">물</a>, <a href="../바람/facts.html">바람</a>, <a href="../바위/facts.html">바위</a>, <a href="../원소/facts.html">원소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570186800" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570186800</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마탑은 총 몇 개가 있나요? 종류가 있다면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이름부터 사대마탑인 이유가 있죠! 불 물 바람 바위, 이렇게 네 가지 원소를 상징하는 적탑 청탑 백탑 황탑이 있고, 모든 탑을 총괄하는 총탑이 있습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../현자의 돌/facts.html">현자의 돌</a>, <a href="../성은/facts.html">성은</a>, <a href="../카르고나이트/facts.html">카르고나이트</a>, <a href="../변환/facts.html">변환</a>, <a href="../금/facts.html">금</a>, <a href="../순수한 은/facts.html">순수한 은</a>, <a href="../순수한 금/facts.html">순수한 금</a>, <a href="../돌/facts.html">돌</a>, <a href="../마법/facts.html">마법</a>, <a href="../연금술/facts.html">연금술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285620</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 현자의 돌로 성은이나 카르고나이트를 만들지 못한다는 것은 봤는데, 그러면 반대로 성은이나 카르고나이트를 다른 물질로 변형하는 것은 가능할까요? 성은을 이루는 순수한 은을 순수한 금으로 바꾸어 성금으로 만든다던가, 카르고나이트를 평범한 돌로 바꾼다던가.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 되긴 하는데........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현자의 돌과 성은/카르고나이트 변형 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../크리에이션/facts.html">크리에이션</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../귀금속/facts.html">귀금속</a>, <a href="../물질 생성/facts.html">물질 생성</a>, <a href="../철/facts.html">철</a>, <a href="../돌/facts.html">돌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564594743" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564594743</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 최상급 은은 마법에 크리에이션으로 얻을 수 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 귀금속 등의 물질은 마력 감응이 가능해서 크리에이션으로 생성할 수 없습니다.
+크리에이션으로는 철이나 돌 같은 것을 생성할 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리에이션 마법으로 최상급 은을 얻을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../불로/facts.html">불로</a>, <a href="../원소/facts.html">원소</a>, <a href="../폭풍 정령/facts.html">폭풍 정령</a>, <a href="../용암 정령/facts.html">용암 정령</a>, <a href="../물/facts.html">물</a>, <a href="../바람/facts.html">바람</a>, <a href="../번개/facts.html">번개</a>, <a href="../암석/facts.html">암석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821058212" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821058212</a></div>
+      <div class="meta-line">날짜: 2025년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령화 원소를 원소 조작에서 고른 3개 원소 합쳐서 만들 수 있는 원소로 하면 시너지가 있을까요?
+물+바람+번개를 다루는 폭풍 정령이라거나 암석+불+물을 다루는 용암 정령이라거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 거라면 됩니다. 대신 합리적이여야 하느데....쵸붕이가 든 예시는 모두 가능하답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령화 원소 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

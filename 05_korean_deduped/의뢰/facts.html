@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>의뢰</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>의뢰</h1>
+
+<div class="total">총 QnA 수: 40</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../전력/facts.html">전력</a>, <a href="../전쟁/facts.html">전쟁</a>, <a href="../성격/facts.html">성격</a>, <a href="../참전/facts.html">참전</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571441034" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571441034</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 저번에 씨 서펜트 관련 빌드글에서 &#x27;아일란이 혼자 상대하기 버겁다면 도로시랑 협공하는것도 고려할 것이다&#x27; 라고 하셨는데, QnA 2편에서 선악대전 발발시 각 진영별 전력에는 도로시는 포함이 안되어 있던데 이유가 있나요?
+
+아일란이 선악대전 같이 스케일 큰 전장에 도로시를 부를 정도로 친한건 아니다,라던가 도로시가 그런 전쟁에 갈 성격이 아니라던가? 아니면 그냥 도로시가 가야하는 입장은 아니니 참전을 안한것 뿐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>셋 다입니다! 가장 큰 이유는 전쟁 같은 곳에는 도로시가 끼기 싫어하기 때문........그냥 소소한 토벌(씨 서펜트) 정도라면 의뢰를 받아주겠지만 전쟁터는 싫어할 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QnA 2편에서 도로시의 선악대전 참전 여부에 대한 질문입니다. 이전 씨 서펜트 관련 빌드글 내용과 비교하여 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../노숙/facts.html">노숙</a>, <a href="../호텔/facts.html">호텔</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../식당/facts.html">식당</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573523354" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573523354</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>도로시는 집이 없는데 길거리에서 노숙하나요 아님 호텔에서 숙박하나요 아님 이랬다 저랬다 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 지 마음대로 합니다! 그냥 하늘에서 자기도 함.......물론 체력이 좋아서 대부분의 경우는 잠을 안 자고 그냥 식당을 찾거나 의뢰을 수행할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 숙박 장소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마법사/facts.html">마법사</a>, <a href="../성직자/facts.html">성직자</a>, <a href="../헌터/facts.html">헌터</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../6급 해결사/facts.html">6급 해결사</a>, <a href="../수입/facts.html">수입</a>, <a href="../돈/facts.html">돈</a>, <a href="../경제/facts.html">경제</a>, <a href="../업계/facts.html">업계</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_574893330" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_574893330</a></div>
+      <div class="meta-line">날짜: 2024년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법사들이나 성직자, 헌터들은 죄다 부자인건가.....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6급 해결사만 해도 꽤나 괜찮은 의뢰당 한국돈 기준 백만 원은 번다는 것......목숨이 중요한 해결사 업계에서 이 정도는 감수할 수 있는 지출!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 특정 직업군의 경제적 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../공격대/facts.html">공격대</a>, <a href="../참가/facts.html">참가</a>, <a href="../능력 증명/facts.html">능력 증명</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../살인멸구/facts.html">살인멸구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581482216" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581482216</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>암부랑 인연이 없는 상태여도 공격대에 참가할 수 있을까요? 역으로 살인멸구 당하는 건 아니었으면...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에이 그건 아니죠! 능력만 증명한다면 참여할 수 있을 겁니다! 특히 해결사의 경우라면, 아냐가 약간 조작해서 관련 의뢰가 오게 해줄 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 암부와의 관계가 없는 상태에서 공격대에 참가할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../마법/facts.html">마법</a>, <a href="../저등급 의뢰/facts.html">저등급 의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582990626" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582990626</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 아리스의 경우 해결사로 실전 연습하는데 주로 어떤 의뢰를 받아서 처리하고 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐든 마법을 사용할 수 있는 의뢰 위주로! 물론 저등급 의뢰만 받습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스가 해결사로 활동할 때 받는 의뢰에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../해결사 의뢰/facts.html">해결사 의뢰</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../수도/facts.html">수도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585522873" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585522873</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아리스의 해결사 의뢰의 경우 대다수 수도에서 일어나는 의뢰에 국한되어있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그렇습니다! 멀리 못 나가다보니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 아리스의 해결사 의뢰 활동 범위에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../실버/facts.html">실버</a>, <a href="../후원/facts.html">후원</a>, <a href="../형동생 관계/facts.html">형동생 관계</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../수입원/facts.html">수입원</a>, <a href="../악질 커뮤/facts.html">악질 커뮤</a>, <a href="../티배깅/facts.html">티배깅</a>, <a href="../성장 강박/facts.html">성장 강박</a>, <a href="../정보 수집/facts.html">정보 수집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588005945" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588005945</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>맙소사....
+이렇게 되면 후원하면서 형동생하는 사이가 되는건 불가능하겠군요.
+
+실버의 경우 평소에 뭐하면서 보내나요?
+그리고 주 수입원은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>형동생은 되는데, 너무 급진적으로 밀어붙이지만 않으시면 됩니다. 지금은 애가 성장에 강박적으로 시달리는 중이라........
+
+주 수입원은 의뢰. 기업이나 조직의 고액 의뢰가 많습니다! 정보를 알아달라든가........
+그리고 심심하면 악질 커뮤를 텁니다. 티배깅도 하고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 실버의 일상과 주 수입원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../전쟁/facts.html">전쟁</a>, <a href="../용병/facts.html">용병</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601299808" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601299808</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 제국은 솔직히 아일란이나 페리같은
+초월자 때문에 손 못댈거 같은데
+그 외의 군소 국가에서는 전쟁이 자주 일어나나요?
+초월자가 전쟁전문 용병 한다고 하면 굶지 않을
+정도로 의뢰가 들어 올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐의 설명을 보시면 아시겠지만, 전쟁은 자주 일어나지 않습니다! 복습하고 와!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국과 군소 국가의 전쟁 빈도, 초월자 용병의 의뢰 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../유하은/facts.html">유하은</a>, <a href="../돈/facts.html">돈</a>, <a href="../고용/facts.html">고용</a>, <a href="../친해지기/facts.html">친해지기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602946682" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602946682</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 해결사한테 이능을 배우고 싶다고 의뢰를 맡기는 것도 가능할까? 캐릭터 성격상 유하은의 친구랑은 안닮았을거 같아서 돈을 엄청 번 다음에 고용해서 친해지려는 계획을 세우고 있는데..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 오......네. 되긴 하는데, 비전 같은 건 못 얻으니 주의.......그리고 그건 좋은 방법입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사에게 이능을 배우는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../아이돌/facts.html">아이돌</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606305104" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606305104</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 도로시는 이벤트성 아이돌 의뢰 들어줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 어............아뇨. 안 들어줄 것 같은데.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시가 이벤트성 아이돌 의뢰를 수락할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../돈/facts.html">돈</a>, <a href="../의뢰 선택 기준/facts.html">의뢰 선택 기준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606305104" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606305104</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 애초에 도로시는 의뢰로 돈만 받나요? 의뢰 선택의 기준은 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 지 마음대로 받습니다. 어차피 뭘 해도 돈은 많이 받아서 보상은 잘 확인하지 않는 편........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 의뢰 수락 기준과 보상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../켄/facts.html">켄</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../호위/facts.html">호위</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../유적 탐사/facts.html">유적 탐사</a>, <a href="../해결사 의뢰/facts.html">해결사 의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>유적 탐사, 해결사 의뢰 등으로 오래 자리를 비울 때 켄한테 의뢰로 아벨 호위를 맡기면 말 그대로 목숨 걸고 아벨을 지켜줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. of course</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;켄&#x27;에게 &#x27;아벨&#x27;의 호위를 맡겼을 때의 신뢰도에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../의뢰 조건/facts.html">의뢰 조건</a>, <a href="../의뢰 절차/facts.html">의뢰 절차</a>, <a href="../보수금/facts.html">보수금</a>, <a href="../고위험 의뢰/facts.html">고위험 의뢰</a>, <a href="../신상 조사/facts.html">신상 조사</a>, <a href="../정치적 위험/facts.html">정치적 위험</a>, <a href="../등급 (0~1)/facts.html">등급 (0~1)</a>, <a href="../협회 시스템/facts.html">협회 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622148196" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622148196</a></div>
+      <div class="meta-line">날짜: 2024년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사 협회에 의뢰를 넣는데 조건이나 절차 같은게 있나요? 의뢰에 문제 없고 보수금만 지불하면 성립되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1차원적인 의뢰는 그렇습니다만
+고위험인 의뢰일수록(0~1등급에 가까워질수록),
+의뢰의 내용이 큰 영향을 불러일으킬 수 있을수록(정치적으로 위험한 임무 등등),
+의뢰자에 대한 신상 조사가 들어오거나, 대놓고 보장된 신원이 아니면 성사가 되지 않을 수 있습니다.
+
+다만 그냥 옆 마을의 조폭들 좀 때려잡아주세요 정도는 중학생 애가 와도 보수를 지불할 능력이 있다면 OK 됩니다.
+아, 물론 의뢰자도 성인이여야 합니다만, 이 정도의 느낌이라는 거.
+
+절차는 의뢰에 따라 길어지거나 짧아지는데, 위 같은 의뢰는 그냥 조사만 적당히 받은 후에 즉시 착수하겠지만,
+예를 들어 &#x27;한 도시를 주름 잡고 있는 비밀 범죄 조직을 잡아주세요&#x27; 같은 건 정보 조사가 낄 테니 엄청 복잡해질 수도 있습니다.
+
+그래도 협회가 자체적으로 조사하는 거라 의뢰자 자체는 아주 피곤하지는 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 협회 의뢰 조건 및 절차에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../등급/facts.html">등급</a>, <a href="../변두리 산업 구역/facts.html">변두리 산업 구역</a>, <a href="../조사/facts.html">조사</a>, <a href="../6등급/facts.html">6등급</a>, <a href="../7등급/facts.html">7등급</a>, <a href="../8등급/facts.html">8등급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622148196" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622148196</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그럼 어디 변두리 산업 구역을 조사해줄 수 있냐는 의뢰는 몇등급 정도에 속할까요? 이것도 물론 경우에 따라 다르겠지만요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조사 대상이 되게 특이하거나, 지역이 되게 특별하지 않은 이상, 
+그다지 위험하지도 않을 테니 최대로 높아봤자 6등급 정도가 아닐까.......아마도 7, 혹은 8급일 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 변두리 산업 구역 조사 의뢰 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../9급/facts.html">9급</a>, <a href="../8급/facts.html">8급</a>, <a href="../승급/facts.html">승급</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../견습/facts.html">견습</a>, <a href="../인턴/facts.html">인턴</a>, <a href="../능력/facts.html">능력</a>, <a href="../레벨/facts.html">레벨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622148196" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622148196</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 근데 방문 조사가 7~8급이면, 9급 의뢰는 어떤 수준일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 9급은 제대로 된 해결사라기 보단 그냥 견습, 인턴입니다.
+구조와 생리에 익숙해지는 기간이라 봐도 될 정도.......
+
+그러니까 당연히 진짜 싸울만하거나, 제대로 된 의뢰는 거의 없죠.
+잃어버린 애완 동물 찾기 정도.............?
+
+9급은 그래서 능력이 뛰어난 경우엔 의뢰 몇번만 수행해도 금방 8급으로 승급이 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9급 의뢰 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../합법적인 폭력/facts.html">합법적인 폭력</a>, <a href="../살인/facts.html">살인</a>, <a href="../현판/facts.html">현판</a>, <a href="../제국/facts.html">제국</a>, <a href="../협회/facts.html">협회</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622890940" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622890940</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 해결사 체제가 어떻게 되어 있나요? 위의 양아치 소탕 정도는 중학생 애가 와도 가능하다 하셨는데 이건 사적 제제 아닌가요? 법률상으로 해결사는 의뢰를 통해 타인을 죽여도 무죄인가요? 아님 제국 말곤 반쯤 중세 판타지 스킨이라 무법지대?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 굳이 따지면 해결사 업무 자체가 &#x27;합법적인 폭력&#x27;입니다.
+이것도 폭력이 합법이 되기 위한 절차가 뒤편에서 다 있는데, 이건 협회가 전담하는 부분.
+어쨌든 이런 의뢰의 경우 살인까지는 위법입니다. 적당히 패서 쫓아내는 정도야 OK. 그리고 중세 판타지 아니다......! 현판이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 체제와 합법적인 폭력, 그리고 살인에 대한 법적 책임에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../범법/facts.html">범법</a>, <a href="../합법/facts.html">합법</a>, <a href="../판타지/facts.html">판타지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622890940" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622890940</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 해결사 무슨 일까지 의뢰하는게 가능한가요? 전에 대부분 한다 들은거 같은데 범법적인것 까지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 당연히 그건 안 되죠. 최소한 합법이라고 볼 수 있는 부분이여야 합니다.
+이 합법의 여지가 다소 판타지스러울뿐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사가 의뢰받을 수 있는 일의 범위, 특히 범법적인 의뢰 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../0급 해결사/facts.html">0급 해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../지명 의뢰/facts.html">지명 의뢰</a>, <a href="../A국/facts.html">A국</a>, <a href="../B국/facts.html">B국</a>, <a href="../전쟁 대리인/facts.html">전쟁 대리인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622890940" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622890940</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 0급 해결사한테 의뢰가 자주 들어오나요? 0급 해결사가 받는다는 불가능한 의뢰는 대충 어떤 건 가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 지명 의뢰야 쇄도할 수도 있지만, 대부분은 그냥 찔러보는 수준이죠.
+진짜 받을만한 의뢰는 꽤나 희귀합니다.
+A국과 B국의 전쟁 대리인 같은 거라든지.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 0급 해결사에게 들어오는 의뢰의 빈도와 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../해결사 등급/facts.html">해결사 등급</a>, <a href="../등급/facts.html">등급</a>, <a href="../승급 시험/facts.html">승급 시험</a>, <a href="../실력/facts.html">실력</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639389532" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639389532</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 해결사 등급은 처음에 어떻게 받고(책정되고) 어떤식으로 올림?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본 9등급 시작이고, 의뢰를 맡고 해결하는 실력에 따라 다음 등급으로 가기에 충분하다고 판단된다면 승급 시험이 떨어지고, 시험에 통과하면 다음 등급으로, 뭐 대충 요렇게 표현할 수 있겠네요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806701879" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806701879</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>17. 도로시는 주로 무슨 의뢰를 수행하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 가리는데, 주로 강한 힘이 필요한 의뢰를 하죠. 얘는 온갖 의뢰를 다 해봤을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시가 수행하는 의뢰의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../0급 해결사/facts.html">0급 해결사</a>, <a href="../보상/facts.html">보상</a>, <a href="../돈/facts.html">돈</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806701879" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806701879</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>18. 0급 해결사는 보상으로 보통 뭘 받나요? 돈은 의뢰 하나만 해도 차고 넘칠거 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐든 받을 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 0급 해결사의 보상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../0급/facts.html">0급</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../왕족 호위/facts.html">왕족 호위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806701879" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806701879</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>19. 0급 해결사가 하는 의뢰는 보통 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쉽고 간편한 의뢰를 예시로 들자면, 왕족 호위라든가.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 0급 해결사가 수행하는 의뢰의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../신념/facts.html">신념</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../직업중복금지법/facts.html">직업중복금지법</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../신분 증명/facts.html">신분 증명</a>, <a href="../공신력/facts.html">공신력</a>, <a href="../권리/facts.html">권리</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../직업/facts.html">직업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819765302" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819765302</a></div>
+      <div class="meta-line">날짜: 2025년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아카데미교수이자초월자인내가 직업중복금지법으로 해결사등록이 불가능?!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 걸린다는 거임....근데 초월자라 억지부리면 아무도 뭐라 못 한다는 거임..........
+
+3. 공적이죠.
+
+4. 신분 증명 역할을 할 순 있습니다. 하지면 역시 진짜 신분보단 공신력이 좀 떨어지고, 하급의 해결사라면 더더욱 그렇죠. 하지만 0~2급의 고위 해결사라면 또 달라지는데, 이쯤되면 신분 보증력이 상당합니다. 하지만 이건 그만큼 해결사 협회에서 철저히 조사를 한다는 뜻이기도 하죠.
+
+5. 그건 아니죠. 권리라고 해야하나.....자유가 곧 권리인 직업입니다. 합법적으로 힘을 쓸 수 있다는 것이랄까.....
+
+6. 그럼 해결사 웨 함...
+
+7. 그건 해결사 자신의 신념입니다. 해결사 협회는 범죄를 저지르거나, 의뢰에 해를 가하는 게 아니면 개입하지 않습니다. 의뢰 중 특정 사건이 근처에 터졌는데, 인명을 구하기 위해 의뢰를 포기할 수도 있고, 인명을 포기하고 의뢰를 완수할 수도 있죠. 아, 근데 괴이 문제면 얘기가 다릅니다. 괴이로 인한 사고라면 이쪽을 우선으로 쳐도 의뢰 문제는 협회에서 해결해줄 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 교수와 초월자의 직업 중복 금지법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../햄부기/facts.html">햄부기</a>, <a href="../아날그놈티스 인형/facts.html">아날그놈티스 인형</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819765302" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819765302</a></div>
+      <div class="meta-line">날짜: 2025년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 해결사로 하라는 의뢰는 안하고 아날그놈티스 인형을 잔뜩 팔아서 큰1돈을 벌어서 햄부기를 잔뜩 먹고싶군아....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼 해결사 웨 함...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사로서의 활동을 하지 않고 다른 방법으로 돈을 벌려는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../신념/facts.html">신념</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../인명/facts.html">인명</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../협회/facts.html">협회</a>, <a href="../범죄/facts.html">범죄</a>, <a href="../우선순위/facts.html">우선순위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819765302" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819765302</a></div>
+      <div class="meta-line">날짜: 2025년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 해결사로써 인명과 의뢰완수중 우선되는건 어느쪽?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 해결사 자신의 신념입니다. 해결사 협회는 범죄를 저지르거나, 의뢰에 해를 가하는 게 아니면 개입하지 않습니다. 의뢰 중 특정 사건이 근처에 터졌는데, 인명을 구하기 위해 의뢰를 포기할 수도 있고, 인명을 포기하고 의뢰를 완수할 수도 있죠. 아, 근데 괴이 문제면 얘기가 다릅니다. 괴이로 인한 사고라면 이쪽을 우선으로 쳐도 의뢰 문제는 협회에서 해결해줄 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사가 인명과 의뢰 완수 중 어느 것을 우선해야 하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../타락/facts.html">타락</a>, <a href="../로프트 계약자/facts.html">로프트 계약자</a>, <a href="../nsfw/facts.html">nsfw</a>, <a href="../조력/facts.html">조력</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../적극 협력/facts.html">적극 협력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721151443" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721151443</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어 잠만 그럼 혹시 로프트 계약자가 생포 중인 증오 nsfw 타락 조력 같은거 의뢰해도 적극 협력하는 건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230804sac/7baf0c962b56c1d5ed925caacaa3c7434919aca2742c15694bcc83da7d887fe1.png?expires=1777597200&amp;key=TdXtiJaoB3GN9rFCEh0ImQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트 계약자와 관련된 의뢰에 대한 질문입니다. 앞선 답변에서 로프트라는 사용자가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../임무/facts.html">임무</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../괴이 퇴치/facts.html">괴이 퇴치</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_750652800" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_750652800</a></div>
+      <div class="meta-line">날짜: 2025년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 도로시는 보통 무슨 임무를 하나요? 괴이퇴치만 하나요? 그렇담 괴이 퇴치함 해결사 협회에서 돈을 주나요? 아님 괴이 퇴치 의뢰를 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그보다는 좀 더 많은 일을 한답니다. 급이 맞는다면 웬만해선 다 할듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 임무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../0급 해결사/facts.html">0급 해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../중개인/facts.html">중개인</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../협회/facts.html">협회</a>, <a href="../도로시 (해결사)/facts.html">도로시 (해결사)</a>, <a href="../수수료/facts.html">수수료</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557965316" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557965316</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.의뢰를 받는 방법. 흔한 판타지물의 모험자 길드마냥 협회에서 의뢰를 받는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 중개인이 존재합니다. 중개인과 계약을 맺는다면 중개인이 협회나 따로 의뢰를 받아 전달해줍니다.
+수수료가 떼입니다만, 정보 조사나 개인적인 조언, 해결사에게 맞는 인프라도 이용할 수 있으니 대부분은 중개인을 끼고 해결사 활동을 합니다. 물론 안 하는 해결사들도 꽤 있지만요. 후자는 대표적으로 0급 해결사 도로시가 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사라는 직업의 일처리 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../능력/facts.html">능력</a>, <a href="../권력/facts.html">권력</a>, <a href="../프리패스/facts.html">프리패스</a>, <a href="../국가/facts.html">국가</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../절차/facts.html">절차</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557965316" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557965316</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.본인이 속한 국가 밖의 지역에서의 의뢰에서 필요한 절차.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 해결사 협회 자체가 거의 국가급 권력을 가지고 있어서, 그런 거 없습니다.
+오히려 고등급의 해결사면 해결사 신분증 하나만으로 거의 대통령 여권마냥 프리패스일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사라는 직업의 일처리 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../암살/facts.html">암살</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../괴이 처리/facts.html">괴이 처리</a>, <a href="../호위/facts.html">호위</a>, <a href="../정신병/facts.html">정신병</a>, <a href="../의뢰 종류/facts.html">의뢰 종류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557965316" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557965316</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.의뢰의 종류. 단순하게 괴이 처리 말고도 뭐... 특정 인물의 호위라던가, 암살이라던가, 아니면 위험한 정신병을 겪게 된 해결사의 관리라던가도 해결사가 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네! 종류는 다양합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사라는 직업의 일처리 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../협회/facts.html">협회</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../인선/facts.html">인선</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557965316" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557965316</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>...이게 제가 정해야 하는 부분인건 알겠지만, 도무지 개연성이 생각나지 않아서..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 협회는 싱클레어를 예의주시하고 있습니다. 문제가 터지겠다 싶으면 이미 선별된 적절한 인선이 즉시 호출받고 뛰어올 겁니다. 굳이 의뢰를 하실 필요는 없겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 싱클레어와 관련된 의뢰에 대한 질문입니다. 앞선 질문에서 싱클레어의 생활에 대한 질문이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../계약직/facts.html">계약직</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../괴이 토벌/facts.html">괴이 토벌</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../보수/facts.html">보수</a>, <a href="../직업/facts.html">직업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559752931" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559752931</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 해결사 협회랑 합의를 봐서 일종의 계약직 해결사가 될 수 있을까요? 괴이 토벌 의무는 없고, 반대로 협회 지원도 받을순 없지만 협회한테서 의뢰를 받아 수행하고 보수를 받는 식으로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 흠......안 될 건 없지만, 계약직 해결사라는 어정쩡한 직위로 받을 바에야 그냥 안 받아줄 것 같네요.....
+애초에 &#x27;해결사&#x27; 세 글자가 직업명에 박히는 순간, 의무적인 괴이 토벌의 책임이 생깁니다.
+
+아, 그렇다고 이게 강제적으로 괴이 임무를 내주는 건 아니에요.
+그저 근방에 괴이 습격이 나타나고, 이를 인지한다면 즉시 토벌해야 한다는 뜻이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 협회랑 합의를 봐서 계약직 해결사가 될 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../중개인/facts.html">중개인</a>, <a href="../불법/facts.html">불법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560291325" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560291325</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사가 아니더라도 중개인을 구해 의뢰를 수주할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 그건 불법입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 시스템과 관련된 의뢰 수주 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../괴이 토벌/facts.html">괴이 토벌</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../의뢰 선택/facts.html">의뢰 선택</a>, <a href="../의뢰 주기/facts.html">의뢰 주기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560340433" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560340433</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 해결사가 괴이 토벌 의무만 지키면 의뢰 선택과 주기는 마음대로 해도 상관 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사의 의뢰 선택 및 주기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../등급/facts.html">등급</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../능력치-등급/facts.html">능력치-등급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560453205" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560453205</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음? 안전을 추구... 잠깐, 거절할 수 없는 의뢰같은게 들어오기도 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨!
+
+높은 등급 해결사에겐, 높은 등급의 의뢰가 들어오게 될 테니깐요.
+뭐 낮은 등급의 의뢰를 못 받는 건 아닌데, 이건 좀 눈치 보이는 행위라........
+
+초등학교 백일장에 헤밍웨이 같은 사람들이 막 몰려오더니,
+10분만에 뚝딱뚝딱 시를 쓰고 순위권을 다 먹는 거랑 똑같은 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사에게 들어오는 의뢰의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../죽은 마나 지형/facts.html">죽은 마나 지형</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../해결사 등급/facts.html">해결사 등급</a>, <a href="../의뢰 빈도/facts.html">의뢰 빈도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560545847" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560545847</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사 협회에서 죽은 마나가 가득한 지형 탐사나, 언데드 토벌, 네크로폴리스 추적 등의 의뢰같은게 들어오기도 할까요? 들어온다면 의뢰 빈도와 적정 해결사 등급은 어느정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......1번은 2~3등급. 2번은 언데드의 규모에 따라서 상이하겠지만 최대 1등급을 넘지는 않을 것 같음......
+3번은 최소 2~최대0까지입니다! 의뢰 빈도는 그렇게 잦지 않을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 협회 의뢰 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../먹고살기/facts.html">먹고살기</a>, <a href="../등급/facts.html">등급</a>, <a href="../2등급/facts.html">2등급</a>, <a href="../3등급/facts.html">3등급</a>, <a href="../수입/facts.html">수입</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560545847" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560545847</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 2~3등급 기준으로 의뢰를 한 달에 몇개 정도는 수행해야 먹고살 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 괜찮은 의뢰 하나만 해도 먹고 사는 것 자체는 전혀 문제가 없죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 등급별 의뢰 수와 수주 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../등급/facts.html">등급</a>, <a href="../고등급 의뢰/facts.html">고등급 의뢰</a>, <a href="../의뢰 수주/facts.html">의뢰 수주</a>, <a href="../의뢰 시스템/facts.html">의뢰 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560545847" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560545847</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 낮은 등급의 인원이 등급이 높은 의뢰를 수주하는 경우도 있나요, 아니면 애초에 고등급 의뢰는 보여주지 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 따로 요청하지 않는다면 보여주지도 않을 테고, 꼭 필요한 이유를 대지 않는다면 의뢰 수락을 허용하지 않을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 등급별 의뢰 수와 수주 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../의뢰/facts.html">의뢰</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../팀/facts.html">팀</a>, <a href="../단독 수행/facts.html">단독 수행</a>, <a href="../죽은 마나 대지 탐사/facts.html">죽은 마나 대지 탐사</a>, <a href="../언데드 토벌/facts.html">언데드 토벌</a>, <a href="../네크로폴리스 추적/facts.html">네크로폴리스 추적</a>, <a href="../괴이 토벌/facts.html">괴이 토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560834424" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560834424</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 저번에 의뢰 내용에 따른 등급(죽은 마나 대지 탐사, 언데드 토벌, 네크로폴리스 추적)에 대해 질문드린 적이 있는데, 보통 이런 의뢰는 단독으로 수행하나요, 팀을 이뤄서 수행하나요? 물론 규모에 따라 케바케긴 하겠지만, 대개 어떻게 진행되는지 궁금합니다. 전술한 내용 외 괴이 토벌이나 기타 의뢰도 어떻게 진행되는지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>혼자 진행하는 게 정석이긴 합니다. 하지만 보통의 해결사들은 대부분 팀을 이루어 의뢰를 받는답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의뢰 수행 방식에 대한 질문입니다. 이전 의뢰 등급에 대한 질문에 이어서 나온 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../민간중개업자/facts.html">민간중개업자</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../수수료/facts.html">수수료</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../그룹/facts.html">그룹</a>, <a href="../독고다이/facts.html">독고다이</a>, <a href="../협업/facts.html">협업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560834424" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560834424</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아, 민간중개업자가 의뢰를 중개하고 수수료 떼는 내용 말씀이시라면 알고 있습니다. 보통 저런 업무를 그룹을 이뤄서 하는지, 단독으로 하는지 여쭤보고 싶었어요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 기본은 그룹이지만 꽤나 흉흉한 일이다 보니 팀을 이뤄서 하는 해결사도 많습니다!
+사실 반반 정도가 아닐까요.....독고다이와 협업은 둘 다 낭만이다 보니.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민간중개업자의 의뢰 중개 업무 방식에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

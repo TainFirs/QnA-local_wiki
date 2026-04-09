@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">집  ·  집 안</div>
+<div class="total">총 QnA 수: 19</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../공허/facts.html">공허</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../인류/facts.html">인류</a>, <a href="../번성/facts.html">번성</a>, <a href="../싫어함/facts.html">싫어함</a>, <a href="../집/facts.html">집</a>, <a href="../도움/facts.html">도움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572140847" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572140847</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공허에 인류? 지성체의 번성을 아냐가 싫어할까요?
+
+엄청 넖을텐데 그래도 자기 집이라고 좀 그럴려나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>공허가 혹시 허수 공간을 말하시는....?
+
+애초에 아냐는 자신과 다른 지성체들이 엮이는 걸 원치 않을 거예요. 도와줄 수 없고, 도와주지도 않을 것이며, 단호하게 &#x27;하지 말아줘.&#x27;라고 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 공허에 인류가 사는 것을 싫어할지에 대한 질문입니다. 아냐의 성격과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../집/facts.html">집</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582457023" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582457023</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 화이트 루츠로 시작하면 세계수 안에 집 짓고 살 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 됩니다. 물론 성격이 중요함........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화이트 루츠 시작 시 세계수 내 거주 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../집/facts.html">집</a>, <a href="../현실/facts.html">현실</a>, <a href="../단점/facts.html">단점</a>, <a href="../게으름/facts.html">게으름</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589783330" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589783330</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오 없다니 다?행이네요
+
+2. 약화는 없어도 되나보군
+
+4. 과연과연
+
+5. 현실의 저와 다를게 하나 없으니 공짜 단점이군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>으아 집 밖에 나가기 싫어...............나도 집에서만 살고 싶다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 *censoredUsername*의 반응과 *censoredUsername*의 공감 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../설마/facts.html">설마</a>, <a href="../소꿉친구/facts.html">소꿉친구</a>, <a href="../여자친구/facts.html">여자친구</a>, <a href="../장인어른/facts.html">장인어른</a>, <a href="../야스/facts.html">야스</a>, <a href="../부인/facts.html">부인</a>, <a href="../집/facts.html">집</a>, <a href="../국룰/facts.html">국룰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3) 원래 설마가 사람 잡는다고….
+소꿉친구(여자친구) 집에서 친구 아빠(장인어른) 몰래 놀기(야스) 거의 국룰이잖아?
+그리고 부인 분은 분명 알고 있겠지….</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 괜찮다! 환영해준다! 설마 집에서 허튼짓을 하겠어..................?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스와 쵸붕이의 관계에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../싱클/facts.html">싱클</a>, <a href="../집/facts.html">집</a>, <a href="../침입자/facts.html">침입자</a>, <a href="../반응/facts.html">반응</a>, <a href="../회복 전/facts.html">회복 전</a>, <a href="../회복 후/facts.html">회복 후</a>, <a href="../폭8/facts.html">폭8</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615276556" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615276556</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2)싱클이의 집에 누가 쳐들어가서 살고 있을 수도 있나요? 그걸 싱클이한테 들키면 반응은? 회복 전/후</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 집이 폭8해버렸기 때문에, 그럴 일은 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 싱클이의 집 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../부평초/facts.html">부평초</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신적인 노력/facts.html">정신적인 노력</a>, <a href="../정착지/facts.html">정착지</a>, <a href="../집/facts.html">집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622897953" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622897953</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>부평초와 같은 단점의 경우, 탈피가 있을때 유효한 극복노력은 어떤게 있을까요?
+
+혹시 생각해두신 예시가 있을까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정신적인 노력이죠. 예를 들어 필요 이상으로 한 자리에 머물려고 노력해보는 겁니다!
+
+어떤 지역에서의 일이 다 끝나도 1~2주일 정도는 더 머문다든지 말이죠. 
+
+아니면 어딘가에 정착지....그러니까 집을 짓고, 주기적으로 이곳에서 머무르는 것도 좋을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 부평초의 단점을 극복하기 위한 노력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../페리/facts.html">페리</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../인테리어/facts.html">인테리어</a>, <a href="../집/facts.html">집</a>, <a href="../저택/facts.html">저택</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626650332" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626650332</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란, 증오, 메타트론, 총탑주, 페리, 프나라의 집 인테리어는 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건........예상 못 한 질문인데.......흠.
+
+아일란: 집이 없음, 개인 저택이 있긴 하지만 집이라고 생각을 안 함. 집에 있는 건 침대밖에 없음. 노숙을 좋아함.
+
+증오: 초호화 저택층이 있음. 금색-검은색 인테리어 원툴에, 대리석 좋아함.
+
+메타트론: 원룸임. 침대, 책장, 의자, 책상밖에 안 들어감.........
+
+총탑주: 집이 있는데 집에 못 들어감........그래도 가장 일반적인 형태의 집에 살고 있음.
+
+페리: 아~주 깔끔한 집. 모던한 인테리어. 그리고 책장에 책을 순서대로 뽑으면 비밀 공간이 열림.
+
+프나라: 세계수 뿌리 안에 살고 있음. 히히 세계수 좋아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 등장인물들의 집 인테리어에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../크슈아/facts.html">크슈아</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../집/facts.html">집</a>, <a href="../반응/facts.html">반응</a>, <a href="../감정/facts.html">감정</a>, <a href="../업진살살살녹는다/facts.html">업진살살살녹는다</a>, <a href="../양/facts.html">양</a>, <a href="../치고받다/facts.html">치고받다</a>, <a href="../메시지/facts.html">메시지</a>, <a href="../털림/facts.html">털림</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626927121" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626927121</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 크슈아가 업진살살살녹는다 양이랑 치고받은후에
+
+지친몸으로 자기집에 돌아왔을때
+
+&#x27;니네 집 쩔더라, 잘쓰고 간다&#x27; 라는 메시지가
+
+흑마탑의 크슈아 집(이었던것)의 잔해로 쓰여있고
+
+아끼던 것들은 죄다 털렸을때 크슈아의 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. &quot;개씨빨새끼&quot;
+
++) 60% 음해이긴 한데, 느끼는 감정 자체는 비슷할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크슈아의 집이 파괴되고 소지품이 도난당했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../로드/facts.html">로드</a>, <a href="../집/facts.html">집</a>, <a href="../인테리어/facts.html">인테리어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_630902164" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_630902164</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>로드의 집은 인테리어가 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 의외로 굉장히 평범한 편.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로드의 집 인테리어에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../남극이/facts.html">남극이</a>, <a href="../블랙홀/facts.html">블랙홀</a>, <a href="../사망/facts.html">사망</a>, <a href="../제4의 벽/facts.html">제4의 벽</a>, <a href="../쵸부이/facts.html">쵸부이</a>, <a href="../집/facts.html">집</a>, <a href="../현대 과학/facts.html">현대 과학</a>, <a href="../가설/facts.html">가설</a>, <a href="../공간 이동/facts.html">공간 이동</a>, <a href="../시간 역행/facts.html">시간 역행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_645837738" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_645837738</a></div>
+      <div class="meta-line">날짜: 2025년 01월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>남극이는 블랙홀에 들어가면 죽나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 이건 현대에는 밝혀지지 않은 난제니까 가능성을 열어두는 게 맞지 않을까..........?
+물론 극대 블랙홀 기준이긴 하지만, 사람이 맨몸으로 들어가도 살거나, 다른 공간으로 이동하거나, 시간을 역행할 수 있다고도 하고......그러니까 블랙홀에 그게 들어가면 제 4의 벽을 뚫고 쵸부이의 집으로 나오는 걸로 하도록 하지.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극이가 블랙홀에 들어가는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마라/facts.html">마라</a>, <a href="../카를/facts.html">카를</a>, <a href="../유혹/facts.html">유혹</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../집/facts.html">집</a>, <a href="../윗층 주민/facts.html">윗층 주민</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_773977360" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_773977360</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마라의 유혹을 이겨내야 하느니라. 근데 마라라는 것은 결국 깨달은 자에게 집이 부서지는게 싫은 윗층 주민일 뿐. 카를의 소행이군. 집을 부수겠다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>결국 이 결론으로 이끌고 싶었던 것이군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마라와 카를의 관계에 대한 긴 논의의 결론에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../부수기/facts.html">부수기</a>, <a href="../카를/facts.html">카를</a>, <a href="../쵸작자/facts.html">쵸작자</a>, <a href="../집/facts.html">집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774016961" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774016961</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>카를 대신 쵸작자 집을 부숴도 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸작자 집을 부수는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../집/facts.html">집</a>, <a href="../부수다/facts.html">부수다</a>, <a href="../쉬운 여자/facts.html">쉬운 여자</a>, <a href="../결론/facts.html">결론</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_805348652" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_805348652</a></div>
+      <div class="meta-line">날짜: 2025년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 한번 안부순다고 넘어오는 것 보니 쉬운 여자구나. 집을 부수겠다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이런 결론이 될 줄 알고 그냥 부수는 거 냅두기로 했다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카를과 결혼하는 방법에 대한 대화 중, 집을 부수는 행위에 대한 질문과 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../카를/facts.html">카를</a>, <a href="../집/facts.html">집</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../콜라/facts.html">콜라</a>, <a href="../키보드/facts.html">키보드</a>, <a href="../빡침/facts.html">빡침</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_805706490" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_805706490</a></div>
+      <div class="meta-line">날짜: 2025년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>카를은 자기 집에 얼마나 투자했길래 2중 준초월이 고작 집 한채 터졌다고 그렇게 난리를 치는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕이가 집에서 치킨 하나 시켜서 딱 세팅하고, 맛있게 먹어야지~ 하다가 콜라 툭 쳐서 키보드에 엎었다고 생각해보시오........굉장히 빡치겠죠? 하지만 키보드가 아니라 집이 날아간다면 어떨까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카를의 집 파괴에 대한 분노의 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../부모님/facts.html">부모님</a>, <a href="../자식/facts.html">자식</a>, <a href="../학비/facts.html">학비</a>, <a href="../장학금/facts.html">장학금</a>, <a href="../집/facts.html">집</a>, <a href="../새 집/facts.html">새 집</a>, <a href="../느낌/facts.html">느낌</a>, <a href="../유능한/facts.html">유능한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817412622" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817412622</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오 쩐다
+부모님: 집을 팔 테니 그걸로 학비를 내렴
+자식: 장학금을 받아올 테니 그걸로 새 집을 사죠
+느낌인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>유능한 자식은 가능함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장학금으로 가족 부양 가능성에 대한 대화 중입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../인연 스토리/facts.html">인연 스토리</a>, <a href="../생활/facts.html">생활</a>, <a href="../집/facts.html">집</a>, <a href="../길/facts.html">길</a>, <a href="../기찻길/facts.html">기찻길</a>, <a href="../골목/facts.html">골목</a>, <a href="../수면/facts.html">수면</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557965316" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557965316</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.어음... 제가 다음 에피소드를 싱클레어 인연 스토리로 쓰려고 해서 그런데, ...예 평소에 집밖에 나가기는 하나요? 뭔 짓을 해야 싱클레어랑 인연이 이어질 수 있을지 감도 안와서... 평소 싱클레어의 생활을 알 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 싱클레어는 멍하게 길을 걸어다닙니다. 집이 있긴 한데, 정신 나가서 안 들어간지 세 달 넘어갔어요.
+그냥 집 근처 도로나 기찻길, 골목을 귀신마냥 걸어다니다가, 지치면 아무데서나 쓰러져서 잡니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 싱클레어의 일상생활에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../초소형 오두막집/facts.html">초소형 오두막집</a>, <a href="../던전/facts.html">던전</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../집/facts.html">집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558225510" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558225510</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초소형 오두막집을 펼친 다음에 거기에 네크로맨시의 던전을 적용할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 되긴 됩니다만, 그래봤자 집 하나......큰 의미가 없을 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초소형 오두막집에 네크로맨시 던전을 적용할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../장소/facts.html">장소</a>, <a href="../학교/facts.html">학교</a>, <a href="../집/facts.html">집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567073864" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567073864</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초능력 부분의 당신의 의미에서 의미있는 장소가 &#x27;타오르는 불 속&#x27; 같이 넓은 범위이거나 혹은 &#x27;바다&#x27; 그 자체일 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 아뇨. 내가 다녔던 학교, 집 정도입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 의미있는 장소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../두 번째 나/facts.html">두 번째 나</a>, <a href="../몸 주도권/facts.html">몸 주도권</a>, <a href="../정신 집중/facts.html">정신 집중</a>, <a href="../집 안/facts.html">집 안</a>, <a href="../제어권/facts.html">제어권</a>, <a href="../방에 박히기/facts.html">방에 박히기</a>, <a href="../확률/facts.html">확률</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_644915785" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_644915785</a></div>
+      <div class="meta-line">날짜: 2025년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>21. 두 번째 나에게 어두운 독실 안에서를 주면, 몸 주도권 갖기 싫어하고 머리 안에 틀어박혀 있는걸 좋아하게 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>21. 그럴 수도 있고, 아니면 그냥 물리적으로 집 안에서 쉬는 걸 좋아하니까 시도때도 없이 제어권을 받아서 자기 방에 박히려고 할 수도 있죠.....사실 같은 몸을 쓰는 셈이니 이게 더 확률이 높지 않을까 싶음.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 인격의 행동 양식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

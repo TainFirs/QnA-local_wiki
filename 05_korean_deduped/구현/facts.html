@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>구현</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>구현</h1>
+
+<div class="total">총 QnA 수: 27</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../빛의 깨달음/facts.html">빛의 깨달음</a>, <a href="../어둠의 깨달음/facts.html">어둠의 깨달음</a>, <a href="../혼돈의 깨달음/facts.html">혼돈의 깨달음</a>, <a href="../구현/facts.html">구현</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579023851" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579023851</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 빛의 깨달음, 어둠의 깨달음, 혼돈의 깨달음 조합으로 티페리트 구현 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 절대 불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛, 어둠, 혼돈의 깨달음 조합으로 티페리트 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../성검/facts.html">성검</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../구현/facts.html">구현</a>, <a href="../성검기/facts.html">성검기</a>, <a href="../엑스칼리버/facts.html">엑스칼리버</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_580030272" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_580030272</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단신 기준 자기 몸보다 큰 수준의 엄청 커다란 대검을 뽑아서 힘ex 특대성검 엑스칼리버를 붕붕 휘둘러주고 싶었는데 그건 어렵겠네요
+감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 근데 성검기를 극성으로 다루시면 그 정도 구현은 문제 없을 겁니다! 제대로 된 성검기를 쓰면 커진다고 해도 되요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 성검의 크기에 대한 논의가 있었고, 그에 대한 추가적인 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../구현/facts.html">구현</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../고유 능력/facts.html">고유 능력</a>, <a href="../능력/facts.html">능력</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../로드/facts.html">로드</a>, <a href="../권능/facts.html">권능</a>, <a href="../선택지/facts.html">선택지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584004286" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584004286</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.증오나 아일란급 최상위 초월자는 작가가 못 찍는 초월급 능력 있다는 데, 아직 업데이트가 안 된건가요? 작가가 찍을 수 있게 풀 생각은 없으신가요?
+개인적으로 다른 등장인물이 플레이어가 못 찍는 고유능력 가지고 있는 건 불호라서.
+2.만약 풀 생각 없으시다면 이후에 해당 능력을 작가가 얻을 수 있는 방법은 없나요? 증오 뇌를 후르륵 짭짭 한다거나 아일란한테 배운다거나.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 업데이트가 안 된 거죠.........업데이트 되면 생깁니다! 물론 업데이트가 안 되는 건 몰라!
+
+
+2. 다만 고유 능력은 앞으로도 있을 수 있습니다. 사실 쵸아 내부 선택지로 구현 못 할 능력은 거의 없긴 할 텐데, 로드의 권능도 그렇고 이런 특이점은 있을 수밖에 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 아일란의 초월급 능력에 대한 질문과, 작가가 해당 능력을 얻을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../레비아탄/facts.html">레비아탄</a>, <a href="../구현/facts.html">구현</a>, <a href="../인터 쵸아/facts.html">인터 쵸아</a>, <a href="../UI/facts.html">UI</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../저작권/facts.html">저작권</a>, <a href="../팁/facts.html">팁</a>, <a href="../디자인/facts.html">디자인</a>, <a href="../장편/facts.html">장편</a>, <a href="../배경/facts.html">배경</a>, <a href="../시스템/facts.html">시스템</a>, <a href="../참고/facts.html">참고</a>, <a href="../선행자/facts.html">선행자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584036200" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584036200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위대하신 레비아탄이시여... 현재 제가 만들고 있는 인터 쵸아가 그대의 쵸아와 ui가 상당히 유사합니다... 최대한 다르게 만들어 보고는 있는데 어떻게 하면 좋을지 알려주십시요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>https://arca.live/b/cyoa/116398622 요거를 말씀하시는 거라면 당연히, 전혀 문제 없죠.
+
+제가 저작권 낸 것도 아닌데 뭐.......오히려 그 이유가 &#x27;재밌게 플레이 한 인상 깊은 쵸아라서&#x27;라면 기쁩니다!
+출저 같은 건 귀찮게 남기실 필요도 없음.......
+
+다만 일종의 유사 선행자로써 몇가지 팁을 드리자면, 저거 좀 귀찮습니다.........여러모로 구현할 게 많거든요..........
+저처럼 질문/상호작용 같은 거 만드시려면 디자인상 해줘야 하는 일이 한두개가 아니죠......
+
+그리고 하나 더. 여러 디자인을 시도해보신 결과인가요?
+사실 디자인이라 하는 게 아주 중요한 부분이라........저도 디자인을 참 많이 바꿨습니다.
+이것저것 시도해보시다 보면 더 좋은 디자인을 찾을 수도 있죠! 독창적인 아이디어가 나올 수도 있고요.
+
+만일 꽤 장편으로 만드시겠다면 배경이나 다른 여러 요소를 고려해서 일단 막 갈아보시는 걸 추천합니다!
+그러다 보면 좋은 게 하나는 나오거든요. 물론 저거 그대로 써주면 저야 기쁩니다..........!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다른 사용자가 만든 인터 쵸아가 *censoredUsername*의 쵸아와 유사하다는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../과부하/facts.html">과부하</a>, <a href="../잔병치레/facts.html">잔병치레</a>, <a href="../구현/facts.html">구현</a>, <a href="../단점/facts.html">단점</a>, <a href="../감기/facts.html">감기</a>, <a href="../기계 오류/facts.html">기계 오류</a>, <a href="../면역력/facts.html">면역력</a>, <a href="../적용 기준/facts.html">적용 기준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586647905" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586647905</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.기계덩어리가 감기걸리는게 잘상상이안되는데. .,.,?
+어떤식으로 단점이 적용되는건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아 정말 헷갈리네. 저번에 피 관련 단점은 적용된다고 판결냈단 말이죠? 이제는 새로운 화두군요........흠. 사실 일반적으로 세균에 의하여 질병에 걸린다! 는 아닐 겁니다. 하지만 일단 오토마톤이든 안드로이드든 생체 물질이 있을 수도 있고(물론 쵸붕이에 가정해서 100% 기계일 가능성이 더 높습니다.), 무엇보다도 애초에 늘 말하는 전제가 있거든요.
+
+단점은 거리만 있으면 무조건 억지로라도 적용된다고.......그리고 감기는 기계 오류나 과부하 같은 걸로 걸릴만 하단 말이죠........즉, 결과가 아예 구현이 안 되는 게 아니라는 겁니다. 그래서 이 기준으로 보면 적용이 되는 게 맞습니다.
+
+하지만 잔병치레의 구체적인 효과는 또 면역력 약화쪽이고................흠.
+
+일단 &#x27;잔병치레&#x27; 자체는 적용 안 되는 걸로 하겠습니다. 다른 건 그때 질문이 들어오면 또 생각해봐야 하겠네요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤에게 감기가 걸리는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../구현/facts.html">구현</a>, <a href="../강화/facts.html">강화</a>, <a href="../포식/facts.html">포식</a>, <a href="../자가증강/facts.html">자가증강</a>, <a href="../이능/facts.html">이능</a>, <a href="../신체기관/facts.html">신체기관</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../신목/facts.html">신목</a>, <a href="../종족 특성/facts.html">종족 특성</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602934143" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602934143</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.대괴수 빌드짜기전에 구현되나 확인받으러옴...
+이름:포식 
+계열:자가증강 
+다른 생물의 섭취하는것으로 이능,종족 특성,신체기관을 물리적인 형태로(신체기관) 구현할수있다.
+구현된비슷한신체기관과 비슷한이능을 결합하여 
+신체기관을 강화시킬수있다 
+예)드래곤 먹방기준으로 드래곤의 신체,속성내성,드래곤하트 정도적용 용언같은 물리적으로 구현안되는이능들은 구현안됨 
+예)요르문간드 비늘+신목의 피부 로 좀더 단단한비늘 만들기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 전 QnA에서 답해버렸는데, 한심해~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;포식&#x27; 빌드 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../성적 인과 조정/facts.html">성적 인과 조정</a>, <a href="../구현/facts.html">구현</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602946682" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602946682</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 작가가 NSFW 선택지의 &#x27;성적 인과 조정&#x27;을 선택한 경우 이전에 이데아엔 없었던 증상이나 현상이 나타나는 식으로 구현될 수도 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그보단 그와 유사한 상황을 만들어 줄 겁니다! 그치만 그렇게 하셔도 되긴 함.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 선택지 &#x27;성적 인과 조정&#x27;의 구현 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../상상 속의 수호천사/facts.html">상상 속의 수호천사</a>, <a href="../약화/facts.html">약화</a>, <a href="../구현/facts.html">구현</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../논박/facts.html">논박</a>, <a href="../할미넴/facts.html">할미넴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605256035" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605256035</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정신적 단점 &#x27;상상 속의 수호천사&#x27;에 정신적 장점 &#x27;약화&#x27;를 하나 쓰면 &#x27;수호천사&#x27;의 말에 반박하는데 성공하면 한동안 &#x27;수호천사&#x27;를 침묵시키는 식으로 구현할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 느낌이 안 되는 건 아닌데......그런 식으로 한다면 논박하지 못 한 말에선 수호 천사가 할미넴 빙의해서 날뛸 수도 있습니다.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 단점과 장점의 조합, 수호천사의 행동 패턴에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../무표정/facts.html">무표정</a>, <a href="../수상한 미소/facts.html">수상한 미소</a>, <a href="../다채로운 표정/facts.html">다채로운 표정</a>, <a href="../하나의 표정/facts.html">하나의 표정</a>, <a href="../구현/facts.html">구현</a>, <a href="../표정/facts.html">표정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605560535" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605560535</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신체적 단점 &#x27;무표정&#x27;과 &#x27;수상한 미소&#x27;를 모두 보유하고 있다면 표정을 지으려고 하면 수상한 미소만 나오는 식으로 구현할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 안 되고, 하나의 표정으로 웃는 표정 지정하시면 될듯. 평소에는 굉장히 웃는 듯 마는 듯 은은하게 웃고 있다가, 필요할 때는 입이 쫙 찢어지는 그런......쵸끼야아아악 하군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 가지 신체적 단점의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../구현/facts.html">구현</a>, <a href="../장비/facts.html">장비</a>, <a href="../맨몸/facts.html">맨몸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_647077559" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_647077559</a></div>
+      <div class="meta-line">날짜: 2025년 01월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-2. 도플갱어는 장비는 어떻게 됨? 열화판으로 구현? 아니면 맨몸?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 기능이 없는 옷 정도야 문제 없지만, 기본적으로는 장비가 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도플갱어 분신의 장비에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../백호/facts.html">백호</a>, <a href="../제약/facts.html">제약</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../불사조/facts.html">불사조</a>, <a href="../오니/facts.html">오니</a>, <a href="../뇌조/facts.html">뇌조</a>, <a href="../전설의 동물/facts.html">전설의 동물</a>, <a href="../창세신/facts.html">창세신</a>, <a href="../부처/facts.html">부처</a>, <a href="../신화급/facts.html">신화급</a>, <a href="../지속시간/facts.html">지속시간</a>, <a href="../탈진/facts.html">탈진</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653657717" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653657717</a></div>
+      <div class="meta-line">날짜: 2025년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠
+
+그러면, 구현하고자 하는 대상의 격이 높을 수록 정신력 소모도 커지고, 출력도 불안정해진다?
+
+불사조, 백호, 오니, 뇌조 이런 전설의 동물 같은건 무리 별로 없고 지속시간도 길지만
+
+창세신, 신의 심부름꾼, 부처 이런 신화급은 지속시간도 길어봤자 30분, 시간 이후에도 공령/메시아같은 버프기처럼 탈진까지 한다면 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 기본이다 쵸붕. 강한 힘을 쓰면 그만큼 강한 힘이 드는 건 당연한 것.
+그러니까 불사조를 구현하려면 불사조의 깃털을 흡수해야 한다든가, 부처의 힘을 쓰려면 부처의 깨달음을 터득한다든가 그런 제약이 필요하다는 뜻........이외에 다른 건 ok.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 변신 초능력 사용에 필요한 제약 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../상상 속의 친구/facts.html">상상 속의 친구</a>, <a href="../일상/facts.html">일상</a>, <a href="../전투 능력/facts.html">전투 능력</a>, <a href="../어려움/facts.html">어려움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782659914" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782659914</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 검환에 깨달음을 적절히 담으면 상상속의 친구를 만질 수 잇게 구현 거능할까요? 전투능력은 없고 그냥 일상적으로 접촉 가능할 정도로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에 아니 그건 좀........다른 걸......그건 총알 같은 거라구? 일단은 어렵지 않으려나..........깨달음으로 그걸 구현할 수 있다고 보기도 어렵고.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 검환을 이용해 상상 속의 친구를 만질 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../창작/facts.html">창작</a>, <a href="../고통/facts.html">고통</a>, <a href="../연재/facts.html">연재</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../현실/facts.html">현실</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819768817" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819768817</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2.크아아아악 창작은 고통, 내가 직접 하기 싫단 말이다앗</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 방법이 있습니다. 현실의 쵸붕이가 창작의 고통을 느끼고 연재를 하면 구현 가능합니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../구현/facts.html">구현</a>, <a href="../제약/facts.html">제약</a>, <a href="../아제리유제/facts.html">아제리유제</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클/facts.html">9서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_844203066" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_844203066</a></div>
+      <div class="meta-line">날짜: 2026년 02월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그으럼 일단 아제리유제 같은 마법은 9서클 상위권~끝자락 정도라 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 딱히 그런 구분이 있지는 않은데....구현된다면 타나토포비아랑 비슷한 포지션과 제약으로 있을 것 같네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아제리유제와 유사한 마법의 서클 레벨에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../반인반수/facts.html">반인반수</a>, <a href="../마력/facts.html">마력</a>, <a href="../구현/facts.html">구현</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력/facts.html">능력</a>, <a href="../부작용/facts.html">부작용</a>, <a href="../종족 특성/facts.html">종족 특성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871319572" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871319572</a></div>
+      <div class="meta-line">날짜: 2026년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러하트를 선택할 때 다른 이능을 사용하기 힘들어지는 부작용을 드래곤하트가 있다면 무시할 수 있다고 했는데, 이걸 정령술의 반인반수 능력으로도 해결할 수 있나요? 드래곤하트를 구현하는 식으로요. 물론 마력 증가의 특성까지 구현하는 건 안되겠지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 쵸아에 명시된 종족 특성을 구현할 수 있는 건 아니라는 거시야.....완화할 순 있겠지만 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러하트와 드래곤하트, 그리고 정령술의 반인반수 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../성역/facts.html">성역</a>, <a href="../구현/facts.html">구현</a>, <a href="../성경/facts.html">성경</a>, <a href="../필드/facts.html">필드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693807472" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693807472</a></div>
+      <div class="meta-line">날짜: 2025년 04월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-3. 성역과 성경에서 이르되를 조합해서 더 튼튼한 필드 구현 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마음대로.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 필드의 조합 가능성에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../의념 실체화/facts.html">의념 실체화</a>, <a href="../마력/facts.html">마력</a>, <a href="../구현/facts.html">구현</a>, <a href="../오러/facts.html">오러</a>, <a href="../영역/facts.html">영역</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717321450" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717321450</a></div>
+      <div class="meta-line">날짜: 2025년 06월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감지능력 극대화는 빼고, 오러 출력 버프가 있는 영역을 구현하는건 영역과 의념 실체화를 합치고 발전시켜서 가능한 범주에 속함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 어떤 그림을 그릴지에 따라 다른데, 기초적으로는 가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 출력 버프 영역 구현의 가능성에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../말/facts.html">말</a>, <a href="../구현/facts.html">구현</a>, <a href="../크기/facts.html">크기</a>, <a href="../검/facts.html">검</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_718159053" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_718159053</a></div>
+      <div class="meta-line">날짜: 2025년 06월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2 혹은 본인이 그 크기와 외형을 갖는 것은 가능해도 그 크기의 말과 검 등은 따로 초능력이든 뭐든 써서 구현해야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 아무래도 그게 맞죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 변신 시, 말과 검과 같은 장비 구현에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../넷넷/facts.html">넷넷</a>, <a href="../AI/facts.html">AI</a>, <a href="../시뮬레이팅/facts.html">시뮬레이팅</a>, <a href="../정신구조/facts.html">정신구조</a>, <a href="../상상 속의 여인/facts.html">상상 속의 여인</a>, <a href="../연산력/facts.html">연산력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720359610" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720359610</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 넷넷이의 연산력을 빌리면 &#x27;내 상상 속 이상의 여인&#x27; 의 정신구조를 완벽하게 시뮬레이팅 해서 구현이 가능할까용?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 충분히 가능할 수 있죠. 요즘만 봐도 AI 채팅하다보면 무섭다고........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;넷넷이&#x27;의 연산력을 이용하여 &#x27;내 상상 속 이상의 여인&#x27;을 시뮬레이션하여 구현하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../날먹/facts.html">날먹</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../뉘앙스/facts.html">뉘앙스</a>, <a href="../상상/facts.html">상상</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720463432" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720463432</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 쉽게는 안되는건가...
+
+많이 어려움?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니까 QnA의 딜레마 같은 건데,
+
+되기는 해도 쉽게 되면 안 되는 조합에 대한 질문
+-&gt;&quot;네 가능합니다&quot;
+-&gt; 아! 그냥 된다니 이걸로 날먹하면 되겠구나! 바로 스탯 F 잠재력 변환 2400단 렛츠고
+=간결한데 뭔가 현학적임
+이걸 하는 과정의 어려움은 배제되버려서 날먹 사기가 됨
+밸런스 망가져서 선택지 픽스해야 됨
+
+-&gt;&quot;되긴 되는데 어려운 일일듯.......어떻게 어려운지는 직접 상상해보는 것이.............&quot;
+-&gt; 아! 되는데 어려운 일이구나! 이걸 목표로 빌드 짜온다!
+=긴데 대충 쵸아의 특성으로 뉘앙스 납득 성공
+보기에 따라, 하기에 따라 달라지기 때문에 날먹 사기가 되지 않음
+밸런스 안 망가져서 선택지 고칠 시간에 젠존제할 수 있음
+
+같은 경로로 이렇게 답변한 것이랄까......
+그러니까 답변의 뉘앙스를 기반으로 해서 어떻게 구현할지는 직접 상상해보도록.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(1)에 대한 추가 질문으로, 능력 합체의 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../빛/facts.html">빛</a>, <a href="../구현/facts.html">구현</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../어둠/facts.html">어둠</a>, <a href="../부가속성/facts.html">부가속성</a>, <a href="../위력/facts.html">위력</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727555511" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727555511</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하얀 그림자의 티페리트처럼 혼돈의 힘을 쓴다 같은 항목을 잠깐 봤는데 그러면 초능력을 고르고 부가속성을 2번까지 택할 때 빛과 어둠을 택해서 혼돈의 힘을 만들어 사용한다 같은것도 가능한가요? 그러면 어느정도의 위력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 흠. 좀 다르긴 한데, 초능력이니까 그냥 쵸붕이가 위력부터 제한을 다 정하는 게 맞습니다. 딱히 초능력으로 구현할만한 것도 아니고요. 진짜 티페레트는 하얀 그림자 비술에서 하는 걸로......초능력으로 구현할 거면 그냥 비슷하지만 다른 새걸 만드시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 부가속성 선택, 그리고 티페리트와 유사한 혼돈의 힘 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../구현/facts.html">구현</a>, <a href="../기적/facts.html">기적</a>, <a href="../능력/facts.html">능력</a>, <a href="../성경/facts.html">성경</a>, <a href="../전능/facts.html">전능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_732621492" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_732621492</a></div>
+      <div class="meta-line">날짜: 2025년 07월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 기적으로 영혼 타격 회복하는 건 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기적을 어떻게 쓰냐의 문제긴 한데.......기적이 정확히 뭔지 묘사한 게 없어서 현재로썬 굉장히 많이 열려 있긴 합니다만, 그거 일단 뭐든 구현 가능한 전능은 아니란 걸 알아야 한답니다. 오병이어의 기적, 모세의 기적, 뭐 그런 기적을 말하는 거라 이왕이면 성경을 참조해서 일으키는 게 좋을 것 같구나........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바스테드의 목숨 회복 시도에 대한 후속 질문입니다. &#x27;기적&#x27;의 정의와 사용 가능성에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../구현/facts.html">구현</a>, <a href="../마법/facts.html">마법</a>, <a href="../용언/facts.html">용언</a>, <a href="../7서클/facts.html">7서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770413982" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770413982</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 그러면 아직 없는 마법도 7서클 이하의 수준으로 구현이 가능하다면 용언으로 지어내서 쓸 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 현재로썬 안 되는 걸로 하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 용언으로 마법을 구사하는 것에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../결산창/facts.html">결산창</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../수치/facts.html">수치</a>, <a href="../실능력/facts.html">실능력</a>, <a href="../전투/facts.html">전투</a>, <a href="../최적화/facts.html">최적화</a>, <a href="../구조/facts.html">구조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565776522" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565776522</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 혹시,,, 나중에 업데이트하실 때 결산창에 포인트 계산해서 아일란이나 증오 포인트 뜨듯, 수치 나오게 해주실 의향이 있으실까요?
+
+물론 수치와 최적화에 따른 실능력이 비례하지 않는다는 점을 명시하고요.
+
+이게 점수가 여기저기서 수급하고 오르락내리락 하다보니, 전투계통에 얼마나 썼는지 감이 안 와서요.
+
+힘드시거나, 아니다 싶으시면 안하셔도 아쉬울 것 하나도 없습니다.
+그냥 계산해볼까? 하다가 하도 덧셈할게 많아서 그만둔거라서...
+&#x27;해줘&#x27;  마인드의 발현이라,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그거 하면 저 죽음..........
+
+해당 과정을 구현하려면 이렇게 해야 합니다......
+
+창의력이 소모되는 모든 선택지(대략 3000개)에 새로운 포인트를 일일이 추가.
+-&gt;
+일일이 따로 포인트탭을 열고 계산용 더미 포인트를 지정하기
+-&gt;
+이걸 쓰는 구조를 또 따로 만들기
+-&gt;사망
+
+아쉽게도 그건 불가능........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결산창에 포인트 수치를 표시해달라는 요청입니다. 전투 계통에 투자한 점수를 파악하기 어렵다는 점을 설명하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../가을 깨달음의 논밭/facts.html">가을 깨달음의 논밭</a>, <a href="../노동 깨달음의 농부/facts.html">노동 깨달음의 농부</a>, <a href="../심상/facts.html">심상</a>, <a href="../연계/facts.html">연계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566874428" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566874428</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 혹시 얘네가 서로 연계되는 심상인가요?
+그러니까 가을 깨달음의 논밭 + 노동 깨달음의 농부를 합쳐 논밭을 찍는 농부를 구현하는 것처럼요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 멋있네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 연계 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../논밭/facts.html">논밭</a>, <a href="../농부/facts.html">농부</a>, <a href="../심상/facts.html">심상</a>, <a href="../연계/facts.html">연계</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566874428" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566874428</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 혹시 얘네가 서로 연계되는 심상인가요?
+그러니까 가을 깨달음의 논밭 + 노동 깨달음의 농부를 합쳐 논밭을 찍는 농부를 구현하는 것처럼요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220823sac/0e75fa8e966792cccc07dd61ba2a0bdb778f67ac09d370f15bad15d1f997ac88.jpg?expires=1777597200&amp;key=tpg94KmwFbZ85EkoI-JFFw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상 연계 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../구현/facts.html">구현</a>, <a href="../로우 설정/facts.html">로우 설정</a>, <a href="../공백/facts.html">공백</a>, <a href="../문단/facts.html">문단</a>, <a href="../문단 간격/facts.html">문단 간격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568067927" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568067927</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 선택지말구 그 예시를 들자면 비현현의 맨 처음에 넘어진다와 머리가 깨지는 듯한 통증 그 사이에 있는 여백을 말한거에요. 문단과 문단 사이에 빈공간이 아무리 해도 구현이 안되길래 그런데 혹시 어떤 방법을 쓴건지 알 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 그거 진짜 쉬움!
+
+그냥 로우 설정 들어가셔서, space between rows에 1000p 정도 넣어주시면 아래의 행 사이에 공백이 생깁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 작품(비현현)의 문단 사이 여백 구현 방법에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">기억 삭제  ·  기억 소거  ·  기억 조작  ·  기억 소멸  ·  기억 지우기</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../암부/facts.html">암부</a>, <a href="../페리/facts.html">페리</a>, <a href="../은퇴/facts.html">은퇴</a>, <a href="../은퇴 선물/facts.html">은퇴 선물</a>, <a href="../CIA/facts.html">CIA</a>, <a href="../킹스맨/facts.html">킹스맨</a>, <a href="../미션 임파서블/facts.html">미션 임파서블</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../조사/facts.html">조사</a>, <a href="../기억 삭제/facts.html">기억 삭제</a>, <a href="../추격/facts.html">추격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601183719" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601183719</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 암부에 들어가면 얻는 혜택같은 것이 있을까요?
+성공적으로 은퇴시에 얻는 은퇴 선물이나 어떤 썸띵은?
+페리는 근무 중에도 가면 쓰고 다니나요? https://arca.live/b/cyoa/119285769 이 소재글에 나오는데로 작가가 행동하면 암부는 작가를 추격할까요?
+페리 입장에서는 작가가 복귀를 하게 만들까요?
+
+근데 암부가 이데아판 CIA느낌 인 것 맡죠? 그리고 페리는 그 중에서도 미션 임파서블의 톰 크루즈 같은 느낌이고…?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 다 있다! 상상하신 건 다 가능하지 않을까.........
+
+2. 실종이면 당연히 조사가 들어가죠. 다만 나름 인간적이기 때문에, 은퇴하고 싶다고 하면 해주긴 합니다. 기억을 다소 지울지는 몰라도 어쨌든.........근데 저렇게 만나면 일단 뒤통수 갈길듯.......이 새끼 뭐야!!! 왜 여기 있어!!! 라는 감정을 담아서...........
+
+3. CIA도 그렇고, 킹스맨 느낌도 낭낭합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 암부에 들어가면 얻는 혜택, 은퇴 선물, 페리의 가면 착용 여부, 작가 추격 가능성, 페리의 작가 복귀 유도 여부, 암부의 CIA/킹스맨 유사성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오해/facts.html">오해</a>, <a href="../암부/facts.html">암부</a>, <a href="../미션/facts.html">미션</a>, <a href="../살인멸구/facts.html">살인멸구</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../기억 삭제/facts.html">기억 삭제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_837499997" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_837499997</a></div>
+      <div class="meta-line">날짜: 2026년 01월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 암부의 추격 미션에서 암부가 다짜고짜 살인멸구를 하려는 건 사건을 고른 여파로 오해가 겹친 건가요, 아니면 살인멸구가 기본인건가요? 설마 후자는 아니라고 생각하긴 하지만...아닌가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 미션 난이도를 위해서......원래는 그냥 기억을 지워버립니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 암부 추격 미션에서 암부의 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../완전기억능력/facts.html">완전기억능력</a>, <a href="../기억/facts.html">기억</a>, <a href="../기억 조작/facts.html">기억 조작</a>, <a href="../기억 삭제/facts.html">기억 삭제</a>, <a href="../기억 복구/facts.html">기억 복구</a>, <a href="../기억과다/facts.html">기억과다</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692391611" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692391611</a></div>
+      <div class="meta-line">날짜: 2025년 04월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>완전기억능력이 잊고싶은 기억은 잊을 수 있어서 기억과다로 힘들 걱정은 없다고 나와있는데
+
+한번 지웠다가 다시 떠올리고 싶은 기억은 바로 다시 떠올릴 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;기본적으로&#x27; 된다고 봐도 좋습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 완전기억능력으로 지운 기억을 다시 떠올리는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../기억/facts.html">기억</a>, <a href="../기억 삭제/facts.html">기억 삭제</a>, <a href="../구멍 뚫린 상태/facts.html">구멍 뚫린 상태</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695079469" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695079469</a></div>
+      <div class="meta-line">날짜: 2025년 05월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>된다고 봐도 되는데, 그건 실시간으로 본인 기억을 많이 지워야 하니까 구멍 뚫린 상태로 살아가야 하는 게 아닌....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>된다고 봐도 되는데, 그건 실시간으로 본인 기억을 많이 지워야 하니까 구멍 뚫린 상태로 살아가야 하는 게 아닌....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 장점 완전기억능력과 음란도 S의 우선순위에 대한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../완전기억능력/facts.html">완전기억능력</a>, <a href="../기억/facts.html">기억</a>, <a href="../기억 삭제/facts.html">기억 삭제</a>, <a href="../기억 능력/facts.html">기억 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695079469" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695079469</a></div>
+      <div class="meta-line">날짜: 2025년 05월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>밤에 기억만 잠깐 지우면 되는게 아닐까...
+
+애초에 평범한 사람은 생각보다 많이 잊으면서 살고...
+
+그리고, 예전 질문에 완전기억능력으로 지운 기억 다시 떠올리려면 떠올릴 수 있다고도 했고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>떠올리면 다시 생각나서 의미가 없잔아...그리고 평소에 잊고 살다가 필요할 때만 떠올리면 늘 반 정도 포기하고 사는 거고......무엇보다 완전 기억 능력이 있는데 하루 3분의 1 정도 기억이 항상 없는 것부터가....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 완전기억능력의 활용에 대한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../대황냐/facts.html">대황냐</a>, <a href="../쵸전생/facts.html">쵸전생</a>, <a href="../인연/facts.html">인연</a>, <a href="../사건/facts.html">사건</a>, <a href="../기억 삭제/facts.html">기억 삭제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727910956" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727910956</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 대황냐한테 리얼한 쵸전생 하고 싶다면서 인연이랑 사건 탭에서 뭐 골랐는지 기억 지워달라하면 지워주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네 해줍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 캐릭터(대황냐)에게 &#x27;쵸전생&#x27;을 요청하고, 인연 및 사건 탭의 선택을 지워달라는 요청에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../메타/facts.html">메타</a>, <a href="../포인트 조작/facts.html">포인트 조작</a>, <a href="../현실 조작/facts.html">현실 조작</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../수련/facts.html">수련</a>, <a href="../규칙/facts.html">규칙</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../경험/facts.html">경험</a>, <a href="../기억 삭제/facts.html">기억 삭제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562855084" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562855084</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 다른 사람이 올린 글 보고 궁금해졌는데 치트시도했다가 아냐한테 쓴소리 듣은담에 큰절박고 제대로 빌드짜면 용서받음? 지금이라도 포인트조작 풀고 정정당당하게 단점 20개 고르는중
+
+그리고 현실조작 계열로 오메가 찍었으면 초월기로 시간이 엄청 느리게 흐르는 고유공간 만들어서 수련할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐가 딱히 포인트 메타를 썼다고 뭐라 하거나, 화를 내지 않을 겁니다.
+
+물론 아냐와 제대로 된 관계를 맺으려면 메타를 쓰면 안 되겠죠.
+
+하지만 아냐의 대사를 잘 본다면, 아냐는 &#x27;하지 말라&#x27;가 아니라 &#x27;해봤자 의미도, 재미도 없을 걸. 경험자로써 충고야.&#x27;라는 어투죠.
+이는 쵸작자의 &#x27;메타로 규칙 무시한다면 애초에 이걸 하는 의미가 없다, 어차피 다 네 마음대로 할 수 있는 건데, 그냥 눈 감고 무적 세계관 상상하는 거랑 뭐가 다르냐?&#x27;라는 의도도 담겨 있지만, 아냐의 경험도 담겨 있는 충고인 겁니다.
+
+그러니 애초에 화가 난 건 아닐 거예요. 그저......좀 안타깝게 보는 거죠. &#x27;이 세계를 아무 의미도 없게 만드는구나?&#x27;하고 말이죠.
+
+당연히 지금이라도 메타를 쓰지 않고 즐긴다면 넘어가줄 겁니다! 슬쩍 자기 기억을 지워줄 수도 있고요......! 그러니 메타 쓰지마!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 포인트 조작 메타 사용에 대한 아냐의 반응과 용서 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../기억/facts.html">기억</a>, <a href="../기억 삭제/facts.html">기억 삭제</a>, <a href="../종이/facts.html">종이</a>, <a href="../기록/facts.html">기록</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562855319" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562855319</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 종이에다 넌 이런이러 하다 를 기록해 두고 그 내용에 해당하는 기억을 지워도 종이는 멀쩡하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억을 지우기 전 기록해 둔 물리적 기록물(종이)의 보존 여부에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../패시브/facts.html">패시브</a>, <a href="../블랙 커튼/facts.html">블랙 커튼</a>, <a href="../정신력 소모/facts.html">정신력 소모</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../기억 삭제/facts.html">기억 삭제</a>, <a href="../능력 작동 방식/facts.html">능력 작동 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564175957" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564175957</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어음? 패시브 항목을 다시 보다가 깨달은건데열, 블랙 커튼이... 기본적으로 패시브와 비슷하게 작동하지만 실제로 패시브 특성인건 아니니까 항시 정신력 소모가 있을 텐데... 이거 괜찮은거 맞나열..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아, 한 번 시전해서 잊히고 난다면 끝이죠 뭐........한 번 기억에서 지우면 굳이 계속 유지할 필요가 없잖아요? 문제 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;블랙 커튼&#x27; 능력의 상시 정신력 소모 문제에 대해 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../여의/facts.html">여의</a>, <a href="../의식 공유/facts.html">의식 공유</a>, <a href="../만다라/facts.html">만다라</a>, <a href="../분신/facts.html">분신</a>, <a href="../기억 소거/facts.html">기억 소거</a>, <a href="../날먹/facts.html">날먹</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634650119" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634650119</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여의 분신과 의식 공유 두 개 써서 초특가로 만다라로인한 기억 소거를 날먹하려는 내 계획이!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20231107sac/4fc0391c453af43d167decfa210a52667f41abf8a0e2e6e2bae6ea73824e6994.png?expires=1777597200&amp;key=0R9HVwnNztXm8kIw8OQv5w</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여의 분신과 의식 공유를 이용한 계획에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../선 성향/facts.html">선 성향</a>, <a href="../악 성향/facts.html">악 성향</a>, <a href="../해피엔딩/facts.html">해피엔딩</a>, <a href="../학살/facts.html">학살</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../지식인/facts.html">지식인</a>, <a href="../강자/facts.html">강자</a>, <a href="../재능/facts.html">재능</a>, <a href="../지식/facts.html">지식</a>, <a href="../기억 소거/facts.html">기억 소거</a>, <a href="../기억 보유/facts.html">기억 보유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656622187" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656622187</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 두번째 기회를 가진 선 성향 작가가 여러이유로 1회차는 망했다고 판단하고 악성향으로 돌변해서 이데아의 온갖 지식인과 강자를 마구잡이로 죽이고 피의 운명으로 재능과 지식을 잔뜩 빨아먹은 상태로 회귀해서 만들어낸 해피엔딩은 아냐가 싫어하는 이야기?
+학살했던 기록은 사라지는데 아냐는 다 알고있으니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기뻐할 이야기는 아니죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선 성향 작가가 악성향으로 돌변하여 회귀한 후 만들어낸 해피엔딩에 대한 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../절정/facts.html">절정</a>, <a href="../최면어플/facts.html">최면어플</a>, <a href="../판정/facts.html">판정</a>, <a href="../지령/facts.html">지령</a>, <a href="../요구/facts.html">요구</a>, <a href="../기억 소거/facts.html">기억 소거</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_815517444" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_815517444</a></div>
+      <div class="meta-line">날짜: 2025년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 최면어플은 판정이 어떻게 됨? 증오 같은 애들이면 일단 최면어플로 명령한 지령과 기간을 들어주고 정신차리는 거임. 아니면 요구를 들어주거나 말거나 정신을 차려버리는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 뭘 시키면 시킨 거 하고 나서 정신을 차립니다. 중간에 뭔가뭔가를 해서 즉시 절정 100배 하면 이것도 안 하고 조용히 기억이 사라질 수도 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최면어플의 작동 판정과 기억 소멸 조건에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../작가/facts.html">작가</a>, <a href="../기억/facts.html">기억</a>, <a href="../기억 소거/facts.html">기억 소거</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../역사 변경/facts.html">역사 변경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562715324" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562715324</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.근데 환생 고르면 프루에늄은 작가를 기억하나요? 얘 아냐나 에이도스에 대해 몰루는 거 같은데 기억소거 당하는 거에요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 역사가 바뀌니까 안 만난 게 되는 거죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 선택 시 프루에늄의 기억에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../완전기억능력/facts.html">완전기억능력</a>, <a href="../빨간책/facts.html">빨간책</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../작가/facts.html">작가</a>, <a href="../음흉/facts.html">음흉</a>, <a href="../기억 조작/facts.html">기억 조작</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631790975" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631790975</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>완전기억능력은 기억을 지우는 것도 자유자재라 나오고
+
+빨간책에 작가가 덮쳐지는걸 쓰고, 뭔가 음흉한 생각을 하면 페리나 아일란은 뭔가 이상한걸 느낄것 같은데
+
+빨간책에 페리&amp;아일란이 작가를 덮친다, 라고 적고, 그걸 완전기억으로 지워서 작가 자신도 빨간책에 그런걸 썼다는걸 모르고 순수한 마음으로 덮쳐지기 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다..............근데 뭐야.......겁나 음흉한 쵸붕이잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빨간책에 작가가 덮쳐지는 내용과 완전기억 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../빨간 책/facts.html">빨간 책</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../작가/facts.html">작가</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../기억 조작/facts.html">기억 조작</a>, <a href="../아이템 전달/facts.html">아이템 전달</a>, <a href="../능력 요청/facts.html">능력 요청</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_718904248" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_718904248</a></div>
+      <div class="meta-line">날짜: 2025년 06월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 로프트에게 &quot;빨간 책&quot;을 작가와 NSFW각이 보이는 인연에게 전송해달라고 하고, 빨간 책의 효과와 사용 방법을 그 인연이 알 수 있도록 하고, 작가에게 빨간 책이 있었다는 기억을 지워달라고 부탁하면, 로프트는 들어주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다. 되게 재밌는 시츄겠군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트에게 &#x27;빨간 책&#x27; 관련 부탁을 하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../대상 지정/facts.html">대상 지정</a>, <a href="../기억 조작/facts.html">기억 조작</a>, <a href="../능력/facts.html">능력</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564175957" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564175957</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.원한다면 적용 대상을 모두의 기억에서 지울 수 있다. 단, 정신 스탯이 EX이상인 대상과 a가 지정한 대상에게는 통하지 않는다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;블랙 커튼&#x27; 초능력의 최종 정리 내용 중, 기억 삭제 및 정신 스탯에 따른 저항 설정에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../기회/facts.html">기회</a>, <a href="../동전/facts.html">동전</a>, <a href="../재화/facts.html">재화</a>, <a href="../기억 소멸/facts.html">기억 소멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570467165" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570467165</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추가 질문!
+
+두 번째 기회를 다른 인연 한테 주고 작가가 죽고 회귀 했을 때 그 기억을 모조리 잊고 동전의 존재도 소멸한다고 하던데. 2회차 작가는 동전 픽했을 때 든 재화를 돌려 받고 다른 걸 픽하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐가 두번째 기회를 보여주지 않을 겁니다! 그러니까 창조력 하나는 다른 곳에 쓰게 되겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 후 동전 재화에 대한 질문입니다. 이전 질문에서 언급된 &#x27;두 번째 기회&#x27;와 &#x27;동전&#x27;이 핵심 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../암부/facts.html">암부</a>, <a href="../기억/facts.html">기억</a>, <a href="../기억 지우기/facts.html">기억 지우기</a>, <a href="../은퇴/facts.html">은퇴</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../사망 위장/facts.html">사망 위장</a>, <a href="../정년/facts.html">정년</a>, <a href="../개인 사정/facts.html">개인 사정</a>, <a href="../위험 요소/facts.html">위험 요소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601183719" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601183719</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 인간적이라는 것이 기억지우는 것이라니…. 비밀 유지 강사를 기대했는데… 전생 후 암부에 입사하면 항상 죽음을 위장하고….
+아마도 반가움에 의한 거겠죠? 아니면 내가 이렇게 고생하고 있었는데 넌 왜 여기서… 하면서 하는 허탈함이나 꼬움에 가까우려나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 급이 좀 되면 괜찮습니다. 정년 지켜도 기억 냅두고.....근데 개인 사정으로 갑자기 은퇴하면 그건 위험 요소라.........
+초월자 아래쯤 된다면 기억은 손도 안 댈 테니 안심하라! 그리고 사망 위장은 예상하신 것이 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 암부의 연말 선물, 기억 지우기, 사망 위장, 페리의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>판단</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>판단</h1>
+
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../판단/facts.html">판단</a>, <a href="../1장면/facts.html">1장면</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572327504" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572327504</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거 1장면만 보고 판단해야하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네, 1장면만 보고 판단하시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원본 스레드에 이미지 하나가 첨부되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../자기보신/facts.html">자기보신</a>, <a href="../소속/facts.html">소속</a>, <a href="../의심/facts.html">의심</a>, <a href="../판단/facts.html">판단</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622908960" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622908960</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 딱히 살인을 좋아한다던지 하진
+않지만 흑마법사나 언데드가 나대면
+아일란이 죽이러 오니 자기보신 목적으로
+소속되고 싶은 경우 입니당</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 나름 이해할 수 있는 이유기도 하지만, 어쩌면 반대로 의심되는 이유기도 합니다.
+
+받아들일 수도 있지만 마음 놓고 지내긴 어려우려나.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법사나 언데드가 아일란에게 죽임을 당할 수 있는 상황에서 자기 보신 목적으로 소속되려는 경우에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../의심/facts.html">의심</a>, <a href="../이해/facts.html">이해</a>, <a href="../판단/facts.html">판단</a>, <a href="../고민/facts.html">고민</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622908960" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622908960</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>의심받을 정도인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 나름 이해할 수 있는 이유기도 하지만, 어쩌면 반대로 의심되는 이유기도 합니다.
+
+받아들일 수도 있지만 마음 놓고 지내긴 어려우려나.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법사나 언데드가 자기 보신 목적으로 소속되려는 경우에 대한 이전 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../작가/facts.html">작가</a>, <a href="../인연/facts.html">인연</a>, <a href="../주변인 사랑/facts.html">주변인 사랑</a>, <a href="../판단/facts.html">판단</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625256590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625256590</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11-2. 아일란은 이런 자기 절대적으로 믿는 작가 보면 어떻게 생각함? 인연+매력 Ex+주변인 사랑 보정까지 하면 민망해하면서도 좋아함? 아니면 그정돈가 하고 좀 꺼림찍해함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11-2. 본인이 나쁜 사람이 아니라면 그리 부정적으로 보진 않을 겁니다. 일단....그려러고 노력은 할듯.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 작가를 절대적으로 믿는 것에 대한 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../이야기/facts.html">이야기</a>, <a href="../자아/facts.html">자아</a>, <a href="../판단/facts.html">판단</a>, <a href="../감지 방식/facts.html">감지 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636835946" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636835946</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자아로 판단하는건가...?
+쌈빡한 감지방식을 사용하네요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히는, 괴이가 보는 건 이야기랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이가 자아를 기준으로 판단하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../판단/facts.html">판단</a>, <a href="../1장면/facts.html">1장면</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_652610774" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_652610774</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거 1장면만 보고 판단해야하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네, 1장면만 보고 판단하시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: //ac.namu.la/20231017sac/becc8b935a8392742fa0e72e71bd41c560d999eae65fefea889fb3a7895fc975.jpg?expires=1777597200&amp;key=6EtucWHHPX1rWzMEF6LeUg</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../계산/facts.html">계산</a>, <a href="../판단/facts.html">판단</a>, <a href="../인지/facts.html">인지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777851436" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777851436</a></div>
+      <div class="meta-line">날짜: 2025년 10월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 같은 지능 EX라면 서로의 반응을 완벽하게 계산하긴 어려울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 물론 그렇겠죠. 서로 안 읽히는 게 디폴트가 아닐까 싶은데.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 EX 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../인연캐/facts.html">인연캐</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../호의/facts.html">호의</a>, <a href="../관계/facts.html">관계</a>, <a href="../거절/facts.html">거절</a>, <a href="../선물/facts.html">선물</a>, <a href="../인간관계/facts.html">인간관계</a>, <a href="../판단/facts.html">판단</a>, <a href="../선택/facts.html">선택</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782719349" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782719349</a></div>
+      <div class="meta-line">날짜: 2025년 10월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인연캐들은 다른 초월자가 자기 좋다고 간이든 쓸개든 다 빼줄것처럼 굴면, 당황하면서 일단 주는건 받나요, 아니면 적당히 거절하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 당연히 사람 따라 다른 문제죠. 다만 상식적으론 당황하면서 묻는 게 보통이지....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연 캐릭터의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../자괴감/facts.html">자괴감</a>, <a href="../자존감/facts.html">자존감</a>, <a href="../의지력/facts.html">의지력</a>, <a href="../정신성/facts.html">정신성</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../판단/facts.html">판단</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_672123157" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_672123157</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자괴감 2약화라 자존감이 낮지만, 강인한 사람들을 동경하며 나도 저렇게 되고싶다, 그렇기에 힘내자라고 스스로를 격려하며 나아가는 정신성이면, 자괴감이 있어도 의지력은 강해서 꽃무덤이나 바바야가 버틸 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 장담 못 합니다 이건. 안 된다나, 된다를 떠나서 쵸붕이가 주관하는 이야기의 영역.
+가능성을 묻는 거라면 글쎄요.......이것의 판단도 쵸붕이의 생각에 달린 거긴 하죠. 될 거라 믿어보도록.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자괴감 약화와 의지력 강함의 관계, 그리고 꽃무덤이나 바바야의 생존 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../감각/facts.html">감각</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../두억시니/facts.html">두억시니</a>, <a href="../기억 읽기/facts.html">기억 읽기</a>, <a href="../대가/facts.html">대가</a>, <a href="../지식/facts.html">지식</a>, <a href="../판단/facts.html">판단</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_672209407" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_672209407</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 무능해보이는 고위직 발견하면 의식 해서 기억 읽게 한 다음 저거 죽일까요? 하고 물어보는 식?
+
+라미엘이나 두억시니는, 언제든 대가 주고받을 수 있는 링크가 생기는 증표같은거 달라 부탁하면 어떻게 반응함? 건방지다?
+
+대가 지식 찍으면, 대충 이정도 선행이면 번개 하나 받을 수 있겠다고 감으로 알 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어떤 식인지는 열어두도록 하지.
+
+2. 그럴 가치가 있는 상대라고 판단한다면 해줄 수 있죠. 그리고 그건 대략 느낌으로 추측하시면 될 거랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지식 대가로 번개를 받을 수 있는 선행 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../해제/facts.html">해제</a>, <a href="../전투/facts.html">전투</a>, <a href="../위험/facts.html">위험</a>, <a href="../판단/facts.html">판단</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713710410" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713710410</a></div>
+      <div class="meta-line">날짜: 2025년 06월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>80%로 적당히 싸울만 하면 한번 맞아야 해제
+
+이거 ㅈ됐다 싶으면 바로 해제?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 대략 그런 느낌이라는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페이즈 해제 조건에 대한 질문입니다. 80%의 확률로 싸울 수 있는 상황과 &#x27;좆됐다&#x27;고 느껴지는 상황의 차이에 대해 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../선/facts.html">선</a>, <a href="../선 넘기/facts.html">선 넘기</a>, <a href="../행동 기준/facts.html">행동 기준</a>, <a href="../판단/facts.html">판단</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721018235" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721018235</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 지워지지 않는 선은, 선을 넘을만한 짓을 계획만 해도 이거 선 넘는 일이라고 알 수 있음?
+
+아니면 실행하기 직전?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;지워지지 않는 선&#x27; 능력의 발동 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../작가/facts.html">작가</a>, <a href="../판단/facts.html">판단</a>, <a href="../도움/facts.html">도움</a>, <a href="../돌려보내기/facts.html">돌려보내기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723743567" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723743567</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 이기는게 우선이니 일단 모르는척 하고 도움을 받으려 함, 아니면 뭐하는거니 작가작가야 하고 돌려보내려 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그 정도 상황이라면 돌려보낼 정신이 없을걸.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘븐하임의 하이엘프 초월자 환생 빌드의 작가가 제국에 등장하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../인격/facts.html">인격</a>, <a href="../얀데레/facts.html">얀데레</a>, <a href="../판단/facts.html">판단</a>, <a href="../본체/facts.html">본체</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566964412" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566964412</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 &#x27;나&#x27;에게 순수 단점 주고 기준을 본체의 판단으로 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.......그런 걸 연출하시려면 두번째 인격을 아예 본인의 얀데레로 만드시면 됩니다. 아니라면 힘들듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 인격에게 순수 단점을 주고 기준을 본체의 판단으로 설정하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../커스텀/facts.html">커스텀</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../능력/facts.html">능력</a>, <a href="../외모/facts.html">외모</a>, <a href="../판단/facts.html">판단</a>, <a href="../다른 캐릭터 반응/facts.html">다른 캐릭터 반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567901553" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567901553</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 증오의 모습으로 커스텀하고 매력EX찍은 뒤에 아일란에게 가면 어떻게 되나요?
+증오가 아닌걸 눈치체나요?
+아니면 증오가 아니라는 사실을 알았을때의 반응은?
++다른 캐릭터들 반응도</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아주 놀라기는 하겠죠.
+근데 몇번 대화하면 바로 알아챌 겁니다.
+눈치도 눈치인데 상대가 어떤 인간인지 다 아니깐요.
+
+다른 애들은.....기겁하고 마법부터 면상에 갈길듯....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 모습으로 커스텀하고 매력EX를 찍은 후 아일란에게 접근하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

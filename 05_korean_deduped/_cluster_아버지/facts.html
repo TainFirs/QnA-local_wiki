@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">아버지  ·  부친  ·  아빠</div>
+<div class="total">총 QnA 수: 30</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../전지전능/facts.html">전지전능</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../부부/facts.html">부부</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574063355" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574063355</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>내 아버지는 전지전능하시며 초월자도 눈치채지 못하는 시선으로 이데아를 항상 지켜보고 계신다고!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 그러면 아버지가 본인, 어머니가 아냐니까, 부부가 되는 건가?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아버지의 존재와 아냐의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../허신/facts.html">허신</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../신위/facts.html">신위</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_574605564" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_574605564</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 허신은 실제로는 존재해지 않는 존재들이니까 &#x27;아버지&#x27; 를 성장형 신으로 데려와도 다른차원에 있는 라미엘이 믿는 아버지는 아닌거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 맞을 겁니다! 다만 진짜 신위를 되찾아야 맞는 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;아버지&#x27;의 성장형 신으로서의 가능성과 라미엘이 믿는 &#x27;아버지&#x27;와의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../선물/facts.html">선물</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_574693075" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_574693075</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 줄 수 있는 것 중에서 메타트론이 가장 좋아할 만한 선물은 뭘까요? 성장형 신으로 &#x27;아버지&#x27; 데려와서 던져주면 좋아하...려나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>던지면 즉결 심판 맞을 테니까 조심스럽게 내려다주시는 걸로......어쨌든 &#x27;아버지&#x27;를 선물로 여기지는 않겠지만, 아주 기뻐하긴 하겠죠! 사실 메타트론은 선물을 받고 기뻐할 성격은 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론에게 줄 선물에 대한 질문입니다. &#x27;아버지&#x27;를 선물로 주는 것에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../죄악의 상징/facts.html">죄악의 상징</a>, <a href="../매력/facts.html">매력</a>, <a href="../천공섬/facts.html">천공섬</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../교리/facts.html">교리</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../요염함/facts.html">요염함</a>, <a href="../능력 효과/facts.html">능력 효과</a>, <a href="../출력/facts.html">출력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579326463" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579326463</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.죄악의 상징 찍고 천공섬 가면 1보1섹 당할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 무슨 세뇌도 아니고 그럴 리가.......&#x27;아버지&#x27;쪽의 교리는 최소한의 규율만 제시할 뿐, 성적으로 큰 제약이 있지는 않습니다. 그러니 자연스럽게 죄악의 상징의 효과도 떨어지겠죠! 별일 없을 겁니다. 그냥 조금 요염해 보일 뿐.
+
+무엇보다 애초에 죄악의 상징은 그 정도로 출력이 강하지 않습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 죄악의 상징을 장착하고 천공섬에 갔을 때 발생할 수 있는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../성격/facts.html">성격</a>, <a href="../어투/facts.html">어투</a>, <a href="../태도/facts.html">태도</a>, <a href="../초반/facts.html">초반</a>, <a href="../성장 후/facts.html">성장 후</a>, <a href="../예수/facts.html">예수</a>, <a href="../부처/facts.html">부처</a>, <a href="../애니메이션/facts.html">애니메이션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582448156" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582448156</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 성장형 신으로 나온 아버지는 어떤 성격인가요? 어투나 태도라던가...초반과 성장 후가 차이가 있을지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 차이가 클 수 있습니다! 초반에는....그 뭐더라. 일본 애니 중에서 부처랑 예수가 인간계 내려와서 같이 노는 개그 애니 있거든요.......그런 성격일 테고, 강해질수록 그러면서도 진짜 예수의 면모를 잘 보여줄 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장형 신 아버지의 성격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../성장하는 신/facts.html">성장하는 신</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../수련/facts.html">수련</a>, <a href="../허당끼/facts.html">허당끼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583564271" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583564271</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 성장하는 신으로 아버지를 부르고 따로 수련하거나 하지 않으면 아버지 허당끼가 안 없어질 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그럴 수 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장하는 신의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../광신/facts.html">광신</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../종교/facts.html">종교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583564271" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583564271</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 천사들은 아버지가 죽음을 명령하면 따를 정도의 광신인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 아버지가 그럴 성격이 아닙니다. 그치만 필요하다면 기꺼이 할 수 있죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천사들의 충성심에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../환생/facts.html">환생</a>, <a href="../로드/facts.html">로드</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583632791" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583632791</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>골드 드래곤 블러드가 환생 고를때 현 로드랑 메타트론 아버지랑 같은 아버지 공유한다고 해도 되나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 죽어서 물리적으로 안 될걸요.......?
+
+15년 한참 전에 주금......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 골드 드래곤 블러드의 환생 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../능력/facts.html">능력</a>, <a href="../인식/facts.html">인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588011911" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588011911</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 성장형 신으로 아버지 메타트론한테 데려가면 메타트론은 아버진인거 한눈에 알아보나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 어쩌면 그럴지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장형 신과 메타트론의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../성경/facts.html">성경</a>, <a href="../현실 성경/facts.html">현실 성경</a>, <a href="../직접 만들기/facts.html">직접 만들기</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../기독교/facts.html">기독교</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588285337" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588285337</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>맞다 성경에서 이르되 이거 성경구절을 현실 성경에서 따오거나 직접 만들면...되나...?
+
+현실에서 따오는건 기독교는 아버지교에 가까워보여서 좀 고민되는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 제가 정해두지 않았으니, 직접 만드시면 되는 겁니다! 특히 &#x27;아버지&#x27;는 따오는 것도 편할 것.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성경 구절을 현실 성경에서 따오거나 직접 만들 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../신/facts.html">신</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../계약/facts.html">계약</a>, <a href="../흥미/facts.html">흥미</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606995799" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606995799</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 성장형 신으로 아버지를 데려오고 계약한 라미엘한테 아버지 보여주면서 아버지 지키게 힘 좀 더 달라하면 더 줄까요?
+
+알다시피 성장형 신으로 데려온 아버지는 메롱한 상태니까..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 그건 아주 당황하겠네요..........얘는 단번에 진짜 신임을 알아챌 테니깐..........그리고 잠시동안 상당히 깊은 고민에 빠졌다가, 열심히 도와줄 겁니다. 이것저것........웬만한 건 다.
+
+왜냐면 일단 아버지가 진짜 아버지이기도 하고, 잠시동안 이런 짓을 할 수 있는 존재는 딱 하나뿐이라는 것을 알아챘을 테니 말이죠. 쵸붕이에게 상당한 흥미를 가질 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장형 신과 라미엘의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../언변/facts.html">언변</a>, <a href="../천사/facts.html">천사</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../종교/facts.html">종교</a>, <a href="../정치/facts.html">정치</a>, <a href="../천공섬/facts.html">천공섬</a>, <a href="../가스라이팅/facts.html">가스라이팅</a>, <a href="../종교 갈등/facts.html">종교 갈등</a>, <a href="../초붕/facts.html">초붕</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607510625" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607510625</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 매력EX랑 종교만드는 장점+언변이랑 정치 운영 상담
+신제로 가스라이팅 하는식으로 천공섬 천사중 몇명을
+아버지 말고 초붕이 믿게해서 종교갈등 일으킬수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 뭐 가능성은 열어두죠........하지만 천공섬이 괜히 천사들의 낙원이 아니라는 것만 기억해두시면 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력과 가스라이팅을 이용한 종교 갈등 유발 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../성법/facts.html">성법</a>, <a href="../불경죄/facts.html">불경죄</a>, <a href="../아디마/facts.html">아디마</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630099389" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630099389</a></div>
+      <div class="meta-line">날짜: 2024년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 일반적인 성법 사용자가
+자신이 믿는신말고 다른신 이름대면서
+성법쓸수 있나요? 아버지 믿으면서
+아디마 믿는 척하는식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 되는데, 더 깊게 들어가면 불경죄니까 조심.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 사용자가 다른 신의 이름을 빌려 성법을 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../운명/facts.html">운명</a>, <a href="../창세/facts.html">창세</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../아디마/facts.html">아디마</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650606581" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650606581</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아버지랑 아디마는 뭔가요? 운명이랑 선행?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>운명과 창세입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아버지와 아디마의 개념에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../나니아/facts.html">나니아</a>, <a href="../이디마/facts.html">이디마</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../개종/facts.html">개종</a>, <a href="../신앙/facts.html">신앙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_652396267" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_652396267</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 나니아는 이디마를 아버지의 다른 모습으로 보는데 그럼 잘하면 현인신 작가로 개종 시킬 수도 있을까요? 어차피 다른 면을 신앙하는거니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇지만 본질은 자신이 아는 아버지라고 생각할 겁니다. 그래서 오히려 더 어려울 수도 있을 듯...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 나니아의 아버지에 대한 인식과 현인신 작가에 대한 개종 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../조언/facts.html">조언</a>, <a href="../신/facts.html">신</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_652396267" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_652396267</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 아버지가 조언으로 신 맞다 해주면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;오. 정말 대단하군요. 거의 신이 맞으신가 봅니다.&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아버지가 신임을 인정해주는 경우에 대한 메타트론의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../아버지 급의 신/facts.html">아버지 급의 신</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_652396267" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_652396267</a></div>
+      <div class="meta-line">날짜: 2025년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 메타트론에게 신이란 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신은 아버지입니다. 정확히는 진정으로 자신이 신앙하는 신이 말이죠.
+신은 신앙의 대상이고, 실제로 신이 맞다고 한들 자신의 신앙에 따라 많은 게 바뀔 수 있지 않겠어요?
+게다가 7번의 경우 쵸붕이는 일단 아버지 급의 신이 아닌 것도 확실할 테고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론이 생각하는 신의 정의에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../강림/facts.html">강림</a>, <a href="../강신/facts.html">강신</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_661813934" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_661813934</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>메타트론은 강림으로 아버지 강신이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다. 근데 제대로는 못 쓸 거예요. 조금 우회해야 하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문이 스레드의 첫 질문이며, 앞선 대화 없이 시작되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../신화/facts.html">신화</a>, <a href="../질투/facts.html">질투</a>, <a href="../성법의 신/facts.html">성법의 신</a>, <a href="../아디마/facts.html">아디마</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../데우스/facts.html">데우스</a>, <a href="../부개념/facts.html">부개념</a>, <a href="../사랑/facts.html">사랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_665713689" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_665713689</a></div>
+      <div class="meta-line">날짜: 2025년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 성법의 신들은 주개념 말고도 부가적으로 관장하는 개념들도 있댔는데
+
+아디마, 아버지, 데우스의 부개념은 뭐임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 주개념이 아닌 걸 따지는 건 의미가 좀 흐릿할 겁니다. 와전되고 이리저리 섞인 게 신화의 특성상 보통이 아닌지라......다만 그나마 명확한 걸 찾자면 아버지의 경우 사랑이나, 데우스의 경우는 질투가 되겠네요. 참고로 아디마는 부개념이 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 신들의 주개념과 부개념에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../정신 공격/facts.html">정신 공격</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../종교/facts.html">종교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666098440" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666098440</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤의 정신 공격이 괴이에게도 유효한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 있워요~ 아버지라고 했던 것 같네요. 어디 사는 여자 같은 미소년과 같은 종교죠. 그 경우엔 신앙이 유지된다고 보는 게 합리적입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라미엘의 신앙과 성법 운명급 달성 시 신앙 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../메타트론/facts.html">메타트론</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../하위신/facts.html">하위신</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809333994" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809333994</a></div>
+      <div class="meta-line">날짜: 2025년 11월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 갑작히 아버지의 하위신이 생긴 메타트론 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 일단 인사겸 기도 한 번</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론이 갑작스럽게 하위신을 얻었을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../아버지/facts.html">아버지</a>, <a href="../은혜/facts.html">은혜</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_864002729" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_864002729</a></div>
+      <div class="meta-line">날짜: 2026년 03월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 또한 아버지의 은혜겠지요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20211106s2/a855746c1f55793d36a320dd30e3f61b83bb0f573807e82ba65cc19719917f20.mp4?expires=1777597200&amp;key=yca0SwmTDY2aIZmqwNigpw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 긍정적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../징벌/facts.html">징벌</a>, <a href="../후천신/facts.html">후천신</a>, <a href="../주신/facts.html">주신</a>, <a href="../하위신/facts.html">하위신</a>, <a href="../성법/facts.html">성법</a>, <a href="../개념/facts.html">개념</a>, <a href="../종교/facts.html">종교</a>, <a href="../데우스/facts.html">데우스</a>, <a href="../카세르/facts.html">카세르</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../아름다움/facts.html">아름다움</a>, <a href="../정의/facts.html">정의</a>, <a href="../운명/facts.html">운명</a>, <a href="../맹약/facts.html">맹약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법 현인신으로 종교의 하위신으로 되려면, 주신이 관장하는 개념과 연관된 개념을 정하는게 좋음?
+
+데우스면 사랑-아름다움
+
+카세르면 정의-징벌
+
+아버지면 운명-맹약
+
+이런식으로
+
+아니면 그냥 신도였다가 신격을 얻은 후천신이라 관장하는 개념이 주신과 좀 동떨어졌다는 설정으로 하고 원하는 개념 골라도 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러면 좋고, 안 해도 그만이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 현인신으로서 종교 하위신이 되기 위한 개념 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../아디마교/facts.html">아디마교</a>, <a href="../경전/facts.html">경전</a>, <a href="../창세/facts.html">창세</a>, <a href="../성찬식/facts.html">성찬식</a>, <a href="../모세의 기적/facts.html">모세의 기적</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../계시/facts.html">계시</a>, <a href="../자비/facts.html">자비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708185254" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708185254</a></div>
+      <div class="meta-line">날짜: 2025년 05월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아디마교 경전은, 관장하는 영역이 창세인만큼 창세에 관한것만 적혀있음?
+
+아니면 여기저기서 파쿠리한거라 성찬식이라던가 모세의 기적이라던가 그런것도 있음?
+
+아니면 성찬식이나 모세의 기적은 아버지쪽?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 자유라는 거시에오
+
+2. 이것 또한 열려 있는 부분이긴 하지만.........일단 착하게 사세오. 자비도 많이 베풀고. 그러다 보면 계시가 내려올지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아디마교 경전의 내용과 만신전에서 아버지의 과업을 받기 위한 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../만신의 사도/facts.html">만신의 사도</a>, <a href="../마력/facts.html">마력</a>, <a href="../운명/facts.html">운명</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../월살의 운/facts.html">월살의 운</a>, <a href="../보상/facts.html">보상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711445138" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711445138</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 운명을 관장하는 신인 아버지에게 만신의 사도 보상으로 월살의 운을 없애달라고 부탁할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음..........한 번에 일부는 가능합니다. 아예 없애려면 더 많이 해야 하겠죠?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운을 없애는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../아자토스/facts.html">아자토스</a>, <a href="../옥황/facts.html">옥황</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../데우스/facts.html">데우스</a>, <a href="../전지전능/facts.html">전지전능</a>, <a href="../허신/facts.html">허신</a>, <a href="../세계 창조/facts.html">세계 창조</a>, <a href="../세계 멸망/facts.html">세계 멸망</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../기독교/facts.html">기독교</a>, <a href="../크툴루 신화/facts.html">크툴루 신화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_716540498" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_716540498</a></div>
+      <div class="meta-line">날짜: 2025년 06월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 아냐가 말하는 진정한 의미의 신은 아버지나 옥황, 데우스 같은 지성체들의 무구한 시간동안 쌓인 신앙으로 만들어진 허신이 아니라 기독교의 하나님이나 크툴루 신화의 아자토스처럼 말 한마디로 세계를 창조하고 그냥 잠에서 깨어나는 것만으로 세계가 멸망하는 전지전능한 존재들인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 맞습니다. 솔직히 옥황, 아버지 등등도 아냐에 비하면 한없이 티끌 같은 존재에 불과한데, 아냐는 스스로를 신이라고 생각하지 않거든요. 아자토스를 신으로 볼지는 몰라도, 확실히 완벽하지 않은 신은 신이라고 보지 않고 있달까.....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../아버지/facts.html">아버지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569595637" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569595637</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 라미엘이 믿는 신은 어떤 신인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &#x27;아버지&#x27;입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라미엘의 신앙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../지구 신/facts.html">지구 신</a>, <a href="../이데아 신/facts.html">이데아 신</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../본초불/facts.html">본초불</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_570028093" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_570028093</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 지구 신하고 이데아 신은 동일하건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근본적으로 신앙의 주체이자 대상이기 때문에 동일 존재라 봐도 무방합니다.
+
+&#x27;아버지&#x27;나 &#x27;본초불&#x27;의 경우는 더더욱 그렇죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 전생자와 종교에 대한 논의가 이어지고 있으며, 지구 신과 이데아 신의 관계에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../부친/facts.html">부친</a>, <a href="../사위/facts.html">사위</a>, <a href="../남극/facts.html">남극</a>, <a href="../약속/facts.html">약속</a>, <a href="../남자/facts.html">남자</a>, <a href="../인정/facts.html">인정</a>, <a href="../가족 관계/facts.html">가족 관계</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613919775" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613919775</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스 쪽 부친의 경우 아리스랑 사귀는 알고 용케 어찌저찌해서 어느정도 인정을 했는데 사위 될 놈이 &quot;일생 일대의 약속과 남자가 되어 돌아오겠습니다.&quot;라고 말하면서 남극 간다고 하면 어떻게 하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 아버지와 사위 될 사람의 관계, 그리고 사위 될 사람이 남극에 간다는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../아빠/facts.html">아빠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587162288" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587162288</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-2. 아빠도 참. 되게 티나던데......</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7-2. 아빠도 참. 되게 티나던데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리의 딸이 쵸붕이와의 관계를 눈치챘다는 내용입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

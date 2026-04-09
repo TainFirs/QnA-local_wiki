@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">불괴의 마음  ·  불괴의마음</div>
+<div class="total">총 QnA 수: 32</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../민물 장어의 꿈/facts.html">민물 장어의 꿈</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../의지/facts.html">의지</a>, <a href="../포기/facts.html">포기</a>, <a href="../도전/facts.html">도전</a>, <a href="../현재를 지키기/facts.html">현재를 지키기</a>, <a href="../정신력/facts.html">정신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587026843" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587026843</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 불괴의 마음과  민물 장어의 꿈 둘이 비슷해 보이는데 이걸 다르게 보는 결정적인 차이가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 다른 요소는 많지만, 제게 가장 와닿는 건 이런 부분입니다.
+불괴의 마음은 마음이 꺾이지 않는 것이지, 자신이 원하면 포기는 할 수 있달까요.....
+얘를 들어 너무 불가능한 목표가 있을 때, 불괴의 마음은 도전할 수도 있겠지만, 현실의 가족이나 친지를 떠올리며 지금에 만족하고 꿈을 내려놓을 수도 있겠죠. 현재를 지키기 위해서요! 다만 민물 장어의 꿈은 얄짤이 없습니다. &#x27;절대&#x27; 포기 못 함.......반대로 보자면 정신력이 이쪽이 더 강하다고 봐도 되겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 마음과 민물 장어의 꿈의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../강철 멘탈/facts.html">강철 멘탈</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557349538" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557349538</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>강철 맨탈이나 잡초는 불필요한가열?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>강철 멘탈도 있으면 좋죠! 제가 말한 건 일종의 필수 요소들입니다.
+
+하지만 잡초보다는 불괴의 마음이 더 유효할 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의지검 발동에 필요한 정신 장점 중 강철 맨탈과 잡초의 유효성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../갭모에/facts.html">갭모에</a>, <a href="../의존성 약화/facts.html">의존성 약화</a>, <a href="../고독 약화/facts.html">고독 약화</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../위로/facts.html">위로</a>, <a href="../안기/facts.html">안기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611151195" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611151195</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 의존성 약화 두번, 고독 약화 두번으로
+
+가끔 외로워질 때 옆에 있는 누군가, 혹은 떨어져있는 누군가에게 찾아가서 안기면서 위로받는
+
+강철멘탈, 불괴의 마음으로 보이는 평소의 강인함과 상반되는 갭모에를 주는건 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 그러셔도 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의존성 및 고독 약화에 대한 성격 조형 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../의지/facts.html">의지</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초월능력/facts.html">초월능력</a>, <a href="../정신장점/facts.html">정신장점</a>, <a href="../잡초같은/facts.html">잡초같은</a>, <a href="../발동률/facts.html">발동률</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616215405" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616215405</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력 초월능력의 죽어도 움직이게 해주는 의지
+말인데 정신장점중 불괴의 마음이나 잡초같은게 있으면
+발동률이 크게 오를까요?
+만약 도움이 된다면 둘중 어느게 더 크게 도움 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잡초는 꺾어도 일어나는 것.....그러니까 만화 주인공처럼 멘탈이 나가서 절망한다고 해도, 결국은 다시 일어나게 되는 그런 것입니다!
+그러니 불괴의 마음이 훨씬 유리한 것.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 정신장점에 대한 질문입니다. &#x27;죽어도 움직이게 해주는 의지&#x27;의 발동률에 영향을 주는 요소를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../무릎/facts.html">무릎</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624864812" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624864812</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q&amp;A 4번에 불괴의 마음이 있으면 절대 안꺾여서 정신적 단점 꺾여버린 무릎이 공짜라는데 진짜임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞긴 합니다. 일단은.
+
+근데 혹시 모를 일이 있을까봐 전 안 고릅니다.
+꺾인다는 건 여러 뜻을 의미하니 말이죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 마음과 꺾여버린 무릎의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../꺾여버린 무릎/facts.html">꺾여버린 무릎</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../정신적 회복/facts.html">정신적 회복</a>, <a href="../민물장어/facts.html">민물장어</a>, <a href="../포기/facts.html">포기</a>, <a href="../도전/facts.html">도전</a>, <a href="../실패/facts.html">실패</a>, <a href="../도전 의지/facts.html">도전 의지</a>, <a href="../단점 해석/facts.html">단점 해석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625368100" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625368100</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정신적 단점- 꺾여버린 무릎은 정신적 회복을 막는특성이라고 저는 생각하는데, 이게 맞을까요? https://arca.live/b/cyoa/121879470/624892608#c_624892608 이 해석이 맞나 궁금합니다. 저 댓글에 긁어온 글은 씨서팬트 관련 글의 민물장어+불괴의 마음 조합에 대한 이야기인데, 결국 꺾인것과 꺾이지 않은것을 구분하는게 무의미하다는 듯 보여서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠............해석의 부분이긴 합니다만, 일단 약간 다릅니다.
+이게 그런 단점이면 그냥 길가다가 넘어져서 정신 상태 안 좋아지면 그 상태로 평생 살아야 하고 그러잔아...
+그보단 뭔가를 놓거나, 포기하는 순간 다시는 도전할 수 없게 되는 것에 가까울지 모르겠네요.
+
+대부분의 사람들에게 뭔가를 도전하다가, 포기하는 건 흔하지 않습니까?
+실패하거나, 실수해도 다시 도전할 수 있으니 사람이 발전하는 것이고요.
+근데 뭔가 한 가지를 포기하면 다시는 궁구할 수 없게 되는 단점이라고 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;꺾여버린 무릎&#x27; 정신적 단점에 대한 해석에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../불굴/facts.html">불굴</a>, <a href="../장점/facts.html">장점</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628493331" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628493331</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불괴의 마음 대신 불굴 고르면 살짝 효과가 덜하지만 비슷한 효과를 받을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 당연한 것이다 쵸붕!
+
+애초에 불굴이 불괴의 마음의 하위 장점이고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 마음과 불굴 능력의 효과 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../불굴/facts.html">불굴</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../파츠/facts.html">파츠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628493331" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628493331</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불굴은 잡초 파츠인데스
+
+불굴은 불괴의 마음 파츠가 아닌데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엥......그럴 리가.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불굴과 불괴의 마음의 파츠 관계에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../근면/facts.html">근면</a>, <a href="../블루스타펀/facts.html">블루스타펀</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../잘자요/facts.html">잘자요</a>, <a href="../좋은꿈/facts.html">좋은꿈</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../랑/facts.html">랑</a>, <a href="../루루/facts.html">루루</a>, <a href="../페리/facts.html">페리</a>, <a href="../민물장어/facts.html">민물장어</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../아냐의 응원/facts.html">아냐의 응원</a>, <a href="../에이도스의 입담/facts.html">에이도스의 입담</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../심지/facts.html">심지</a>, <a href="../목적의식/facts.html">목적의식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631745066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631745066</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>중간중간 쉬고, 스트레스도 풀고 해야겠지만
+
+정신 Ex+, 근면, 잘자요와 좋은꿈, 블루스타펀, 아벨/랑/루루 세 미소녀의 치유, 페리같은 눈나와 놀면서 스트레스 풀기, 민물장어, 불괴의 마음, 강철멘탈, 아냐의 응원, 에이도스의 입담까지
+
+강인한 심지, 계속해서 공급되는 연료와 의욕, 명확한 목적의식까지 있으니 가능하지 않으려나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할지는 쵸붕이에게 달렸다!
+
+쵸붕이가 그렇게 생각한다면 아마 그런 것일 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 8서클 달성 가능성에 대한 추가적인 조건과 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650579169" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650579169</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 불괴의 마음이랑...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아....보통은 답이 없으면...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 마음과 강철 멘탈 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../순간의 의지/facts.html">순간의 의지</a>, <a href="../불굴/facts.html">불굴</a>, <a href="../냉정/facts.html">냉정</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../광증/facts.html">광증</a>, <a href="../보름달/facts.html">보름달</a>, <a href="../지휘/facts.html">지휘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_860605925" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_860605925</a></div>
+      <div class="meta-line">날짜: 2026년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 불괴의 마음 + 강철멘탈 + 정신 EX + 순간의 의지 + 불굴 + 냉정 조합이면 보름달 때  광증에 영향을 받아도 냉정한 지휘를 하는 게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 광증은 안 된다는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합으로 광증에 영향을 받지 않고 냉정한 지휘를 하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../순간의 의지/facts.html">순간의 의지</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../성애도/facts.html">성애도</a>, <a href="../음란도/facts.html">음란도</a>, <a href="../강철의 의지/facts.html">강철의 의지</a>, <a href="../충동/facts.html">충동</a>, <a href="../유혹/facts.html">유혹</a>, <a href="../중독/facts.html">중독</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695129169" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695129169</a></div>
+      <div class="meta-line">날짜: 2025년 05월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정신적 장점 순간의 의지가 한번 참아낸 고난과 유혹을 버티기가 쉬워진다는데, 이건 중첩됨?
+
+같은 충동이나 유혹을 여러번 느끼고 버텨내면, 나중에는 큰 충동과 유혹도 더 쉽게 버텨낸다던가
+
+1-2. 중첩된다면 성애도/음란도 S의 성적인 충동도 버텨내고, 나중에는 간단하게 성적인 유혹과 충동을 버텨낼 수 있음?
+
+2. 순간의 의지가 하위장점인 숨특 불괴의 마음이 꺾이지 않는 강철의 의지를 갖게 되는거면, 불괴의 마음이 있으면 성애도와 음란도의 성적인 충동을 더 쉽게 버틸 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 장점의 단계가 아니라, 사람이라면 점점 숙련도가 붙을 테니 그런 것이다.
+1-2. 근데 그렇게 쉬우면 중독에 다들 넘어가진 않겠지!
+
+2. 당연히 더 쉽게 버틸 수 있겠지 쵸붕!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 장점 &#x27;순간의 의지&#x27;의 중첩 여부와 &#x27;불괴의 마음&#x27;과의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../잡초/facts.html">잡초</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../꿈/facts.html">꿈</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../숨특/facts.html">숨특</a>, <a href="../민물장어/facts.html">민물장어</a>, <a href="../멘탈/facts.html">멘탈</a>, <a href="../포기/facts.html">포기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720568241" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720568241</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신적 장점 숨특 조합으로
+
+민물장어+잡초
+
+민물장어+불괴의 마음
+
+어느쪽이 더 조합이 좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자의 경우는 두 개연성의 목표가 같다는 가정 하에, 애초에 포기를 안 하니까 잡초가 의미가 없읍니다.
+후자의 경우도 어차피 포기를 안 하니까 마음이 꺾이지 않는다고 볼 수도 있는데......근데 마음이 꺾여도 계속 하게 되는 게 민물 장어의 꿈이니, 후자는 멘탈적으로 더 좋긴 하겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신적 장점과 숨겨진 특성 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../의지/facts.html">의지</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../강철 멘탈/facts.html">강철 멘탈</a>, <a href="../계승/facts.html">계승</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_724425857" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_724425857</a></div>
+      <div class="meta-line">날짜: 2025년 06월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그냥 쓰는 것도 정신 EX만 가지고는 어려운 일이니 역시 계승되는 의지는 굉장히 어려운 일인가...
+불괴의 마음, 강철멘탈, 잡초 같은 숨겨진 정신적 장점을 마구 찍어야 하는 것이겠지..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음..........계승이라. 그 의지를 계승받기는 아주 어려울진데......자신 있는 걸까 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 계승되는 의지의 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../살아있다는 축복/facts.html">살아있다는 축복</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../진인사대천명/facts.html">진인사대천명</a>, <a href="../단점 극복/facts.html">단점 극복</a>, <a href="../해피엔딩/facts.html">해피엔딩</a>, <a href="../민물장어의 꿈/facts.html">민물장어의 꿈</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../성향/facts.html">성향</a>, <a href="../루츠/facts.html">루츠</a>, <a href="../육체 소실/facts.html">육체 소실</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../매력 EX/facts.html">매력 EX</a>, <a href="../NSFW SCA/facts.html">NSFW SCA</a>, <a href="../성격/facts.html">성격</a>, <a href="../단점/facts.html">단점</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_745402498" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_745402498</a></div>
+      <div class="meta-line">날짜: 2025년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위에서 말한 빌드가 육체적, 정신적 단점 합쳐서 150개 정도에, 숨겨진 개연성 단점은 11개인데요, 극복이랑 약화는, 육체 소실 8개 풀로 땡긴거에만 넣어줬읍니다 당연히 탈피도 없고, 행운도 없어요. 진인사대천명이 모든 단점 극복이 가능하다길래, 그걸로 하려고 하거든요... 
+
+이정도까지 가버리니 불안해서 그런데... 혹시 루츠여도 세계수랑 프나라가 못해먹겠다고 포기해버릴 수도 있을까요? 몸도 정신도 그 둘을 비롯한 엘븐하임이 풀케어 하면서 도와줘야 천천히 개선되겠다 싶을 정도의, 전적으로 세계수 프나라 &#x27;해줘&#x27; 빌드라서... 
+
+일단 정신적 장점도 좀 있긴해요 민물장어의 꿈(무슨일이 있어도 완벽한 해피엔딩을 맞이하겠다), 불괴의 마음, 강철멘탈, 살아있다는 축복 이렇게...
+
+민물장어의 꿈도 그렇고, 모자라지만 착한 친구도 있어서 미친 정병일뿐 선성향이라 할 수 있는데... 매력 EX도 있는데... NSFW SCA(감도 16배)로 꽤 암타도 했는데...
+
+어떻게 안될까요?!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>와 쩐다. 그건 쵸붕이 성격이 어떠냐에 따라 다릅니다. 쵸붕이가 최대한 노력하는 게 보인다면 세계수는 열심히 도와줄 겁니다. 프나라는 군말 없이 세계수의 뜻에 따를 테고.........그게 안 되는 싹이 무른 쵸부이라면 힘든 길이 될 수도 있습니다만.......성격이 엥간히 파탄난 게 아니면 드랍하진 않을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 극단적인 단점을 가진 빌드에 대한 세계수와 프나라의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../민물장어/facts.html">민물장어</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_753613034" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_753613034</a></div>
+      <div class="meta-line">날짜: 2025년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신 Ex는 목표만 있으면 영겁의 시간도 버텨낼 수 있는 정도라 했는데
+
+그럼 민물장어에 정신 Ex면, 굳이 불괴의 마음까지는 안찍어도 됨?
+
+아니면 있으면 그래도 쓸만함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음........시간보다 더 괴로운 무언가가 존재하는 법 아니겠읍니까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민물장어 빌드에서 정신 Ex 능력과 불괴의 마음 스킬의 효율성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../절망/facts.html">절망</a>, <a href="../포기/facts.html">포기</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_757534943" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_757534943</a></div>
+      <div class="meta-line">날짜: 2025년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화는 절망을 딛고 일어섰을 때 발생하는거고
+
+불괴의 마음을 절대 꺾이지 않는건데
+
+그럼 꺾이고 다시 일어날 때 발생하는 승화와 꺾이지 않는 불괴는 역시너지?
+
+아니면 불괴는 포기하지 않는거지 절망하지 않는건 아니라, 오히려 절망에도 포기하지 않는거라 승화에 큰 도움이 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐 꼭 그런 것만은 아니니까 역시너지.....라고 보긴 힘들지도? 뭐 일반적으로 그렇게 볼 필요는 없습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화와 불괴의 마음의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../잡초/facts.html">잡초</a>, <a href="../불행한 영웅/facts.html">불행한 영웅</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../계승되는 의지/facts.html">계승되는 의지</a>, <a href="../낡고 헤진 철검/facts.html">낡고 헤진 철검</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../민물장어의 꿈/facts.html">민물장어의 꿈</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../모자라지만 착한 친구/facts.html">모자라지만 착한 친구</a>, <a href="../순수(선행)/facts.html">순수(선행)</a>, <a href="../황금기 시대의 용사/facts.html">황금기 시대의 용사</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770215115" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770215115</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 민물장어의 꿈 + 강철멘탈 + 잡초 + 모자라지만 착한 친구 + 순수(선행) + 불행한 영웅 + 불괴의 마음 + 계승되는 의지로 황금기 시대의 용사의 의지를 이어받으면 낡고 헤진 철검의 진짜 힘을 이끌어내는데 도움이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>도움이야 물론됩니다. 하기에 따라 결정적인 뭔가로 바꿀 수 있을지도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합이 아이템 성능에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../불굴/facts.html">불굴</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../민물 장어의 꿈/facts.html">민물 장어의 꿈</a>, <a href="../파츠/facts.html">파츠</a>, <a href="../능력/facts.html">능력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559033266" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559033266</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불굴, 불괴의 마음, 민물 장어의 꿈 파츠를 종합하면 진짜 죽더라도 포기하지 않겠네요 불굴에 대해 좀 더 알아갑니다 ㄱㅅㄱㅅ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230404sac/93c481f2bff8874ee424947846ed2046d0540bd59ba5728d7dd888007bb1f7f7.png?expires=1777597200&amp;key=izSUKVTRl5DN-_YQMXRj7g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불굴, 불괴의 마음, 민물 장어의 꿈에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../제육감/facts.html">제육감</a>, <a href="../수호자/facts.html">수호자</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../잡초/facts.html">잡초</a>, <a href="../이상향/facts.html">이상향</a>, <a href="../제약/facts.html">제약</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../마음/facts.html">마음</a>, <a href="../정신적 요소/facts.html">정신적 요소</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../불사성/facts.html">불사성</a>, <a href="../제생력/facts.html">제생력</a>, <a href="../패널티/facts.html">패널티</a>, <a href="../연재/facts.html">연재</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../원작자 설정/facts.html">원작자 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559217429" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559217429</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>똑똑똑. &#x27;내 세계에서는 된다&#x27;를 허용하는건 알지만, 그래도 원작자 설정을 존중하고 싶어 왔습니다.
+
+초월기가 여러가지 효과를 가지는게 어디까지 허용될지 모르겠어서...
+
+제가 생각하고 있는 초월기는 설명하자면 &#x27;마음을 실현하는&#x27; 초월기입니다.
+
+즉.. &#x27;가진 능력을 특정한 정신적인 요소에 맞추어 강화한다&#x27;는 효과 정도겠네요.
+
+제육감을 예시로 들면, 그것을 &#x27;수호자&#x27;를 통해 강화해서 자신이 지키고자 하는 대상의 위치를 찾을 필요도 없이 훤히 알고 또한 누가 당장 공격당하고 위험한지 등을 모조리 알게 되는 것이죠.
+
+이것 이외에도 &#x27;불괴의 마음&#x27; &#x27;잡초&#x27; &#x27;이상향&#x27; 등등등 정신적 장점을 모조리 스깐 후에 &#x27;언데드로서의 불사성&#x27; &#x27;제생력&#x27; 등등을 스까서 무언가를 지키고자 하는 동안에는 일격에 소멸하지 않는 이상 절대 쓰러지지 않는다던가.... 이런 효과가 그 마음을 갖고 있는 동안에는 계속 지속되는 겁니다.
+
+...솔직히 하나만 하는게 쵸작자의 의도 같은데 으음... 어떤가요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순한 빌드가 아닌 연재라면, 개연성이 허락하는 한에서는 문제가 없다고 봅니다.
+
+연재를 하시는 순간부터 작가는 본인이시니깐요! 다만 그에 맞는 패널티나, 제약만 충분하다면 좋을 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기의 효과 범위에 대한 질문입니다. 질문자가 &#x27;마음을 실현하는&#x27; 초월기를 구체적인 예시와 함께 설명하며, 여러 효과를 겹쳐 사용하는 것이 가능한지 문의하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../의지/facts.html">의지</a>, <a href="../거울조각/facts.html">거울조각</a>, <a href="../민물장어의 꿈/facts.html">민물장어의 꿈</a>, <a href="../운명/facts.html">운명</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_559924509" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_559924509</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 거울조각 파편이 정신 EX에 최후에 전투 그쯤에서 시도해 볼만한거라 하셨는데 그 어떤 경우에도 포기하지 않게 된다는 불괴의 마음, 민물장어의 꿈을 지닌채 거울조각을 쓰면 어떻게 되나요? 거울조각이 이 불괴의 마음 민물장어의 꿈 조차 넘어서는 마음이 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네. 순간의 상황과 의지가 더 중요합니다.
+
+상당히 모호한 개념이고 제가 잘 언급하지도 않았습니다만,
+운명급이 되려면 운명을 움켜줘어야 해요. 
+
+운명은 파도 같은 거라서, 의지만 있다고 잡을 수 있는 게 아니거든요. 다 때가 있는 법이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 거울조각 파편과 정신 EX 초능력의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../무아지경/facts.html">무아지경</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../육체 수련/facts.html">육체 수련</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../정공/facts.html">정공</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../흩날려감/facts.html">흩날려감</a>, <a href="../떠내려감/facts.html">떠내려감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561493504" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561493504</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러나 무공 같이 육체를 사용하는 이능들은 무아지경이나 불괴의 마음 같은게 도움이 많이 될까요?
+
+프루에늄은 어떤 무공을 익혔나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무래도 수양의 영향이 큰만큼 꽤나 도움이 되죠.....
+
+프루에늄은 정공을 익혔습니다. 주로 쓰는 깨달음은 &#x27;흩날려감&#x27;과 &#x27;떠내려감&#x27;에 대한 것!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../꺽여버린 무릎/facts.html">꺽여버린 무릎</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562714735" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562714735</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 [불괴의 마음]은 [꺽여버린 무릎]보다 강한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 불괴의 마음이 있다면 일단 안 꺾일 테니까 의미 없는 단점이 되죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 마음과 꺽여버린 무릎의 효과 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a>, <a href="../비교/facts.html">비교</a>, <a href="../조건/facts.html">조건</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562715324" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562715324</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.숨겨진 개연성에서 내용이 비슷한 장/단점은 어떻게 비교해야 할까요? 예시로 강철멘탈이랑 불괴의 마음은 자체적인 설명만으로는 불괴의 마음이 압도적으로 좋아보이지만 필요한 조건 장점들을 보면 불괴의 마음에 포함된 작은 장점들이 애매하거나 쓸모없는 게 많아보이는데요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 내용이 비슷한 장/단점을 비교한다는 게 어떤 맥락인가요.....?
+음. 그냥 상황이나 빌드에 따라서 가치가 달라진다고 봐야 하는 게 아닌가 싶습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 장/단점 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../강철 멘탈/facts.html">강철 멘탈</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../능력 융합/facts.html">능력 융합</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../컨셉/facts.html">컨셉</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562715324" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562715324</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2 숨겨진 개연성 자체의 설명과 하위 장점 설명의 총합 중 어느 게 중요한가의 문제입니다. 강철멘탈이나 불괴의 마음이나 의지를 강하게 한다는 점은 비슷한데, 강철멘탈은 단순히 의지력이 강해진다는 인상이고 불괴는 어떠한 의지 자체가 절대적으로 꺽이지 않는다는 느낌이라...근데 하위 장점들 보면 강철멘탈은 전부 유용한 장점인데 불괴 쪽은 좀 애매하고 추상적인 느낌이어서요. 물론 빌드나 컨셉에 따라서는 &#x27;절대 꺽이지 않는 의지&#x27;라는 게 오히려 단점일 수도 있지만요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아하..........강철 멘탈은 모든 종류의 정신력이 +되고(초능력 아님), 불괴의 마음은 굴하지 않게 되는 것입니다.
+숨겨진 개연성의 판정은 &#x27;기본적으로&#x27; 원래의 장점에 더불어 이가 융합된 새로운 능력이 생기는 겁니다! 그냥 상위 능력이 하나 생기는 거죠. 그러니 그냥 빌드에 맞게 고르고 선택하시면 될듯....? 솔직히 불괴까지는 웬만해서는 필요 없을 테니깐요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 장점 비교에 대한 후속 질문입니다. 강철멘탈과 불괴의 마음의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../살아있다는 축복/facts.html">살아있다는 축복</a>, <a href="../민물장어의 꿈/facts.html">민물장어의 꿈</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../정신적 수양/facts.html">정신적 수양</a>, <a href="../초월 성장/facts.html">초월 성장</a>, <a href="../무공/facts.html">무공</a>, <a href="../이능/facts.html">이능</a>, <a href="../강철멘탈/facts.html">강철멘탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563364275" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563364275</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 민물장어의 꿈 - 우주 최강자 되서 자유롭게 살기(only 무공 이능 보유), 탈피, 정신 EX+, 초월 성장 - 정신에 2번, 종족 제로, 불괴의 마음, 강철멘탈, 살아있다는 축복 정도 되면 정신 단점 많아서 지랄 맞아도 열심히 정신적 수양하고 극복하며 살 수 있을까요?(구체적으로 몇개인지는 쵸작자님이 빌드 고착화나 반드시 이러하다, 라고 말하는 건 싫어하시는 거 같아서 그냥 정신적 단점 많이라고 적었어여.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 민물장어의 꿈 박혀 있어면 충분히 가능할 수 있을 것 같습니다! 다만 그 과정이 힘들고, 매우 고될 수 있음.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민물장어의 꿈 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../강철 멘탈/facts.html">강철 멘탈</a>, <a href="../정신/facts.html">정신</a>, <a href="../제육감/facts.html">제육감</a>, <a href="../혼신의 일격/facts.html">혼신의 일격</a>, <a href="../종잡을 수 없는 존재/facts.html">종잡을 수 없는 존재</a>, <a href="../공기/facts.html">공기</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../초월/facts.html">초월</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이능/facts.html">이능</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../숨겨진 요소/facts.html">숨겨진 요소</a>, <a href="../암살자/facts.html">암살자</a>, <a href="../재능/facts.html">재능</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566237838" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566237838</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월자들의 강함을 논할 때 이능을 기준으로 하는 경우가 많아서 알기 어려운데, 개연성+숨겨진 요소의 장점을 다수 가지는 경우가 어느정도로 희귀하며, 유용한가요. 예시로 
+불괴의 마음(흔들리지 않는, 불식, 순간의 의지, 어린 시절의 나)+강철멘탈(용기, 희망, 인내, 근면)+정신+(몰입력, 열정, 흔들리지 않는, 두뇌파)인 초능력자나 
+제육감(직감, 목덜미에 닿은 낫, 가짜 직감)+혼신의 일격(강타, 초강격, 각성)+종잡을수 없는 존재(심리전투, 이건 예상 못 했지?)+공기(침묵, 전투력 측정 불가, 기척 죽이기, 존재감 없음)인 암살자라던가. 
+아무래도 이능 탭의 것들은 초월 미만은 기술로서 노력하면 익힐 수 있을 것 같은데 이쪽 것들은 나중에 익히기 어려운 재능의 영역으로 보이는 게 많아서 욕심이 넘칩니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아주 아주요. 감각 EX 제육감이라면 이것만으로도 큰 도움을 받을 수 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 강함과 이능의 희귀성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../강철 멘탈/facts.html">강철 멘탈</a>, <a href="../승화/facts.html">승화</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../멘탈/facts.html">멘탈</a>, <a href="../포기/facts.html">포기</a>, <a href="../마음/facts.html">마음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569412888" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569412888</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 불괴의 마음+강철 멘탈 정도면 승화 발동이 거의 불가능 할 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 열려 있습니다. 그거라도 뭐......진짜 포기하고 싶은데 포기할 수 없으니 멘탈이 나갈 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화 발동 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../승화/facts.html">승화</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../강철 멘탈/facts.html">강철 멘탈</a>, <a href="../정신적 숨겨진 개연성/facts.html">정신적 숨겨진 개연성</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../개연성 충족/facts.html">개연성 충족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569412888" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569412888</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 서술 개변으로도 인위적인 승화 격발이 불가능하다면 불괴의 마음이나 강철 멘탈같은 정신적 숨겨진 개연성이나 장점들을 일시적으로 무효화 하거나 정신적으로 &quot;신체적, 정신적으로 큰 위기에 처했다&quot; 라는 서술 개변으로 승화 개연성 충족하는식은 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 오히려 이게 힘들 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술 개변을 통한 승화 격발의 다른 방법(정신적 개연성 무효화)에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../불괴의마음/facts.html">불괴의마음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혼원일기공을 쓰려면 정신이 몇정도 되야하나요? 정신 A 불괴의마음 정도면 안정적으로 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그건 안정을 논할 수 있는 단계는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;혼원일기공&#x27; 사용을 위한 필요 정신력 스탯에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../민물장어/facts.html">민물장어</a>, <a href="../불괴의마음/facts.html">불괴의마음</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../성실/facts.html">성실</a>, <a href="../호감/facts.html">호감</a>, <a href="../인간관계/facts.html">인간관계</a>, <a href="../능력/facts.html">능력</a>, <a href="../마음가짐/facts.html">마음가짐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631763528" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631763528</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>민물장어/불괴의마음/강철멘탈 조합으로 하루를 1년처럼 노력하는 작가는 증오같은 싸패만 아니면 누구든 호감을 사겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 성실한 사람을 싫어하기는 쉽지 않죠. 그게 호감을 사는 거랑은 결이 많이 다르지만........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민물장어/불괴의마음/강철멘탈 조합으로 하루를 1년처럼 노력하는 작가에 대한 호감도 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../압탈/facts.html">압탈</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../불괴의마음/facts.html">불괴의마음</a>, <a href="../정신공격/facts.html">정신공격</a>, <a href="../타임리밋 레이드/facts.html">타임리밋 레이드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637989181" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637989181</a></div>
+      <div class="meta-line">날짜: 2025년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>꽃무덤 상대할 때 압탈로 강철멘탈이나 불괴의마음 강화하면 처음 정신공격 버티고 3분 타임리밋 레이드 시작하는데 도움됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤과의 전투에서 압탈 스킬을 사용한 정신 저항 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

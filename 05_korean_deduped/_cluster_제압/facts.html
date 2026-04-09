@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">제압  ·  무력 제압</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../길치/facts.html">길치</a>, <a href="../제압/facts.html">제압</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../간첩/facts.html">간첩</a>, <a href="../훈련생/facts.html">훈련생</a>, <a href="../불구/facts.html">불구</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573323462" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573323462</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>길치단점이랑 섞이면 조지겠네
+
+단점 수정해야지...
+
+
+그리고 병/신을 만든다는건
+
+죽인다는게 아니라 안죽는선에서 제압한다는 소리였어
+
+
+하지만 상관없을정도로 이미 심각한상태였구나!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>???: 저놈이다! 저놈이 흑마탑의 간첩이다! 감히 우리 훈련생들을 불구로 만들다니!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸붕이의 단점과 제압 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../제압/facts.html">제압</a>, <a href="../악연/facts.html">악연</a>, <a href="../조건부 이벤트/facts.html">조건부 이벤트</a>, <a href="../악인/facts.html">악인</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../성격/facts.html">성격</a>, <a href="../쵸붕베기/facts.html">쵸붕베기</a>, <a href="../조건 발동/facts.html">조건 발동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=6#c_579000009" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=6#c_579000009</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 악연 이벤트의 만약 네가 악인이라면 같은 몇몇 조건부식의 이벤트는 조건 불충족시 발동하지 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇습니다! 약간 차이가 있는데, &#x27;네가 악인이라면&#x27;과 이와 같은 &#x27;네가~~~라면&#x27;은 조건을 충족 시 발동. 악연은 조건 없이 무조건 발동입니다. 
+그러니까 아일란 악연을 선택했을 때 아일란 앞에서 큰 죄를 저지르는 건 맞는데, 성격에 따라서 아일란이 쵸붕이를 그냥 제압한 후 죗값만 치르게 할 수도 있고, 악인이라 판단해서 쵸붕베기를 할 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악연 이벤트와 조건부 이벤트 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../제압/facts.html">제압</a>, <a href="../처형/facts.html">처형</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587082521" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587082521</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.민첩이 EX여도 오러 같은 곳에 있는 제압이 없다면 상대를 처형으로 죽이지 않고 제압할 수는 없을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 흠. 아뇨! 할 수는 있죠. 그치만 제압이 있으면 그보다 훨씬 낮은 스탯과 실력으로도 할 수 있는 것.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 스탯과 제압 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../처형/facts.html">처형</a>, <a href="../제압/facts.html">제압</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601017066" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601017066</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. &#x27;처형&#x27; 옵션의 제압은 &#x27;처형&#x27; 가능한 대상일 경우 죽이지 않고 제압하는 것도 가능하다 로 보면 되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럼요. 그 말입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기와 처형 옵션에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../제압/facts.html">제압</a>, <a href="../샷건/facts.html">샷건</a>, <a href="../다리/facts.html">다리</a>, <a href="../무기/facts.html">무기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601046173" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601046173</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 다리 몽둥이에 샷건 쏴서 제압하려 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20231107sac/4fc0391c453af43d167decfa210a52667f41abf8a0e2e6e2bae6ea73824e6994.png?expires=1777597200&amp;key=0R9HVwnNztXm8kIw8OQv5w</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../제압/facts.html">제압</a>, <a href="../다리/facts.html">다리</a>, <a href="../샷건/facts.html">샷건</a>, <a href="../무기/facts.html">무기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601046173" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601046173</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어.... 다리 몽둥이에 샷것 쏴서 제압하려 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20231107sac/4fc0391c453af43d167decfa210a52667f41abf8a0e2e6e2bae6ea73824e6994.png?expires=1777597200&amp;key=0R9HVwnNztXm8kIw8OQv5w</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../제압/facts.html">제압</a>, <a href="../수액/facts.html">수액</a>, <a href="../지구력 증진/facts.html">지구력 증진</a>, <a href="../집중력 상승/facts.html">집중력 상승</a>, <a href="../체력 상승/facts.html">체력 상승</a>, <a href="../정력증진/facts.html">정력증진</a>, <a href="../언데드 닌자/facts.html">언데드 닌자</a>, <a href="../스프레이/facts.html">스프레이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607766295" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607766295</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 ???:수액을 하루에 이만큼만 먹으면 지구력 증진! 집중력 상승! 체력 상승! 정력증진! ......(탈모제외)
+???:이런, 산책을 하던중 갑자기 언데드 닌자가 나타나 사람들을 죽이고 있다구요? 그럴땐 수액을 사용해보세요! 단순히 스프레이로 뿌리는것 만으로 충분히 제압될겁니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어 근데 다 맞는 말이잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 수액의 효능에 대한 과장된 광고와 그에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../제압/facts.html">제압</a>, <a href="../정신방벽/facts.html">정신방벽</a>, <a href="../정보/facts.html">정보</a>, <a href="../무력/facts.html">무력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616891787" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616891787</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>널 보겠다, 이거는 무력으로 제압하고, 정신방벽이 Ex가 아니라면 볼 수 있는 정보에 제한같은거 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 제한?은 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;널 보겠다&#x27; 능력의 정보 획득 제한에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../제압/facts.html">제압</a>, <a href="../처형/facts.html">처형</a>, <a href="../능력/facts.html">능력</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../구속 마법/facts.html">구속 마법</a>, <a href="../수정됨 1/facts.html">수정됨 1</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631614896" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631614896</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 신체적 장점 - 처형의 &#x27;제압 능력이 있다면&#x27;은 따로 제압용 능력이 있어야 한다는 건가요, 제압 가능한(약한) 상대라면 죽이지 않고 끝낼 수 있다는 말인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 제압을 할 수 있는 능력이 있다면 바로 제압이 가능합니다. 그러니까 제압용 기술이나 이능이 아니라, 상대를 제압할 &#x27;수도&#x27; 있는 능력. 예를 들어 강한 힘이나, 염동력, 구속 마법 등등등......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 처형의 &#x27;제압 능력&#x27;에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../생명의 순환/facts.html">생명의 순환</a>, <a href="../제압/facts.html">제압</a>, <a href="../자살 시도/facts.html">자살 시도</a>, <a href="../치료/facts.html">치료</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635659639" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635659639</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-2. 아무래도 증오의 자실시도를 제압/치료할 1번과 2번 상태/스펙과 생명의 순환과 자살 시도를 읽을 감지+감각EX+민첩EX가 있어도 증오가 각잡고 자살하려 한다면 막는건 무리겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......아뇨? 아예 아무 것도 못 하게 한다면야 막을 수 있죠. 중요한 건 어떻게 그렇게 만들 수 있냐?랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(5-1)에 대한 후속 질문입니다. 증오의 자살 시도에 대한 막을 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../처형/facts.html">처형</a>, <a href="../이능 통제 이상/facts.html">이능 통제 이상</a>, <a href="../제압/facts.html">제압</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능폭주/facts.html">이능폭주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639389532" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639389532</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 처형의 무조건 제압 판정을 이용해 이능폭주 단점을 우회할 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이능 통제 이상 상태에서 이능은 그냥 강력하게만 나가는 게 아닙니다. 
+아예 발동되지 않을 수도 있는 거고, 반대로 약간만 힘을 줘도 미쳐날뛸 수도 있는 것. 
+다만 처형으로 우회하는 건 올바른 접근법입니다. 딱히 약화로 복잡하게 나눌 필요는 없죠.
+그냥 가능합니다. 처형이 한 번만 공격하면 숨이 끊어질 상대나, 한 번의 공격으로 제압할 수 있는 상대에게만 발동한다는 걸 유의한다면 오케이.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../슬라임/facts.html">슬라임</a>, <a href="../제압/facts.html">제압</a>, <a href="../플라스크/facts.html">플라스크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651729084" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651729084</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 윽 징그러워 핫하 주거라!
+하고 대략 제압해서 플라스크에 넣고 뭔지 알아내볼듯......</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 윽 징그러워 핫하 주거라!
+하고 대략 제압해서 플라스크에 넣고 뭔지 알아내볼듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 특정 대상에 대한 행동 계획을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../제압/facts.html">제압</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../대화/facts.html">대화</a>, <a href="../시민/facts.html">시민</a>, <a href="../피해/facts.html">피해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838733335" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838733335</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.1 위와같은경우 아일란은 제압부터함? 아니면 대화로 진정시키는거부터함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아황은 대화를 하다가 진짜 안 들어먹네 싶다던지, 또는 그 과정에서 시민에게 피해를 주면 제압합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 대처 방식에 대한 질문입니다. 앞선 질문(3)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../제압/facts.html">제압</a>, <a href="../지배/facts.html">지배</a>, <a href="../무력/facts.html">무력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_873221145" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_873221145</a></div>
+      <div class="meta-line">날짜: 2026년 03월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>반 죽여놓고 해야하나... 
+
+민첩이 어마어마하게 높으면 해결될 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 민첩의 문제는 아닙니다. 일단 무력으로 제압하면 지배할 순 있을 테니, 이때 지배하는 데에 드는 부담이 민첩의 문제죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술로 상대를 지배하기 위한 전제 조건과 민첩 능력치의 관련성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../제압/facts.html">제압</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../일루젼/facts.html">일루젼</a>, <a href="../마법/facts.html">마법</a>, <a href="../격통/facts.html">격통</a>, <a href="../타격감/facts.html">타격감</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693807472" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693807472</a></div>
+      <div class="meta-line">날짜: 2025년 04월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 빛마법에 허공에 촉감을 만들어내는것도 있는데
+
+그럼 최상급 일루젼은 실체화시키지 않은 환상으로도 격통이나 타격감을 느끼게 할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제압한 적이라면 일부? 가능할지도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 최상급 일루전의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../제압/facts.html">제압</a>, <a href="../이경우/facts.html">이경우</a>, <a href="../접촉/facts.html">접촉</a>, <a href="../마력장/facts.html">마력장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765101142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765101142</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이경우, 마력장 뚫거나 빈사상태인것은 당연한 조건이지요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 완전하게 사용하려면 제압한 상태가 전제긴 합니다. 하지만 접촉한 상태라면 효율은 많이 낮아져도 가능할 수 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생명력 흡수 시 필요한 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../신비 처형 프로토콜/facts.html">신비 처형 프로토콜</a>, <a href="../나노 기술/facts.html">나노 기술</a>, <a href="../하이브 마인드/facts.html">하이브 마인드</a>, <a href="../제압/facts.html">제압</a>, <a href="../무력화/facts.html">무력화</a>, <a href="../신비거부/facts.html">신비거부</a>, <a href="../파멸조교 기계/facts.html">파멸조교 기계</a>, <a href="../AI비서/facts.html">AI비서</a>, <a href="../이능 사용자/facts.html">이능 사용자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558981300" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558981300</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오토마톤으로 신비거부, 신비 처형 프로토콜, 파멸조교 기계, AI비서, 나노 기술, 하이브 마인드를 활용해서 파멸조교 기계를 유사 안드로이드로 만들어서 제압 상태가 된 증오 같은 이능 사용자를 가두어 무력화 할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 될 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파멸조교 기계를 활용한 이능 사용자 제압 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../제압/facts.html">제압</a>, <a href="../TS물약/facts.html">TS물약</a>, <a href="../크슈아/facts.html">크슈아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564805664" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564805664</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그정도면 충분함 제압한 증오 앞에서 저 얼굴로 웃음을 지으며 TS물약을...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭣......?
+
+크슈아 눈나....ㄷㄷ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: TS물약에 대한 언급에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../혐오/facts.html">혐오</a>, <a href="../제압/facts.html">제압</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../고문/facts.html">고문</a>, <a href="../살해/facts.html">살해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565111002" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565111002</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란이랑 증오가 서로 극혐하는 건 지금 당장 존재를 없애버리고 싶은 종류의 혐오인가요, 상대를 고통스럽게 하고 싶은 종류의 혐오인가요? 아일란은 성격상 안 그럴 거 같은데 만약 증오가 아일란을 제압한다면 그냥 바로 죽일까요, 최대한 고문하다가 죽일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1번입니다. 둘 다 그냥 빨리 치우려고 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../영식/facts.html">영식</a>, <a href="../제압/facts.html">제압</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../동의/facts.html">동의</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571008870" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571008870</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 그림자 비술의 영식으로 영혼을 먹일 수 있는 기준은 무엇인가요? 유령처럼 제압하거나 동의를 받아내기?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>동의.....도 되지만 해줄 사람이 없을 것 같고, 제압하면 땡이죠 뭐. 제압부터가 이미 죽일 능력이 있다는 건데.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술의 영식으로 영혼을 먹이는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../배틀 퍽/facts.html">배틀 퍽</a>, <a href="../아타락시아/facts.html">아타락시아</a>, <a href="../최면/facts.html">최면</a>, <a href="../증오/facts.html">증오</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../상식/facts.html">상식</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../정신 조작/facts.html">정신 조작</a>, <a href="../무력 제압/facts.html">무력 제압</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579526642" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579526642</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자들한테 배틀 퍽으로 아타락시아 먹이고 여러번 이겨서 정신력 깎은 다음에 상식으로 최면 걸 수 있음? 가능하다면 이런 방법으로 증오나 아일란 잡았을 때 아냐가 어떻게 반응할까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이론상 가능합니다만, 저걸 하려면 일단 무력으로 제압해야 하겠죠? 저게 아니라도 그냥 이길 수 있는 힘을 가졌다는 것.....의미가 약간 퇴색됩니다. 또한 말씀하신 콤보 자체는 가능할 수 있는데, 상식은 정신력이 회복될 때 흐려지며 서서히 풀리게 될 테니 유의하세요!
+
+아냐는 아예 안 볼 겁니다........그냥 언급 자체를 안 할 것.........얘기 꺼내면 부끄러워 죽으려고 하면서 바락바락 화를 낼 것 같네요.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자에게 배틀 퍽과 상식 최면을 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../배틀 퍽/facts.html">배틀 퍽</a>, <a href="../무력 제압/facts.html">무력 제압</a>, <a href="../영역전개/facts.html">영역전개</a>, <a href="../관계/facts.html">관계</a>, <a href="../옷 벗기/facts.html">옷 벗기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579526642" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579526642</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>배틀 퍽은 무력으로 제압 된 상대한테만 사용 할 수 있구나 영역전개 처럼 만자마자 쓸 수 있는 줄 알았는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그건 이상하잔아...! 그런 관계를 하려면 죽이겠다고 칼질해대는 사람에게 냅다 하기는 좀.......옷 벗다가 목이 잘리지 않을까......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 배틀 퍽 사용 조건에 대한 질문입니다. 앞선 답변에서 배틀 퍽 사용에 무력이 필요하다는 내용이 언급되었습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">조건  ·  조건부</div>
+<div class="total">총 QnA 수: 25</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../하렘/facts.html">하렘</a>, <a href="../명령/facts.html">명령</a>, <a href="../노예/facts.html">노예</a>, <a href="../감정적 교류/facts.html">감정적 교류</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586367735" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586367735</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.&#x27;성적인 요구를 무엇이든 들어줄 수 있어야 한다&#x27;를 조건으로 하는데,감정적 교류 없이 명령을 따르기만 해도 달성 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 어려울 것 같습니다! 노예 만들기가 아니라 하렘 만들기인 이유가 있는 법.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하렘 구성원의 &#x27;성적인 요구&#x27; 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../조건/facts.html">조건</a>, <a href="../애정/facts.html">애정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589436042" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589436042</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 그건 똑같이 적용되는 걸로 하죠! 아냐를 진심으로, 한 티의 의심도 없이 사랑하신다면 오케이.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다면 그건 똑같이 적용되는 걸로 하죠! 아냐를 진심으로, 한 티의 의심도 없이 사랑하신다면 오케이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 얼어붙는 마음 능력에 대한 예외 적용 조건을 제시하는 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../순애/facts.html">순애</a>, <a href="../미션/facts.html">미션</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../짝사랑/facts.html">짝사랑</a>, <a href="../관계/facts.html">관계</a>, <a href="../조건/facts.html">조건</a>, <a href="../시간 제한/facts.html">시간 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589783330" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589783330</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 순애 미션은 서로사랑해야 하나요? 짝사랑이면 
+2년안에 상대 반하게하고 해야하는건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 사랑해야죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;순애&#x27; 미션의 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../판정/facts.html">판정</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601017066" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601017066</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월기는 충분한 제약과 초월기에 걸맞는 조건을 가지고 있다면 자신의 능력치를 뛰어넘은 공격도 가능한가요?
+누적된 피해를 돌려주는 초월기를 만들었다면 최대 위력이 내구를 따라갈텐데 힘 &lt; 내구 이더라도 최대 위력을 낼 수 있는지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 초월기 판정에 대한 설정글이 있는데, 제 닉 검색하셔서 찾아보면 조금 더 자세히 나올 것.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기와 처형 옵션에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../대결/facts.html">대결</a>, <a href="../신체적 장점/facts.html">신체적 장점</a>, <a href="../3초/facts.html">3초</a>, <a href="../조건/facts.html">조건</a>, <a href="../발동 가능/facts.html">발동 가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신체적 장점 &#x27;대결&#x27;은 &#x27;3초 이상 접촉한 한 명의 상대를 지정해. 지정된 상대는 너와의 싸움에서 도망갈 수 없어.&#x27; 라고 되어있는데 3초 조건을 만족한 경우 그 전투 동안만 가능할까? 아니면 조건만 만족시켰다면 언제든 발동가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 장점 &#x27;대결&#x27;의 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../조건/facts.html">조건</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629897094" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629897094</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. 조건이나 단점을 부여하는 것으로 오러 어빌리티를 강화하는 것이 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 안 됩니다. 그게 되면 밑도 끝도 없어짐.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 강화 시 조건 부여 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../심판의 쐐기/facts.html">심판의 쐐기</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../악인/facts.html">악인</a>, <a href="../종교/facts.html">종교</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651205361" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651205361</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 심판의 쐐기의 조건이 &#x27;종교의 교리와 어긋나는 악인일것&#x27; 이라는데  악인, 즉 사람이어야 하니까 괴이에게는 발동 불가인가요, 아니면 그냥 표현만 저런거고 괴이에게도 사용가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 괴이한테도 괜찮습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심판의 쐐기 사용 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../남극/facts.html">남극</a>, <a href="../레이드/facts.html">레이드</a>, <a href="../조건/facts.html">조건</a>, <a href="../생존/facts.html">생존</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787086790" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787086790</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>눈치콘이 달린거 보니 남극이 레이드 조건에 뭐가 안맞나 보구나!
+
+다 살아있어야 하는거군</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230804sac/7baf0c962b56c1d5ed925caacaa3c7434919aca2742c15694bcc83da7d887fe1.png?expires=1777597200&amp;key=TdXtiJaoB3GN9rFCEh0ImQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 레이드에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../성적 미션/facts.html">성적 미션</a>, <a href="../난교/facts.html">난교</a>, <a href="../1000명/facts.html">1000명</a>, <a href="../북극/facts.html">북극</a>, <a href="../조건/facts.html">조건</a>, <a href="../가능/facts.html">가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802381657" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802381657</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 운동장에 1000명 정도 모아놓고 난교하면 성적미션의 박아주세요랑 북극이 녹을 때까지 한 방에 성공입니까..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 엄....조건을 충족시킨다면 가능하지.........모양새는 영....영이지만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 성적 미션의 성공 조건과 관련된 질문입니다. 매우 구체적인 상황을 가정하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../전투력/facts.html">전투력</a>, <a href="../스펙/facts.html">스펙</a>, <a href="../전투경험/facts.html">전투경험</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803659409" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803659409</a></div>
+      <div class="meta-line">날짜: 2025년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 증오랑 아일란은 1800, 1900이지만, 전투경험과 막대한 창조력 선택지로 실 전투력은 2400이래서
+
+작가도 2400 정도면 전투경험 없이 스펙만으로 대등하게 싸울 수 있을까 싶어서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그치만 조건이 동일 전투력이잔니...그럼 같은 거십니다. 이건 굉장히 추상적이고 종합적인 척도니깐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문 2에 대한 후속 질문입니다. 구체적인 수치(1800, 1900, 2400)가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../성법/facts.html">성법</a>, <a href="../작가 특전/facts.html">작가 특전</a>, <a href="../능력/facts.html">능력</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_679916335" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_679916335</a></div>
+      <div class="meta-line">날짜: 2025년 04월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사용 말고 성장 이야기 중이잖아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위 질문 첫째줄에
+
+성법은 신을 믿는 것을 조건으로 발동하는 능력인데, 작가는 특전으로 조건을 씹고 발동가능한 거잖아요?
+
+라고 되어있길래
+
+작가 특전으로 씹고 발동 못한다는 뜻이었음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 사용과 성장 중 어느 것에 대한 질문인지 уточняется. 앞선 질문은 작가의 특전으로 성법을 사용하는 것에 대한 것이었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../남극이/facts.html">남극이</a>, <a href="../차원추방/facts.html">차원추방</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../케스팅 스킵/facts.html">케스팅 스킵</a>, <a href="../마법연계/facts.html">마법연계</a>, <a href="../즉사/facts.html">즉사</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711277733" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711277733</a></div>
+      <div class="meta-line">날짜: 2025년 06월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4 제가 여태까지 아주 큰 착각을 했던 게, 여기 챈에서 비현현 막 접했을 때 누가 남극이는 차원추방 + 서술개변 케스팅 스킵 딸깍으로 즉사 가능하다길래
+
+남극이 얘 별 거 없노 ㅋㅋㅋ
+
+라고 생각했는데 역시나 해당 qna를 직접 보니까 되게 조건이 빡세더라구요. 애초에 마법연계에 서술개변 자체를 쓰고 1분을 버티란 조건이었고...
+
+그럼 그냥 단순 차원추방+서술개변 케스팅 스킵을 쓰면 남극이한테 어떻게 적용될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 눈치...낙관적으론 보지 않는 게 좋을걸.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극이에 대한 차원추방+서술개변 케스팅 스킵의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../가능성/facts.html">가능성</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746796778" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746796778</a></div>
+      <div class="meta-line">날짜: 2025년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>딱히 안된다고는 안적혀 있기는 합니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼 가능하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술의 정신 강화에 대한 질문에 대한 후속 질문입니다. 이게 되네 ?</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../제자/facts.html">제자</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_757425653" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_757425653</a></div>
+      <div class="meta-line">날짜: 2025년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9) 아일란의 제자가 되기 위해서 필요한 몇 가지 조건은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>https://unsafelink.com/https://www.youtube.com/shorts/h-FyeaOX2Sc</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 제자가 되기 위한 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../파멸조교기계/facts.html">파멸조교기계</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../구속구/facts.html">구속구</a>, <a href="../탈출/facts.html">탈출</a>, <a href="../기계/facts.html">기계</a>, <a href="../설정/facts.html">설정</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_760761870" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_760761870</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 힘이 Ex면, NSFW 미션 깨려고 파멸조교기계 들어갔는데 절정으로 몸부림치는거로 기계가 부숴질 수도 있음?
+
+아니면 한번 들어가면 힘이 Ex가 아니라 +10이여도 설정한 조건이 충족되거나 외부에서 멈춰줄 때까지 못빠져나옴?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 대략 원래 구속구 역할을 하던 걸 같이 채워서 집어넣으면 잘 묶여서 있을 겁니다. 반대로 이런 게 없다면 탈출할 수 있다고 볼까나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파멸조교기계의 구속력과 탈출 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../아냐 로맨스/facts.html">아냐 로맨스</a>, <a href="../작가 각성/facts.html">작가 각성</a>, <a href="../10억년/facts.html">10억년</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../아냐의 도서관/facts.html">아냐의 도서관</a>, <a href="../로맨스 루트/facts.html">로맨스 루트</a>, <a href="../조건/facts.html">조건</a>, <a href="../호감도/facts.html">호감도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770162420" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770162420</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 근데 에이도스는 이데아에 등장할 수 있다고 해도 아냐는 자기 도서관에 박혀있는데 어떻게 아냐랑 야스할 수 있지??? 굉장히 중요한 점이니까 꼭 답변해주길 바란다 쵸작자!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10억년 작가 각성이 기본조건, 작가 성향도 선해서 아냐 호감도를 쌓아놔야하고, 작가한테 반했어도 10억년 전까지는 다른 좋은 사람 만나는게 좋다며 거절하니까 10억년 동안 썸 이상 연인 미만으로 있어야 하고, 10억년 작가 각성 이후 아냐를 이데아에 초대하든 아냐의 도서관에 찾아가든 만나는것까지 다 해야 가능하다, 는게 지금까지 단편단편 모인 조건들
+
+4.0 정도쯤에 아냐 로맨스 루트가 나온다고 하니, 그때 가면 또 조건이 추가될 수도 있지만, 현재까지는 위의 조건들을 싹다 만족해야 10억년 후에 가능함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스와 아냐의 관계에 대한 질문입니다. 아냐와 야스하기 위한 조건에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../응시/facts.html">응시</a>, <a href="../조건/facts.html">조건</a>, <a href="../하위/facts.html">하위</a>, <a href="../작동/facts.html">작동</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558824483" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558824483</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.2번은 그럼 하위에 있는 것들은 무시하고 응시만 선택해버리면 되나요 ? 딱히 조건 제한이 없는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......조건 걸려 있습니다만......방금 확인하고 왔는데 멀쩡하게 작동합니다.
+하위의 것을 골라야 응시가 뜨게 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 선택 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../조건/facts.html">조건</a>, <a href="../숨겨진 요소/facts.html">숨겨진 요소</a>, <a href="../생각/facts.html">생각</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560090807" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560090807</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조건 달고 숨겨놨구나... 생각 좀 해봄</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221026sac2/903a775397f2c28fd2be9291785f94cdf214c3cbe81138b1c07a7d5c2cbcd1d7.jpg?expires=1777597200&amp;key=0lsj_fFBnHhpj4Yq8dxfbQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 강제 선택에 대한 답변에 대한 후속 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../입학/facts.html">입학</a>, <a href="../조건/facts.html">조건</a>, <a href="../장학생/facts.html">장학생</a>, <a href="../재능/facts.html">재능</a>, <a href="../신분 보증/facts.html">신분 보증</a>, <a href="../돈/facts.html">돈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561526510" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561526510</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 입학의 경우 조건 사항이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 신분 보증은 당연하지만 일단 재능이 있다면 돈이 없어도 장학생으로 들어올 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 입학 조건에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a>, <a href="../비교/facts.html">비교</a>, <a href="../조건/facts.html">조건</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562715324" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562715324</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.숨겨진 개연성에서 내용이 비슷한 장/단점은 어떻게 비교해야 할까요? 예시로 강철멘탈이랑 불괴의 마음은 자체적인 설명만으로는 불괴의 마음이 압도적으로 좋아보이지만 필요한 조건 장점들을 보면 불괴의 마음에 포함된 작은 장점들이 애매하거나 쓸모없는 게 많아보이는데요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 내용이 비슷한 장/단점을 비교한다는 게 어떤 맥락인가요.....?
+음. 그냥 상황이나 빌드에 따라서 가치가 달라진다고 봐야 하는 게 아닌가 싶습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 장/단점 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../H스테이터스/facts.html">H스테이터스</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../매력-B/facts.html">매력-B</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../약화/facts.html">약화</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563647051" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563647051</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.약화에 조건 있나요...? 제가 못 찾는건지 안보임미다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음.......스테이터스가 BBB여야 뜰 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 약화 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../사건의 지평선/facts.html">사건의 지평선</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../조건/facts.html">조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564175957" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564175957</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사건의 지평선에서 말하는 특정 조건이란게, 초능력자가 만족해야 하는 조건인가요, 상대가 만족해야 하는 조건인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;사건의 지평선&#x27; 능력의 특정 조건이 누구에게 적용되는지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../업데이트/facts.html">업데이트</a>, <a href="../조건/facts.html">조건</a>, <a href="../버그/facts.html">버그</a>, <a href="../수정/facts.html">수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_568988647" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_568988647</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시나 뜯어 봤는데 조건은 신념 제외한 나머지 세가지로 되어 있었습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몬가 모종의 이유로 조건문이 누락된 것 같습니다.......다음 업데이트 때 수정될 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;잡초&#x27; 조건이 신념을 제외한 나머지 세 가지로만 설정되어 있음을 확인하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../무결한 정신/facts.html">무결한 정신</a>, <a href="../행복/facts.html">행복</a>, <a href="../불행/facts.html">불행</a>, <a href="../오류/facts.html">오류</a>, <a href="../조건/facts.html">조건</a>, <a href="../icc/facts.html">icc</a>, <a href="../파일/facts.html">파일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570134368" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570134368</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무결한 정신이랑 행복이랑 충돌하는 오류가 있네요. 이전에 비슷한 질문이 있어서 해결법대로 해도 안 돼서 icc로 파일 열어보니까
+무결한 정신 선택 조건에 행복이랑 같이 선택 못하게 돼있었습니다. 아마 앞에 불행 선택지를 복사했다가 조건을 안 지우는 실수 하신 것 같아요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 젠장 왠지..........제가 해야 하는 걸 직접 해주셨네요....감사!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 오류 보고 및 수정 관련 대화입니다. 사용자가 오류를 직접 분석하여 원인을 파악하고 보고했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../보스전/facts.html">보스전</a>, <a href="../실눈/facts.html">실눈</a>, <a href="../조건부/facts.html">조건부</a>, <a href="../트리거/facts.html">트리거</a>, <a href="../상황/facts.html">상황</a>, <a href="../페이즈/facts.html">페이즈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617480284" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617480284</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>실눈은 조건부로 뜰 수 있나요? 예를 들어서 특정 트리거라던가 상황이라던가 2나 3페이즈라던가 보스전이라던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뜰 수는 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 실눈 캐릭터의 눈을 뜨는 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

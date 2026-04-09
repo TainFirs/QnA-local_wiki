@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">시각  ·  시력</div>
+<div class="total">총 QnA 수: 23</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../심안/facts.html">심안</a>, <a href="../무공/facts.html">무공</a>, <a href="../시각/facts.html">시각</a>, <a href="../환술/facts.html">환술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582502048" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582502048</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 무공 - 심안은 청각, 후각 등 다른 감각 말고 시각 관련한 환술만 막아주는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 심안 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../신체 상실/facts.html">신체 상실</a>, <a href="../시각/facts.html">시각</a>, <a href="../촉각/facts.html">촉각</a>, <a href="../청각/facts.html">청각</a>, <a href="../반향정위/facts.html">반향정위</a>, <a href="../시각 포기/facts.html">시각 포기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586916504" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586916504</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신체 상실에서 두 눈을 잃어 시각을 포기하고 촉각, 청각을 통해 세상을 봐도 문제 없는거죠? 실제로 시각을 잃은 사람들이 노력 끝에 반향정위를 할 수 있기도 하니깐....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럼요. 본다고 표현해서는 안 되겠지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체 상실과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../소실-감각/facts.html">소실-감각</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../시각/facts.html">시각</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>52. 소실-감각을 쌍둥이가 나눠서, 한쪽 눈이 아예 안보이게 하는식 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>52. 노노. 소실-시각이지, 소실-눈 두개 분량의 시각, 이 아니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 단점 &#x27;소실-감각&#x27;을 쌍둥이가 나누어 가질 때의 적용 방식에 관한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../공감각/facts.html">공감각</a>, <a href="../소리/facts.html">소리</a>, <a href="../시각/facts.html">시각</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628107123" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628107123</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단점이긴 해요
+
+소리-시각 공감각이면, 많은 소리가 들릴 때는 머리에 수많은 색이 스쳐지나가는거라</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다면야 문제 없읍니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공감각 능력의 단점에 대한 추가 설명과 그에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../NSFW/facts.html">NSFW</a>, <a href="../디자인/facts.html">디자인</a>, <a href="../표현/facts.html">표현</a>, <a href="../시각/facts.html">시각</a>, <a href="../갈!!!/facts.html">갈!!!</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637922100" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637922100</a></div>
+      <div class="meta-line">날짜: 2025년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 그렇게 표현하면 급격하게 NSFW적인 시각으로 전환되잔아...
+본인은 디자인적인 눈으로 본 거란 말이다.........! 
+결론적으로는 비슷하긴 하지만..........갈!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그렇게 표현하면 급격하게 NSFW적인 시각으로 전환되잔아...
+본인은 디자인적인 눈으로 본 거란 말이다.........! 
+결론적으로는 비슷하긴 하지만..........갈!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엉덩이가 큰 슬렌더 디자인에 대한 *censoredUsername*의 언급에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../철학/facts.html">철학</a>, <a href="../무공/facts.html">무공</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기계발/facts.html">자기계발</a>, <a href="../멘탈 강화/facts.html">멘탈 강화</a>, <a href="../시각/facts.html">시각</a>, <a href="../가치관/facts.html">가치관</a>, <a href="../마인드/facts.html">마인드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650585515" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650585515</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>갑자기 든 생각인데 무공의 &quot;현묘하고 철학적인 시각&quot;과 초능력의 &quot;자신만의 시각&quot;이 뭐가 다른거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근본적으로 가면 다를 게 없을 수도 있죠. 하지만 일반적으로 보자면 이런 차이입니다.
+
+무공 -&gt; 철학
+초능력 -&gt; 자기계발, 멘탈 강화, 나만의 가치관과 마인드</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공과 초능력의 시각 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../환생/facts.html">환생</a>, <a href="../기억/facts.html">기억</a>, <a href="../자아/facts.html">자아</a>, <a href="../무공/facts.html">무공</a>, <a href="../경지/facts.html">경지</a>, <a href="../시각/facts.html">시각</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../자아 충돌/facts.html">자아 충돌</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_652022359" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_652022359</a></div>
+      <div class="meta-line">날짜: 2025년 02월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.  혹은 환생의 경우엔 어떻게 되는거야? 15세에 모든 기억이 돌아오는 환생 선택지의 경우 기연으로 받아서 구축한 자아와 15세에 작 
+    가의 기억이 돌아옴으로서 생기는 자아가 충돌하나?
+
+    이 경우에도 무공의 경지는 어떻게 되는거야? 15세 이전에 기연의 기억을 기반으로 이미 쌓아올린 자아, 심상등과 작가의 기억이 
+    혼재되어 세상을 바라보는 시점과 심상은 확연히 다를텐데 무공의 특성상 경지가 크게 퇴보하나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 원하지 않으신다면 그런 일은 결코 일어나지 않을 겁니다. 퇴보의 경우도 마찬가지.
+
+3-1. 하지만 원하신다면 일어나게 하는 것 또한 자유. 이것 또한 시각 차이죠.
+좋은 방향성으로 무공을 보고 계시군요. 그렇게 고찰하는 것도 재밌는 시각이 맞답니다.
+이런 세밀한 사건과 시각의 경우 쵸붕이의 몫이 맞긴 합니다만, 약간만 덧붙여드리죠.
+
+이 경우는 변화를 어떻게 받아들이냐에 따라 갈릴 수 있을 겁니다.
+대부분의 경우 여러 시각과 새로운 깨달음, 이미 앞서간 선구자의 경험을 지식과 자가진보로 받아들이고 스스로가 성장한 걸로 여길 수도 있습니다. 하지만 또 이것을 자아의 충돌, &#x27;내&#x27;가 아닌 다른 것의 침입으로 받아들일 수도 있는 거죠. 이 두 경우로 나눠서 보면 조금 더 명확할 것 같군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 선택지와 기연을 통한 자아 구축, 그리고 무공 경지에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../제 3의 눈/facts.html">제 3의 눈</a>, <a href="../시각/facts.html">시각</a>, <a href="../타 감각/facts.html">타 감각</a>, <a href="../사각/facts.html">사각</a>, <a href="../감각 스탯/facts.html">감각 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782574048" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782574048</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감각 스탯이 높으면, 신체적 장점 제 3의 눈처럼 등 뒤든 사각이든 앞에서 보는것처럼 감지 가능? 한 S 정도
+
+더 정확히는, 감각 스탯이 높으면 사각이 존재하지 않음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 감각에 적힌 대로 시각 각도가 아니더라도 타 감각으로 볼 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감각 스탯이 높을 때 사각 감지 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../자아/facts.html">자아</a>, <a href="../문제/facts.html">문제</a>, <a href="../사고 방식/facts.html">사고 방식</a>, <a href="../시각/facts.html">시각</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_863948195" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_863948195</a></div>
+      <div class="meta-line">날짜: 2026년 03월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지능 EX따리로도 동급 지능만 아니면 상대 뭔 생각하는지 훤히 알 수 있을텐데 그건 좀</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>종족의 문제가 아니라는 거시야. 자아와 자신의 문제라는 것.
+그렇게 따지면 애초에 초월자는 다 같은 사고 방식과 시각으로 봐야 하는 것이 되버린다는 거시에요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급부터 종족이 의미가 없다는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../창작/facts.html">창작</a>, <a href="../아이디어/facts.html">아이디어</a>, <a href="../재능/facts.html">재능</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../시각/facts.html">시각</a>, <a href="../쵸작/facts.html">쵸작</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../게임 개발/facts.html">게임 개발</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_703684950" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_703684950</a></div>
+      <div class="meta-line">날짜: 2025년 05월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>창의력 조절 없이 4000뭐시기 논란 잠재울 방법 상상이 안가는데...
+
+뭔가, 도합 30시간이 넘게 고민해도 쵸작자의 방법이 상상조차 안가는걸 보면, 이런게 재능인가 싶기도 하고
+
+아이디어가 어디서 샘솟는건가 쵸작자
+
+부러워라</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그렇게까지 상상했어.........?
+
+이건 재능보단 숙련도와 시각의 영역이 아닐지.....물론 제 방법이 뭐 틀린 것일지도 모를 일이지만, 쵸작을 하다보니 쵸붕이들이 어떻게 받아들이고 상상할지를 생각해보게 되는 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창의력 조절 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../시각/facts.html">시각</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../EX/facts.html">EX</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712845603" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712845603</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 감각 스탯이, 감각 하나가 망가져도 다른 감각들로 그 감각 대체가 가능하다고 적혀있는데
+
+그럼 한쪽이나 양눈 전부가 안보여도 감각스탯이 높으면 전투력에 아무런 영향을 주지 않음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 높다면 가능할 수도 있습니다만, 약간의 불편함이 생길 수도 있고, 어쩌면 시각이 없다는 부분을 공략받을 수도 있긴 한데..........뭐 EX쯤 된다면 별 문제가 되지도 않을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감각 스탯과 시각 상실이 전투력에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../엘더/facts.html">엘더</a>, <a href="../신체/facts.html">신체</a>, <a href="../시각/facts.html">시각</a>, <a href="../피로/facts.html">피로</a>, <a href="../신체 상실/facts.html">신체 상실</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_735256758" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_735256758</a></div>
+      <div class="meta-line">날짜: 2025년 07월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2 엘더는 피로 모든 생체 활동을 대신 가능하다는데... 그렇다면 딱히 눈이 없어도 외형에만 문제가 생길 뿐. 어차피 피로 볼 수 있으니 상관이 없는걸까요? 신체 상실로 두눈 빼버려도 괜찮은지...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신체로는 빼도 볼 수 있습니다만, 감각을 빼면 못 봅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더의 피로 생체 활동 대체 능력과 신체 상실(눈)에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../우주/facts.html">우주</a>, <a href="../시각/facts.html">시각</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564322049" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564322049</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아냐는 이데아만 두눈으로 볼 수 있다고 했는데 그러면 만약 이데아에 사는 사람이 우주로 나가면 그 사람을 아냐는 두눈으로 볼 수 없는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐는 다 볼 수 있습니다. 
+
+anya is watching you.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에 사는 사람이 우주로 나갈 경우 아냐의 시야에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../눈/facts.html">눈</a>, <a href="../의안/facts.html">의안</a>, <a href="../시각/facts.html">시각</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567245611" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567245611</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 만일 눈을 강화하는 방식이라면 의안 같은거에도 적용이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일단 물리적 안구와는 큰 관계가 없습니다. 시각에 의존하긴 하지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 업경 이식이 눈 강화 방식일 경우 의안 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../메타인지/facts.html">메타인지</a>, <a href="../글쓰기 비결/facts.html">글쓰기 비결</a>, <a href="../경험/facts.html">경험</a>, <a href="../소설/facts.html">소설</a>, <a href="../깊이감/facts.html">깊이감</a>, <a href="../시각/facts.html">시각</a>, <a href="../헤프닝/facts.html">헤프닝</a>, <a href="../선택지/facts.html">선택지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570303550" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570303550</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비현현을 하다보면 선택지마다 있는 문구들에게 남다른 깊이감을 느끼곤 합니다. 쵸작자님이 맛있게 글을 쓰시는 비결은 무엇이신지요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......깊이감을 느끼셨다니 다행입니다! 저는......웬만하면 넓은 시각을 유지하려고 합니다. 세상에 배울 게 참 많더라구요!
+
+제가 나이가 많지는 않지만 이것도 하고 저것도 하다보면 여러 헤프닝이 생기는데, 조금 더 관대하게 생각하면 이런 헤프닝에서 배울 것이 꼭 하나는 있더라구요. 몇몇 선택지에 이런 개인적인 경험 몇개를 넣고는 합니다. 아마 이 부분에서 뭔가를 느끼셨나봅니다!
+
+물론 이보다도 평소에 소설을 자주 읽어서 그런 것 같기는 한데........어쨌든 위의 이유가 크다고 봅니다! 별 건 아니지만요.........
+
+....혹시 어떤 부분에서 그런 깊이감을 느끼셨는지 물어봐도 될까요....? 제가 메타인지가 안 되는 편이라 제가 쓴 글의 어떤 부분이 좋은지는 잘 모르겠더라구요......그래서 다른 분들이 짚어주는 곳을 봐야 발전이 된달까..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 선택지 문구에 대한 깊이감에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../신체/facts.html">신체</a>, <a href="../손실/facts.html">손실</a>, <a href="../눈/facts.html">눈</a>, <a href="../감각왜곡/facts.html">감각왜곡</a>, <a href="../시력/facts.html">시력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581674909" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581674909</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 신체 손실로 눈 두개 버리고 감각왜곡-시력을 고를 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체 손실과 감각왜곡 능력 선택 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../안구 소실/facts.html">안구 소실</a>, <a href="../시력/facts.html">시력</a>, <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../귀화/facts.html">귀화</a>, <a href="../언데드/facts.html">언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582293614" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582293614</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>데스 나이트로 완전한 해골 외형 선택하면 보통 눈알은 없는 거 맞죠? 이 경우에는 신체적 단점 - 소실로 한쪽 눈 제거시 그 방향 시야만 사라지는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>눈알은 없다고 할 수 있죠. 대신 귀화가 있습니다! 약간 리치 언데드 마냥.......쨌든 안구 소실 누르시면 시력 사라지니 주의......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데스 나이트의 외형과 신체적 단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../실눈 캐릭터/facts.html">실눈 캐릭터</a>, <a href="../감각/facts.html">감각</a>, <a href="../실눈/facts.html">실눈</a>, <a href="../시력/facts.html">시력</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584017330" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584017330</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>실눈단점 고르면 평소에 앞은 보이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>보여야죠! 물론........약간 위 아래 시야각이 줄지도.....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 실눈 단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../마력시/facts.html">마력시</a>, <a href="../화안금정/facts.html">화안금정</a>, <a href="../시력/facts.html">시력</a>, <a href="../리신/facts.html">리신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588012671" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588012671</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>시력이 없는 사람이 마력시나 화안금정을 찍으면 효과를 볼수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>리신이기 때문에 적용되지 않겠군요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시력 상실과 관련된 능력치 적용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../약화/facts.html">약화</a>, <a href="../감각소실/facts.html">감각소실</a>, <a href="../시력/facts.html">시력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_778534267" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_778534267</a></div>
+      <div class="meta-line">날짜: 2025년 10월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 감각소실에 1약화 하면, 한쪽 눈만 아예 안보이기 가능?
+
+두눈의 시력이 없다 &gt; 한쪽 눈이 안보인다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 불가능함입니다. 시력 전체가 반 정도 맛 가거나 그래야 하겠네오. 안경 단점이랑 같이 골라서 안경을 끼도록......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감각소실 약화 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../마력시/facts.html">마력시</a>, <a href="../감각/facts.html">감각</a>, <a href="../소실-감각/facts.html">소실-감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../시력/facts.html">시력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785509481" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785509481</a></div>
+      <div class="meta-line">날짜: 2025년 10월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하나 더 물어볼 게 있는데, 시력 감각 소실하면 마력시 못써?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 없는 거야 쵸붕아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시력 상실과 마력시 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../개조/facts.html">개조</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마수/facts.html">마수</a>, <a href="../능력 특화/facts.html">능력 특화</a>, <a href="../동물 베이스/facts.html">동물 베이스</a>, <a href="../식물 베이스/facts.html">식물 베이스</a>, <a href="../감지 능력/facts.html">감지 능력</a>, <a href="../시력/facts.html">시력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720583410" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720583410</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술로 특정 능력에 특화된 마수같은걸 만들 때
+
+원래부터 그 분야에 특화된 동물이나 식물을 베이스로 하면 더 좋음?
+
+예를 들어, 감지능력 특화라면 시력이 좋은 매라거나, 다른 감각이 민감한 짐승을 베이스로 개조하는게 좋다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱히 가혹한 실험만 아니라면야 뭐.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력에 특화된 마수를 만들 때 베이스가 되는 생물의 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../업경/facts.html">업경</a>, <a href="../소실-육체/facts.html">소실-육체</a>, <a href="../약화/facts.html">약화</a>, <a href="../성법/facts.html">성법</a>, <a href="../시력/facts.html">시력</a>, <a href="../이식/facts.html">이식</a>, <a href="../눈/facts.html">눈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_740491198" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_740491198</a></div>
+      <div class="meta-line">날짜: 2025년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 성법의 업경을 골랐을 때 소실-육체 + 약화×2로 한쪽 눈의 시력만 없앴다고 한다면 시력 없는 쪽에 업경을 이식해도 문제가 없을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 네 괜찮아요. 사실 그냥 실명된 눈에 넣어도 정상 작동할 테니 그게 더 멋있지 않을까....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 업경 이식과 시력 상실에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

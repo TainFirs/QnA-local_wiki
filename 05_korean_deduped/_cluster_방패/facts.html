@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">방패  ·  쉴드</div>
+<div class="total">총 QnA 수: 28</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../오러/facts.html">오러</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../팀업/facts.html">팀업</a>, <a href="../육체 변형/facts.html">육체 변형</a>, <a href="../방패/facts.html">방패</a>, <a href="../무기 불가/facts.html">무기 불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578760091" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578760091</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 엘더뱀파이어도 피로 이뤄진 육체라고 하던데, 육체의 형태를 아예 바꿔갖구, 네버랜드가 방패처럼 되갖구 팀업이 가능할까요?
+대충 이런식으로요. 네버랜드가 슬라임마냥 변해서 방패처럼 변하고, 팔정도만 남깁니다. 오러 유저가 방패로 네버랜드를 들고 오러를 통해 네버랜드를 강화. 방패처럼 변한 네버랜드에 오러를 흘리고 강화하며, 바알의 방패같은 기술을 사용하며 전투하고 네버랜드는 네버랜드 대로 휘둘러지면서도 동시에 8서클 혈마법을 싸우면서 공투...
+
+이런게 가능할까요??? 인격적인 뭐 그런건 거르고, 가능한지 아닌지가 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 어.........방패는 되는데, &#x27;무기&#x27;가 될 수는 없습니다. 오러를 흘려넣고 검처럼 쓰지는 못 한다는 거죠. 그래도 사람이잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더뱀파이어와 네버랜드의 협동 플레이 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../드워프/facts.html">드워프</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../방패/facts.html">방패</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../3.2.0/facts.html">3.2.0</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602405102" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602405102</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.2.0 업데이트에 혹시 아이템에 방패도 나올까..요?
+방패는 드워프제 방어구로 구하는게 아니면 유니크 템이 없다보니 질문드립니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 의견 확인. 반영한다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2.0 업데이트에 아이템 방패 추가 요청에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../불릿 메이킹/facts.html">불릿 메이킹</a>, <a href="../방패/facts.html">방패</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602670168" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602670168</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.불릿 메이킹으로 방패를 만들 수 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어.................뭐 원하신다면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불릿 메이킹 스킬로 방패를 만들 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../방패/facts.html">방패</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../초인/facts.html">초인</a>, <a href="../인식/facts.html">인식</a>, <a href="../첫인상/facts.html">첫인상</a>, <a href="../방패술/facts.html">방패술</a>, <a href="../기술/facts.html">기술</a>, <a href="../강함/facts.html">강함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602942695" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602942695</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>방패를 쓰는 초월자 혹은 초인에 대한 보편적인 인식? 첫인상? 어떤 식일까요?
+방패는 기술도 적은걸 보니 많이 쓰는 장비가 아닌거 같아서 특이하게 볼지. 실력에 자신 없거나 약하다고 볼지 궁금합니당</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일단 초월자인 순간부터 그 누구도 무시하지 않습니다. 애초에 방패술은 그냥 수가 적은 것뿐 아주 강한 기술이 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 방패술을 사용하는 초월자에 대한 일반적인 인식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../카운터/facts.html">카운터</a>, <a href="../눈폭풍 베기/facts.html">눈폭풍 베기</a>, <a href="../수호자/facts.html">수호자</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../방패/facts.html">방패</a>, <a href="../검/facts.html">검</a>, <a href="../오러/facts.html">오러</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../방패술/facts.html">방패술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602942695" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602942695</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>방패+검으로 카운터 오러+눈폭풍 베기 준비를 한다. 내가 수호자가 될게 아냐 날 지켜봐줘!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일단 초월자인 순간부터 그 누구도 무시하지 않습니다. 애초에 방패술은 그냥 수가 적은 것뿐 아주 강한 기술이 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*이 수호자가 되겠다는 선언과 함께 전투 준비를 알리는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../바알 대공/facts.html">바알 대공</a>, <a href="../카운터 오러/facts.html">카운터 오러</a>, <a href="../방패/facts.html">방패</a>, <a href="../물리적 타격/facts.html">물리적 타격</a>, <a href="../활성화/facts.html">활성화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604804660" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604804660</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 바알 대공의 카운터 오러는 본인이 본인의 방패에 물리적 타격을 입히는 것으로 활성화가 가능한가요? 본인까지 휩쓸리는 초근거리 폭발을 일으키고 막는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바알 대공의 카운터 오러 활성화 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../둔기/facts.html">둔기</a>, <a href="../방패/facts.html">방패</a>, <a href="../검/facts.html">검</a>, <a href="../창/facts.html">창</a>, <a href="../방패와의 궁합/facts.html">방패와의 궁합</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612927852" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612927852</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 배치 이슈로 묶은거겠지만, 둔기가 유독 방패와 궁합이 좋은 느낌. 검이나 창으로는 방패와의 궁합이 둔기에 비해 좋지 않은가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>역사적으로도 그것이 약이었다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 둔기, 검, 창과 방패의 궁합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../방패/facts.html">방패</a>, <a href="../템/facts.html">템</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../추가 계획/facts.html">추가 계획</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615918958" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615918958</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 방패템 추가계획 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 있다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 방패 아이템 추가 계획에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../방패/facts.html">방패</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616396829" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616396829</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 방패만 쓰는 초월자가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재로써는 일단 없는 것이다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../방패/facts.html">방패</a>, <a href="../스태프/facts.html">스태프</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_647077559" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_647077559</a></div>
+      <div class="meta-line">날짜: 2025년 01월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 에스더로 방패를 만들고 방패를 매개로 마법을 쓰는것도 가능한가요? 스태프와 같은 효과를 가지는 방패라던가
+
+스태프나 손이 아니라 방패 중앙에서 발사되는 마법 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에스더 방패를 이용한 마법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../만상의 방패/facts.html">만상의 방패</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../방패/facts.html">방패</a>, <a href="../기본기/facts.html">기본기</a>, <a href="../제국군 기본/facts.html">제국군 기본</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../아카식/facts.html">아카식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651313899" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651313899</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>창의력으로 골랐으면 이미 숙련도는 충분히 있을거랬는데, 방패는 기본기-제국군 기본-만상의 방패로 최소창의력으로 획득이 가능한데, 이 경우에도 아카식의 편린 보여주면 좋아함? 무기술은 독고지아 기준에서 그냥 넓기만 할 뿐이지만 아카식은 특별하니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 좋아합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독고지아가 최소 창의력으로 획득한 방패를 아카식의 편린으로 보여줄 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../스태프/facts.html">스태프</a>, <a href="../방패/facts.html">방패</a>, <a href="../무구/facts.html">무구</a>, <a href="../제작/facts.html">제작</a>, <a href="../난이도/facts.html">난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_660108492" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_660108492</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 형태는 방패지만 스태프의 기능을 완벽하게 수행하는 방패형 스태프를 만들 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 당연히 만들 수야 있겠죠. 같은 수준의 무구를 만드는 것보다 훨씬 어렵고 시간이 많이 들고 재료도 빡세거나, 방패 모양일뿐 방패 역할을 잘 못하겠지만........쉽게 말해서 난이도가 높다는 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 방패형 스태프 제작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../검은 상아/facts.html">검은 상아</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../용종/facts.html">용종</a>, <a href="../마법/facts.html">마법</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../스태프/facts.html">스태프</a>, <a href="../신의손길/facts.html">신의손길</a>, <a href="../방패/facts.html">방패</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_660108492" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_660108492</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>용종 마법 빌드일 때, 스태프를 꼬리로 감아 들어서 쓸 수 있음? 한손에 신의손길, 한손에 방패, 꼬리에 검은 상아 들어서 스펙 뻥튀기 해보고싶은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 용종 마법 빌드에서 스태프를 꼬리로 감아 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../꼬리/facts.html">꼬리</a>, <a href="../스태프/facts.html">스태프</a>, <a href="../방패/facts.html">방패</a>, <a href="../마법/facts.html">마법</a>, <a href="../장비/facts.html">장비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661382693" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661382693</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 꼬리로 감아서 스태프 드는거 가능하댔는데
+
+그러면 방패 들고, 방패 옆으로 스태프 빼꼼 꺼내서 꼬리로 감아서 장비한 스태프에서 마법 발사하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 그냥도 됩니다 그 정도는.
+마법은 활 쏘기가 아니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꼬리로 스태프를 감아서 장비하고 마법을 사용하는 것에 대한 질문입니다. 앞선 대화에서 스태프 장비 가능성이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../신의 손길/facts.html">신의 손길</a>, <a href="../검은 상아/facts.html">검은 상아</a>, <a href="../방패/facts.html">방패</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../아이템 조합/facts.html">아이템 조합</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661689842" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661689842</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>방패, 신의 손길, 바바야가, 검은 상아 전부 동시에 쓰면서 효과 극대화하는 방법 없을까...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230306sac/9af4f4a877cd91f850cc4e9f115dbb4a71a2f8e1f82791f1274ca8e1a5cc97f9.png?expires=1777597200&amp;key=lx3dT9qA7jqmHJR2uoZNrA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아이템 조합 및 시너지 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../애니메이트 데드/facts.html">애니메이트 데드</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../블랙실드/facts.html">블랙실드</a>, <a href="../역량/facts.html">역량</a>, <a href="../배리어/facts.html">배리어</a>, <a href="../서클/facts.html">서클</a>, <a href="../사기/facts.html">사기</a>, <a href="../방패/facts.html">방패</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828561688" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828561688</a></div>
+      <div class="meta-line">날짜: 2026년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흑마법의 &#x27;블랙실드&#x27;도 사용자의 역량에 영향을 받는다고 하는데, 이것도 배리어처럼 최대 위력은 7서클급이라 보면 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 고건 아닙니다. 사실 애니메이트 데드처럼 열려 있는 쪽이네오.
+
+2. 위의 부분도 있고, 사기를 재활용할 수 있긴 합니다. 방패가 깨진다면 깨진 쪽을 제외한 다른 부분은 일정 비율 다시 쓸 수 있을 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 블랙실드의 위력과 배리어와의 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../애니메이트 데드/facts.html">애니메이트 데드</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../블랙실드/facts.html">블랙실드</a>, <a href="../배리어/facts.html">배리어</a>, <a href="../방패/facts.html">방패</a>, <a href="../사기 재활용/facts.html">사기 재활용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828561688" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828561688</a></div>
+      <div class="meta-line">날짜: 2026년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>+블랙실드는 하위조건까지 합치면 배리어와 동일 가격인데, 배리어에 비해 메리트라고 할만한게 어떤 것이 있을까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 고건 아닙니다. 사실 애니메이트 데드처럼 열려 있는 쪽이네오.
+
+2. 위의 부분도 있고, 사기를 재활용할 수 있긴 합니다. 방패가 깨진다면 깨진 쪽을 제외한 다른 부분은 일정 비율 다시 쓸 수 있을 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 블랙실드와 배리어의 가격 대비 메리트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../애니메이트 데드/facts.html">애니메이트 데드</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../사기/facts.html">사기</a>, <a href="../방패/facts.html">방패</a>, <a href="../마력 재활용/facts.html">마력 재활용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828561688" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828561688</a></div>
+      <div class="meta-line">날짜: 2026년 01월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 다른 크로노스티어 안찍고 흑마법 다른 계열 찍은김에 보조로 픽하는건 큰 효용은 없겠구나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 고건 아닙니다. 사실 애니메이트 데드처럼 열려 있는 쪽이네오.
+
+2. 위의 부분도 있고, 사기를 재활용할 수 있긴 합니다. 방패가 깨진다면 깨진 쪽을 제외한 다른 부분은 일정 비율 다시 쓸 수 있을 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크로노스티어를 찍지 않고 흑마법을 보조로 선택하는 것에 대한 효용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../방패술/facts.html">방패술</a>, <a href="../방패/facts.html">방패</a>, <a href="../내구도/facts.html">내구도</a>, <a href="../근력/facts.html">근력</a>, <a href="../기술 숙련도/facts.html">기술 숙련도</a>, <a href="../상식/facts.html">상식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698237637" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698237637</a></div>
+      <div class="meta-line">날짜: 2025년 05월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 현실에서는 방패술이, 기술보다는 방패의 내구도 + 사용자의 근력에 따라 받아낼 수 있는 공격의 최대치가 달라지는데
+
+비현현은 판타지답게 방패술의 기술 숙련도에 따라 힘과 방패의 내구도는 같아도 더 큰 위력의 공격도 무난하게 막아내고 흘려낼 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 당연하다. [상식].</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실과 비현현 세계의 방패술 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../검/facts.html">검</a>, <a href="../창/facts.html">창</a>, <a href="../둔기/facts.html">둔기</a>, <a href="../방패/facts.html">방패</a>, <a href="../사격/facts.html">사격</a>, <a href="../활/facts.html">활</a>, <a href="../총/facts.html">총</a>, <a href="../오러/facts.html">오러</a>, <a href="../기량/facts.html">기량</a>, <a href="../사거리/facts.html">사거리</a>, <a href="../판타지/facts.html">판타지</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725200617" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725200617</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무기술 중 검, 창, 둔기, 방패가 그 자체로 엄청나게 강한건 알겠는데
+
+사격이나 활도 그럼?
+
+사격은 총의 성능, 활은 활의 성능이 곧 위력이고, 사용자가 관여하는건 정밀도 정도에
+
+사거리도 마력으로 늘리는거일테니, 오러가 없으면 약할것 같은데...
+
+사격이나 궁술도 그 자체로 강함? 판타지답게 활이나 총의 성능이 아니라 사용자의 기량에 의해 몇십키로미터도 가볍게 날아갈 만큼?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 디테일하게 ~~가 됩니다라고 말할 수는 없지만, 아닐 리가 없잖아?
+매우 중대사항........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술의 강함에 대한 질문에 이어 사격과 활의 위력에 대한 질문입니다. 활과 총의 성능보다는 사용자의 기량에 따른 위력 차이에 대한 궁금증을 표현하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../드워프 철제 무기/facts.html">드워프 철제 무기</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../방패/facts.html">방패</a>, <a href="../무구/facts.html">무구</a>, <a href="../검/facts.html">검</a>, <a href="../장병기/facts.html">장병기</a>, <a href="../둔기/facts.html">둔기</a>, <a href="../원거리/facts.html">원거리</a>, <a href="../추가 요청/facts.html">추가 요청</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725872788" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725872788</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각해보면 아이템에 다른 무구는 종류별로 하나 이상은 있는데 방패는 하나도 없네요
+페일 라이더 떡상 기념으로 검, 장병기, 둔기, 방패, 원거리 다 쓰는 빌드를 만들려고 했는데 방패가 없어서 드워프 철제 무기로 방패 지정해서 가지고 다니게 됐읍니다...
+나중에 방패도 추가 되면 좋을 것 같아요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 이미 알고 있지. 그 녀석은 수정 리스트 최상단에 포함되어 있다</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../드워프/facts.html">드워프</a>, <a href="../내구/facts.html">내구</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../체력/facts.html">체력</a>, <a href="../방패/facts.html">방패</a>, <a href="../방패술/facts.html">방패술</a>, <a href="../드워프제 철제 무기/facts.html">드워프제 철제 무기</a>, <a href="../오러/facts.html">오러</a>, <a href="../그랜드 마스터/facts.html">그랜드 마스터</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725872788" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725872788</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 2.0은 방패의 시대가 온다!!!
+아 그럼 혹시 추가로, 그랜드 마스터급 오러 실력에 방패술도 기본은 다 찍어놨다면 드워프제 철제 무기 수준의 방패여도 충분히 안깨먹고 무기술 실력을 전부 발휘할 만큼 쓸 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가불가를 따지면 충분히 가능한데, 동급의 상대 등과의 여유 없는 격렬한 싸움에선, 간단한 실수나 충격의 누적만으로 손상이 갈 수 있으니 이럴 땐 좀 위급해지겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 방패의 내구도와 관련된 질문입니다. 그랜드 마스터급 오러 실력과 방패술 숙련도를 전제로 한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../드워프/facts.html">드워프</a>, <a href="../괴이 탐지기/facts.html">괴이 탐지기</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제국/facts.html">제국</a>, <a href="../방패/facts.html">방패</a>, <a href="../우호 관계/facts.html">우호 관계</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725872788" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725872788</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크아아아악 드워프 양산제 너희들은 싹 다 리뷰 1점이다!
+이렇게 된 이상 아일란이 잡으려던 괴이들 먼저 괴이 탐지기로 먼저 잡으면서 어그로 끌고 아일란 만나서 우호 관계를 맺고 제국에서 깡깡한 방패를 후원 받는 수밖에 없다!
+감사합니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241025sac/fcc8aa8a63ec1c79a4bbcafb2afb953d6a5740a3458bd2588375fdf1717e94b8.png?expires=1777597200&amp;key=T039fuhVf6xs7E0l_GV2hg</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../오러/facts.html">오러</a>, <a href="../무기/facts.html">무기</a>, <a href="../검/facts.html">검</a>, <a href="../둔기/facts.html">둔기</a>, <a href="../방패/facts.html">방패</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../비늘/facts.html">비늘</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752193141" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752193141</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 요르문간드의 비늘은 오러로 사용한다면 어느 무기에 가깝게 되나요? 검? 둔기? 방패? 던지거나 발사하면 어쩌면 원거리 무기로도...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 쵸붕이가 다듬기 나름이라고 봐도 좋아요. 하지만 보편적인 형태는 비수나 창, 투박한 날붙이 형태의 칼이겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드 비늘의 오러 무기 형태에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../깔맞춤/facts.html">깔맞춤</a>, <a href="../장비/facts.html">장비</a>, <a href="../스킨 변경/facts.html">스킨 변경</a>, <a href="../장비 변경/facts.html">장비 변경</a>, <a href="../용도/facts.html">용도</a>, <a href="../부피/facts.html">부피</a>, <a href="../풀 플레이트 아머/facts.html">풀 플레이트 아머</a>, <a href="../투명 우의/facts.html">투명 우의</a>, <a href="../비키니/facts.html">비키니</a>, <a href="../반지/facts.html">반지</a>, <a href="../건틀릿/facts.html">건틀릿</a>, <a href="../책/facts.html">책</a>, <a href="../방패/facts.html">방패</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_757281391" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_757281391</a></div>
+      <div class="meta-line">날짜: 2025년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>스킨변경이지 장비변경이 아니라
+
+용도 정도는 그대로 맞춰야함
+
+풀 플레이트 아머를 투명우의+비키니로 바꾸기 &gt; 전신을 가리는 의복형 장비라는 큰 틀은 동일, 다만 강철이 투명천으로 바뀌었을 뿐
+
+반지를 건틀릿으로/책을 방패로 &gt; 전자는 손가락만 감싸는 반지에서 손 전체를 감싸는 건틀릿으로 바뀐거라 부피와 용도가 둘 다 바뀌고/후자는 부피는 큰 책도 있고 작은 방패도 있으니 동일하다 쳐도, 들고다니면서 읽는 책에서 막기 위한 방패로 용도가 완전히 바뀜
+
+깔맞춤은 그냥 진짜 스킨변경이라, 전체적인 부피와 용도가 동일하다면 한계는 없지만, 반대로 부피와 용도가 달라지게 하는 변형은 불가능</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>스킨변경이지 장비변경이 아니라
+
+용도 정도는 그대로 맞춰야함
+
+풀 플레이트 아머를 투명우의+비키니로 바꾸기 &gt; 전신을 가리는 의복형 장비라는 큰 틀은 동일, 다만 강철이 투명천으로 바뀌었을 뿐
+
+반지를 건틀릿으로/책을 방패로 &gt; 전자는 손가락만 감싸는 반지에서 손 전체를 감싸는 건틀릿으로 바뀐거라 부피와 용도가 둘 다 바뀌고/후자는 부피는 큰 책도 있고 작은 방패도 있으니 동일하다 쳐도, 들고다니면서 읽는 책에서 막기 위한 방패로 용도가 완전히 바뀜
+
+깔맞춤은 그냥 진짜 스킨변경이라, 전체적인 부피와 용도가 동일하다면 한계는 없지만, 반대로 부피와 용도가 달라지게 하는 변형은 불가능</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 깔맞춤 능력의 스킨 변경과 장비 변경의 차이점에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../비늘/facts.html">비늘</a>, <a href="../방패/facts.html">방패</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570272469" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570272469</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>요르문간드 본채에서 비늘을 방패처럼 쓰는거 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비늘이 자기 몸인데 그거 의미가 있나요....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드 본채에서 비늘을 방패처럼 사용하는 것이 가능한지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러 방패술/facts.html">오러 방패술</a>, <a href="../방패/facts.html">방패</a>, <a href="../기술/facts.html">기술</a>, <a href="../대미지/facts.html">대미지</a>, <a href="../대미지 돌려주기/facts.html">대미지 돌려주기</a>, <a href="../대미지 전달/facts.html">대미지 전달</a>, <a href="../방패 돌진/facts.html">방패 돌진</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570272469" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570272469</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 방패술에 대미지 돌려주는 기술이나 대미지를 방패에 전달하는 기술 방패로 돌진하는 기술들이 있어서
+그게 적용될까 해서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......네. 된다고 봐도 문제 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비늘을 방패처럼 사용했을 때 오러 방패술 관련 기술들이 적용되는지에 대한 후속 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../힘의 광시곡/facts.html">힘의 광시곡</a>, <a href="../쉴드/facts.html">쉴드</a>, <a href="../인챈팅/facts.html">인챈팅</a>, <a href="../장비 내구도/facts.html">장비 내구도</a>, <a href="../땅 마법/facts.html">땅 마법</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773671770" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773671770</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>장비에 인챈팅 매직으로 힘의 광시곡(내구 강화)을 걸어서 장비 내구도를 늘릴 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 생물이 아니라서.....땅 마법을 걸거나, 그런 쪽으로 가는 게 맞다......쉴드도 있고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장비의 내구도 증가 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

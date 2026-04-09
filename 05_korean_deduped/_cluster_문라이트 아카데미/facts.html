@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">문라이트 아카데미  ·  문 라이트 아카데미  ·  문라이트 아카데미아  ·  문 라이트 아카데미아  ·  문라이트 아카데미 장학금</div>
+<div class="total">총 QnA 수: 39</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../[그는 남자였다.]/facts.html">[그는 남자였다.]</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../교장/facts.html">교장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571571719" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571571719</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미의 교장은 여성인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>20대 남성입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 교장의 성별에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../교육 시스템/facts.html">교육 시스템</a>, <a href="../대학원/facts.html">대학원</a>, <a href="../강의/facts.html">강의</a>, <a href="../도제형식/facts.html">도제형식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571604938" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571604938</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>클라우디아 설정을 보면 문라이트 아카데미 말고도 마탑에서도 학생을 받는 것 같은데, 강의같은 느낌인가요, 아니면 도제형식인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이쪽은 대학원과 비슷한 느낌일 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../학비/facts.html">학비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571604938" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571604938</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미보다 학비는 많이 비싼가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>많이 비쌉니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미와 마탑의 학비 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../수업 빈도/facts.html">수업 빈도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585931712" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585931712</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 문라이트 아카데미에서 수업하는 빈도가 어느정도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4년에 한 번?이 아닐까.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 문라이트 아카데미 수업 빈도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../오러/facts.html">오러</a>, <a href="../교수/facts.html">교수</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../소드 마스터/facts.html">소드 마스터</a>, <a href="../준초월/facts.html">준초월</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586353426" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586353426</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 문라이트 아카데미에서 오러 부문 교수의 수준은 어느 정도인가요? 물론 아일란 빼고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 최소 소드 마스터~준초월 정도랄까요.......대부분은 요 사이에 있습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../능력/facts.html">능력</a>, <a href="../돈/facts.html">돈</a>, <a href="../장학생/facts.html">장학생</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_556897333" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_556897333</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 문라이트 아카데미에 입학하려면 어느정도의 능력이나 돈이 필요하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>인연탭의 아리스를 본다면 알겠지만, 작가 기준 별 힘이 없는 수준입니다. 장학생으로 들어가면 돈은 없어도 돼요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 입학 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../성법사/facts.html">성법사</a>, <a href="../천공섬/facts.html">천공섬</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../아카데미아/facts.html">아카데미아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629375683" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629375683</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 세라프 작가가 성법사로서의 역량 올리려면 천공섬 가는게 좋을까요? 아니면 역시 문라이트 아카데미?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그런 길은 쵸붕이의 이야기에 달린 겁니다! 하지만 저라면 아카데미아로 갈 겁니다. 천공섬은 좀.....안 맞을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 작가의 성장 경로에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../이능배우/facts.html">이능배우</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../학원/facts.html">학원</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../교육기관/facts.html">교육기관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629731071" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629731071</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이데아에 문라이트 아카데미 말고
+유명한 이능배우는 학원이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그거야 있죠. 문라이트 아카데미아가 제일 명문이라 그렇지..........한국으로 치자면 서울대 아래에 성균관 대학교 같은 느낌.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 이능배우 학원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../학교/facts.html">학교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650609587" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650609587</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미는 이 시절에도 여전히 운영했나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아카데미아는 이때도 있었습니다!
+500년 된 학교라서......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문과 함께 묶여서 답변되었습니다. 문라이트 아카데미의 운영 여부를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../심상/facts.html">심상</a>, <a href="../약코/facts.html">약코</a>, <a href="../제운종/facts.html">제운종</a>, <a href="../진삼재/facts.html">진삼재</a>, <a href="../운룡대팔식/facts.html">운룡대팔식</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../절정 후기/facts.html">절정 후기</a>, <a href="../무인/facts.html">무인</a>, <a href="../실력/facts.html">실력</a>, <a href="../정도 조절/facts.html">정도 조절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776555410" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776555410</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 현경이면, 무공 없이 심상만으로 싸우면서, 적당히 이건 XX라는 무공이다라고 무공 쓰는척 가능?
+
+찍은 빌드가 제운종, 진삼재, 운룡대팔식이라 하나같이 약코가 힘들거나 너무 눈에 띄는 무공들이라
+
+문라이트 아카데미에서 절정 후기에요~하고 약코할 때 적당히 힘조절한 심상만으로 싸우는게 가능할지?
+
+아니면 나름 고수들이라고 무공이 아닌건 알아봄?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 척이야 가능하죠. 근데 티가 날 수 있고, 어느 정도 실력이 되는 무인이라면 느낌부터 달라서 눈치챌 확률은 꽤 있습니다. 정도 조절을 잘 하면 괜찮을 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현경 단계의 심상으로 무공을 흉내내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../장학금/facts.html">장학금</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../힘순찐/facts.html">힘순찐</a>, <a href="../학비/facts.html">학비</a>, <a href="../능력/facts.html">능력</a>, <a href="../문라이트 아카데미 장학금/facts.html">문라이트 아카데미 장학금</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817412622" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817412622</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미 입학한 초월자까아는 힘순찐 감안해도 장학금을 학비보다는 많이 받을 거 같은데 문라이트 아카데미 장학금은 학비 내고 나면 보통 얼마나 남나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 능력만 있으면 그냥 많이 벌고, 그걸로 먹고 살 수도 있을 것 같군아.......
+들어가기가 개빡센 만큼 확실한 능력만 있으면 엄청 많이 챙겨주기 때문에.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 장학금에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../학년/facts.html">학년</a>, <a href="../학제/facts.html">학제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817609647" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817609647</a></div>
+      <div class="meta-line">날짜: 2025년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미는 몇년제인데스와요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어 이거 왜 기억 안 나지
+아마 4 또는 6년제일 건데......엄 내가 틀리면 GOSU 쵸붕이들이 대신 답해줄 거야 정답은 6년제다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미의 학년수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../제국/facts.html">제국</a>, <a href="../수도/facts.html">수도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817609647" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817609647</a></div>
+      <div class="meta-line">날짜: 2025년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미는 제국의 수도에 있는것이 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미의 위치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../오러 학부/facts.html">오러 학부</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../교수/facts.html">교수</a>, <a href="../소드마스터/facts.html">소드마스터</a>, <a href="../가르침/facts.html">가르침</a>, <a href="../폭행/facts.html">폭행</a>, <a href="../학생/facts.html">학생</a>, <a href="../피떡/facts.html">피떡</a>, <a href="../보건실/facts.html">보건실</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_818547770" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_818547770</a></div>
+      <div class="meta-line">날짜: 2025년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그러고보니 문라이트 아카데미 오러 학부에 아일란이 등판하면 다른 학생들 가르치던 교수들도 다른 학생들이랑 마찬가지로 아일란한테 가르침을 받는 진풍경이 벌어지나요?
+
+오러 학과 교수1(87세, 소드마스터)이 아일란한테 가르침(폭행)받고 피떡으로 보건실에 실려가는 진풍경이...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아황이 미쳤다고 사람을 막 피떡으로 패진 않을 텐데, 무조건 진풍경은 벌어지겠군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 오러 학부 아일란의 등장과 교수들의 가르침/폭행 가능성에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘-A/facts.html">힘-A</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../성검기/facts.html">성검기</a>, <a href="../성법초월/facts.html">성법초월</a>, <a href="../성기사/facts.html">성기사</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../오러학과/facts.html">오러학과</a>, <a href="../스펙/facts.html">스펙</a>, <a href="../입학/facts.html">입학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_836520097" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_836520097</a></div>
+      <div class="meta-line">날짜: 2026년 01월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이질문을 예전에 했었는지 잘 기억 안나서 다시 질문하자면
+성법초월빌드로 신성 100% 마력 EX랑 체력 B, 근력민첩 A 이상이랑 성검기 찍은 뒤에
+무기술 아예 안 배운 채로(혹은 1년정도만 따로 수련한 채로) 성기사 무기술 배우려고 문라이트 아카데미 오러학과 입학하는 것도 가능한가요?
+
+성검기 말고 성법 안 쓰는 채 무기술 쪽으로 입학하기에 스펙이 충분할지에 대한 질문</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>스펙은 당연히 문제 없읍니다. 검술이나 이런 것도 중요하겠지만.....머 저 정도 능력이면 사실 무조건 들어가지 않으려나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법초월 빌드, 신성 100%, 마력 EX, 체력 B, 근력/민첩 A, 성검기 수련 여부, 무기술 수련 경력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../괴이대침공/facts.html">괴이대침공</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../육성 환경/facts.html">육성 환경</a>, <a href="../세계 멸망/facts.html">세계 멸망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723899046" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723899046</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>좀 밑도 끝도 없는 질문이긴 한데, 괴이대침공 도중이나 직후에는 문라이트 아카데미라도 여러모로 육성 환경이 많이 열악해질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 당연한 게 아닐까.......? 애초에 세계 멸망의 위험이라고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이대침공 시 문라이트 아카데미의 육성 환경에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../이능/facts.html">이능</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 조합/facts.html">능력 조합</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../컨셉/facts.html">컨셉</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736800403" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736800403</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미에서 이능 4개(무공, 오러, 정령술, 초능력)를 같이 배우려고 하는건 얼마나 힘들고, 남들 보기에 얼마나 미친짓인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>힘든 거야 뭐 말할 게 없고..........다들 상식적으로는 받아들이지 않겠죠. 적당히 컨셉이겠거니 넘기거나, 각자의 방식대로 이상하게 볼듯.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미에서 여러 이능을 동시에 배우는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../강의/facts.html">강의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744213711" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744213711</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미에서는 연금술같은 것도 가르침?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>강의가 따로 있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미의 교육 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../백마탑주/facts.html">백마탑주</a>, <a href="../크슈아/facts.html">크슈아</a>, <a href="../동전/facts.html">동전</a>, <a href="../개변된 세계/facts.html">개변된 세계</a>, <a href="../마법 연구/facts.html">마법 연구</a>, <a href="../고위직 공무원/facts.html">고위직 공무원</a>, <a href="../히어로/facts.html">히어로</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../교직원/facts.html">교직원</a>, <a href="../가면/facts.html">가면</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../악당/facts.html">악당</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565941337" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565941337</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>침잠+동전사용으로 개변된 세계의 백마탑주 증.. 아니 크슈아는 무슨 일을 하고 살지 예상안이 궁금하네요
+
+건전하게 마법 탐구하는 연구원? 
+마탑 소속은 공무원에 가깝다니까 고위직 공무원? 
+아일란이랑 같이 사람 구하고 다니는 히어로? 
+문라이트 아카데미의 교직원?
+
+아님 설마... 저것들 다 하려 들까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>낮에는 백탑주로 인류에 도움이 될 마법 연구를 하고, 밤에는 가면쓰고 날라댕기면 괴이랑 악당을 때려잡을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크슈아의 예상되는 활동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../교장/facts.html">교장</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568406495" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568406495</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미 교장은 정해져있는게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아쉽게도 정해져 있습니다! 초월자인 총탑주님일 예정......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 교장의 존재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../기숙사/facts.html">기숙사</a>, <a href="../주택급/facts.html">주택급</a>, <a href="../실력/facts.html">실력</a>, <a href="../지원/facts.html">지원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571728716" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571728716</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>실력이 되면 주택급 기숙사도 받을수있는건가..모든걸 지원해주는 문 라이트 아카데미ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력이 되면 주택급 기숙사도 받을수있는건가..모든걸 지원해주는 문 라이트 아카데미ㄷㄷ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문 라이트 아카데미의 지원에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../제국/facts.html">제국</a>, <a href="../지명/facts.html">지명</a>, <a href="../지도/facts.html">지도</a>, <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../설정/facts.html">설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578805450" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578805450</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 제국내 정해진 지명등이 있나요? 아니면 지도라던지... 혹은 문 라이트 아카데미는 여기에 있고, 가장 큰 해결사 협회는 여기에 있고 등등 이런게 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 기본적으로 그까지는 열여두려고 합니다. 이런이런 곳이 있어요~ 정도는 설정글에서 자주 언급하지만, 지도는 열어두는 게 훨씬 나을 것 같더라구요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 내 지리적 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../랑/facts.html">랑</a>, <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../입학기/facts.html">입학기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631582438" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631582438</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>랑의 문 라이트 아카데미 입학기는 열려 있다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220829sac/e17bd2a8af38f7aeb211fa7bdbcadd322b470def76c38c34b4acc92a3467c1b7.png?expires=1777597200&amp;key=hFKNs1JqNf7sRE7qIkEZ5w</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 랑의 문 라이트 아카데미 입학 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../아리스의 언니/facts.html">아리스의 언니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113176" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113176</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아리스의 언니도 문 라이트 아카데미를 다니나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음......이건 예전에 나왔던 질문인데 답이 기억이 안 나네...........아. 하지만 현재로는 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 언니가 문 라이트 아카데미에 다니는지에 대한 질문입니다. 과거에 논의되었던 질문이지만 현재는 다니지 않는다고 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../슬로건/facts.html">슬로건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639221307" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639221307</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문 라이트 아카데미의 슬로건은 무엇인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &quot;별을 향하여&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문 라이트 아카데미의 슬로건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../가족 반응/facts.html">가족 반응</a>, <a href="../사회적 지위/facts.html">사회적 지위</a>, <a href="../재력/facts.html">재력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801818700" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801818700</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>일반적인 가정에서 문 라이트 아카데미에 입학한다면 가족, 친척들의 반응은?
+
+대충 하버드 전액 장학생 보는 시선으로 바라 보려나요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>집을 팔 테니까 그 돈으로 입학해라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문 라이트 아카데미 입학에 대한 가족 및 친척의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../가족 반응/facts.html">가족 반응</a>, <a href="../친척 반응/facts.html">친척 반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803838218" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803838218</a></div>
+      <div class="meta-line">날짜: 2025년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q) 일반적인 가정에서 문 라이트 아카데미에 입학한다면 가족, 친척들의 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>특별한 상황이 아니고서야 자식 발목 잡는 나쁜 인간들이겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문 라이트 아카데미 입학에 대한 가족들의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../학교/facts.html">학교</a>, <a href="../교육 기관/facts.html">교육 기관</a>, <a href="../학생/facts.html">학생</a>, <a href="../나이대/facts.html">나이대</a>, <a href="../보편성/facts.html">보편성</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717024463" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717024463</a></div>
+      <div class="meta-line">날짜: 2025년 06월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에는 문 라이트 아카데미처럼 성인들이 다니는 아카데미 외에도 지구처럼 어린이~청소년 계층이 다니는 일반적인 학교도 존재하나요?
+존재한다면 학생 나이대는 학교를 다니는 게 보편화 되어 있는 편일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 있고, 다니는 게 보편적이고 일반적이랍니다.
+하지만 세상이 꽤나 낭만적이고 위험한 만큼 그렇지 않은 사람의 비율도 상당히 있워요. 한국이랑 비교하면 좀 많이 높겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 교육 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../유학생/facts.html">유학생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568284856" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568284856</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문 라이트 아카데미는 자국민 한정 입학 가능인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>매년 유학생이 몇만 명 단위로 옵니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../조기 졸업/facts.html">조기 졸업</a>, <a href="../졸업 시험/facts.html">졸업 시험</a>, <a href="../교수/facts.html">교수</a>, <a href="../기량/facts.html">기량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833814119" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833814119</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 문라이트 아카데미아 조기 졸업은 졸업 시험을 미리 치면 되는 방식일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일단 그걸 논의할 수 있을 정도로 압도적인 기량을 보여야 합니다. 담당 교수와 상담하도록....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미아 조기 졸업 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../조커/facts.html">조커</a>, <a href="../검술/facts.html">검술</a>, <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../교수/facts.html">교수</a>, <a href="../역사강탈 프로토콜/facts.html">역사강탈 프로토콜</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_853907493" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_853907493</a></div>
+      <div class="meta-line">날짜: 2026년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신비 거부 오토마톤이 역사강탈 프로토콜 + 타고난 제자 + 조커로 온갖 검술을 습득하여 오러는 없지만 검술의 천재가 된다면 문라이트 아카데미아에 검술 교수로 들어가는 게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비 거부 오토마톤의 문라이트 아카데미아 검술 교수 임용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../작가/facts.html">작가</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../처벌/facts.html">처벌</a>, <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../역바니/facts.html">역바니</a>, <a href="../학생/facts.html">학생</a>, <a href="../수업/facts.html">수업</a>, <a href="../용납 범위/facts.html">용납 범위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710389433" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710389433</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월자인 작가가 오보 사건에 휘말려 크게 엿먹은 뒤 책임자를 직접 처벌하고 싶다고 하면 어디까지 용납되나요?
+책임자에게 역바니 옷을 입히고 문라이트 아카데미아에서 학생들 사이에 섞여 수업 듣게 하는 건 세이프?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 가능....하긴 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 작가가 오보 사건의 책임자를 처벌하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../무공/facts.html">무공</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../수련/facts.html">수련</a>, <a href="../이능/facts.html">이능</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../범용 선택지/facts.html">범용 선택지</a>, <a href="../개별 수업/facts.html">개별 수업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723864186" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723864186</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 문라이트 아카데미아에선 무공이나 특히 초능력같이 개개인별로 편차가 큰 이능은 어떻게 수련하는 편인가요? 아무래도 쵸아 내 범용 선택지들 위주로 가르치게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 학생 하나하나마다 다르게 수업할 거예요. 특히 초능력은 더더욱...........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../심상세계 구체화/facts.html">심상세계 구체화</a>, <a href="../영역전개/facts.html">영역전개</a>, <a href="../초능력 교수/facts.html">초능력 교수</a>, <a href="../마음가짐/facts.html">마음가짐</a>, <a href="../수련/facts.html">수련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_729844680" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_729844680</a></div>
+      <div class="meta-line">날짜: 2025년 07월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 문라이트 아카데미아의 초능력 교수는
+[심상세계를 구체화시키고 거기서 각종 심상을 조율하고 성장시키는 초능력]을 발전시키는거에 도움을 줄 수 있나요?
+작가의 경지로 인한 이런저런 특이성을 숨기더라도 꽤 기묘한 초능력 같은데...
+
+심상세계의 일부를 현실에 일시적으로 덮어씌우는 영역전개 같은걸 가르쳐주려나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐가 되었든 쵸붕이가 가진 초능력에 맞는 도움을 줄 수 있긴 할 겁니다. 초능력은 뭔가 수련형으로 받는 가르침보다는 마음가짐을 알려주는 쪽에도 비중이 크니깐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미아의 초능력 교수가 초능력 발전에 도움을 줄 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../신단수 소환/facts.html">신단수 소환</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../교수/facts.html">교수</a>, <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../초환법사/facts.html">초환법사</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../공모전 캐릭터/facts.html">공모전 캐릭터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_729844680" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_729844680</a></div>
+      <div class="meta-line">날짜: 2025년 07월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 문라이트 아카데미아에는 신단수 소환을 대신 해줄만한 공인 인보케이션 계파 흑마법사 교수가 존재하나요?
+없으면 해결사 협회에 소속된 입 무거운 공인 초환법사를 찾아서 의뢰해야할텐데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 마탑에 있으니, 일단 맥이 닿아 있긴 합니다. 공모전 캐릭터라 명단에 보면 있을 거라구?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미아에 신단수 소환을 해줄 흑마법사 교수가 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미아/facts.html">문라이트 아카데미아</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../교장/facts.html">교장</a>, <a href="../이사장/facts.html">이사장</a>, <a href="../최강자/facts.html">최강자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../검술학부/facts.html">검술학부</a>, <a href="../임시 교수/facts.html">임시 교수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557648085" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557648085</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 아카데미 교장이나 이사장은 최강자라는게 아카데미 클리셰인데 문라이트 아카데미아는 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 아카데미아 검술학부 임시 교수가 최강입니다. 왜냐면 아일란이거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미아의 최강자에 대한 질문입니다. 아카데미 클리셰와 비교했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../문 라이트 아카데미아/facts.html">문 라이트 아카데미아</a>, <a href="../내기/facts.html">내기</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../힘 숨기기/facts.html">힘 숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626530755" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626530755</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.환생으로 15세에 초월자가 된 작가가 친구들과 &#x27;지는 사람이 사족보행하기&#x27;를 걸고 &#x27;문 라이트 아카데미아 입학 성공 여부&#x27;로 내기를 했습니다. 작가는 내기에서 이기기 위해 힘을 숨긴 채 아카데미에 입학하려 합니다. 이때 총탑주와 아일란의 반응을 구하시오.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 대답하지 않아도 그려질 것 같으니 패스.......그나저나 친구들은 바보군아......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 상황에 대한 캐릭터 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미아/facts.html">문 라이트 아카데미아</a>, <a href="../마법/facts.html">마법</a>, <a href="../일반 마법/facts.html">일반 마법</a>, <a href="../빛이아 혈마법/facts.html">빛이아 혈마법</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../수업/facts.html">수업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_832071688" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_832071688</a></div>
+      <div class="meta-line">날짜: 2026년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 문 라이트 아카데미아에서 일반 마법을 가르치는 수업도 있나요? 아니면 빛이아 혈마법, 그림자 비술처럼 방과후 같은 걸로 있을 수도 있다 정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 있는 겁니다. 기본인걸요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미아의 수업 구성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../문 라이트 아카데미아/facts.html">문 라이트 아카데미아</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../입학/facts.html">입학</a>, <a href="../이능/facts.html">이능</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570074828" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570074828</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.아벨입양하고서 아카데미가면 어케됨?
+성인들 다니는 대학인데 아이동반 가능하겠지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아벨을 문 라이트 아카데미아에 입학시키지를 못 할걸요....? 이능에 재능이 특출난 건 아니라.....뭔가 다른 방법이 있다면 몰라도요. 나름 최고의 아카데미아고....지구로 따지면 하버드 압살이고.........어쨌든 일단 다닐 수만 있다면 문제될 건 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨의 아카데미 입학 및 동반 가능성 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

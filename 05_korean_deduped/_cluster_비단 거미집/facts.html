@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">비단 거미집  ·  비단거미집  ·  비단 거미줄</div>
+<div class="total">총 QnA 수: 32</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../무적/facts.html">무적</a>, <a href="../일시적인 무적/facts.html">일시적인 무적</a>, <a href="../컨셉/facts.html">컨셉</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579999154" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579999154</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비단 거미집에 들어가면 모든 개념, 공격에 무적이라는 데 그러면 일시적인 무적기로 사용할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 그러나 본질은 그게 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집의 무적 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마나 소모/facts.html">마나 소모</a>, <a href="../능력/facts.html">능력</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581271206" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581271206</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.자꾸 빼먹는게 많네요...저 언데드로 갈아탔을 때. 비단 거미집을 써서 마나 소모를 줄이거나 언데드에서 벗어날 수 있는가가 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>인지하기 전에 죽을 수도 있으니 아프지는 않지 않을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드 갈아타기와 비단 거미집 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../황금 사과/facts.html">황금 사과</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../신비 거부/facts.html">신비 거부</a>, <a href="../공청 석유/facts.html">공청 석유</a>, <a href="../육체 개조/facts.html">육체 개조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581730863" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581730863</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 황금 사과, 비단 거미집, 공청 석유가 신비 거부 및 육체 개조에도 적용됩니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>공청석유는 모두 적용. 비단 거미집은 육체 개조에게 미적용. 황금 사과는 모두 미적용입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금 사과, 비단 거미집, 공청 석유의 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../작가 특수성/facts.html">작가 특수성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583623316" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583623316</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자가 아니라면 ex급은 불가능하고
+s+5.9가 최대라고 하는데 서술개변이나
+비단 거미집 같은 것으로 넘을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉.
+
+근데 한 가지 빠트리신 게, 쵸아 내에서 얻은 힘으로는 EX를 뚫으실 수 있습니다.
+
+기타 다른 방법으로 초월자가 아님에도 장점-단점-아이템 등을 합쳐 EX를 뚫었다? 그러면 가능.
+이건 작가의 특수성이죠.
+
+물론 이데아로 나가면 얄짤 없습니다! 그 이후부터는 이미 뚫어둔 거 빼고는 초월 안 했을 때 EX 못 가죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 없이 EX 등급 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../페름/facts.html">페름</a>, <a href="../몸 연결/facts.html">몸 연결</a>, <a href="../마법/facts.html">마법</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585362634" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585362634</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페름이랑 마법이던 초능력이던 몸을 하나로 연결한 상태에서 비단 거미집을 쓰면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놀랍게도 완벽히 똑같히 작동할 것 같네요. 본인만 적용!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../강화/facts.html">강화</a>, <a href="../힘/facts.html">힘</a>, <a href="../버프/facts.html">버프</a>, <a href="../최종 피해/facts.html">최종 피해</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556685740" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556685740</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.비단 거미집은 신체 능력, 이능을 얼마나 강하게 만들어주나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 크진 않지만, 가뭄에 단비같은 강화 정도로 보시면 될 것 같습니다!
+일종의 최종 피해 15% 상승 버프같은 체감이 들겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집 아이템의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../통각 차단/facts.html">통각 차단</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../마력/facts.html">마력</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../능지/facts.html">능지</a>, <a href="../제작자/facts.html">제작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556685740" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556685740</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2.통각 차단 있으면 그냥 멍 때리면 끝인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 아 또 제작자 능지 이슈가......비단 거미집의 통증은 영혼과 관계 되어 있어서 뭘로도 막을 수 없습니다.
+그래서 급할 때 쓰라고 해둔 것! 그럴 상황이 아니라면 포기하고 싶을 정도로 아플 테니까요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집 아이템의 통각 차단 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../대결/facts.html">대결</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../도주판정/facts.html">도주판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. &#x27;대결&#x27; 도중 도구 &#x27;비단 거미집&#x27;을 사용한다면 도주판정일까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>도주........흠.........도주는 아닌데, 전투는 끝난 판정일듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;대결&#x27; 중 &#x27;비단 거미집&#x27; 사용 시 도주 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../마조히즘/facts.html">마조히즘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../음란도/facts.html">음란도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비단 거미집은 얼마나 강해질까요? NSFW 마조히즘이 있으면 견디는데 좀 도움될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 그리 크지는 않지만 확실히 차이는 있고, 음란도가 EX가 아닌 이상 그냥 죽고 싶을 정도로 아플 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;비단 거미집&#x27;의 강도와 특정 성향(마조히즘)의 영향에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../통증/facts.html">통증</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../고통/facts.html">고통</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626808225" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626808225</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 비단 거미집의 통증은 어떤 수단으로도 막을수 없다는데 이 통증은 현실의 어떤 통증과 비슷할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 제가 많은 통증을 겪어본 건 아니라서 모르겠지만.........아예 다른 계통의 고통입니다. 영혼 관련이라....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집의 통증의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../공청석유/facts.html">공청석유</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634374816" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634374816</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.아일란에게 승화제뿐만 아니라 공청석유 2개, 비단 거미집까지 주면 얼마나 강해지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 물을 필요가 없다! 느껴야 하는 것. 와! 승화 아일란인데 공청석유에 비단 거미집까지 썼다고? 엄청 쎄지겠는걸!
+애초에 이런 거 설명하기 어렵단 말이야.............</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../일회용/facts.html">일회용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802240973" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802240973</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 비단 거미집은 이미지처럼 3개 한 묶음인가요 아니면 1회용인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일회용이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집의 사용 횟수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../우화/facts.html">우화</a>, <a href="../일회용/facts.html">일회용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_672677164" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_672677164</a></div>
+      <div class="meta-line">날짜: 2025년 03월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.비단 거미집의 &#x27;우화&#x27;는 환골탈태와 비슷하다고 생각하면 되나요? 그리고 이미지에선 무려 3개가 달려 있는데, 이거 일회용 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 맞워요~. 아 물론 한 번입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집의 &#x27;우화&#x27; 아이템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../내구/facts.html">내구</a>, <a href="../거미/facts.html">거미</a>, <a href="../거미집/facts.html">거미집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710307874" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710307874</a></div>
+      <div class="meta-line">날짜: 2025년 05월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 비단 거미집이 거미 나와서 내 몸을 뜯어다 재조립한다 했는데...산성피 찍으면 얘들 다치나요? 거미집은 개념적 불괴 비슷한거로 알고있는데 거미도 그런건지 몰?루겠다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 신경 안 써도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집과 산성피의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../마력/facts.html">마력</a>, <a href="../무공/facts.html">무공</a>, <a href="../특전/facts.html">특전</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../손상/facts.html">손상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727860140" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727860140</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 무공 특전 환골탈태, 비단 거미집은 영혼의 손상도 깔끔하게 해결함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음.....정도를 벗어나지 않는다면 효과를 볼 수 있으나, 심하다면 오히려 손을 못 댈 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 특전의 효과 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../황금사과/facts.html">황금사과</a>, <a href="../효과 횟수 제한/facts.html">효과 횟수 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728754666" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728754666</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 황금사과나 비단 거미집도 공청석유처럼 최대 2번까지만 효과를 받을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 그렇게 답했던 것 같군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금사과와 비단 거미집의 효과 횟수에 대한 질문입니다. 공청석유의 효과 횟수를 기준으로 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../회복/facts.html">회복</a>, <a href="../취소/facts.html">취소</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728754666" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728754666</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 비단 거미집을 도중에 취소하고 나오면 회복도 싹 다 중간에 멈추는거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 네 맞워요~~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미집의 효과를 도중에 취소했을 때 회복 효과가 중단되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../매지컬♡마법 소녀/facts.html">매지컬♡마법 소녀</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../마력/facts.html">마력</a>, <a href="../무적/facts.html">무적</a>, <a href="../개념적 무적/facts.html">개념적 무적</a>, <a href="../낡헤검/facts.html">낡헤검</a>, <a href="../변신/facts.html">변신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736908895" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736908895</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 매지컬♡마법 소녀의 30초 무적은 개념적인 무적인가요? 낡헤검이나 비단 거미집과 비슷한 계열의?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 인과-개념적인 느낌이 있긴 합니다. 변신 때는 아예 아무도 안 건드리는 쪽일 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매지컬♡마법 소녀의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../강화/facts.html">강화</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../능력/facts.html">능력</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736908895" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736908895</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 세계수에게 비단 거미집 쓰면 죽을만큼 아프지만 강해진다고 설명하고 주면 세계수는 그걸 쓰나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 쓸 일이 생기면 쓰겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수에게 아이템을 주었을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../종족/facts.html">종족</a>, <a href="../크기/facts.html">크기</a>, <a href="../변신/facts.html">변신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756346416" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756346416</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 드래곤이나 요르문간드 등 종족 단위로 폴리모프가 가능하지만 기본적으로 거대한 종족은 비단 거미집을 사용했을 때 무조건 본체만큼 크게 나올까요? 아니면 폴리모프 하고 쓰면 평범한 크기로 나올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자유다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폴리모프와 비단 거미집 사용 시 크기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../우화/facts.html">우화</a>, <a href="../단점 약화/facts.html">단점 약화</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557456338" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557456338</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 비단 거미집의 &#x27;우화&#x27;로도 단점을 약화시키거나 없앨수 있나요? 약화된다면 어느정도로 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화할 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실 왜곡 계열 초능력의 단점을 &#x27;비단 거미집의 우화&#x27;로 약화시킬 수 있는지 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../힘/facts.html">힘</a>, <a href="../도구/facts.html">도구</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../우화/facts.html">우화</a>, <a href="../능력 상승/facts.html">능력 상승</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562236899" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562236899</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 도구의 문장의 비단 거미집은 뱀파이어 같은 언데드도 사용가능한걸까요? 가능하다면 우화 이후 능력이 어느정도로 상승하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 승화나 벽을 넘는 수준은 아니고, 완전 회복 + 컨디션 최상 + 강해짐(15% 정도?)일 겁니다.ㅏ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도구의 문장의 비단 거미집 사용 가능 여부와 능력 상승폭에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../우화/facts.html">우화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571123507" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571123507</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불칸으로 비단 거미집을 구매해서 계속 우화할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>계속 쓸 자신이 있다면요! 저라면 한 번에 하나이상 쓸 엄두도 못 낼 겁니다! 물론 일정 이상부터는 효과도 없을 테고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 종족과 비단 거미집의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../비단거미집/facts.html">비단거미집</a>, <a href="../효과/facts.html">효과</a>, <a href="../중복 적용/facts.html">중복 적용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585926900" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585926900</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비단거미집은 여러개 있어도 최대 한번만 효과가 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단거미집 아이템 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../비단거미집/facts.html">비단거미집</a>, <a href="../고통/facts.html">고통</a>, <a href="../아일란도/facts.html">아일란도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624954677" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624954677</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>찾아보니 비단거미집은 아일란도 버티기 힘들거라던데, 정신 Ex 대일란조차 버티기 힘들 정도의 고통?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 더럽게 아픕니다 그거........
+물론 건강에 해는 없지만 진짜 더럽게 아픔.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단거미집의 고통 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../레일 스나이퍼/facts.html">레일 스나이퍼</a>, <a href="../정령왕의 신궁/facts.html">정령왕의 신궁</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../재산 랭킹/facts.html">재산 랭킹</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../괴이탐지기/facts.html">괴이탐지기</a>, <a href="../비단거미집/facts.html">비단거미집</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../아이템 판매/facts.html">아이템 판매</a>, <a href="../재산/facts.html">재산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634801666" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634801666</a></div>
+      <div class="meta-line">날짜: 2025년 01월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 제국한테 레일 스나이퍼, 정령왕의 신궁, 선악대전 참전 약속(최상위 초월자), 괴이탐지기, 비단거미집, 공청석유, 바바야가 정도 팔면 이데아 제일 부자 재산 랭킹 1위가 될 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 현실에서도 핑크 다이아몬드, 쌍룡검, 1000년 산 인삼, 2050년에서 온 스마트폰, 만병 통치약을 하나씩 가지고 이걸 경매에 붙여 판다고 빈 살만을 재산으로 이길 수 없는 것과 같죠............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아이템 판매를 통한 재산 랭킹 1위 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../비단거미집/facts.html">비단거미집</a>, <a href="../우화/facts.html">우화</a>, <a href="../회복/facts.html">회복</a>, <a href="../타이밍/facts.html">타이밍</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657149317" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657149317</a></div>
+      <div class="meta-line">날짜: 2025년 02월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비단거미집이 우화라는데, 이 비단거미집이 아일란도 버티기 힘든 고통을 겪을만큼의 가치가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>죽기 직전에 쓰면 일시적으로나마 완전히 안전해지고, 심지어 완전 회복에 더 강해져서 오는데 가치가 없을 리가.......타이밍을 잘 재봐라 쵸붕.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단거미집 우화의 가치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../제육감/facts.html">제육감</a>, <a href="../제한적 적응성/facts.html">제한적 적응성</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../숨특 완전각성/facts.html">숨특 완전각성</a>, <a href="../황금사과/facts.html">황금사과</a>, <a href="../비단거미집/facts.html">비단거미집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_685688051" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_685688051</a></div>
+      <div class="meta-line">날짜: 2025년 04월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨특 완전각성이나 제육감, 제한적 적응성 이런것만 들어도 최강...
+
+거기에 황금사과에 공청석유에 비단거미집까지...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>숨특 완전각성이나 제육감, 제한적 적응성 이런것만 들어도 최강...
+
+거기에 황금사과에 공청석유에 비단거미집까지...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 부여할 수 있는 능력에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../한 우물/facts.html">한 우물</a>, <a href="../강화/facts.html">강화</a>, <a href="../비단거미집/facts.html">비단거미집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714279655" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714279655</a></div>
+      <div class="meta-line">날짜: 2025년 06월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-3. 한 우물이나 비단거미집로 환골탈태를 강화시킬 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 전자는 안 됨. 후자는.......흠. 다른걸? 이건 회복+각성용이라는 거시야. 딱히 환골탈태랑 같이 쓸 수 있는 걸로 보이진 않는달까</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환골탈태 강화에 사용할 수 있는 아이템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../대괴이 정신 회복 사탕/facts.html">대괴이 정신 회복 사탕</a>, <a href="../비단거미집/facts.html">비단거미집</a>, <a href="../의지 계승/facts.html">의지 계승</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_727359232" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_727359232</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대괴이 정신 회복 사탕은 비단거미집으로 인한 고통을 버티는 것에 도움이 될까요? 그리고 의지 덩어리인 이 친구는 계승되는 의지에 써먹을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>될 수 있습니다만, 그건 그냥 에너지 바 같은 거라 의지 계승에 도움되지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대괴이 정신 회복 사탕의 효과와 의지 덩어리의 계승 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../사자의 서/facts.html">사자의 서</a>, <a href="../현자의 돌/facts.html">현자의 돌</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../매력/facts.html">매력</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마수/facts.html">마수</a>, <a href="../종교/facts.html">종교</a>, <a href="../금기술/facts.html">금기술</a>, <a href="../인신공양/facts.html">인신공양</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../괴물/facts.html">괴물</a>, <a href="../비단거미집/facts.html">비단거미집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567473958" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567473958</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저기 질문이 하나더 생겼는데요...
+만약 대규모 미친 흑마법 집단 종교에서 
+최상급 마수를 수백 번 소환하고, 이를 융합한 후 
+다른 종족과도 합쳐서, 사자의 서, 비단거미집, 현자의 돌, 
+인신공양 등 다양한 금기술을 수백 년 동안 실험한다면 이를 통해 
+극초월 괴물은 아니더라도 그에 준하는 수준의 중급 초월자나
+ 인간형의 매력적인 괴물을 만들어낼 수 있을까요????</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 안 될 건 없죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴물 생명체 창조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../비단 거미줄/facts.html">비단 거미줄</a>, <a href="../대사/facts.html">대사</a>, <a href="../게임 용어 해설/facts.html">게임 용어 해설</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636660592" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636660592</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>19&lt;- ... 저 비단 거미줄은 밑의 대사가 뭔소리임? ...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>https://namu.wiki/w/%EB%B0%B1%EC%8A%B5</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비단 거미줄 아이템의 대사 의미에 대한 질문</p></div>
+    </div>
+  </div>
+</body>
+</html>

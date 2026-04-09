@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">원거리 무기  ·  원거리 무기술</div>
+<div class="total">총 QnA 수: 17</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../조준/facts.html">조준</a>, <a href="../정밀/facts.html">정밀</a>, <a href="../섬세/facts.html">섬세</a>, <a href="../움직이는 표적/facts.html">움직이는 표적</a>, <a href="../오러/facts.html">오러</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../사격술/facts.html">사격술</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../투사체/facts.html">투사체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_571990535" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_571990535</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러-원거리 무기-사격술 탭에서 정밀,섬세,움직이는 표적같은 조준 능력을 향상 시키는 부류는
+마법 혹은 다른 이능으로 투사체를 만들어서 사격할떄도 적용이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........&#x27;사격&#x27;이라면요! 발사말고 사격!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러, 원거리 무기, 사격술 탭의 능력치 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아카식의 편린-사격/facts.html">아카식의 편린-사격</a>, <a href="../암살/facts.html">암살</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../작가/facts.html">작가</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../오러 초월자/facts.html">오러 초월자</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_602969124" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_602969124</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 작가는 원거리 무기 오러 초월자
+2. 아릴란과 증오, 페리는 작가의 존재를 모름
+3. 선악대전 에피소드에서 아일란과 증오가 1대1로 싸우다가 서로의 모든것(각종 매직 스크롤 및 아이템등)을 쏟아부은 직후 체력과 마력이 거의 바닥난상태
+이때 작가가 초원거리에서 &#x27;아카식의 편린-사격&#x27;을 사용하여 증오를 일격에 암살 할 수 있나요? 만약 가능하다면 암살 성공 후 아일란의 반응은 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 저 상태라면 빈틈이 노출되지 않을 수 없으니 평소보다야 엄청 빈틈이 많죠...........아, 물론 역량이 된다는 가정 하에 말이죠. 저 상태라도 웬만한 공격은 간단하게 막을 놈들이라..........
+
+만일 이런 일이 벌어진다면, &#x27;???????????? 머임???????????&#x27; 같은 반응을 보일 겁니다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 전투 상황 및 작가의 공격 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../궁술/facts.html">궁술</a>, <a href="../총기/facts.html">총기</a>, <a href="../무기/facts.html">무기</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../무술/facts.html">무술</a>, <a href="../기술/facts.html">기술</a>, <a href="../궁술_총술/facts.html">궁술/총술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622714359" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622714359</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.오러의 원거리 무기 무술의 궁술, 총기 기술들은 서로에게 적용 가능한가요 ? 파산궁, 장력 응축을 총에 산탄알, 마탄의 세례를 활에</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 궁술/총술로 명시되어 있는 건 서로 같이 못 씁니다. 엄연히 다른 무기.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러의 무술 기술 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러 통제/facts.html">오러 통제</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../방출된 오러/facts.html">방출된 오러</a>, <a href="../감각 연결/facts.html">감각 연결</a>, <a href="../핑프/facts.html">핑프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779944946" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779944946</a></div>
+      <div class="meta-line">날짜: 2025년 10월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이럴수가 .... 보닌... 오러쪽은 검밖에 안열어서
+몰랐던거심...내가 핑프였다니....크아아악
+하지만 어쨌든 알았으니 조아쓰!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그리고 방출한 오러 통제관련은 원거리 무기 선택시 열리는 선택지들 참조하심 도움이 될듯... 방출된 오러 자체에 감각 연결해서 조작하는 선택지도 있긴함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 방출 제어 방법에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../석궁/facts.html">석궁</a>, <a href="../오러 빌드/facts.html">오러 빌드</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../원거리 무기/facts.html">원거리 무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824775936" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824775936</a></div>
+      <div class="meta-line">날짜: 2025년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 무기가 석궁인 오러 빌드라면 스탯은 어느 부분이 중요할까요? 민첩 감각 마력? 아니면 석궁이라도 힘이 중요할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 원거리 무기이니 만큼 우선적으론 민첩이죠. 위력에 영향을 주는 건 마력일 테니 이 둘이 아닐지....석궁의 화살을 쵸붕이가 뽑아서 던지는 게 아니면 힘은 필요가 없군아...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 석궁 오러 빌드에 필요한 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../활/facts.html">활</a>, <a href="../석궁/facts.html">석궁</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../그림자 이능/facts.html">그림자 이능</a>, <a href="../화살 구현/facts.html">화살 구현</a>, <a href="../오러/facts.html">오러</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824775936" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824775936</a></div>
+      <div class="meta-line">날짜: 2025년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 활이나 석궁같은 고전적인 원거리 무기+그림자 이능으로 화살 구현하는 빌드를 구상하는 중인ㄷ데
+이렇게 사용할 경우 그림자 이능으로 화살을 구현하는 데에는 어떤 부분이, 원거리 오러에서 뺄 수 있는 데에는 어떤 부분이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 입체적으로 구체화해서, 뭉쳐서 날리고, 물리력을 부여할 수 있다면 그게 무한할 정도의 화살이 되죠. 오러에선.....머 쵸붕이가 뭘 골랐는지는 몰루겠읍니다만, 일단 화살을 만드는 능력은 필요 없다고 할 수 있습니다. 근데 그 외엔 다 있어서 나쁠 건 없지 않으려나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 이능과 원거리 무기를 결합한 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../전신의 일격/facts.html">전신의 일격</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../활/facts.html">활</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726007225" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726007225</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전신의 일격은 원거리 무기도 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>활이라면 가능할지도.....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전신의 일격 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../오러/facts.html">오러</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../버그/facts.html">버그</a>, <a href="../창의력 할인/facts.html">창의력 할인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728140688" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728140688</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 하이엘프로 오러 원거리 무기 하니까 버근지 뭔지 창의력 할인이 안돼용!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 이게 뭐야? 누가 망가트렸어 돌려줘요.......
+2. 어 안 된다고........? 표시가 바뀐 거 착각한 거 아니고 진짜로?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하이엘프와 오러 원거리 무기 사용 시 창의력 할인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../무기술/facts.html">무기술</a>, <a href="../검술/facts.html">검술</a>, <a href="../장병기술/facts.html">장병기술</a>, <a href="../둔기술/facts.html">둔기술</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../방패술/facts.html">방패술</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730234267" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730234267</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.HOXY... 위 2번의 무기술 갯수는 &#x27;검술, 장병기술, 둔기술, 원거리 무기&#x27;이렇게 4개인건가요 ?  아니면 &#x27;검술, 장병기술, 둔기술, 방패술, 원거리 무기&#x27;이렇게 5개 중에 4개인 것인지 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 둘 중 뭘로 봐도 괜찮긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술의 종류 개수에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../오러/facts.html">오러</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../마력 효율/facts.html">마력 효율</a>, <a href="../극딜/facts.html">극딜</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_737455181" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_737455181</a></div>
+      <div class="meta-line">날짜: 2025년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 아 원거리 무기 오러는 공격력에 영향을 주는 주력 스탯이 마력이 되나요? 힘을 안 쓰는 대신 민첩 감각만 올리면 되는 건 아니었군아
+그리고 그림자 비술의 경우 마력 효율이 상당히 높은 것 뿐만 아니라 오러나 무공과는 다르게 아예 마력을 높게 주고 한꺼번에 마력 확 부어버리는 극딜 초월기 같은 것도 가능한 건가요?
+오러나 무공은 마력만 가지고 싸운다는 느낌은 아니지만, 그림자는 마력만으로도 싸울 수 있을 테니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 그렇게 된답니다. 힘 세다고 총알이 세지지는 않으니깐...........그리고 그것도 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원거리 무기 오러의 주력 스탯과 그림자 비술의 극딜 초월기 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../오러/facts.html">오러</a>, <a href="../무기/facts.html">무기</a>, <a href="../검/facts.html">검</a>, <a href="../둔기/facts.html">둔기</a>, <a href="../방패/facts.html">방패</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../비늘/facts.html">비늘</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752193141" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752193141</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 요르문간드의 비늘은 오러로 사용한다면 어느 무기에 가깝게 되나요? 검? 둔기? 방패? 던지거나 발사하면 어쩌면 원거리 무기로도...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 쵸붕이가 다듬기 나름이라고 봐도 좋아요. 하지만 보편적인 형태는 비수나 창, 투박한 날붙이 형태의 칼이겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드 비늘의 오러 무기 형태에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../명예/facts.html">명예</a>, <a href="../차징/facts.html">차징</a>, <a href="../오러/facts.html">오러</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../투사체/facts.html">투사체</a>, <a href="../아이덴티티/facts.html">아이덴티티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_753453542" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_753453542</a></div>
+      <div class="meta-line">날짜: 2025년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위와 비슷하게 명예의 차징을 오러 - 원거리 무기의 투사체에도 적용 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약간은 적용 가능한데, 아이덴티티가 달라서 그 이상은 무리</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 능력과 명예의 차징 적용 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../확산/facts.html">확산</a>, <a href="../오러 소드/facts.html">오러 소드</a>, <a href="../성검/facts.html">성검</a>, <a href="../오러/facts.html">오러</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_753453542" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_753453542</a></div>
+      <div class="meta-line">날짜: 2025년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 - 원거리 무기의 경우 확산이나 오러 소드, 성검같은 선택지들은 딱히 큰 쓸모는 없을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일반적으로는 그렇겠네요. 하지만 하기 나름이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 능력과 원거리 무기 선택지의 효용성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../오러/facts.html">오러</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../활/facts.html">활</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759561867" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759561867</a></div>
+      <div class="meta-line">날짜: 2025년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 오러 원거리 무기-활의 경우 중요 스탯이 대충 어디어디일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>활 마력 민첩이 삼대장일듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 활의 중요 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../무기/facts.html">무기</a>, <a href="../무술/facts.html">무술</a>, <a href="../커스텀 무술/facts.html">커스텀 무술</a>, <a href="../차크람/facts.html">차크람</a>, <a href="../건곤권/facts.html">건곤권</a>, <a href="../검/facts.html">검</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../투척/facts.html">투척</a>, <a href="../암기/facts.html">암기</a>, <a href="../낫/facts.html">낫</a>, <a href="../전기톱/facts.html">전기톱</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765016926" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765016926</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오러의 무기를 선택할 때 몹시 분류가 애매한 무기라도 대충 비슷한 무기술 찍고 적용받을 수 있을까요?
+예시로 차크람이나 건곤권 같은 극히 마이너한 걸 골랐다면 검(칼날 부분)이나 원거리 무기(투척/암기)에서 묘리라도 간신히 얻어간다던가 낫이나 전기톱은 검(참격)...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐 되긴 되는데, 무술 적용이 좀 덜 되겠는걸.......일단 커스텀 무술은 필수겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러의 무기 선택과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../성검기/facts.html">성검기</a>, <a href="../마력/facts.html">마력</a>, <a href="../원거리 무기술/facts.html">원거리 무기술</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../신성/facts.html">신성</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_660024918" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_660024918</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 원거리 무기술은 아냐한테 개조 부탁해도 신성으로는 못쓰겠죠? 오러를 감싸거나, 오러로 된 탄환이나 화살을 만들어야하는데, 성검기로 그런건 불가능할것 같고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흐음...............이것도 개념을 정립해둬야겠군요. 안 된다고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐에게 원거리 무기술 개조 가능성 및 성검기로의 구현 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../사격술/facts.html">사격술</a>, <a href="../마법/facts.html">마법</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../물질 조작/facts.html">물질 조작</a>, <a href="../섬세한 능력/facts.html">섬세한 능력</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../원거리 무기술/facts.html">원거리 무기술</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_733197314" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_733197314</a></div>
+      <div class="meta-line">날짜: 2025년 07월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>높은 민첩이 주로 유효 스탯이 될 만한 이능은 뭐가 있을까요?
+
+정령술(동식물&amp;정령 조종계열 특화), 원거리 무기술은 확실한데 마법은 대부분의 경우 민첩EX로 충분하다고 들었고, 무공+오러 테크인 아일란이 민첩S인 걸 보면 무공과 근거리 오러도 민첩을 크게 요구하진 않는 듯해서 혹시 민첩이 중요한 이능을 꼽자면 뭐가 더 있을지 궁금해서 추가로 질문 드립디다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란은 간결하게 강한 스타일이라서 그래요. 민첩 EX+ 정도로 충분하죠. 사실 어떤 방향성으로 갈지에 따라서, 모든 이능에 크게 중요해질 수도, 아닐 수도 있습니다. 초능력만 봐도 거대화, 뭐 이런 건 거의 필요가 없겠지만, 물질 조작 같은 능력이라면 매우 중요해지겠죠. 
+
+섬세한 능력이나 극소 단위의 행동이 중요해질수록 민첩의 필요성도 높아진다고 볼 수 있겠네요. 이런 시점에서 이능 별로 일단 나눠보자면, 사격술은 보편적으로 민첩이 굉장히 중요할 겁니다. 마법도 거의 주력일 테고.....이 외에는 방향성에 따라 오갈 테니 굳이 나눌 필요는 없겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 높은 민첩이 유효한 이능에 대한 질문입니다. 앞선 대화에서 민첩 단계 증가에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

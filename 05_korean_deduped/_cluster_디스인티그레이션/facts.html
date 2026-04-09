@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">디스인티그레이션  ·  디스인티그레이트</div>
+<div class="total">총 QnA 수: 23</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../혼돈악/facts.html">혼돈악</a>, <a href="../해양합일/facts.html">해양합일</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571625978" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571625978</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크아아악 내 혼돈악 메테오폴, 디스인티그레이션 원하는 곳으로 난사하는 빌드가!!!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정정당당하게 면전으로 가서 하세요! 물론 해양합일은 하나도 못 받겠지만.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메테오폴 난사 빌드에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../분해 광선/facts.html">분해 광선</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581329072" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581329072</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.디..뭐더라..초월급 분해 광선을 피하다 스치는 경우 광선에 닿은 부위만 분해되는지 아님 스친부위를 타고 전신이 분해되는 방식인가요?
+후자의 경우 요르문간드에겐 타나토포비아보다 분해광선이 더 위험할것같은ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 디스인티그레이션을 말씀하시는 것 같네요. 전자입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 분해 광선에 대한 질문입니다. 광선에 스쳤을 때의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../근원마법/facts.html">근원마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608498170" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608498170</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.초월마법중에 근원마법으로 시전가능한건 사실상 가장 간단한 초월마법인 디스인티그레이션밖에 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 내가 된다고 했었던가..........별로 간단한 거 아닌데.....되게 복잡한데.................된다고 한 적이 없는지 기억이 안 난다! 어쨌든 그건 안 되는 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 근원 마법으로 시전 가능한 초월 마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617226818" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617226818</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 디스인티그레이션 정면에서 썰기 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>디스인티그레이션은 정면으로 맞으면 위험합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 디스인티그레이션 마법을 정면으로 썰어낼 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../솔라 윈드/facts.html">솔라 윈드</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../데스게이저/facts.html">데스게이저</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../마법 캐스팅/facts.html">마법 캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661030846" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661030846</a></div>
+      <div class="meta-line">날짜: 2025년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법 융화로 이런거 가능?
+
+데스게이저 + 솔라 윈드 + 디스인티그레이션
+
+데스게이저로 소환된 거인이 원래의 열에너지에 더해, 솔라 윈드의 성간풍과 디스인티그레이션의 광선까지 동시에, 한순간에 발사
+
+풀딜 넣는데 시간이 좀 걸리는 솔라윈드와 디스인티그레이션을 데스 게이저의 속도로 한순간에 풀딜 꽂아넣기
+
+초월기로 해보고싶은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 쉽게 얘기해서 그냥 같이 날리는 건데, 단순한 응용이니 가능하죠.
+문제는 초월 마법을 삼중으로 동시 캐스팅해야 한다는 것.......이거 어케함..........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데스게이저, 솔라 윈드, 디스인티그레이션 마법을 융화하여 초월기를 만들 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../솔라 윈드/facts.html">솔라 윈드</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../데스게이저/facts.html">데스게이저</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../열에너지/facts.html">열에너지</a>, <a href="../성간풍/facts.html">성간풍</a>, <a href="../소멸광선/facts.html">소멸광선</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_663822176" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_663822176</a></div>
+      <div class="meta-line">날짜: 2025년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 수련을 통해 데스게이저의 열에너지와, 솔라 윈드의 성간풍과, 디스인티그레이션의 소멸광선이 완전히 합쳐진 슈퍼광선을 발사 가능? 이정도는 되야 초월기라고 할만할것 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 쵸붕이 역량에 달린 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 개발 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779323139" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779323139</a></div>
+      <div class="meta-line">날짜: 2025년 10월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 매직 리라이트로 디스인티그레이션을 눈이나 입, 혹은 칼에서 발사할 수도 있나요? 디스인티그레이션은 단순한 마법인만큼 근원마법으로 발동 가능하겠지요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 뭐 발사가 될 부분이야 가능하죠. 근원 마법으로 시전도 가능합니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../셉시스 핸드/facts.html">셉시스 핸드</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../휴거/facts.html">휴거</a>, <a href="../분해/facts.html">분해</a>, <a href="../회복/facts.html">회복</a>, <a href="../재생/facts.html">재생</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782546446" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782546446</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 셉시스 핸드보면 분해라서 회복이랑 재생을 원천차단한다고 표기되어 있는데, 디스인티그레이션이나 휴거 또한 마찬가지일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 적혀 있지 않다는 건 아니라는 거시다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 셉시스 핸드, 디스인티그레이션, 휴거의 회복/재생 차단 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../세포 분해/facts.html">세포 분해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_826362573" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_826362573</a></div>
+      <div class="meta-line">날짜: 2025년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 디스인티그레이션을 근원 마법으로 강화하면 세포 단위로 분해되는 속도가 빨라지는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>간단하게, 그냥 강해진다! 더 강한 위력이 되는 겁니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디스인티그레이션 마법의 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../리빙 데드/facts.html">리빙 데드</a>, <a href="../라그나로크/facts.html">라그나로크</a>, <a href="../초월의 영역/facts.html">초월의 영역</a>, <a href="../원시 마법/facts.html">원시 마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법 사용자 기량/facts.html">마법 사용자 기량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842302816" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842302816</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월의 영역의 원시 마법은 단순히 서클이 낮은 마법에 적용되는 식인가요? 아님 고서클이라도 좀 단순하면 적용되는 식인가요?
+
+리빙 데드나 라그나로크처럼 효과는 단순해도 사용자 기량에 따라 성능이 크게 갈릴 것 같은 친구들은 적용이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 근원 마법을 말하는 거라면 아냐아냐. 대표적으로 9서클의 디스인티그레이션을 근원 마법으로 사용할 수 있다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 영역의 원시 마법 적용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../헬리오스/facts.html">헬리오스</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../마력/facts.html">마력</a>, <a href="../속성딜/facts.html">속성딜</a>, <a href="../솔라윈드/facts.html">솔라윈드</a>, <a href="../리빙데드/facts.html">리빙데드</a>, <a href="../마나/facts.html">마나</a>, <a href="../물질/facts.html">물질</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842302816" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842302816</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아차 이름을 크아악 그래도 좀 간단?하면 되긴 되는군요
+대충 속성딜 와바박 솔라윈드나 헬리오스 리빙데드 같은 거면 되는 것으로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠터레스팅. 걔네는 어려울 것 같은데...그 작용이 간단한 게 중요한 부분입니다. 디스인티그레이션은 그냥 마나 날려서 물질을 물리적으로 갈아버린다는 느낌이라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원시 마법 적용에 대한 추가 질문으로, 특정 마법의 예시를 들어 적용 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../마법/facts.html">마법</a>, <a href="../방무딜/facts.html">방무딜</a>, <a href="../도트딜/facts.html">도트딜</a>, <a href="../즉사기/facts.html">즉사기</a>, <a href="../졸트라크/facts.html">졸트라크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842944651" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842944651</a></div>
+      <div class="meta-line">날짜: 2026년 01월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 졸트라크에서 따온 &#x27;괴이를 죽이는 마법&#x27; 만들 수 있나요? 대충 대 괴이용으로 특화되서 엄청 강화된 대신 일반적으로는 좀 약해진 빔 쏘는 형태의 디스인티그레이션 
+
+괴이 한정으로 붙는 옵션 :  존나 쎄짐 + 방무딜 +  방어 수단 관통 + 피격 당하면 그 부위부터 분해해버리기 시작, 피격 부위 남아있는 이상 무한 중첩, 유지되는 도트딜 (당연히 전부다 격에는 얄짤없음)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠 그건 힘들지 않을까나....그냥 즉사기 수준인걸</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이를 죽이는 마법 제작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../마법/facts.html">마법</a>, <a href="../살상력/facts.html">살상력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_685176259" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_685176259</a></div>
+      <div class="meta-line">날짜: 2025년 04월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 디스인티그레이션 풀타를 직격하면 아일란도 죽는댔는데, 이건 다른 마법도 마찬가지? 아니면 디스인티그레이션이 유독 살상력이 강함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그런 적 없지 않음....? 그랬던가.....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../비질서공격/facts.html">비질서공격</a>, <a href="../질서/facts.html">질서</a>, <a href="../마법 지우기/facts.html">마법 지우기</a>, <a href="../질답 오류/facts.html">질답 오류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_685176259" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_685176259</a></div>
+      <div class="meta-line">날짜: 2025년 04월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12-2. 디스인티그레이션은 성법의 부정으로 지울 수 있는 비질서공격? 아니면 다른 초월마법처럼 질서라 못지움?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 초월 마법도 지울 수 있습니다. 아니라고 했다면 그것은 질답 오류.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디스인티그레이션의 속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../부정/facts.html">부정</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../질서/facts.html">질서</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 삭제/facts.html">마법 삭제</a>, <a href="../마법 대미지/facts.html">마법 대미지</a>, <a href="../질문 길이/facts.html">질문 길이</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_685176259" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_685176259</a></div>
+      <div class="meta-line">날짜: 2025년 04월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12-2. 지울 수 없는게 아니라, 이미 시전되서 만들어진 바람, 불, 얼음, 바위, 물 이런것들은 질서에 속해서 부정으로 지우려 하면 대미지 입을거라고 했어서... 디스인티그레이션은 레이저빔이니 부정으로 지운다 쳐도, 다른 초월마법들은 못지우는거 아녔음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그리고 하나 더. 쵸붕. 질문이 너무 길다! 끊어서 올려라! 스크롤 왔다 갔다 해야 해서 오래 걸려!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708076273" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708076273</a></div>
+      <div class="meta-line">날짜: 2025년 05월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 초월 마법중 가장 간단한 마법이라고 설명 되어있는 디스인티그레이션은 혹시 근원 마법으로 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건.....된다고 할까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디멘션 컨트롤이 근원 마법으로 불가능하다는 답변 이후, 디스인티그레이션이 근원 마법으로 가능한지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../초월 마법/facts.html">초월 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708076273" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708076273</a></div>
+      <div class="meta-line">날짜: 2025년 05월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 디스인티그레이션이 막히면 초월 마법은 근원 마법으로 사용 자체가 불가능해져버려요... 근원초월마법을 살려주십쇼 나으리...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생각해보니 진짜 그렇군......쿨하게 되는 걸로 하자!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디스인티그레이션이 근원 마법으로 가능하다는 답변 이후, 근원 초월 마법의 가능성에 대한 우려를 표현하며 설득하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../마법/facts.html">마법</a>, <a href="../원소마법/facts.html">원소마법</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../무공/facts.html">무공</a>, <a href="../현실조작/facts.html">현실조작</a>, <a href="../비질서/facts.html">비질서</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709833135" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709833135</a></div>
+      <div class="meta-line">날짜: 2025년 05월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그건 아닐걸
+
+마법은 이미 구현된 원소들은 질서라 안없어지는데, 중력조작이나 염동력같은 외부조작형 초능력, 무공 중에 외부에 현실조작이 투사되는 무공은 처음부터 끝까지 비질서에 마력장 보호도 없어서 이것들이 더 클텐데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법 중에 디스인티그레이션이나 쌩 흑마법은 확실히 가장 약하겠지만
+
+원소마법은 오러 다음으로 성법 상대하기 유리함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 종류에 따른 성법 저항력에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../매직리라이트/facts.html">매직리라이트</a>, <a href="../마법융합/facts.html">마법융합</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../마법사용능력/facts.html">마법사용능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765241149" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765241149</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매직리라이트를 통해 디스인티그레이션을 에서 슬래쉬나 블러디 메리 등에 휘감고 모두 근원마법으로 강화해서 갈길 수 있나요? 아니면 혈마법등에 휘감으면 혈마법의 피부터 디스인티그레이션에 갈려나가나요? 마법사용능력의 마법융합은 있되, 초월파트의 마법 융화는 없다는 가정입니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>휘감는다? 흠터레스팅. 사실 그런 느낌의 사용은 적화를 쓰는 게 맞습니다. 일단 디스인티그레이션은 빔이니 그걸 감는다고 강화될 것 같지는 않음.....잘못 쓰는 것이다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../근원 마법/facts.html">근원 마법</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 난이도/facts.html">마법 난이도</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../디텍팅 마나/facts.html">디텍팅 마나</a>, <a href="../마법 구조/facts.html">마법 구조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767284774" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767284774</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 근원 마법은 몇 서클 정도의 난이도의 마법에까지 적용이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법의 구조가 단순함에 따라 결정됩니다. 초월 마법인 디스인티그레이션 같이 심플한 마법의 경우엔 초월 마법에도 사용이 가능하고, 구조가 단순하지 않은 디텍팅 마나 같은 마법은 저서클이라도 적용 불가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 근원 마법의 적용 가능 서클에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../9위계/facts.html">9위계</a>, <a href="../마법/facts.html">마법</a>, <a href="../동시 캐스팅/facts.html">동시 캐스팅</a>, <a href="../아일린/facts.html">아일린</a>, <a href="../공간 정지/facts.html">공간 정지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557710445" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557710445</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오는 의지만으로 9위계를 사용한다고 아는데, 9위계 마법을 동시에 캐스팅이 가능한가요? 
+
+만약 그렇다면 공간정지, 디멘션 컨트롤, 디스인티그레이션 을 동시에 사용해서 아일린을 정지시켜둔다음, 디멘션컨트롤로 거리를 벌리는 동시에, 디멘션 컨트롤로 디스인티그레이션을 성형해서 전방위 구체형으로 절대 피하지 못하도록 성형해버린다면 이건 아일린이 디스인티그레이션을 잠깐이나마 버티고 탈출할수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 9서클 동시 캐스팅이 가능은 합니다. 근데 머리가 하도 복잡해서 효율이 좀 떨어져요. 그냥 따로 두 번 쓰는 게 더 빠른 느낌이랄까요. 
+
+그리고 아일란은 힘으로 공간 정지를 잘라버리거나, 디스인티그레이션을 썰어버릴 겁니다. 탈출 못 할 이유가 없죠. 내구상 몇초간 버틸 수도 있을 테고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 9위계 마법 동시 시전 가능성과 아일란과의 전투 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../초은폐/facts.html">초은폐</a>, <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../부정/facts.html">부정</a>, <a href="../즉결 심판/facts.html">즉결 심판</a>, <a href="../증오/facts.html">증오</a>, <a href="../마력-EX++++++++/facts.html">마력-EX++++++++</a>, <a href="../골드드블/facts.html">골드드블</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../일루전/facts.html">일루전</a>, <a href="../2초월/facts.html">2초월</a>, <a href="../디스인티그레이트/facts.html">디스인티그레이트</a>, <a href="../시전속도/facts.html">시전속도</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../장점/facts.html">장점</a>, <a href="../보구/facts.html">보구</a>, <a href="../서브 이능/facts.html">서브 이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708822667" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708822667</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 추가 창의력과 창조력을 투자해 제 빌드 능력치를 힘-A, 민첩-EX+(++), 감각-C, 체력-B, 내구-EX, 마력-EX++++++++, 정신-A, 지능-S까지 끌어올리는 데 성공했서요
+골드드블 신성마법 빌드로 성법과 일루전 계통 2초월을 찍고 공격용 마법으로 디스인티그레이트를 쥐고 
+시전능력으로는 시전속도 만렙, 무영창 극, 초은폐 등을 찍고
+초월의 영역으로는 마도의 의지, 현인신, 부정, 즉결 심판까지 찍었는데
+증오를 상대하려면 여기서 어떤 게 더 필요할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 와 쩐다. 
+음.........이미지 전투적 테마는 완성된 걸로 보이니, 장점과 보구, 또는 서브 이능이 어떠할지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매우 강력한 빌드를 완성한 후, 증오를 상대하기 위해 추가적으로 필요한 요소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../마력/facts.html">마력</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../정화/facts.html">정화</a>, <a href="../디스인티그레이트/facts.html">디스인티그레이트</a>, <a href="../원시 마법/facts.html">원시 마법</a>, <a href="../신성/facts.html">신성</a>, <a href="../위력 강화/facts.html">위력 강화</a>, <a href="../성법의 성질 부여/facts.html">성법의 성질 부여</a>, <a href="../혈마법/facts.html">혈마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709579715" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709579715</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 양자의 능력치가 동일하다면, 원시 마법(위력 강화)을 통해 마력을 써서 발동한 디스인티그레이트와 신성 마법(성법의 성질 부여)을 통해 신성을 써서 발동한 디스인티그레이트가 충돌 시 어느 쪽이 우세한가요?
+2. 바로 위에서 산성피는 혈마법에 못쓴다는 걸 봤는데 신성으로 정화해도 못 쓰나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 글쎄요. 정면 승부하면 전자가 이기지 않을지.......
+
+2. 단점이라 정화 못 한다는 거시다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 양자의 능력치와 원시 마법/신성 마법 디스인티그레이트 충돌, 산성피 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

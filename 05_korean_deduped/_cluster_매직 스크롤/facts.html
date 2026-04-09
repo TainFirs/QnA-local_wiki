@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">매직 스크롤  ·  마법 스크롤</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../청개구리/facts.html">청개구리</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../아이템 변환/facts.html">아이템 변환</a>, <a href="../제작/facts.html">제작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602946682" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602946682</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 8서클 매직 스크롤 한장을 5창의력으로 얻을 수 있는데 9서클 매직 스크롤은 어느정도의 창의력의 가치가 있을까? 제작 후 청개구리에게 먹여서 다른 아이템으로 바꾸는 것을 생각하고 있어</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오.....이건 아주 참신한걸요. 10 창의력 정도는 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤의 창의력 가치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아카식의 편린-사격/facts.html">아카식의 편린-사격</a>, <a href="../암살/facts.html">암살</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../작가/facts.html">작가</a>, <a href="../원거리 무기/facts.html">원거리 무기</a>, <a href="../오러 초월자/facts.html">오러 초월자</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_602969124" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_602969124</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 작가는 원거리 무기 오러 초월자
+2. 아릴란과 증오, 페리는 작가의 존재를 모름
+3. 선악대전 에피소드에서 아일란과 증오가 1대1로 싸우다가 서로의 모든것(각종 매직 스크롤 및 아이템등)을 쏟아부은 직후 체력과 마력이 거의 바닥난상태
+이때 작가가 초원거리에서 &#x27;아카식의 편린-사격&#x27;을 사용하여 증오를 일격에 암살 할 수 있나요? 만약 가능하다면 암살 성공 후 아일란의 반응은 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 저 상태라면 빈틈이 노출되지 않을 수 없으니 평소보다야 엄청 빈틈이 많죠...........아, 물론 역량이 된다는 가정 하에 말이죠. 저 상태라도 웬만한 공격은 간단하게 막을 놈들이라..........
+
+만일 이런 일이 벌어진다면, &#x27;???????????? 머임???????????&#x27; 같은 반응을 보일 겁니다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 전투 상황 및 작가의 공격 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../청개구리/facts.html">청개구리</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../마력/facts.html">마력</a>, <a href="../스크롤 묶음/facts.html">스크롤 묶음</a>, <a href="../8서클 스크롤/facts.html">8서클 스크롤</a>, <a href="../7서클 스크롤/facts.html">7서클 스크롤</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604295795" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604295795</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. &#x27;매직 스크롤 묶음&#x27; 같은 도구는 여러개가 하나의 세트로 취급되는데 청개구리에게 이와 같이 스크롤을 여러개 묶어서 먹일 수 있을까? &#x27;공청석유&#x27;를 뽑기 위해 8서클 스크롤 하나와 7서클 스크롤 둘을 묶어서 먹인다거나 하는 식으로..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>창조력과 창의력 사이엔 넘을 수 없는 벽이 있으니 당연히 불가능!
+그게 되면 금 250kg -&gt; 창조력이 되버릴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;청개구리&#x27; 도구에 매직 스크롤 묶음을 먹이는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../가치/facts.html">가치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606683583" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606683583</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 도구 &#x27;매직 스크롤&#x27;이 8서클 한장에 창의력 5고 이전 질문에서 9서클 한장에 창의력 10이라는 답변이 있었는데 마력 소모가 많거나, 캐스팅이 오래걸리거나 하는 마법은 그보다 좀 더 높은 가치를 받을 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>씁......아닐 겁니다! 그거 감안하면 저 사이에서도 차이가 나야 하기 때문........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤의 창의력 가치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../룬 문자/facts.html">룬 문자</a>, <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../마법/facts.html">마법</a>, <a href="../후천적 학습/facts.html">후천적 학습</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../노력/facts.html">노력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616227813" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616227813</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 고르지 않은 마법 사용 능력 중 후천적으로 배울 수 있는 것은 어느 것이 있을까요?
+캐스팅 속도나 다중 캐스팅은 힘들어도, 룬 문자나 매직 스크롤 제작법은 확실히 후천적으로도 배울 수 있을 것 같아서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다 배울 수는 있는데, 그중 몇개는 배울 &#x27;수는&#x27; 있어! 느낌으로 어마어마한 노력을 필요로 하게 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 사용 능력 중 후천적으로 학습 가능한 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../매지션 체인지/facts.html">매지션 체인지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628542713" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628542713</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 매직 스크롤로 매지션 체인지를 타인이 쓰게 만들 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤을 이용한 능력 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../강신/facts.html">강신</a>, <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../매지션 체인지/facts.html">매지션 체인지</a>, <a href="../마력/facts.html">마력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628542713" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628542713</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2 매직 스크롤로 강신을 넣어서 쓴놈 몸으로 내가 강신한다음 매지션 체인지를 쓰는 방식으로 활용 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 매직 스크롤이 아니라 술자가 타인에게 거는 거라 매직 스크롤까지 필요 없습니다.
+그리고 일단 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤과 강신, 매지션 체인지를 조합한 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../8서클/facts.html">8서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633381504" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633381504</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 매직 스크롤 설명글에 8서클 마법 하나를 담는데 열흘 정도 걸린다고 하는데 9서클은 얼마나 걸리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 최소한 이보다는 훨씬 오래.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤 제작 시간에 대한 질문입니다. 8서클 마법 제작 시간을 기준으로 9서클 마법 제작 시간을 추정하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../매지션 체인지 스크롤/facts.html">매지션 체인지 스크롤</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_663934186" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_663934186</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아이템의 매직 스크롤 묶음으로 자신에게 사용 가능한 매지션 체인지 스크롤을 구입 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤 묶음으로 매지션 체인지 스크롤 구매 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 학습/facts.html">마법 학습</a>, <a href="../마법 분석/facts.html">마법 분석</a>, <a href="../효능/facts.html">효능</a>, <a href="../스크롤/facts.html">스크롤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857152247" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857152247</a></div>
+      <div class="meta-line">날짜: 2026년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 매직 스크롤 묶음은 원하는 효능의 마법을 만들어 주기도 하는데 그럼 이걸로 원하는 마법을 만들고 스크롤을 분석해 배울 수도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어쩌면 가능할지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤 묶음으로 마법을 배우는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../소환/facts.html">소환</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../인보케이션/facts.html">인보케이션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770232901" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770232901</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 매직 스크롤 묶음으로 8서클-소환: (아무튼 무닌 같은 죽어도 다시 오는 말)해서 좋은 말 하나 얻기 가능일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 인보케이션은 스크롤로 사용할 수 없다고 했던 것 같군아....맞나? 일단 안 되는 걸로...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤을 이용한 소환술 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../고르고/facts.html">고르고</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../전생/facts.html">전생</a>, <a href="../홀리모프/facts.html">홀리모프</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558662475" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558662475</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>베히모스 고르고 이데아에 떨어지면 기본크기가 초대형 거인인 채로 전생하게 되는 건가요. 홀리모프를 못 익힌다면.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇습니다........아쉽게도 그쪽 디테일까지는 서술 묘사를 못 했지만 말이죠.
+하지만 아이템에 매직 스크롤로 폴리모프 마법을 구매하시면 됩니다! 저렴하니까 부담도 없을 테고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스 고르고 이데아에 떨어졌을 때의 전생 크기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../매직 스크롤/facts.html">매직 스크롤</a>, <a href="../매지션 체인지/facts.html">매지션 체인지</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../완벽하게 작동하는 스크롤/facts.html">완벽하게 작동하는 스크롤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560959649" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560959649</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 도구의 문장 - 매직 스크롤 묶음 설명에  &#x27;6서클 이하 10장, 또는 7서클 다섯 장, 또는 8서클 한 장 중 골라.해당 마법의 완벽하게 작동하는 스크롤을 줄게.&#x27;이렇게 나와 있는데 8서클이고 완벽하게 작동한다니까 매지션 체인지 가능하죠 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 매지션 체인지는 스크롤 사용이 불가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직 스크롤과 매지션 체인지 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../신단수/facts.html">신단수</a>, <a href="../마법 스크롤/facts.html">마법 스크롤</a>, <a href="../인보케이션 마법사/facts.html">인보케이션 마법사</a>, <a href="../소환/facts.html">소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580841843" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580841843</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신단수 마법 스크롤로 소환하기 가능하죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 인보케이션 마법사에게 부탁하셔야 합니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../마법 스크롤/facts.html">마법 스크롤</a>, <a href="../증황/facts.html">증황</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../마나 스톡/facts.html">마나 스톡</a>, <a href="../트리거/facts.html">트리거</a>, <a href="../정통 마법사/facts.html">정통 마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816531947" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816531947</a></div>
+      <div class="meta-line">날짜: 2025년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 마법 스크롤은 꼭 찢어야 발동 되나요? 증붕이가 아일란이랑 싸우면서 아공간에 있는 스크롤을 꺼내 찢는게 힘들텐데 마나 스톡처럼 사용하겠다고 생각하는걸로는 발동 안되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>트리거가 찢는 거긴 한데, 뭐 만드는 사람이 원하면 다른 방식으로 발동시킬 수도 있을 겁니다. 증황은 그냥 찢습니다. 정통 마법사</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 스크롤 발동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

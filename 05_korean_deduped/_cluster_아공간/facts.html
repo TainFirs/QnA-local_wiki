@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">아공간  ·  아공간 이동</div>
+<div class="total">총 QnA 수: 61</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573134626" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573134626</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심상세계란게 초능력같은거 얘기고 아공간은 상관없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상세계와 아공간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../미스틱/facts.html">미스틱</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전력/facts.html">전력</a>, <a href="../괴멸/facts.html">괴멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573290127" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573290127</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 선악대전같은 증오.아일란의 총력전에서 작가가 미스틱으로 증오를 30분(더 짧아지려나?)정도 아공간에 묶어서 시간을 끌어준다면 흑마탑측에 어느정도 피해를 주게 될까요?
+많은 피해를 준다면 작가외에 다른 초월자가 아일란 지원해서 증오vs아일란때 승산이 많이 오르지않을까 싶어져서 한번 질문합니다!
+증오없는 증오팀vs아일란팀...솔찍히 그냥도 궁금하다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 확실히 치명적인 허점이 될 수 있습니다! 아일란을 막을 전력이 없을 테니, 일방적으로 유린당하겠죠! 아예 밀리지는 않겠지만, 전력의 대부분이 괴멸할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전과 증오, 아일란의 총력전에 대한 질문입니다. 증오를 아공간에 묶어 시간을 벌 경우 흑마탑에 가해지는 피해 정도를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../나노 기술/facts.html">나노 기술</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../강화/facts.html">강화</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../초재생/facts.html">초재생</a>, <a href="../자가수리/facts.html">자가수리</a>, <a href="../재료수급/facts.html">재료수급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578590200" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578590200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>22. 나노 기술+자가수리(강화)+아공간(강화)로 아공간에서 실시간으로 재료수급하면서
+재생력 수준으로 자가수리 하는거 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 충분히 가능합니다만, 보통 재료로는 안 되니 주의하시고, 초재생 수준으로 빠르지도 않을 겁니다! 다만 아주 좋은 조합이니 큰 이점을 차지하실 수 있겠군요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../간섭/facts.html">간섭</a>, <a href="../역으로 넘어옴/facts.html">역으로 넘어옴</a>, <a href="../안전/facts.html">안전</a>, <a href="../걱정/facts.html">걱정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579253090" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579253090</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 가끔씩, 아주 아주 아주 가끔이긴 한데 말이지. 그 좌표에 공간에 간섭할 수 있는 뭔가가 있다면, &#x27;그게&#x27; 네 아공간을 뚫고 들어올 수도 있거든..... 그 존재가 네 아공간을 약탈할 순 없어. 그냥 네게 역으로 넘어올 수 있는 거야. .......뭐, 별일은 안 생기겠지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그 친구는 관계 없음! 그럴 일 없으니 걱정 마세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 침입 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../초차원/facts.html">초차원</a>, <a href="../외계 생물/facts.html">외계 생물</a>, <a href="../미니 크툴루/facts.html">미니 크툴루</a>, <a href="../크툴루/facts.html">크툴루</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579253090" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579253090</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아공간에서...뭐가 나오는거지..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초차원 외계 생물 같은 거? 미니 크툴루라든지.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간에서 나타날 수 있는 존재에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../무형검/facts.html">무형검</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../참격/facts.html">참격</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../능력 비교/facts.html">능력 비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579311525" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579311525</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1, 패스파인더+무형검+독존고검+여러 깨달음 정도면 참격 1번으로 바람마법의 아공간과 같은 효과를 얻을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아공간은 공간 사이에 창고를 만드는 건데, 베는 거랑은 별 관계 없죠. 맨땅을 파는 걸로 대리석 궁전을 만들겠다는 느낌.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 참격 능력과 바람마법의 아공간 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579712673" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579712673</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.진짜 쌍둥이끼리 아공간 마법을 공유할 수 있나요? 공유 인벤토리로 쓰면 엄청 좋을 거 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아공간은 원래 공유됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쌍둥이와 아공간 마법 공유 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../익스펜션/facts.html">익스펜션</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../대지 마법/facts.html">대지 마법</a>, <a href="../물마법/facts.html">물마법</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../마법 연계/facts.html">마법 연계</a>, <a href="../마법 숙련도/facts.html">마법 숙련도</a>, <a href="../마법 실력/facts.html">마법 실력</a>, <a href="../남극/facts.html">남극</a>, <a href="../차원문/facts.html">차원문</a>, <a href="../마법 지식/facts.html">마법 지식</a>, <a href="../시전 능력/facts.html">시전 능력</a>, <a href="../결계/facts.html">결계</a>, <a href="../포영/facts.html">포영</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579985720" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579985720</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대지 마법-최상위 결계술로 분리, 물마법-시간정지로 결계부분을 고정, 옆에 바람 마법-아공간으로 불명의 좌표에 구멍을 내고 흑마법-무지개빛 포영을 정지되 있는 구멍에 써 공간 자체를 붕괴시켜 아공간이 뚫은 구멍을 키운 다음  흑마법-차원안으로 차원 벽을 보면서 바람마법-익스펜션으로 불안정화, 구멍쪽에 끌려들어가게끔 시전. 시간 정지를 해제해 지정된 마법들이 동시기에 터져나가면 결계로 박피한 남극이 압축되면서 통제불능의 구멍에 들어가게끔. 이 모든 걸 감당할 수 있게 나한테 서술개변. 서술개변이 내가 살아남는게 아니라 마법을 사용할 수 있게끔하는 걸로 사용됩니다. 모든 캐스팅 과정을 압축하거나 유지할 수 있게끔?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.......그러나 큰 오류가 있군요. 우선 서술 개변의 사용이 아주 인상적입니다! 단순 빈사 메이킹보다는 이게 더 예쁘죠. 마법의 연계도 고심하신 티가 납니다! 플레이 해주셔서 감사할 정도.........
+
+하지만 아공간으로 뚫은 공간에, 현실 공간이 흘러가게 하는 것은 힘듭니다. 아니 될 수는 있는데, 속도가 좀 많이 느릴 것 같네요. 남극해하고 북극해 사이에 차원문을 뚫고, 거기에 물을 밀어넣겠다는 느낌인데, 이런다고 물이 잘 들어가지는 않는 것과 같습니다. 아공간의 좌표라면 이미 공간이 정상적으로 형성되어 있는 외차원일 테니 더더욱요!
+
+그러니 수정하자면 이렇게 됩니다. 아공간이 아닌 9서클 마법인 차원 추방을 매개로 해주세요. 허수 공간은 정상 차원이 아니라 차고 넘치게 흡입력이 생길 겁니다. 대신 이러면 부담이 아주 심하니, 과정을 좀 줄여야 할 겁니다. 시간 정지 상태를 결계가 아닌 내부의 대상에 고정하는 게 좋겠어요. 차원 추방은 부담이 심하니, 50km 세제곱의 부피를 대상으로 할 수는 없습니다. 과감하게 쳐내고 범위를 크게 줄이는 대신에 즉살기로 바꿔보죠. 또한 익스펜션을 결계를 따라 원형으로 발동하는 거예요. 이러면 파도 치듯이 중심부가 밀려날 겁니다. 바닥에 구멍이 뚫린 항아리로 빠져나가는 느낌이랄까? 또한 무지개빛 포영은 과감하게 빼죠. 차원 추방으로 충분합니다.
+
+이렇게 한다면 차원 추방의 시전 시간인 1분만 버틴다면 남극의 그 녀석도 죽일 수 있을 겁니다. 서술 개변이 없으면 사용도 못 할 연계라 1회기긴 해도 어마어마하죠! 딱 1분만 제압해둔다면 확킬 조합이 될 수 있을 거예요.
+
+물론! 이거 마법 실력이 장난 아니여야 합니다. 최소한 증오 수준은 되어야 할 거예요. 마법 지식말고 시전 능력과 숙련도 정도는요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 남극 박피 및 추방 시도에 대한 피드백 및 수정 제안입니다. 마법 연계 및 시전 난이도에 대한 조언이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../문명/facts.html">문명</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../물질적 상호작용/facts.html">물질적 상호작용</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581268354" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581268354</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 기본적으로 아예 바깥에서 들여오거나, 기원이 바깥에서 비롯된 물질이 아니면 바깥(현실)로 꺼낼 수 없고
+문명을 이룰 정도로 많은 지성체를 감당하기에는 아직 불안정하고 자원도 모자란 세계라서 더욱 더 많은 심상을 깨달아서 심상세계의 크기와 완성도를 엄청나게 올리고, 사용자 자체가 운명급 이상에 도달하지 않으면 문명을 만들 시도도 못한다는 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>세계가 아공간 같지는 않네요. 진짜 물질적인 상호작용이 가능한 세계인가요? 안에서 문명을 이룰 수 있다든지....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상세계의 물질적 제약 및 문명 건설 조건에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../별의눈물 충전기/facts.html">별의눈물 충전기</a>, <a href="../바닷물/facts.html">바닷물</a>, <a href="../무한/facts.html">무한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581821713" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581821713</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.무한크기의 아공간이면 바닷물 부어넣어서 별의눈물 충전기로 쓰는거 씹가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 되죠. 근데 무한한 아공간을 만들 수 있냐의 문제..........아니 애초에 무한 크기까지 갈 필요도 없습니다. 그냥 방만한 아공간에 물만 계속 채워줘도 문제 없죠. 물이 빨아들여지는 속도가 원체 빨라서 거의 실시간으로 소화전 수준의 물을 공급해야 하긴 하겠지만 뭐.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무한 크기의 아공간을 활용하여 별의눈물을 충전하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../바람 7서클/facts.html">바람 7서클</a>, <a href="../마법/facts.html">마법</a>, <a href="../무한/facts.html">무한</a>, <a href="../공간 제한/facts.html">공간 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581821713" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581821713</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.바람 7서클 아공간 설명보면 크기에 제한이 없고 
+외우주 무작의좌표에 구멍뚤어서 사용하는 찜찜한마법이라는데 사실상 무한 아닌데스?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 아니죠. 엄연히 공간의 제한이 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바람 7서클 아공간의 크기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../빛/facts.html">빛</a>, <a href="../양의심공/facts.html">양의심공</a>, <a href="../사각형 반지/facts.html">사각형 반지</a>, <a href="../아케론/facts.html">아케론</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../어둠/facts.html">어둠</a>, <a href="../혼돈/facts.html">혼돈</a>, <a href="../티페리트/facts.html">티페리트</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../영차원/facts.html">영차원</a>, <a href="../평면차원/facts.html">평면차원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582905225" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582905225</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 조화심결로 빛과 어둠과 혼돈의 심득을 담은 양의심공-티페리트면 개쩔긴 하겠군요...
+
+그림자비술의 영차원이나 사각형 반지의 평면차원은 아케론이랑 다르게 물건 담는 아공간으로서의 활용은 못하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조화심결을 이용한 양의심공-티페리트의 가능성과 그림자비술의 영차원, 사각형 반지의 평면차원의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../별의 눈물/facts.html">별의 눈물</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../동력/facts.html">동력</a>, <a href="../충전 속도/facts.html">충전 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585680250" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585680250</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 별의 눈물을 처음에 5개 주잖습니까?
+만약에 전투중 동력 EX를 거의 다 써서 아공간등의 기술로
+별의 눈물을 갈아껴서 동력을 다시 회복하면서 싸울수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 되죠. 문제는 충전 속도지.......애초에 대부분의 경우 별의 눈물을 사용하신다면 상시 충전되면서 싸우실 겁니다. 충전속도가 그리 빠르지는 않거든요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 별의 눈물과 동력 EX, 아공간 기술을 사용한 전투 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../공간 충돌/facts.html">공간 충돌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585763406" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585763406</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 인벤토리 or 아공간 내에 인벤토리를 넣을 수 있나요? 공간 충돌 같은 문제는 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어차피 그건 매개체일 뿐이라 넣으셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인벤토리와 아공간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../진짜 쌍둥이/facts.html">진짜 쌍둥이</a>, <a href="../혼연일체/facts.html">혼연일체</a>, <a href="../아공간 공유/facts.html">아공간 공유</a>, <a href="../아공간 개조/facts.html">아공간 개조</a>, <a href="../외부 영향/facts.html">외부 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585763406" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585763406</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 다른 질문에서 진짜 쌍둥이끼리 아공간 공유가 가능하냐 -&gt; 원래 공유된다 라는 답변을 하셨는데, 원래 가능하다는 건 관련없는 사람도 허락만 받으면 + 아공간 사용 능력이 있다면 다른 사람의 아공간을 쓸 수 있다는 뜻인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 진짜 쌍둥이는 혼연일체라.........그치만 아공간을 잘만 개조한다면 될 수 있습니다. 이러면 외부 영향을 잘 받게 될 수는 있는데, 그래도 오케이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 공유 가능성에 대한 질문입니다. 앞선 답변을 바탕으로 질문자가 추가적인 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../시체 수납/facts.html">시체 수납</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587394666" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587394666</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>괴이 시체 수납을 어디에 해야할지 찾는 중인데 인벤토리나 아공간에 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다! 다만 크기상 아공간을 추천.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이 시체 수납 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../바다급 피/facts.html">바다급 피</a>, <a href="../풍마법/facts.html">풍마법</a>, <a href="../아이템 보관/facts.html">아이템 보관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557322434" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557322434</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 네버랜드의 아공간에 바다급 피가 보관되어 있다는데 이건 풍마법에 있는 아공간 맞나요? 플레이어도 아공간 배우면 피 모으고 아공간에 보관가능하죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드의 아공간과 플레이어의 아공간 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../포탈/facts.html">포탈</a>, <a href="../마력/facts.html">마력</a>, <a href="../양/facts.html">양</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557322434" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557322434</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아공간으로 한꺼번에 집어넣거나 뺄 때의 양은 어느정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아공간에 구멍을 얼마나 크게 여냐에 달렸죠. 포탈 같은 게 있다면 댐 방류 수준까지는 되지 않을까요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간의 저장 용량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../피 저장/facts.html">피 저장</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557322434" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557322434</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>앗 제가 번호 3번을 중복해서 썼네요. 죄송합니다.
+4번 그렇습니다는 아공간 맞고 피 저장 가능이고
+6번에 없습니다는 아공간 피주머니 하고 초월자 둘다 포함 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아공간에 피 저장 가능하며, 초월자는 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 재단 사용자의 확인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../피주머니/facts.html">피주머니</a>, <a href="../피/facts.html">피</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../소환/facts.html">소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557322434" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557322434</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피주머니나 폭탄으로 아공간에 있는 피 소환은 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다! 다만 그냥 꺼내는 게 나을 것 같네요....웬만큼 양이 많지 않고서야 말이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간에 저장된 피를 피주머니나 폭탄을 통해 소환하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../반지/facts.html">반지</a>, <a href="../외우주/facts.html">외우주</a>, <a href="../간섭/facts.html">간섭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557463051" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557463051</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아공간의 외우주에서 간섭하는 &#x27;그거&#x27;는 아이템의 인벤토리 반지에도 적용됨? 또 반지는 타인이 쓸 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 아닙니다! 반지는 타인이 쓸 수 있어요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;그거&#x27;의 적용 범위와 아이템 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../아케론/facts.html">아케론</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../음차원/facts.html">음차원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557463051" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557463051</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 아케론은 아공간처럼 &#x27;그거&#x27;에 당할 걱정 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 네! 그건 외차원이 아니라 음차원입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아케론이 &#x27;그거&#x27;의 영향을 받는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../마나/facts.html">마나</a>, <a href="../마나 소모/facts.html">마나 소모</a>, <a href="../적대자/facts.html">적대자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605105917" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605105917</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아공간은 만들 때 마나 소모가 존재하고, 여는 것은 적나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞아요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 생성 및 유지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../보관/facts.html">보관</a>, <a href="../뼈/facts.html">뼈</a>, <a href="../고기/facts.html">고기</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605105917" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605105917</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아공간 뼈, 고기, 피 따로따로 보관할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인이 분류하신다면 그렇게 될 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 내 아이템 분류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../피주머니/facts.html">피주머니</a>, <a href="../피폭탄/facts.html">피폭탄</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605105917" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605105917</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 아공간에 넣어둔 피는 피주머니나 피폭탄으로 꺼낼 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간에 보관된 피의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../사자의 서/facts.html">사자의 서</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../음차원/facts.html">음차원</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../차원/facts.html">차원</a>, <a href="../언데드/facts.html">언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608073641" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608073641</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 태초의 근원 마법사는 뭔데 서클체계 없이 근원마법을... 
+
+2. 사자의 서는 다른 차원 출신인데 사자의 서를 완독하면 최상위 언데드가 들어있는 음차원의 연결을 얻을 수 있다는거는 음차원을 경유해서 다른 차원의 이동이 가능한건가요?
+아니면 원래는 못데려오는 데 그냥 아냐가 아냐아냐해서 해결해주는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>타 차원이라기 보단, 음차원은 차원이 다릅니다 말 그대로. 일반 차원이 3차원 +라고 친다면, 음차원은 대략 2차원과 3차원 사이 언저리 무언가쯤.......쉽게 말해 아공간 같은 거죠. 그래서 문제 없는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태초의 근원 마법사와 사자의 서, 음차원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../혈액/facts.html">혈액</a>, <a href="../압축/facts.html">압축</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612790025" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612790025</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월 마법 &#x27;마법 창조&#x27;로 혈액을 압축해서 보관하는 마법을 만든다면 몇배까지 압축할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오..........굳이 압축 보관해야 할까요? 아공간에 바다처럼 쌓아두면 해결될 것 같은데.......
+몇배인지는 모르겠지만 어마어마하지 않을까............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈액 압축 보관 마법의 압축 배율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612790025" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612790025</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아공간은.. 아냐가 말한 것도 있고 불러오는데 딜레이가 있을테니까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>친절한 답변 정말 고마워!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈액 압축 보관 대신 아공간 사용에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간정지/facts.html">시간정지</a>, <a href="../시간 배율/facts.html">시간 배율</a>, <a href="../코스트/facts.html">코스트</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../오메가급/facts.html">오메가급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616327384" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616327384</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력으로 정신과 시간의 방 같은거 만들 수 있나요? 오메가급이 시간정지가 가능하다면 시간이 다른 아공간을 형성하는 것도 가능할 것 같은데... 오히려 전세계의 시간에 간섭하는 것보다 난이도가 더 낮을 것 같으니 낮은 등급의 초능력으로도 실현이 가능할 것 같고.
+만약 만들 수 있다면 얼마나 시간배율이 다를지, 그걸 유지하는데 필요한 코스트는 얼마나 높을지 알고 싶네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>여러가지 이유로 못 한다! 대략 세 번 정도 들어온 질문입니다만, 이유가 다소 복잡해서 설명하는 건 어렵다...........
+어쨌든 초능력의 원리상 불가능한 부분!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 시간과 공간을 조작하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../마도구/facts.html">마도구</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../포션/facts.html">포션</a>, <a href="../보구/facts.html">보구</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624699896" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624699896</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오는 스크롤이나 포션, 보구같은 것들 어디에 들고다님?
+
+이데아에도 인벤토리같은 마도구가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아공간을 말하는 것 같은데, 증오도 아공간을 씁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오가 아이템을 어떻게 소지하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../안전/facts.html">안전</a>, <a href="../위험/facts.html">위험</a>, <a href="../노코멘트/facts.html">노코멘트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625593184" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625593184</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 7서클 아공간에, &#x27;그게&#x27; 넘어올 수도 있다고 하는데, 이거 많이 위험함?
+
+아니면 늘 그렇든 구라냐의 호들갑임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음.......거기에 대해선 노코멘트.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 7서클 아공간에 &#x27;그게&#x27; 넘어오는 것에 대한 위험성에 대한 질문입니다. &#x27;그게&#x27;는 앞선 대화에서 언급된 대상입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634801666" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634801666</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아공간에 사람이 들어갈 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간의 특성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력 제한/facts.html">능력 제한</a>, <a href="../술자/facts.html">술자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634801666" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634801666</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 아공간 크기는 무제한이죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로는 그렇답니다. 하지만 아공간의 크기엔 제약이 없는데, 그걸 감당하는 술자의 능력에는 제한이 있으니 무한이라고 볼 수는 없을 듯.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간의 크기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../포탈/facts.html">포탈</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634801666" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634801666</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 위 포탈 초능력과 아공간을 사용해 포탈의 출구를 자신의 아공간으로 하는게 가능하겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>출구를 아공간으로? 포탈에는 아공간 능력이 없고, 아공간은 기본적으로는 마법 능력인데.....요걸 잇겠다는 뜻이겠네요. 정확히 어떻게 하겠다는 건지 다시 물어보겠다 쵸붕!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 포탈과 아공간의 연계 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../보구/facts.html">보구</a>, <a href="../공간마법/facts.html">공간마법</a>, <a href="../좌표/facts.html">좌표</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_644915785" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_644915785</a></div>
+      <div class="meta-line">날짜: 2025년 01월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>23. 증오 잡으면 증오가 아공간 안에 넣어둔 보구들은 아무도 못쓰게 됨? 아니면 증오가 죽으면 공간마법으로 증오의 아공간 약탈 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>23. 좌표를 안다면 가능하나, 모른다면 영영 찾을 수 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 아공간 보구에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../불사/facts.html">불사</a>, <a href="../마력/facts.html">마력</a>, <a href="../피/facts.html">피</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../의식/facts.html">의식</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../재생/facts.html">재생</a>, <a href="../소유/facts.html">소유</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649673042" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649673042</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아공간에서 피를 꺼낸 순간 그 피에도 의식과 영혼이 연결되서 그 피까지 전부 소멸시키기 전까지는 안죽는건줄 알았는데
+
+작가 반경 일정 범위 내의 모든 피를 한방울도 남김없이 지워버리지 않으면 안죽고, 의식과 사고도 뇌가 아니라 소유한 피에 깃들게 되서 뇌를 갈아버려도 의식이 깃든 피를 통해 생각을 이어가고, 남아있는 피를 통해 마법 수식을 사용해 아공간을 열어 혈마법을 통해 재생하거나
+
+몸을 완전히 갈아버리고 피까지 증발시켜도 전장에 뿌려놓은 피가 있으면 그 피에 영혼과 의식이 담겨서 아공간 열고 대량의 피를 소모해 재생
+
+이런게 아녔나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 되죠. 상황을 제외하고 답한 것입니다. 그러니까 소유만 하고 있다고 안 죽는 건 아니라는 뜻....말씀하신 것처럼 실제로 불러와서, 물리적으로 존재시키고 있는 상태여야 합니다. 그것도 실제 몸의 근처에요. 그냥 소유만 하고 있다고 안 죽는다면 소유한 피를 아공간에 넣어만 둬도 안 죽게 되버리니깐......그거 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 드라큘라의 불멸성에 대한 질문에 대한 답변입니다. 질문자는 소유한 피의 의식 연결 및 아공간 저장과 관련된 불멸 메커니즘에 대한 이해를 확인하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779788548" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779788548</a></div>
+      <div class="meta-line">날짜: 2025년 10월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그림자 비술로 그림자를 수납용 아공간 같이 쓰는 것도 가능할까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 빌드하기에 따라서 가능할 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술을 이용한 공간 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../드래곤 에그/facts.html">드래곤 에그</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../무생물 판정/facts.html">무생물 판정</a>, <a href="../생물/facts.html">생물</a>, <a href="../씨앗/facts.html">씨앗</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_783092550" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_783092550</a></div>
+      <div class="meta-line">날짜: 2025년 10월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 부화안한 드래곤 에그는 인벤토리나 아공간에 넣을 수 있다하셔서... 생물은 아공간에 못넣으니 드래곤 에그는 당연히 무생물 판정이겠군! ....라는 사고의 흐름</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그으건 아닌데. 씨앗을 아공간에 넣을 수 있는 것과 같은 이치랄까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 에그의 무생물 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../무공/facts.html">무공</a>, <a href="../좌표 정보/facts.html">좌표 정보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_786939368" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_786939368</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력은 신체 강화 베이스의 만류에 조화심결로 섞어서 초능력을 사용하는 무공이란 느낌인데 애매한가보네요
+
+타인의 아공간에 접근은 소유권 보다는 좌표의 정보를 알아내는게 더 좋은 접근 방법일까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 상궤 이상으로 해야 할 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 종류와 타인의 아공간에 접근하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../악귀의 심장/facts.html">악귀의 심장</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../포탈/facts.html">포탈</a>, <a href="../마력/facts.html">마력</a>, <a href="../혈계/facts.html">혈계</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_804597885" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_804597885</a></div>
+      <div class="meta-line">날짜: 2025년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-1.
+이름: 혈계
+서클: 9서클.
+계열: 혈마법
+하위 마법: 악귀의 심장, 아공간, 포탈
+-제한
+: 혈계와 연될된 포탈에서 뽑아쓰는 방식으로 써야해서 뽑는데는 시간이 걸림.
+효과: 심장을 피 전용 아공간인 혈계와 실시간 연결하여 체내에 피를 무제한 보관할 수 있음.
+설명: 패시브 마법</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10-1. 문제 없읍니다. 사실 9서클치곤 수수해서 뭘 더 넣어도 됩니다. 심장에 피가 넘처흘러서 더 강해진다든가.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈계라는 9서클 혈마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../피폭탄/facts.html">피폭탄</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../월살의 운/facts.html">월살의 운</a>, <a href="../마력 필요량/facts.html">마력 필요량</a>, <a href="../마법 효율/facts.html">마법 효율</a>, <a href="../필수 시스템/facts.html">필수 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_808200463" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_808200463</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 혈마법 제대로 쓰고 싶으면 제일 피를 많이 끌어오는 피폭탄(피 100L 소환)이 끝인데,
+
+마법 한번에 피 필요량이 1000리터, 1만리터(초당)
+
+이런식으로 효율이 박살이 나있어서 아공간이 거의 필수적인데,
+월살의 운 달고 있으면 허구한 날 아공간이 터지나요? 아공간 설명보면 운없으면 외계존재가 아공간 터트린다고 되있어서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 피폭탄 그거 한 번에 여러 개 쓰는 것 + 하기에 따라 마법 쓰고 피가 잔존함 = 을 전제에 둔 건데, 이 부분을 잘 못 살렸죠. 어쨌든 아공간은 필수가 아니라고 봐도 좋습니다. 근데 월살의 운 있으면 문제가 생길 여지가 있어요.....근데 허구한 날 터지진 않을 겁니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../마법 스크롤/facts.html">마법 스크롤</a>, <a href="../증황/facts.html">증황</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../마나 스톡/facts.html">마나 스톡</a>, <a href="../트리거/facts.html">트리거</a>, <a href="../정통 마법사/facts.html">정통 마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816531947" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816531947</a></div>
+      <div class="meta-line">날짜: 2025년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 마법 스크롤은 꼭 찢어야 발동 되나요? 증붕이가 아일란이랑 싸우면서 아공간에 있는 스크롤을 꺼내 찢는게 힘들텐데 마나 스톡처럼 사용하겠다고 생각하는걸로는 발동 안되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>트리거가 찢는 거긴 한데, 뭐 만드는 사람이 원하면 다른 방식으로 발동시킬 수도 있을 겁니다. 증황은 그냥 찢습니다. 정통 마법사</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 스크롤 발동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../심력/facts.html">심력</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../강화/facts.html">강화</a>, <a href="../그림/facts.html">그림</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../예술품/facts.html">예술품</a>, <a href="../보관/facts.html">보관</a>, <a href="../혼/facts.html">혼</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824483040" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824483040</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. 위 초능력의 심력으로 그림에 빠져든다는 심상을 이용해 역으로 그림을 실체화 하는게 아닌 대상을 그림 속에 넣는게 가능할까요? 이걸로 예술품 보관 아공간 대용 및 사람의 혼을 넣는 등 해서 강화할 생각인데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 글쎄요. 적어도 심력으로 구현할 부분은 아닙니다. 다른 능력이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(4)에서 제시된 초능력의 변형에 대한 질문입니다. &#x27;그림 속으로&#x27; 능력을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../혼/facts.html">혼</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../예술품/facts.html">예술품</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824483040" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824483040</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. 위의 혼을 넣는 경우 혼을 넣은 작품을 실체화 초능력 없이도 존재하는 개별적인 개체로 만들고 싶은데 가능할까요? 기본적으로 혼의 격 만큼 힘을 쓸 수 있으나 실체화 시키지 않음 존재만 하지 막 엄청난 혼이 아님 힘은 거의 없는 식. 안돼면 연금술도 섞어서.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 경우는 그럴 수 있죠. 가능하다는 거시야. 근데 위의 능력이 될지 몰루겠씀
+사람의 혼으로 예술품을 만드는 건 된다고 할 수 있겠는데, 아공간은 흠터레스팅이군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(4, 4-1)에서 제시된 초능력과 연관된 질문입니다. &#x27;혼을 담은 예술품&#x27;의 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../부여/facts.html">부여</a>, <a href="../카드게임/facts.html">카드게임</a>, <a href="../듀얼/facts.html">듀얼</a>, <a href="../이능/facts.html">이능</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../상용화/facts.html">상용화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824557902" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824557902</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 비현현 세계에 듀얼이 가능한 카드게임을 만든다고 할 때 이런 이능 조합이면 괜찮을까요? 일단 카드는 스크롤(만 넣으면 찢어야 발동되니 마법 창조로 변형시키고)+빛 마법/인보케이션으로 어떻게 될 것 같고... 듀얼을 위한 공간 분리는 듀얼을 하는 아공간?을 만드는 초능력에 다른사람들이 사용할 수 있어야 하니 부가 초능으로 부여의 능력을 보조로 다는 식의.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아공간은 안 되고, 공간 마법을 응용해서 뭔가 뭔가를 만들어야 하지 않으려나.........근데 이걸 상용화시킬 생각이라면 조금 더.......효율적인 방법이 필요할 겁니다. 나 한 몸 게임하는 거야 어렵지 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 세계의 카드 게임 이능 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../아케론/facts.html">아케론</a>, <a href="../던전/facts.html">던전</a>, <a href="../보름달/facts.html">보름달</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_860605925" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_860605925</a></div>
+      <div class="meta-line">날짜: 2026년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 라이칸의 보름달로 인한 영향은 아케론이나 던전 같은 아공간 내에서도 적용될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠터레스팅....아마 아니지 않을까나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라이칸의 보름달 영향이 아공간에도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../룬 문자/facts.html">룬 문자</a>, <a href="../마력/facts.html">마력</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../강화/facts.html">강화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../일루젼/facts.html">일루젼</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../재생 마법/facts.html">재생 마법</a>, <a href="../투명/facts.html">투명</a>, <a href="../무음/facts.html">무음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696673466" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696673466</a></div>
+      <div class="meta-line">날짜: 2025년 05월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>최상급 일루젼이나 혈마법 재생마법을 룬문자로 새기고, 아일란한테 줘서
+
+아일란이 투명, 무음, 마력까지 숨겨지는 투명 아일란이 되게 하거나
+
+아일란의 아공간에 피 잔뜩 넣어두고 강력한 재생마법을 아일란이 쓸 수 있게 하는식으로 아일란 강화 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>단순 룬문자라면 잘해도 일회용에 불과합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 룬문자를 이용한 아일란 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../방부/facts.html">방부</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696977263" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696977263</a></div>
+      <div class="meta-line">날짜: 2025년 05월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 혈마법 방부 쓰려면, 아공간에 넣어둔 피를 빼서 방부 쓰고 다시 집어넣어야함? 아니면 아공간 안에 넣어둔 상태에서 방부 쓸 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쓸 수 있다고 봐도 Ok.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 방부 사용 시 아공간에 저장된 피를 빼서 사용해야 하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../피/facts.html">피</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../범죄자/facts.html">범죄자</a>, <a href="../액체/facts.html">액체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_705600755" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_705600755</a></div>
+      <div class="meta-line">날짜: 2025년 05월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아공간에 피를 넣을 때, 그걸 분류해서 넣을 수 있음?
+
+선악대전에서 흑마법사들이랑 범죄자들과 싸울 때, 적들 피를 구분해서 아공간에 넣고 나중에 하나하나 꺼내서 피의 운명 시전해서 마신다던가
+
+아니면 액체들은 아공간 안에서 하나로 뭉쳐짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 하셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간에 피를 분류하여 넣는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../무기물/facts.html">무기물</a>, <a href="../지성체/facts.html">지성체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706145970" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706145970</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 안드로이드는 무기물 판정인데 아공간에 들어가는게 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지성체라서 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안드로이드가 아공간에 들어갈 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../주술회전/facts.html">주술회전</a>, <a href="../메구미/facts.html">메구미</a>, <a href="../소환/facts.html">소환</a>, <a href="../역소환/facts.html">역소환</a>, <a href="../마수/facts.html">마수</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../축지법/facts.html">축지법</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709106278" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709106278</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 공간 마법 디멘션 컨트롤이랑 아공간을 조합해서 인보케이션 익힌 흑마법사는 주술회전 메구미마냥 소환이나 역소환을 자유롭게 하면서 공격할 수 있나요? 예를 들어서 마허라를 축지법 시키 듯 이동시키거나 상대 주변을 둘러싸듯 소환해서 공격시키거나 상대가 이동할 위치를 예측해 소환해서 요격하거나 하는 식으로 물론 마수랑 손발이 맞는 다는 가정하에서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 뭔지 몰루긴 하는데, 아마 될 겁니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션과 공간 마법 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../존재감 없음/facts.html">존재감 없음</a>, <a href="../기척 죽이기/facts.html">기척 죽이기</a>, <a href="../마나 은폐/facts.html">마나 은폐</a>, <a href="../은폐/facts.html">은폐</a>, <a href="../증오/facts.html">증오</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../검은 상아/facts.html">검은 상아</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../연구 자료/facts.html">연구 자료</a>, <a href="../보구/facts.html">보구</a>, <a href="../앱솔루트 프로텍션 스크롤/facts.html">앱솔루트 프로텍션 스크롤</a>, <a href="../도둑/facts.html">도둑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711709914" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711709914</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 지능 EX, 존재감 없음, 공기, 침묵, 기척 죽이기, 마나 은폐, 은폐 시전, 초은폐, 하이드 마나 포스, 사일런트, 밤하늘의 끝자락 같은 은신 관련 기술이랑 아이템, 장단점 전부 사용하면 증오가 자리 비웠을 때 흑마탑에서 종장의 마침표님 오늘도 정의로운 도둑이 되는 걸 허락해주세요 하면서 증오가 아공간에 안넣어둔 연구자료나 보구 훔치는게 가능한가요? 그리고 검은 상아나 앱솔루트 프로텍션 스크롤은 증오가 아공간에 넣어둬서 못 훔치나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아공간은 안 될 텐데, 다른 건.......충분히 가능할 것 같네요..........네티잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 은신 기술과 아이템을 사용해 증오의 연구 자료나 보구를 훔치는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../관념의 세계/facts.html">관념의 세계</a>, <a href="../무명일섬/facts.html">무명일섬</a>, <a href="../영차원 이동/facts.html">영차원 이동</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../아케론/facts.html">아케론</a>, <a href="../천단결/facts.html">천단결</a>, <a href="../차원 파괴/facts.html">차원 파괴</a>, <a href="../정신 세계/facts.html">정신 세계</a>, <a href="../시뮬레이션/facts.html">시뮬레이션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_735549700" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_735549700</a></div>
+      <div class="meta-line">날짜: 2025년 07월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 상대가 관념의 세계를 걸어도 무명일섬 완성형이나 천단결 같은 수단으로 차원 파괴를 갈기면 정신 세계에서 탈출할 수도 있나요?
+
+그러고보니 정신 세계속에서는 영차원 이동이나 아공간, 아케론은 작동 안하는건가..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다 사용 가능합니다. 이것이야 말로 시뮬레이션 느낌이라......탈출은 글쎄요....가능성을 열여두겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 관념의 세계와 차원 파괴, 영차원 이동, 아공간, 아케론 등의 능력 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../피/facts.html">피</a>, <a href="../피풍선/facts.html">피풍선</a>, <a href="../뱀파이어 인프라/facts.html">뱀파이어 인프라</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752075508" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752075508</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 혈마법 피 소모량이 체내 저장해둔걸로 쓸만한 양이 절대 아니던데, 이만한 피를 어떻게 모으고, 또 어디다 보관할 수 있을까요...? 감이 아예 안잡혀서, 이런것도 있다, 정도로만 알려주시면 안될까요... 일단 대량의 피를 돈주고 살 수는 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뱀파이어 인프라가 있어요. 개인이 무슨 전쟁할 때 쓸 만큼 많이 구하기는 어렵습니다만, 적당히 구하는 것 정도야 돈만 있으면 가능합니다. 그리고 아공간을 쓰거나, 다른 곳에 저장해뒀다가 피풍선으로 불러내는 게 정석이랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법의 피 소모량과 피를 구하고 보관하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../위협/facts.html">위협</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../외차원/facts.html">외차원</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수/facts.html">마수</a>, <a href="../나히다/facts.html">나히다</a>, <a href="../떡밥/facts.html">떡밥</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760409944" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760409944</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 바람 마법의 &#x27;아공간&#x27;에서 뭔가 넘어올 수 있다는 것은 대충 어떤 위협인가요? 외차원의 인보케이션 마수들 같은 걸까요?
+아님 설마 엄청난 네모네모 떡밥이라 나히다콘이 달리는 것인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아아 그것 말인가 그것은</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바람 마법의 아공간에서 넘어올 수 있는 위협에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../바람 마법/facts.html">바람 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558225510" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558225510</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 바람 마법쪽의 아공간에는 시전자가 직접 들어갈 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨. 아공간에는 생명체나 영혼이 들어갈 수 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바람 마법 아공간에 시전자가 들어갈 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../외부시간/facts.html">외부시간</a>, <a href="../내부시간/facts.html">내부시간</a>, <a href="../시공의 방/facts.html">시공의 방</a>, <a href="../법칙 무시/facts.html">법칙 무시</a>, <a href="../초능강화/facts.html">초능강화</a>, <a href="../의미있는 장소/facts.html">의미있는 장소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559545398" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559545398</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 법칙 무시, 초능강화, 의미있는 장소 등으로 초월기 등으로 외부시간과 단절되 독자적인 시간을 지녀 내부에서 시간을 보내도 외부의 시간은 흐르지 않는 아공간을 만드는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 시간은 잠시 멈추는 것이 한계일뿐, 시공의 방 같은 건 절대 불가능합니다.
+
+달리는 열차를 맨손 힘으로 평생 잡아서 멈추는 거랑 같은 거거든요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../희귀템/facts.html">희귀템</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562471321" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562471321</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 인벤토리 같은 느낌의 아공간 주머니 같은 물건이 있을까요? 있다면 보편적인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 있긴 한데, 보편적이진 않습니다! 비싼 희귀템이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 주머니와 같은 아이템의 존재 여부 및 희귀도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../인벤토리/facts.html">인벤토리</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../바바 야가/facts.html">바바 야가</a>, <a href="../세계의 깨달음/facts.html">세계의 깨달음</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../심상/facts.html">심상</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../격하의 물건/facts.html">격하의 물건</a>, <a href="../복제/facts.html">복제</a>, <a href="../물질 구현/facts.html">물질 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567296568" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567296568</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 세계의 깨달음을 가진 상태에서
+심상을 현실로 구현하는 초능력과 심상속으로 물질을 집어넣을 수 있는 초능력을 동시에 가진다면
+심상세계를 일종의 인벤토리로 사용 가능할까요?
+
+소설에서 특별한 물건의 힘이긴 하지만 심상세계를 일종의 아공간처럼 이용하는 걸 보니 문득 비현현에서도 되려나? 싶어서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>격하의 물건이라면 가능하겠죠. 다만 바바 야가 등의 고위 아이템은 불가능할 겁니다.
+
+애초에 이걸 넣었다 꺼낼 수 있다면, 그냥 복제로 만들 수도 있다는 것이니..........
+간단한 물건이라면 문제가 없긴 할 거예요! 도시락이라든가 평범한 창이라든가.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상세계를 인벤토리로 사용 가능할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../신비 거부/facts.html">신비 거부</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../신비/facts.html">신비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568006758" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568006758</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2.육체 개조 쪽의 아공간은 신비 거부라도 사용 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체 개조 아공간의 사용 조건에 대한 질문입니다. 앞선 질문인 육체 개조의 강화 마력장과 연관되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../미스틱/facts.html">미스틱</a>, <a href="../아공간 이동/facts.html">아공간 이동</a>, <a href="../백색 투기장/facts.html">백색 투기장</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581738731" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581738731</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.미스틱의 아공간 이동은 다음 두개중 어떤방식인가요?
+1. 백색 투기장이라는 이미 있는 공간으로 들어간다.(사실상 미스틱 주술이 입장권 같은 느낌?)
+2.  이동 할때마다  일시적으로 아공간을 새로 만들고 시간이 지나면 붕괴되서 팅겨나가진다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 두 번째에 더 가깝다고 생각합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미스틱의 아공간 이동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

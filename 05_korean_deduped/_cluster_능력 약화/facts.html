@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">능력 약화  ·  능력치 약화  ·  능력 감소</div>
+<div class="total">총 QnA 수: 31</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../본 스피어/facts.html">본 스피어</a>, <a href="../콥스 리볼버/facts.html">콥스 리볼버</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585666365" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585666365</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 종족이 뱀파이어나, 엘더 뱀파이어면, 본인을 소재로 사용하는 본 스피어, 콥스 리볼버가 약해지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 더 강하지 않을까요? 본인의 격에 따라서......물론 뼈는 없으니 본 스피어도 못 쓸 것 같고, 콥스 리볼버도......핏덩이인데? 이건 일반적으로는 어렵겠군요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어/엘더 뱀파이어 종족이 본인을 소재로 사용하는 본 스피어, 콥스 리볼버의 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../사랑/facts.html">사랑</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588011911" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588011911</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8.1 위의 경우에 사랑의 경중에 따라 더욱/약하게 강해지고 그럴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8-1. 더 강해지지는 않는데, 약해질 수는 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데우스의 사랑의 정도에 따른 성법 강화 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../합장/facts.html">합장</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603806347" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603806347</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-3. 언데드 종족의 9서클 마법사면 매직 리라이트로 합장의 위력과 범위를 극단적으로 약화시켜서 본인의 양팔만 사용해서 합장을 사용할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 경우 두 가지 전제로 나눌 수 있습니다.
+1. 안 된다! 2. 되긴 되는데, 위력이 나락에 쳐박혀서 쓸 게 못 되게 된다!
+둘 중 택 1하시면 됨...........아 물론 이걸 실현하려면 보통 실력 가지곤 어림도 없겠지만........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 사용 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../길치/facts.html">길치</a>, <a href="../2약화/facts.html">2약화</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629378512" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629378512</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 길치에 2약화 박으면 잡다한 불편의 길못찾는거도 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영향을 받긴 하는데, 그렇게 크지는 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;길치&#x27; 능력에 &#x27;2약화&#x27; 효과를 적용했을 때의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../약화/facts.html">약화</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../단점/facts.html">단점</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632252438" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632252438</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 혹시 극복도 적용 안 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 숨겨진 개연성에는 극복, 약화가 모두 안 되며 탈피는 가능
+숨겨진 개연성 단점을 구성하는 개별 단점에 약화를 박을 경우 숨겨진 개연성도 약화 되지만, 그 약화폭이 크진 않음
+일반 단점을 극복으로 약화할 경우 숨겨진 개연성도 약화되지만 탈피가 없을 경우 완전히 사라지진 않음(출처 https://arca.live/b/cyoa/121879470/628471554#c_628471554 )
+으로 기억함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성에 극복 적용 여부에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../유령/facts.html">유령</a>, <a href="../약화/facts.html">약화</a>, <a href="../히든 종족/facts.html">히든 종족</a>, <a href="../드블/facts.html">드블</a>, <a href="../루츠/facts.html">루츠</a>, <a href="../종족 특징/facts.html">종족 특징</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113176" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113176</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>드블, 루츠 같은 히든종족이 죽어서 유령이 되면 원래 종족 특징은 전부 잃는 식으로 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠......일단 대부분은 그런 게 맞습니다만. 이건 더 자세히 따져볼 문제가 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 종족이 유령이 되었을 때 종족 특징이 약화되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_645933586" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_645933586</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오가 세계수가 사라지면 자기가 강해지는 속도가 느려지고, 오히려 더 약해질 수도 있다는걸 알게 되면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>절망할 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>증오가 세계수가 사라지면 자기가 강해지는 속도가 느려지고, 오히려 더 약해질 수도 있다는걸 알게 되면 어떻게 되나요?</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../죽은 시선/facts.html">죽은 시선</a>, <a href="../눈빛/facts.html">눈빛</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../극복/facts.html">극복</a>, <a href="../PTSD/facts.html">PTSD</a>, <a href="../죽은눈/facts.html">죽은눈</a>, <a href="../기선 제압/facts.html">기선 제압</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../능력 활용/facts.html">능력 활용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659760877" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659760877</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>죽은 시선은 죽은눈+기선 제압+눈빛이 파츠인데
+
+죽은눈을 탈피로 극복하면 이 죽은 시선이 약화되거나 못쓰게 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 간과되고 있는 사실인데, 극복하면 단점이 소소한 장점이 됩니다. PTSD를 극복하면 PTSD와 같은 상황에서 더 잘 대처할 수 있는 식. 그러니까 극복해도 원한다면 죽은 시선을 보낼 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 죽은 시선의 구성 파츠와 탈피 능력 극복 시 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../은총/facts.html">은총</a>, <a href="../이능/facts.html">이능</a>, <a href="../상위 이능/facts.html">상위 이능</a>, <a href="../하위 이능/facts.html">하위 이능</a>, <a href="../능력 관계/facts.html">능력 관계</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../능력 영향/facts.html">능력 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666040090" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666040090</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/qwr422000uhgffd/130673429?p=1 질문을 설명 못하겠어서 따로 게시글을 파왔습니다. 정리하자면
+
+&quot;은총으로 어떠한 이능을 완전판으로 부여할때. 자신의 하위 이능을 부여해 해당 하위 이능이 약해지면 자신의 그 상위 이능은 어떻게 되는가?&quot; 입니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 이 경우엔....막히는 것까진 아니지만, 영향이 가긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 은총으로 이능을 부여하는 상황에 대한 질문입니다. 완전판 이능과 하위 이능 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../질서의 광휘/facts.html">질서의 광휘</a>, <a href="../마력/facts.html">마력</a>, <a href="../이능/facts.html">이능</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../지속적인 약화/facts.html">지속적인 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_667029488" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_667029488</a></div>
+      <div class="meta-line">날짜: 2025년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 질서의 광휘가 이능을 지우거나 약화시킨다고 하는데, 이건 마력소모가 어느정도? 싸우는 중에 계속 켜두면서 상대의 이능을 지속적으로 약화시킬 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>개인적으로는 계속 사용해야 된다는 느낌이긴 함.....마력 소모적인 관점에서 보면 나도 소모가 있지만 상대 소모가 일반적으로는 더 크다는 느낌일듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질서의 광휘의 마력 소모량과 지속 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../사건의 지평선/facts.html">사건의 지평선</a>, <a href="../불가해/facts.html">불가해</a>, <a href="../봉인/facts.html">봉인</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../오메가급/facts.html">오메가급</a>, <a href="../조건부 능력/facts.html">조건부 능력</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_831801500" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_831801500</a></div>
+      <div class="meta-line">날짜: 2026년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오메가급 초능력으로 사건의 지평선, 불가해 찍고 이런 초능력 가능할까요?
+
+•봉인
+기본효과: 손과 접촉한 상대의 스탯 하나를 봉인한다. 상대의 봉인된 스탯은 F-로 고정된다. 봉인은 여러 번 중첩해서 적용할 수 없다.
+
+사건의 지평선으로 추가한 기믹: 10개의 동전을 던져 바닥에 떨어진 동전이 전부 앞면일 경우 추가로 상대의 모든 스탯을 F-급으로 봉인한다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 봉인이라는 기본적인 건 괜찮은데, 조건이 복잡하다고 미친듯이 출력을 내는 건 안 됩니다.
+게다가 저건 절대적인 능력일 수 없다는 거임.....상대와 상황에 따라 약해진다는 거임.....상대가 초월자라면 스탯 하나도 힘들 것 가튼데</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 초능력의 가능성과 봉인 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../저 너머의 가능성/facts.html">저 너머의 가능성</a>, <a href="../능력/facts.html">능력</a>, <a href="../부작용/facts.html">부작용</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력 사용 제한/facts.html">능력 사용 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842419428" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842419428</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 저 너머의 가능성으로 또 다른 나의 능력을 불러오면 부작용 같은 건 없나요? (원래 능력이 일시적으로 약화된다거나)
+2-1. 저 너머의 가능성으로 불러올 수 있는 건 한 번에 하나뿐인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음.....일단 미리 시전해서 걸어둔 마법처럼 독자적으로 존재하는 게 아니면 이능을 못 쓰게 되죠. 다만 그렇다고 이미 사용된 능력의 약화 등은 없다!
+2-1. 그렇읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;저 너머의 가능성&#x27; 능력 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../로드/facts.html">로드</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_754983491" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_754983491</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초능력 초월에 있는 저 너머의 가능성으로 특정 이능만 로드해서 사용할때 그 만큼 본인 능력은 약해진다고 생각해야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 로드는 덮어쓰기잔아...그 동안은 원래 능력이 없는 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 초월 시 이능 로드와 능력 약화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../침잠증오/facts.html">침잠증오</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../4대원소 마법/facts.html">4대원소 마법</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../봉인/facts.html">봉인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756457356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756457356</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 증오는 메타트론 상대할 때 흑마법 봉인하고 4대원소 마법만 써도 크게 약해지지 않고 전력에 문제 없댔는데
+
+침잠증오는 흑마법 봉인하느라 익숙해질 시간이 필요해서 한동안은 살짝 약할거라고 했었는데
+
+둘은 어떤 차이점이 있어서 침잠 전에는 흑마법 봉인해도 안약해지고, 후에는 흑마법 봉인하면 약해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 뭐 비슷한 느낌이 아닐까......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 침잠증오의 흑마법 봉인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../은총/facts.html">은총</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../능력 부여/facts.html">능력 부여</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285252" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285252</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술의 은총은 한 번만 온전한 이능을 부여해도 부여한 자의 이능이 많이 약해진다고 나와 있는데, 그게 어느 정도일까요? 온전한 이능을 부여받은 자의 이능보다도 부여한 자의 남아있는 이능이 더 약할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>느낌 그대로 받아들이도록......근데 그 정도는 아닙니다. 한 번 가지곤 아냐아냐인 거시다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술의 은총으로 이능을 부여할 때 발생하는 능력치 감소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../드워프/facts.html">드워프</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../로봇/facts.html">로봇</a>, <a href="../기술/facts.html">기술</a>, <a href="../작동 여부/facts.html">작동 여부</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_768679864" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_768679864</a></div>
+      <div class="meta-line">날짜: 2025년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 육체개조에 있는 그런 기술들 그냥 로봇한테도 적용 가능하죠? 육체개조 선택지를 적용 가능하냐가 아니라 선택지 없이 이데아에서 육체개조에 쓰이는 기술로 로봇만듬 잘 작동하죠? 막 영혼이 있어야만 작동하는 식은 아니죠? 드워프로 거대 로봇 만들어서 싸울거라</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>작동하냐고 묻는다면 맞는데, 사람이 훨씬 잘 다루고 애초에 그쪽 용도라 좀 약해질 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체개조 기술을 로봇에게 적용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../우화/facts.html">우화</a>, <a href="../단점 약화/facts.html">단점 약화</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557456338" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557456338</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 비단 거미집의 &#x27;우화&#x27;로도 단점을 약화시키거나 없앨수 있나요? 약화된다면 어느정도로 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화할 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실 왜곡 계열 초능력의 단점을 &#x27;비단 거미집의 우화&#x27;로 약화시킬 수 있는지 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../광인/facts.html">광인</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562698266" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562698266</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>광인은 광기를 표출하는 단점이니까 광기를 약화시키면 광인도 어느정도 약화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......어느 정도는요! 1대1 비율로 약화되지는 않을 겁니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../질서/facts.html">질서</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565460524" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565460524</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 질서에 다른 이능을 약화시키는 기능이 괴이의 능력에도 적용이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질서의 능력과 괴이의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../성법/facts.html">성법</a>, <a href="../강제 악 판정/facts.html">강제 악 판정</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../반갈죽/facts.html">반갈죽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565776522" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565776522</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>따흐흑ㅠ
+
+성법으로 강제 악 판정 - 능력약화 이 콤보가 정말 강하네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 이건 디버프가 아니라 강제 느낌이라 안 될 것 같습니다.......근데 반갈죽은 무엇이죠...?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법과 능력 약화의 콤보에 대한 불만입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../신비 처형 프로토콜/facts.html">신비 처형 프로토콜</a>, <a href="../신비/facts.html">신비</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../능력 소멸/facts.html">능력 소멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567148115" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567148115</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 신비 처형 프로트콜 고르면 내가 사용하는 신비도 약화되거나 소멸하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비 처형 프로토콜 사용 시 신비 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../이능/facts.html">이능</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568436595" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568436595</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 효과도 가능할까요?
+
+저런 깨달음 얻고 조화심결로 다른 이능이랑 같이 쓰면 내가 쓰는 다른 이능도 약해지려나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......본인이 위배하지만 않는다면 상관 없겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 깨달음으로 얻은 무공의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../혼수상태/facts.html">혼수상태</a>, <a href="../능력치 약화/facts.html">능력치 약화</a>, <a href="../위치표시/facts.html">위치표시</a>, <a href="../주술/facts.html">주술</a>, <a href="../서약/facts.html">서약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575998287" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575998287</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1년 혼수상태+(혼수상태시 전 능력치 F로 약화&lt;-추가할 의향 있음)
+자신을 싫어하는 초월자(인원 선택 가능)에게 항시 위치표시
+넘어온 상대에게 거는 제약 없음
+
+일단 이정도로 생각하는데 더 센 제약 필요할까요?
+주술에 제약과 서약 있던데 초월기에다가 섞으면 될 것 같은 느낌인데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기에 추가할 제약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../혼수상태/facts.html">혼수상태</a>, <a href="../능력치 약화/facts.html">능력치 약화</a>, <a href="../위치표시/facts.html">위치표시</a>, <a href="../주술/facts.html">주술</a>, <a href="../서약/facts.html">서약</a>, <a href="../초월기/facts.html">초월기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575998287" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575998287</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1년 혼수상태+(혼수상태시 전 능력치 F로 약화&lt;-추가할 의향 있음)
+자신을 싫어하는 초월자(인원 선택 가능)에게 항시 위치표시
+넘어온 상대에게 거는 제약 없음
+
+일단 이정도로 생각하는데 더 센 제약 필요할까요?
+주술에 제약과 서약 있던데 초월기에다가 섞으면 될 것 같은 느낌인데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>임의로 구현하시는 게 최선이 아닌가.......데려오는 건 힘들 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기에 추가할 제약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../맹신/facts.html">맹신</a>, <a href="../자만심/facts.html">자만심</a>, <a href="../백과 흑/facts.html">백과 흑</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../능력치 약화/facts.html">능력치 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_616917665" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_616917665</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 숨겨진 개연성 신은 맹신하고(맹신), 그걸 당연하다 생각하고(자만심), 세상을 믿는자와 믿지 않는 자로 나눠서(백과 흑) 되는건데
+
+맹신과 자만심에 약화를 2개 박는다면, 신을 구성하는 삼요소 중 둘이 약화되서 &#x27;신&#x27; 개연성도 좀 약해질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 별개라서, 영향이 있긴 한데 &#x27;조금&#x27;에 불과합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 신의 요소에 약화를 박을 경우의 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../약화/facts.html">약화</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../개연성 단점/facts.html">개연성 단점</a>, <a href="../일반 단점/facts.html">일반 단점</a>, <a href="../능력치 약화/facts.html">능력치 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632252438" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632252438</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 약화가 아니라 극복을 박아 넣으면요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 숨겨진 개연성에는 극복, 약화가 모두 안 되며 탈피는 가능
+숨겨진 개연성 단점을 구성하는 개별 단점에 약화를 박을 경우 숨겨진 개연성도 약화 되지만, 그 약화폭이 크진 않음
+일반 단점을 극복으로 약화할 경우 숨겨진 개연성도 약화되지만 탈피가 없을 경우 완전히 사라지진 않음(출처 https://arca.live/b/cyoa/121879470/628471554#c_628471554 )
+으로 기억함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성을 구성하는 단점에 극복을 적용했을 때의 효과에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../능력치 강화/facts.html">능력치 강화</a>, <a href="../능력치 약화/facts.html">능력치 약화</a>, <a href="../임의 변경/facts.html">임의 변경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_688118687" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_688118687</a></div>
+      <div class="meta-line">날짜: 2025년 04월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아냐에게 부탁하면 단점을 강화하거나 장점을 어느정도 약화시킬 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어.....사실 임의로 하셔도 되는 부분이긴 합니다. 반대는 물론 무리지만...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 능력과 관련된 질문입니다. 단점 강화 또는 장점 약화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../NSFW/facts.html">NSFW</a>, <a href="../음란/facts.html">음란</a>, <a href="../능력/facts.html">능력</a>, <a href="../능력 감소/facts.html">능력 감소</a>, <a href="../단점/facts.html">단점</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_719532529" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_719532529</a></div>
+      <div class="meta-line">날짜: 2025년 06월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오늘보다 나은 내일 진짜 고성능이네
+
+어, 그럼 NSFW에도 적용됨?
+
+음란해지는건 못막아도, 그 음란함이 남에게 폐 끼치거나 강요하는 방향으로 음란해지는건 막아주는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 애매할듯.....퇴보한다고 보기 어려운 부분이라..........제일 맞는 부분은 능력의 감소를 말하는 것이랄까. 단점이야 확연히 단점으로 분류되어 있으니 여기는 걱정 안 해서 되겠지만......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;오늘보다 나은 내일&#x27; 특성이 NSFW 상황에 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실 조작/facts.html">현실 조작</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 감소/facts.html">능력 감소</a>, <a href="../마력 공격/facts.html">마력 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561497638" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561497638</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 신비 거부는 마력을 사용하는 공격에 피해를 80퍼 감소시키는데,
+
+이러면 마력을 안쓰는 초능력은 감소 받지 않는건가요? 아니면 이능의 대상이 되지 않으니 자기증강계열을 제외한 현실조작급의 초능력도 체내 마력장 없이 무시하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력에는 감소가 적용되지 않습니다.
+
+대상이 되지 않으니 직접적으로 영향을 줄 수는 없겠지만 현실 조작 같은 건 제대로 먹힐 겁니다.
+시간 정지 같은 건 세계를 건드리는 것이니깐요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비 거부 능력과 초능력, 현실 조작 능력의 상호 작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../사악한 쌍둥이/facts.html">사악한 쌍둥이</a>, <a href="../허접/facts.html">허접</a>, <a href="../능력/facts.html">능력</a>, <a href="../능력 감소/facts.html">능력 감소</a>, <a href="../교화/facts.html">교화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562585643" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562585643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사악한 쌍둥이는 진짜 쌍둥이처럼 떨어져있을 때 출력이 떨어진다거나 하지는 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사악한 쌍둥이 자체가 이미 능력을 반토막내서 나눠가지는 겁니다!
+다른 방법으로 설득하거나 해서 교화시키는 게 아니면 상당히 허접이 되는 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사악한 쌍둥이 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../성질 부여/facts.html">성질 부여</a>, <a href="../속성 부여/facts.html">속성 부여</a>, <a href="../화염/facts.html">화염</a>, <a href="../물/facts.html">물</a>, <a href="../능력 감소/facts.html">능력 감소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566237838" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566237838</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초능력의 성질 부여가 변환이 아닌 부여인 것은, 그러니까 예를 들어 화염방사 능력에 물 성질 부여를 선택하면 화염이 불이자 물이 되나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 성질 부여? 속성을 얘기하시는 거라면 저번 설정글에서 설명드렸듯이 부가 보너스일뿐입니다.
+해당 예시라면 오히려 위력이 감소할 거예요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 성질 부여에 대한 질문입니다. &#x27;변환&#x27;이 아닌 &#x27;부여&#x27;라는 점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">가면 무도  ·  가면무도</div>
+<div class="total">총 QnA 수: 9</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../가면 무도/facts.html">가면 무도</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../목소리/facts.html">목소리</a>, <a href="../3D 프린터/facts.html">3D 프린터</a>, <a href="../성대/facts.html">성대</a>, <a href="../구강/facts.html">구강</a>, <a href="../호흡계/facts.html">호흡계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581386680" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581386680</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쇼거스로 내부에 얼굴 만들어서 가면 무도를 쓰면 가면 무도가 보이지 않게해서 사용할 수 있나요? 거기서 추가적인 입을 만들면 다양한 목소리를 낼 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 쇼거스면 애초에 얼굴을 가리고 지 멋대로 바꿀 수 있을 텐데 가면 무도는 전혀 의미 없지 않을지?
+
+목소리도 가능합니다만, 정밀한 민첩과 웬만한 교수 뺨치는 소리 지식이 필요하지 않을까........당장 3D 프린터 줄 테니 길거리에서 처음 보는 사람 목소리를 그대로 구현할 수 있는 성대와 구강, 호흡계 구조를 뽑으라고 하는 거랑 똑같으니 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스의 능력과 가면 무도 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../가면 무도/facts.html">가면 무도</a>, <a href="../변조/facts.html">변조</a>, <a href="../정신 공격/facts.html">정신 공격</a>, <a href="../신분 위장/facts.html">신분 위장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581386680" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581386680</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>가면 무도가 주는 변조 기능을 사용하면 다양하게 사기...아니, 정신 공격...흠흠, 신분을 만들 수 있지 않을까 해서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 변조. 변조 정도야 그냥 들고 계셔도 된다고 칩시다. 이 정도 유연성은 자율에 맡깁니다!
+
+어차피 내부에 진짜 얼굴을 따로 만든다는 것도 약간 요상하고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가면 무도의 변조 기능과 내부 얼굴 생성의 적절성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../기억 보존/facts.html">기억 보존</a>, <a href="../가면 무도/facts.html">가면 무도</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../환생/facts.html">환생</a>, <a href="../능력 개화/facts.html">능력 개화</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../필터/facts.html">필터</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../아이템 선택/facts.html">아이템 선택</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557581322" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557581322</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 매력 EX로 환생하면 난리날거 같은데, 기억 보존을 해도 능력이 15년에 걸쳐 돌아오니까 숨기기 힘들거 같음. 이걸 어떻게 할 수 있을까요? 아냐한테 부탁해서 15살 되기 전까지 필터를 씌워달라고 한다던가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그것이 매력 EX의 운명! 다만 이렇게 생각하시면 되죠. 환생 시, 선택한 아이템은 개연성에 따라 얻게 됩니다.
+그러니 너무 아이가 예뻐서 어릴 때부터 부모가 쓰게 했다, 라는 느낌으로 &#x27;가면 무도&#x27;를 선택하신다면, 낭만도 개연성도 모두 잡을 수 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 EX 능력 환생 후 능력 숨김에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../가면 무도/facts.html">가면 무도</a>, <a href="../깔맞춤/facts.html">깔맞춤</a>, <a href="../페이스베일/facts.html">페이스베일</a>, <a href="../얼굴 드러남/facts.html">얼굴 드러남</a>, <a href="../외형/facts.html">외형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628484054" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628484054</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>가면 무도를 깔맞춤으로 페이스베일로 바꿔도 얼굴 안드러나나요?
+
+아니면 페이스베일로 바꿨으니 드러날 위험 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 바꾸셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가면 무도와 페이스베일 아이템의 외형 변경에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../가면 무도/facts.html">가면 무도</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../파괴 가능/facts.html">파괴 가능</a>, <a href="../얼굴/facts.html">얼굴</a>, <a href="../안면/facts.html">안면</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725252280" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725252280</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 가면 무도는 파괴 가능한 아이템인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>끼고 있으면 파괴가 된다 한들 어떠한 형태로든 얼굴이 들어날 일은 없습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가면 무도의 파괴 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../경국지색/facts.html">경국지색</a>, <a href="../Falling In The LOVE/facts.html">Falling In The LOVE</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../인연/facts.html">인연</a>, <a href="../우호/facts.html">우호</a>, <a href="../입양/facts.html">입양</a>, <a href="../가면무도/facts.html">가면무도</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../캐릭터/facts.html">캐릭터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609463000" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609463000</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아벨이 인연 우호 찍고 입양해도 이녀석이 버틸 수 있을까요?
+
+중화라도 되라고 경국지색과 Falling In The LOVE 찍기는 했습니다
+
+가면무도 낀 상태와 안 낀 상태 모두 아벨과 일상생활이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가면 쓰면 문제는 없을 텐데, 가면 벗으면 애가 놀랄 수는 있음.....하지만 나름 최선을 다해서 적응하려고 할 테고, 충분한 시간이 지난다면 갑자기 튀어나는 게 아니라면 안 놀라고 대할 수 있을 것이다! 아벨은 착한 아이니깐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페일라이더의 외모와 아벨과의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../크리에이션/facts.html">크리에이션</a>, <a href="../가면무도/facts.html">가면무도</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 난이도/facts.html">마법 난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_628026055" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_628026055</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그치만 가면무도 부숴질 수도 있다 하고...
+
+아, 언령이 마법식이 아니라 익히기 어려운거면, 크리에이션은 그냥 다른마법이랑 같은 난이도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 부서지기 전에 머리가 부서질 텐데.......일단 얼굴이 절대 안 드러나게 해주는 거라.......
+
++) 더 어렵긴 한데, 마법식을 익히면 익힐 수 있는 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크리에이션 마법의 난이도와 가면무도 파괴 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../메타/facts.html">메타</a>, <a href="../흥미/facts.html">흥미</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../오러/facts.html">오러</a>, <a href="../성법/facts.html">성법</a>, <a href="../가면무도/facts.html">가면무도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566455278" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566455278</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어떤 방향의 흥미일까요? &#x27;그 마음이 어떻게 하면 꺾일까?&#x27; 계열의 흥미일까요?
+
+성법과 오러를 초월하고, 가면무도 얻어서 힘을 숨긴 이데아의 친절한 이웃 메타를 하면 아일란과 아냐의 반응이 궁금하네요....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 아냐는 좋아죽을 듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 정신 장점에 대한 흥미와 아일란, 아냐의 반응에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../가면무도/facts.html">가면무도</a>, <a href="../가면/facts.html">가면</a>, <a href="../헬멧/facts.html">헬멧</a>, <a href="../외형 변경/facts.html">외형 변경</a>, <a href="../효과 유지/facts.html">효과 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567434515" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567434515</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>가면무도에 다른 가면이나 헬멧을 덧써도 효과가 유지되나요? 아니면 깔맞춤 선택지로 헬멧처럼 외형을 바꾸는 건 가면 부피가 늘어나는 거라서 불가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 효과 유지됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가면무도 아이템의 효과 및 외형 변경 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

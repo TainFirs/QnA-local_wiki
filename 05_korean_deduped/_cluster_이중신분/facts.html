@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">이중신분  ·  이중 신분</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../지능-S/facts.html">지능-S</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../증오/facts.html">증오</a>, <a href="../페리/facts.html">페리</a>, <a href="../협력/facts.html">협력</a>, <a href="../작가/facts.html">작가</a>, <a href="../안전/facts.html">안전</a>, <a href="../정보전/facts.html">정보전</a>, <a href="../전략전투/facts.html">전략전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579591404" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579591404</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지능 S + 이중신분 + 종잡을 수 없는 존재 + 전략전투(정보전) + 페리와 협력중 정도의 개연성이 있으면 증오가 작정하고 작가를 찾으려고 해도 안전할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아 그 정도면 충분하죠........사실 페리의 비호만 잘 받아도 어느 정도 안전은 보장되니 걱정 마세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오가 작가를 찾는 것을 피할 수 있는 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../전략전술/facts.html">전략전술</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../증오/facts.html">증오</a>, <a href="../특수작전/facts.html">특수작전</a>, <a href="../정보전/facts.html">정보전</a>, <a href="../첩보전/facts.html">첩보전</a>, <a href="../페리/facts.html">페리</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../제국/facts.html">제국</a>, <a href="../승률/facts.html">승률</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579811926" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579811926</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지능 S + 전략전술(특수작전, 정보전) + 이중신분 + 종잡을 수 없는 존재 + 페리와 협력 정도의 개연성이 있다면 증오 및 흑마탑 세력측과의 첩보전에서 승승장구 할 수 있는 수준이 될까요?
++ 그리고 그게 선악대전에서 제국 승률 상승에 큰 보탬이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>필승은 아닌데, 아주 큰 도움이 되고도 넘어 게임 체인저가 되고 남을 존재죠 그건!
+당연히 큰 도움이 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국의 승률에 영향을 줄 수 있는 캐릭터 능력치 및 협력 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../종잡을 수 없는 존재/facts.html">종잡을 수 없는 존재</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../변장/facts.html">변장</a>, <a href="../페이즈/facts.html">페이즈</a>, <a href="../연기/facts.html">연기</a>, <a href="../신분 위조/facts.html">신분 위조</a>, <a href="../완벽한 속임수/facts.html">완벽한 속임수</a>, <a href="../숨겨진 개연성의 IDOL/facts.html">숨겨진 개연성의 IDOL</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=5#c_587848016" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=5#c_587848016</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월자를 제외한 모든 이들을 완벽하게 속이고 변장해서 다른 사람으로 보이는데에는 전투력 측정불가, 페이즈, 폴리모프 마법, 종잡을 수 없는 존재 정도만 갖추면 될까?
+
+2. 가장 중요한 연기 재능이 필요하지 않을까 싶네요.......다른 사람으로 보이게 하려면 필요할듯?
+
+다른 사람으로 보이게 한다는게 다른 사람인 척 한다는 것보단, 정체를 숨기고 아예 다른 위조신분으로 활동하는거면 위의 장점으로 충분할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......뭐 완벽하게 속여야 하는 것이니까 신중을 더더욱 기하면 좋겠죠! 폴리모프 풀릴지도 모르고? 이중신분이나 숨겨진 개연성의 IDOL이 도움을 줄 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다른 사람으로 변장하는 데 필요한 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../신/facts.html">신</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../종교/facts.html">종교</a>, <a href="../신_인간/facts.html">신/인간</a>, <a href="../교리/facts.html">교리</a>, <a href="../신앙 수급/facts.html">신앙 수급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588470747" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588470747</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 작가가 현인신으로 내려와서 신앙을 수급할 때, 사이비처럼 &#x27;나를 신으로 섬겨라&#x27;해서 얻은 신앙만 신앙으로 취급되나요? 아니면 종교인+이중신분 도합을 통해 신/인간 이중신분 체제를 통해 스스로가 현인신이라는 사실을 숨긴 채로 종교와 교리만 제시하며 &#x27;이 신을 믿으세요&#x27;해서 얻은 신앙도 본인 신앙으로 취급되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 됩니다만, 아무래도 신앙의 대상이 비어있다면 효율이 낮아지고 추상적으로 변합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신으로서 신앙을 얻는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../인간/facts.html">인간</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../이름/facts.html">이름</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588470747" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588470747</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 2로 신/인간 이중신분 체제가 가능하다면 신으로서의 이름과 인간으로서의 이름을 다르게 해도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마음대로!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중신분 체제에서 이름 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../사악의 체취/facts.html">사악의 체취</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../힘/facts.html">힘</a>, <a href="../기척/facts.html">기척</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../장점/facts.html">장점</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557080998" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557080998</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사악의 체취는 장점이나 아이템 등으로 숨기는건 가능하나요? 힘을 숨긴 미션을 위해 이중신분 등을 해서 다른 신분에서만 나오게 한다던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......일단 숨기는 방법을 고려하지는 않았지만, 기척이랑 비슷한 개념이라
+기척을 완벽히 숨길 수 있다면 감추는 게 가능할 겁니다. 아이템이나 장점도 되구요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사악의 체취를 숨기는 방법에 대한 질문입니다. 이중 신분 설정을 통한 활용 가능성도 문의했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../바스테드/facts.html">바스테드</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../수인/facts.html">수인</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_616002667" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_616002667</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 킹반인, 이중신분 있으면 바스테스인거 숨기고 고양이 수인인척 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 그게 없어도 하도 특이하고 수가 적은 종족이라, 숨기는 게 그다지 어렵지 않을 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 킹반인, 이중신분 설정에 대한 질문입니다. 바스테스인 것을 숨기고 고양이 수인인 척 하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../삼중신분/facts.html">삼중신분</a>, <a href="../학생/facts.html">학생</a>, <a href="../스트리머/facts.html">스트리머</a>, <a href="../괴도/facts.html">괴도</a>, <a href="../장점/facts.html">장점</a>, <a href="../보정/facts.html">보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625536798" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625536798</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중신분 찍고 이중신분 말고 삼중신분은 안될까요? 아님 (학생 - 스트리머) / 괴도 같은식으로 두개로 나누면 보호해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 됩니다.
+
+뭐 더 운영하시는 건 문제 없지만, 장점의 보정이 없겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중 신분 시스템에 대한 질문입니다. 삼중 신분이나 신분 분할에 대한 질문에 답변합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../만만함/facts.html">만만함</a>, <a href="../약점/facts.html">약점</a>, <a href="../증오/facts.html">증오</a>, <a href="../페리/facts.html">페리</a>, <a href="../랑/facts.html">랑</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../작가/facts.html">작가</a>, <a href="../악연/facts.html">악연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625791683" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625791683</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중신분+만만함+페리 협력으로, 증오 악연 찍은 신분과 일상의 신분을 나눠서 랑이나 아벨이 작가의 약점인걸 최대한 숨길 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럴 수도 있죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중 신분과 협력을 통한 약점 은폐 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../지능/facts.html">지능</a>, <a href="../IDOL/facts.html">IDOL</a>, <a href="../정체 숨기기/facts.html">정체 숨기기</a>, <a href="../능력/facts.html">능력</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625861434" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625861434</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>장점 이중신분 만으로는 증오한테서 정체 숨기기는 힘듬?
+
+IDOL까진 찍어야 증오 상대로 속일만 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐가 있으면 무조건 괜찮고, 뭐는 안 괜찮다고는 할 수 없지만,
+얘가 머리가 좋아서 둘 다 파낼 가능성이 존재합니다. 일단 간단한 이중신분은 더더욱 쉽게 그럴 수 있겠죠?
+
+물론 정말 그게 어떻게 될지는 쵸붕이의 이야기에 달린 거고.........!
+이것은 이론상의 이야기일뿐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오 세력에게 정체를 숨기는 것에 대한 질문입니다. 이중 신분과 IDOL 신분의 효과를 비교하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../증오/facts.html">증오</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630102085" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630102085</a></div>
+      <div class="meta-line">날짜: 2024년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중신분 찍으면 증오한테도 어지간해선 안 걸리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>차질을 줄 수는 있는데, 절대 안심할 수 있는 수준은 아닐 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중신분 스킬이 증오 감지 시스템에 얼마나 효과적인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../나이/facts.html">나이</a>, <a href="../강함/facts.html">강함</a>, <a href="../중위 초월자/facts.html">중위 초월자</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=14#c_631673964" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=14#c_631673964</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 20살 초월이고, 현재 중위 초월자라던데, 지금은 몇살인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 확답한 적은 없다 쵸붕!
+20살 초월은 몰라도 어느 정도로 강한지에 대한 질문에서 중위 초월자라 한 적은 없는걸........그리고 나이는 비밀.
+
++) 굳이 그러지 않아도 이중신분처럼 쵸붕이와 소통할 수 있는 능력이 있으니 딱히 그럴 것 같지는 않네요.
+먼저 간파당한다면 모를까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 나이와 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../전투광/facts.html">전투광</a>, <a href="../작가/facts.html">작가</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../오보 사건/facts.html">오보 사건</a>, <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../수배/facts.html">수배</a>, <a href="../신분 숨김/facts.html">신분 숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654080614" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654080614</a></div>
+      <div class="meta-line">날짜: 2025년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 작가가 이중신분으로 초월자로서의 신분을 숨기는데, 페리/아일란은 작가의 두 신분을 모두 알고있으며
+
+작가가 전투광(약화)를 가져서 굳이 싸움을 걸진 않지만 싸움이 걸려오면 신나서 즐긴다는걸 알고있는데
+
+오보 사건으로 인해 작가의 약한쪽 신분이 수배되서, 잘못하면 제국 수도에서 잔뜩 신난 최상위 초월자가 전투를 벌일지도 모르는 상황이란걸 알게 된다면 두사람은 어떻게 반응할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아끼야아아아아아아아앗!!! 저거 저 샛기 당장 막아!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가의 이중 신분과 오보 사건으로 인한 위험 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운/facts.html">행운</a>, <a href="../불운/facts.html">불운</a>, <a href="../악연/facts.html">악연</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_660530249" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_660530249</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 떡밥인데, 증오랑 악연 찍어도 장점 이중신분에 개연성 공기+킹반인 찍고 지능 S 스탯 가질 경우, (행운도 불운도 없다는 가정 하에) 증오가 찾기 어렵겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도로 철저히 숨긴다면야........확실히 어렵죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 악연을 숨기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../하렘/facts.html">하렘</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../페리/facts.html">페리</a>, <a href="../인연/facts.html">인연</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../신분/facts.html">신분</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668648974" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668648974</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 아일란, 티아매트, 페리 + 기타 인연들 하렘을 작가가 만드는데 성공하면 엄청난 스캔들이지만 페리는 신분이 비밀이라 공표 안된댔는데, 그럼 이중신분 장점으로 널리 알려진 초월자로서의 신분으로 다른 인연캐들과 결혼, 일상용의 평범한 신분으로 페리와 결혼하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 그게 가능한지는............쵸붕. 그건 나한테 물을 게 아니라 상상을 해야 하는 거지.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공의 하렘 구성과 페리의 이중 신분을 이용한 결혼 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711770601" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711770601</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 제국에 소속된 초월자 작가가, 일 안할 때는 눈 신경 안쓰고 조용히 지내고 싶다고 이중신분 만들어달라 하면 만들어줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 소속 초월자 작가의 이중 신분 요청에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../제국/facts.html">제국</a>, <a href="../이중 신분/facts.html">이중 신분</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../해결사 신분증/facts.html">해결사 신분증</a>, <a href="../신분/facts.html">신분</a>, <a href="../돈/facts.html">돈</a>, <a href="../루트/facts.html">루트</a>, <a href="../9급 해결사/facts.html">9급 해결사</a>, <a href="../8급 해결사/facts.html">8급 해결사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609883709" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609883709</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아리스의 경우를 보면 제국에서 이중 신분을 만드는게 그렇게 어렵진 않은 것 같은데 충분한 돈과 루트만 있으면 만들 수 있다고 봐도 무방할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 참고로 최하위에 해당하는 9~8급의 해결사는 신분이 딱히 필요 없다.....이름과 얼굴만 보여주면 OK.....그마저도 자유의 영역. 그래서 반대로 9~8급의 해결사 신분증은 신분 보장으로 전혀 쳐주지 않는다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국에서 이중 신분을 만드는 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아리스/facts.html">아리스</a>, <a href="../인연/facts.html">인연</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../후작가/facts.html">후작가</a>, <a href="../이중 신분/facts.html">이중 신분</a>, <a href="../불법/facts.html">불법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766568652" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766568652</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 아리스 인연을 보다 깨달은 건데, 아카데미 재학 중에 해결사 활동을 하는 것도 공식적으로 가능하고 권장되는 일인가요?
+아니면 조급해진 아리스가 후작가 힘이나 돈으로 후려치기로 몰래 이중신분으로 활동하는 것인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후작가한테도 비밀로 하고 있는 것이랍니다. 불법이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 활동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../킹반인/facts.html">킹반인</a>, <a href="../이중 신분/facts.html">이중 신분</a>, <a href="../회사원/facts.html">회사원</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../킹반인 효과/facts.html">킹반인 효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564603598" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564603598</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중 신분, 킹반인같이 고르고 본업 회사원 이중 신분 해결사라면 회사원 쪽에만 킹반인 효과 적용되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....아뇨! 둘 다 적용될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 킹반인 능력과 이중 신분에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../이중 신분/facts.html">이중 신분</a>, <a href="../IDOL/facts.html">IDOL</a>, <a href="../악연/facts.html">악연</a>, <a href="../인연/facts.html">인연</a>, <a href="../정체 숨기기/facts.html">정체 숨기기</a>, <a href="../관계 분리/facts.html">관계 분리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565643373" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565643373</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 이중 신분의 IDOL을 고르면 악연과 인연을 각각 다른 신분들로 분리해 넣을 수 있을까요? 다른 신분으로는 악연을 맺었지만 본래 신분으로는 다른 관계를 맺는다든가, 아예 모르는 사이가 된다든가 하는 식으로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......정체를 잘 숨긴다면 가능할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중 신분 IDOL과 악연/인연 분리에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

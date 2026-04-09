@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">폭탄  ·  폭격</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../폭탄 가방/facts.html">폭탄 가방</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584823440" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584823440</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 폭탄 가방에서 나오는 폭탄에는 제한이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐 일단은 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폭탄 가방에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../함정/facts.html">함정</a>, <a href="../폭사/facts.html">폭사</a>, <a href="../위험 물질/facts.html">위험 물질</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584894376" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584894376</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 청개구리로 인공승화제 가챠 돌리다가 창조력(3) 수준의 폭탄 혹은 그에 준하는 위험 물질이나 손에 닿기만 해도 정신을 아작내는 무기 같은 함정 카드가 나와서 폭사하는 경우도 존재할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.......아마도 아닐 겁니다. 근데 창조력 3짜리 아이템은 저도 뭔지 몰루?서 그냥 안 하시는 게 마즘......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리 가챠를 통한 아이템 획득의 위험성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마법의 폭탄 가방/facts.html">마법의 폭탄 가방</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../랜덤/facts.html">랜덤</a>, <a href="../화염병/facts.html">화염병</a>, <a href="../수류탄/facts.html">수류탄</a>, <a href="../다이너마이트/facts.html">다이너마이트</a>, <a href="../점화/facts.html">점화</a>, <a href="../자동 폭발/facts.html">자동 폭발</a>, <a href="../깽판/facts.html">깽판</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586217811" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586217811</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전문 복사해왔는데 &#x27;내&#x27;가 맞는듯...?
+
+
+마법의 폭탄 가방
+창의력 -7
+
+마법이 걸린 폭탄 가방이야.
+
+여기서 마법이란 네가 설명한 아능 마법이 아닌,
+실제로 있을 수 없는 기묘한 일을 일으키는 마법을 말해.
+
+이 가방에서는 매일 랜덤한 폭탄 한 종류가 가득 차.
+
+화염병, 수류탄, 다이너마이트 같은 것들이지.
+
+이 폭탄은 가방에서 꺼낸 즉시 10초 안에 점화되고
+자동으로 폭발해버려.
+
+음.....이거 너무 깽판용 아닐까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/3d/3d96475621b8c7be5b4f7480d135c7d4e492f367cd47fab309f4ff5f44a95116.gif?expires=1777597200&amp;key=qNwKKF4-lhB7qBivKyNdYw</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../성물/facts.html">성물</a>, <a href="../폭탄/facts.html">폭탄</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587556892" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587556892</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 태극지체 언데드가 성물 만들고 거기다 손 투과해서 집어넣어 반발시키면 폭탄으로 쓸 수 잇을까요....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠. 태극지체인데 반발하나요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체의 반발 능력과 성물 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../오러 기술/facts.html">오러 기술</a>, <a href="../궁술/facts.html">궁술</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../속도=힘/facts.html">속도=힘</a>, <a href="../화약 폭발력/facts.html">화약 폭발력</a>, <a href="../무기 제약/facts.html">무기 제약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601768531" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601768531</a></div>
+      <div class="meta-line">날짜: 2024년 10월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 분명 궁술이라고 적혀있긴 하지만... 그..그치만! 
+오러 기술은 요르문간드의 비늘로 사용할 수 있을 정도로 무기의 제약이 비교적 적으니까 
+위력 저하도 없을 줄 알았는걸...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그치만 폭탄은 좀......총알이나 화살은 속도=힘인데, 폭탄은 속도와 무관한 화약 폭발력이잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 폭탄의 위력에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../피주머니/facts.html">피주머니</a>, <a href="../피/facts.html">피</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../소환/facts.html">소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557322434" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557322434</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피주머니나 폭탄으로 아공간에 있는 피 소환은 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다! 다만 그냥 꺼내는 게 나을 것 같네요....웬만큼 양이 많지 않고서야 말이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간에 저장된 피를 피주머니나 폭탄을 통해 소환하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../시간정지/facts.html">시간정지</a>, <a href="../부가초능력/facts.html">부가초능력</a>, <a href="../현실왜곡/facts.html">현실왜곡</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603024303" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603024303</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 시간정지 폭탄마 빌드를 생각중인데
+초능조율 시간정지 능력에
+현실왜곡 부가초능으로 시간정지한동안 만진 물건은 폭탄으로 변하는 능력이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉. 주류 초능력과 너-무나 관계가 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간정지 능력과 현실왜곡 능력을 조합한 빌드에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../이능/facts.html">이능</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../킬러퀸/facts.html">킬러퀸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603024303" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603024303</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 폭탄으로 쓸만한 이능이 뭐가 있을려나...역시 육체개조가 답인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>킬러퀸!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폭탄 빌드에 적합한 다른 초능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../폭탄/facts.html">폭탄</a>, <a href="../효과/facts.html">효과</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628087287" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628087287</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-3 폭탄이 폭팔하는건 가능하다는데 효과라는게 이능적인 부분의 효과를 말하는것?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 일단 그렇습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상 실체화의 &#x27;효과&#x27; 판정 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../폭탄/facts.html">폭탄</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628968488" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628968488</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 폭★8은 예술이다 하면서 맨날 폭탄 들고다니면 광기 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 무친놈 마즘........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 행동(폭탄 소지)이 광기에 해당하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../기술/facts.html">기술</a>, <a href="../재생산/facts.html">재생산</a>, <a href="../소모품/facts.html">소모품</a>, <a href="../동력/facts.html">동력</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../총기/facts.html">총기</a>, <a href="../계열 초월강화/facts.html">계열 초월강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_754878558" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_754878558</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 제작이 필요한 계열을 초월강화 하면 총기는 발사하는 게 달라져도 폭탄은 폭탄 자체의 위력이 특별해야 할건데. 이러면 이데아의 기술로는 재생산이 어려운 소모품이 될까요? 아님 동력으로 대체/생산하거나 소모품은 기본이나 사용하는 방식이 달라질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 후자가 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월강화된 소모품의 재생산 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../기술력/facts.html">기술력</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../탄환/facts.html">탄환</a>, <a href="../발사 방식/facts.html">발사 방식</a>, <a href="../동력/facts.html">동력</a>, <a href="../공학 오러/facts.html">공학 오러</a>, <a href="../급속 개조/facts.html">급속 개조</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../위력/facts.html">위력</a>, <a href="../미니건/facts.html">미니건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762085562" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762085562</a></div>
+      <div class="meta-line">날짜: 2025년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 육체개조-미니건 같은 건 초월 강화 같은것들은 탄환이 아닌 발사하는 방식만 강화되는거라 일단 탄환으로도 초월급 성능을 내는데. 이거 어떻게 하는 건가요? 일반 탄환을 초월급으로 쏘면 부셔질거고 무슨 동력을 소모해 공학오러라도 씌우나요?  급속 개조라도 하나요?  아님 뭔가 엄청난 상식 외의 특이점? 특히 폭탄류는 발사하는게 어떻든 폭탄 자체의 위력이 위력인지라 어떻 원리인지 궁금합니다. 혹시 답하시기 어려우시면 그냥 알아서 잘하는 걸로 생각할게요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;이능이 있는 세계관의 기술력 정말 대단하군!&quot;이라고 아시면 될듯함....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 강화된 미니건과 탄환의 성능에 대한 질문입니다. 질문자가 구체적인 작동 원리에 대해 궁금해하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../문명 발전/facts.html">문명 발전</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../총/facts.html">총</a>, <a href="../미사일/facts.html">미사일</a>, <a href="../우주진출/facts.html">우주진출</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558202953" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558202953</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 헉 괴이들이 문명 발전에 발작한다는 답변을 봤는데
+우주진출 말고 폭탄, 총, 미사일 같은 분야를 극단적으로 쵸붕이가 발전시키면 어떻게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 그냥 시큰둥해할 겁니다. 늘상 있는 일이니깐요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이들의 문명 발전에 대한 언급 이후, 쵸붕이가 폭탄, 총, 미사일 등 무기 분야를 극단적으로 발전시킬 경우의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../위력/facts.html">위력</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../마법 인첸트/facts.html">마법 인첸트</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=1#c_566729973" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=1#c_566729973</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 폭탄이 낼 수 있는 가장 큰 위력은 어느 정도야? 예시로 9서클 마법급이다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 연금술 재능 하나만 가지고 그 정도 위력을 내기는 쉽지 않죠.....사실 제일 간단한 건 마법을 인첸트하거나 초능력을 쓰는 건데......뭐 아니라도 위력 제한은 없습니다. 그냥 극도로 어려운 것뿐이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폭탄의 최대 위력에 대한 질문입니다. 9서클 마법급 위력을 예시로 제시했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../재료/facts.html">재료</a>, <a href="../부산물/facts.html">부산물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=1#c_566729973" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=1#c_566729973</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 폭탄의 재료로 괴이의 부산물을 사용할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠......안 될 건 없지만, 대부분의 괴이는 시체도 무쓸모 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폭탄 재료로 괴이 부산물 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../무거움과 강력함/facts.html">무거움과 강력함</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../늑대/facts.html">늑대</a>, <a href="../강맹/facts.html">강맹</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../폭격/facts.html">폭격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556306093" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556306093</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 강맹과 포악 성질, 그리고 무거움과 강력함 성질은 둘 모두 일격 하나하나의 위력을 중요시한다는 느낌인 데, 혹시 디테일한 차이점을 말해준다면 어떠한 느낌임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 강맹은 일종의 야수나, 거대한 늑대가 달려드는 걸 생각했습니다. 강력하고 격렬한 느낌이죠.
+반대로 무거움과 강력함은 비교적 느리되, 한방한방이 마치 폭격처럼 떨어진다는 느낌일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러의 성질에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../돌진/facts.html">돌진</a>, <a href="../회전/facts.html">회전</a>, <a href="../운룡대팔식/facts.html">운룡대팔식</a>, <a href="../제운종/facts.html">제운종</a>, <a href="../회피/facts.html">회피</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../폭격/facts.html">폭격</a>, <a href="../기세/facts.html">기세</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776615761" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776615761</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 운룡대팔식으로 회피하면서 접근 가능?
+
+제운종으로 돌진 &gt; 상대 마법사의 폭격 &gt; 제운종의 기세를 죽이지 않고 회전하며 폭격 돌파 &gt; 폭격 피하자마자 제운종으로 다시 돌진
+
+이런식의 운용 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 물을 게 아니지 쵸붕......그걸 본인이 안 된다고 할 질문이 아니잔니...자 곰곰히 생각해보고 모르겠는 것만 묻도록.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제운종과 운룡대팔식의 연계 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../천공섬/facts.html">천공섬</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../증붕/facts.html">증붕</a>, <a href="../협상/facts.html">협상</a>, <a href="../폭격/facts.html">폭격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_867114107" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_867114107</a></div>
+      <div class="meta-line">날짜: 2026년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 왠 미1친놈이 매일 천공섬가서 보급하고
+
+내려와서 네크로폴리스 폭격질로 다때려부수면
+
+증붕이도 협상이라는 개념을 떠올릴만함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 각이 있다면 그럴 수도 있슴....일단 대화 시도 정돈 하겠네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스에 대한 극단적인 공격 시나리오에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

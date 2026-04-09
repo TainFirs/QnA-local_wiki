@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>매직스크롤</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>매직스크롤</h1>
+
+<div class="total">총 QnA 수: 5</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../매직스크롤/facts.html">매직스크롤</a>, <a href="../종이/facts.html">종이</a>, <a href="../피부/facts.html">피부</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604804660" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604804660</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 매직스크롤을 만들 때 사용하는 종이는 피부도 사용가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 이 또한 그럴 이유가 없는 게, 효력이 떨어져요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직스크롤 제작 시 피부를 종이 대신 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../매직스크롤/facts.html">매직스크롤</a>, <a href="../지속형 마법/facts.html">지속형 마법</a>, <a href="../앱솔루트 프로텍션/facts.html">앱솔루트 프로텍션</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../스크롤 제작/facts.html">스크롤 제작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611466568" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611466568</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월 마법 &#x27;앱솔루트 프로텍션&#x27;처럼 지속형 마법을 매직스크롤로 쓰는 경우 캐스팅은 어떻게 처리되는걸까?
+a. 발동 후 캐스팅을 이어받아서 유지
+b. 스크롤 제작 때 정해진 만큼만 자동으로 유지되고 해제
+c. 스크롤 제작 때 정해진 만큼은 자동으로 유지되고 이후 캐스팅을 이어받지 않으면 해제</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아주 디테일한 접근이네요. 좋은 시각이다!
+술자가 하기에 따라 다 가능하지만, 기본적으로는 B인 것이다.
+또한 C의 방법으로 스크롤을 만든다면 제작 시간이 오래 걸릴 수 있다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지속형 마법을 매직스크롤로 사용할 때 캐스팅 유지 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매직스크롤/facts.html">매직스크롤</a>, <a href="../반지/facts.html">반지</a>, <a href="../마법/facts.html">마법</a>, <a href="../신체 마법/facts.html">신체 마법</a>, <a href="../룬 마법/facts.html">룬 마법</a>, <a href="../마법 부여/facts.html">마법 부여</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857989707" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857989707</a></div>
+      <div class="meta-line">날짜: 2026년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매직스크롤 제작 지식을 응용해서 반지같은 물건이나 신체에 마법을 새기는건 어렵나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 반지는 가능할 수 있습니다만, 신체는 어려울 겁니다. 룬 마법을 쓰면 가능하겠네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매직스크롤 지식을 이용한 마법 부여 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../엡솔루트 프로텍트/facts.html">엡솔루트 프로텍트</a>, <a href="../9서클 방어마법/facts.html">9서클 방어마법</a>, <a href="../매직스크롤/facts.html">매직스크롤</a>, <a href="../마법 제작/facts.html">마법 제작</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568034223" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568034223</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오의 비장의 수단 중 하나로 9서클 방어마법인 엡솔루트 프로텍트가 담긴 매직스크롤 2장이 있다고 했는데, 왜 2장밖에 안만든지 궁금합니다.
+
+매직스크롤 제작 설명을 보면 8위계를 담는데 열흘정도 걸리는데다, 제작 마나소모도 합리적이고 사용시 마나소모없이 마법이 발동되는데 많이 만들어놓지 않은 이유가 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 첫번째로, 증오는 아주 바쁩니다. 9서클 마법을 담는 건 문제의 차원이 다르고, 열흘도 저기에 반나절은 달라붙어 있어야 하는 수치라.........두번째로, 실제로 많이 만듭니다. 근데 만드는 족족 아일란이랑 싸우면 찢어쓰게 되서 안 쌓이는 것.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 비장의 수단인 매직스크롤 제작량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아이템/facts.html">아이템</a>, <a href="../매직스크롤/facts.html">매직스크롤</a>, <a href="../신단수/facts.html">신단수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569368406" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569368406</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 아이템 매직스크롤로 신단수 소환 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신단수 소환 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

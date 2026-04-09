@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">아카식의 편린  ·  아카샤의 편린</div>
+<div class="total">총 QnA 수: 37</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../독고구검/facts.html">독고구검</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573149886" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573149886</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>좋았으 패스파인더, 의지검, 독고구검, 아카식의 편린까지 모조리 습득한 괴물이 되어주마!!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>괴물이 되어주마!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 막내의 후속 발언입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../그랜드 크로스/facts.html">그랜드 크로스</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../검격/facts.html">검격</a>, <a href="../만상검/facts.html">만상검</a>, <a href="../무공/facts.html">무공</a>, <a href="../검술/facts.html">검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614537011" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614537011</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>38. 초월기로 그랜드 크로스와 아카식의 편린 검격을 동시 발동하는게 가능? 한번의 참격에 만상검에 담긴 모든 기술이 다 들어가는데, 그게 두번의 참격 전부에 담겨있는 식으로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>38. 그건......무공과 검술의 융합과도 같다!
+불가능은 아니지만 더럽게 어려움.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기를 이용한 복합 기술 동시 발동 가능 여부에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아카식의 편린-일격/facts.html">아카식의 편린-일격</a>, <a href="../아카식의 편린-검격/facts.html">아카식의 편린-검격</a>, <a href="../오러 웨폰마스터/facts.html">오러 웨폰마스터</a>, <a href="../무기 숙련도/facts.html">무기 숙련도</a>, <a href="../만상 시리즈/facts.html">만상 시리즈</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../기술/facts.html">기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_618980905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_618980905</a></div>
+      <div class="meta-line">날짜: 2024년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 오러 웨폰마스터는 특기인 무기의 숙련도만큼 다른 무기에도 숙련도를 주는건데, 그럼 만상 시리즈 하나만 익혀도 다른 무기술의 만상을 쓰는게 가능함? 창 고르고 아카식의 편린-일격도 찍으면 검을 들었을 때 아카식의 편린-검격을 쓴다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 리가요. 기술은 예외입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 웨폰마스터와 만상 시리즈의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../만상도/facts.html">만상도</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../차원/facts.html">차원</a>, <a href="../서사/facts.html">서사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_618980905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_618980905</a></div>
+      <div class="meta-line">날짜: 2024년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-3. 5-2가 된다면, 모든 차원의 무기술이 전부 일격에 담기는 아카식의 편린-만상도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하지만 이것의 가능성은 열어두죠. 한 번의 공격에 한해서는 또 안 될 거 없지 않겠습니까?
+그러니까 서사가 있다면야.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린-만상 기술의 잠재력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../바위마법/facts.html">바위마법</a>, <a href="../배리어/facts.html">배리어</a>, <a href="../컴파운팅 배리어/facts.html">컴파운팅 배리어</a>, <a href="../컴프레션 합체배리어/facts.html">컴프레션 합체배리어</a>, <a href="../시간정지/facts.html">시간정지</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_647077559" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_647077559</a></div>
+      <div class="meta-line">날짜: 2025년 01월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 신성마법으로 시전한 바위마법 배리어 100장 + 컴파운팅 배리어 합체 + 컴프레션 합체배리어 압축 + 전방에 시간정지 + 아카식의 편린 철벽이면
+
+증오나 아일란의 초월기도 상처 없이 막아낼 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 쵸붕이의 역량에 달린 것. 그게 전력이라면, 쵸붕이가 저 둘과 급이 같다는 가정 하에 가능할 수도 있는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 방어 조합으로 초월기를 막을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../신성/facts.html">신성</a>, <a href="../오러/facts.html">오러</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../독고지아/facts.html">독고지아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_647077559" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_647077559</a></div>
+      <div class="meta-line">날짜: 2025년 01월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14-3. 아카식의 편린을 오러가 아니라 신성으로 펼쳐도 재밌어하나요? 그리고, 체내신전 찍어서 신성 말고 못쓰는 빌드여도 독고지아가 줄만한게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 받을 것도 많을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 사용 방식과 독고지아의 반응에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../신성/facts.html">신성</a>, <a href="../오러/facts.html">오러</a>, <a href="../아카식 철벽/facts.html">아카식 철벽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649797055" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649797055</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아카식의 편린은 신성으로도 사용이 가능한데, 그러면 대량의 오러를 소모한다 되어있는 아카식 철벽을 신성으로 써도 마력 Ex++++++++이면 그리 큰 소모가 아니게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그 정도 마력이면 오러 기준으로는 맞읍니다. 근데 신성을 기준으로는 좀 더 소모가 늘 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식 철벽을 신성 마력으로 사용했을 때의 마력 소모량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../신성한 보호/facts.html">신성한 보호</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../신성/facts.html">신성</a>, <a href="../오러/facts.html">오러</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../성법/facts.html">성법</a>, <a href="../신성한 돌격/facts.html">신성한 돌격</a>, <a href="../기술 시전/facts.html">기술 시전</a>, <a href="../신성 사용/facts.html">신성 사용</a>, <a href="../이능/facts.html">이능</a>, <a href="../마력 소모/facts.html">마력 소모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650256747" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650256747</a></div>
+      <div class="meta-line">날짜: 2025년 02월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신성으로 쓰는 아카식의 편린이 성법 취급이 아닌거면 아카식의 편린, 신성한 돌격, 신성한 보호는 체내신전 있으면 못쓰는건가요..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-1. 오러의 특정 기술은 오러 대신 신성으로 쓸 수 있습니다.
+4-2. 이렇게 시전한 기술은 오러로 시전할 때보다 소모량이 늘어납니다.
+4-3. 성법으로 판정되지는 않습니다.
+4-4. 그러나 신성을 사용하는 행위이기에, 다른 이능으로 판정되거나 하여 막히지도 않습니다.
+사실 본질을 따지면 그냥 신성을 특정 방식으로 운용하는 동시에 무술을 쓰는 것이니.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린과 신성 기술 사용에 대한 질문입니다. 체내 신전과의 호환성 및 성법 판정에 대한 내용이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../기술/facts.html">기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651313899" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651313899</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아카식의 편린-검, 창, 사격, 둔기, 방패 전부 보여주면 기술 다섯개를 주나요? 아니면 다섯개짜리 가치의 하나를 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 다 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독고지아에게 아카식의 편린을 보여줄 때 얻는 기술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../만상의 방패/facts.html">만상의 방패</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../방패/facts.html">방패</a>, <a href="../기본기/facts.html">기본기</a>, <a href="../제국군 기본/facts.html">제국군 기본</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../아카식/facts.html">아카식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651313899" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651313899</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>창의력으로 골랐으면 이미 숙련도는 충분히 있을거랬는데, 방패는 기본기-제국군 기본-만상의 방패로 최소창의력으로 획득이 가능한데, 이 경우에도 아카식의 편린 보여주면 좋아함? 무기술은 독고지아 기준에서 그냥 넓기만 할 뿐이지만 아카식은 특별하니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 좋아합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독고지아가 최소 창의력으로 획득한 방패를 아카식의 편린으로 보여줄 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../아냐식 화법/facts.html">아냐식 화법</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../방어/facts.html">방어</a>, <a href="../역량/facts.html">역량</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../철벽/facts.html">철벽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651697066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651697066</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아카식의 편린 철벽에서 초월기 방어하고도 살아남을 수 있다는건 아냐식 화법의 &#x27;가능은 하다(넌 못해)&#x27; 정도? 아니면 진짜로 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 아냐식 화법을 떠나서 그냥 상황과 역량에 달린 문제인 것이다 쵸붕!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 철벽의 초월기 방어 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../파천멸황검/facts.html">파천멸황검</a>, <a href="../무명일섬/facts.html">무명일섬</a>, <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../아일란식 빙검술/facts.html">아일란식 빙검술</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../만상의검/facts.html">만상의검</a>, <a href="../무술/facts.html">무술</a>, <a href="../기술/facts.html">기술</a>, <a href="../눈폭풍베기/facts.html">눈폭풍베기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651709120" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651709120</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 아카식의 편린의 원리가 만상의 ~에 담긴 모든 기술을 한번에 겹쳐서 쓰는거잖아요?
+그러면 작가가 새로운 무술을 배우고 만상의 ~에 새로운 기술을 추가하는데 성공하면 아카식의 편린을 강화할 수 있나요?
+
+만상의검에 패스파인더와 독존고검, 아일란식 빙검술을 조화롭게 합치는데 성공하면 아카식의 편린에 파천멸황검과 무명일섬,눈폭풍베기가 추가되서 강화된다던지...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 맞워요! 근데 그건 보통 일이 아닐 것 같은데........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 강화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../독고지아/facts.html">독고지아</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../무공/facts.html">무공</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../탈각/facts.html">탈각</a>, <a href="../독문무공/facts.html">독문무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777320284" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777320284</a></div>
+      <div class="meta-line">날짜: 2025년 10월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 독고지아한테 아카식의 편린 보여주면 즉석에서 무공으로 개조해서 따라할 거라는데
+
+독고지아는 재밌어보이는 무공이나 무기술 보면 그걸 즉석으로 개조해서 자신의 독문무공을 발전시키는데 써먹는거?
+
+독고지아가 익힌건 자기가 직접 만든 무공 딱 하나랬는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 뭐 그렇게 볼 수도 있는데, 딱히 영향은 못 주죠. 그냥 자기가 재밌어서 보는 거지 그런 의도로 보는 건 아닙니다. 애초에 탈각했으므로 그 경계 자체가 없기도 하고.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독고지아의 무공 습득 방식과 아카식의 편린에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../무공/facts.html">무공</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../빙검술/facts.html">빙검술</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../보상/facts.html">보상</a>, <a href="../진삼재/facts.html">진삼재</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../운룡대팔식/facts.html">운룡대팔식</a>, <a href="../극성/facts.html">극성</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777718026" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777718026</a></div>
+      <div class="meta-line">날짜: 2025년 10월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아카식의 편린, 빙검술, 패스파인더 등 무기술은 독고지아에게 보여줬을 때 바로 보상 받아내기가 가능할 정도의 숙련도를 주는데
+
+정작 독고지아의 본진인 무공은 진삼재나 마라역천공처럼 흥미로워 할만한걸 극성으로 펼쳐야 보상 받기 가능하고
+
+진삼재/마라역천공 극성도 운룡대팔식 극성만큼 어려울테니
+
+무공은 독고지아에게 보상받기 난이도가 똥망...
+
+무기술도, 무공도 창의력 골라서 익히는건 똑같은데, 무기술은 곧바로 보여줘도 가능할 정도의 숙련도인데 무공은 곧바로 보여주기가 불가능한 이유는 무엇?
+
+운룡대팔식 극성이 운명에 닿지 못한 상태에서도 운명급의 공격을 피하는게 가능할 정도로 대단하듯, 무공 극성이란게 바로 닿을 정도면 너무 강해서?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그런 의도의 질문이었니? 그 경우는 덜 신경 써도 됩니다. 이 극성이랑 그 극성이랑 표현과 맥락이 좀 달랐다고 보지......이건 진짜 극의 극점 극한 그런 거고, 다른 건 상당한 숙련도 정도라고 봐도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술과 무공의 숙련도 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법/facts.html">마법</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법 가능성/facts.html">마법 가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816875267" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816875267</a></div>
+      <div class="meta-line">날짜: 2025년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 창조로 아냐한테 아카식의 편린 마법 버전 으로 비스무리한거 만들어달라하면 만들어 주나요?
+아니면 마법의 특성상 오러랑 달리 불가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>될 것 가튼걸. 애초에 어떤 마법인지가 중요한 거시야.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 마법 버전을 만들 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../10서클/facts.html">10서클</a>, <a href="../초필살기/facts.html">초필살기</a>, <a href="../연 재 해 오 라 고/facts.html">연 재 해 오 라 고</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816875267" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816875267</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이제 10서클 찍으면 아카식의 편린-마법으로 진화해서 모든 계통의 마법을 한번에 섞어서 날리는 초필살기를...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10서클 찍는 연 재 해 오 라 고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 10서클 달성 시 아카식의 편린 마법이 진화하는 것에 대한 언급에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../초월기/facts.html">초월기</a>, <a href="../일격한정/facts.html">일격한정</a>, <a href="../신성 힘/facts.html">신성 힘</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669924792" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669924792</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월기 일격한정 정도는 가능? 쌓이는 신성 힘 강화치 최대 + 아카식의 편린 초월기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 일격의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초월기/facts.html">초월기</a>, <a href="../일격한정/facts.html">일격한정</a>, <a href="../신성 힘/facts.html">신성 힘</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669924792" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669924792</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월기 일격한정 정도는 가능? 쌓이는 신성 힘 강화치 최대 + 아카식의 편린 초월기</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 상상에 맡기겠다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 일격의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../기적/facts.html">기적</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../FATE/facts.html">FATE</a>, <a href="../츠바메가에시/facts.html">츠바메가에시</a>, <a href="../신성/facts.html">신성</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../개념간섭/facts.html">개념간섭</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실 조작/facts.html">현실 조작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669927349" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669927349</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기적 + 무기술로 FATE 츠바메가에시 구현할 수 있음? https://namu.wiki/w/%EC%B8%A0%EB%B0%94%EB%A9%94%EA%B0%80%EC%97%90%EC%8B%9C(Fate%20%EC%8B%9C%EB%A6%AC%EC%A6%88)#s-1.1 쌓이는 신성으로 힘 순간 최대강화+아카식의 편린-검격+빛이 함께하는 기적을 통한 개념간섭+빛이 함께하는 기적을 통한 츠바메가에시 초월기 해보고 싶은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엥. 그건 초능력이지 어떻게 기적으로 함.....뭐 기적은 맞지만, 방향성은 다르다. 이건 완전 입맛대로 현실 조작은 아니기 때문.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기적과 무기술을 이용한 특정 기술 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../아카식/facts.html">아카식</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../아카식의 사격술/facts.html">아카식의 사격술</a>, <a href="../원거리 참격/facts.html">원거리 참격</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 아카식의 편린을 원거리 참격 형태로 쓸 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 그건 아카식의 사격술을 사용하셔야......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 사용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../성검기/facts.html">성검기</a>, <a href="../신성 점화/facts.html">신성 점화</a>, <a href="../마력/facts.html">마력</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../전투성법/facts.html">전투성법</a>, <a href="../원거리 참격/facts.html">원거리 참격</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-2. 신성으로 쓴 아카식의 편린을 원거리 참격으로 써서 성검기의 참격을 날리고, 그 참격을 전투성법의 신성 점화로 점화해서 강화시킬 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 근데 이런 형식으로는........애매합니다. 제 위력을 내기엔 좀 효율이 안 좋죠. 일단 이건 되긴 할듯.
+다만 신성으로는 놉. 오러로만 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린, 성검기, 신성 점화 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../성검기/facts.html">성검기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../근접기/facts.html">근접기</a>, <a href="../원거리 참격/facts.html">원거리 참격</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-2. 성검기로 쓰는 아카식의 편린은 무조건 근접기? 오러처럼 원거리 참격은 불가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 성검기로 쓰기 애매한 거라.....굳이 그렇게까지 나눌 필요는 없지만 더 약해질듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린과 성검기 조합에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../성검/facts.html">성검</a>, <a href="../리치/facts.html">리치</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../크기/facts.html">크기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../검격/facts.html">검격</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-4. 성검기의 크기를 무식하게 늘려서 거대한 검으로 만들어서 리치를 늘리고 아카식의 편린 검격을 쓸 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하죠. 실력이 된다면..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성검기 크기 조절과 아카식의 편린 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../신검합일/facts.html">신검합일</a>, <a href="../만상의 검/facts.html">만상의 검</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../성기사/facts.html">성기사</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../오러/facts.html">오러</a>, <a href="../아카식의 일격/facts.html">아카식의 일격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-4. 체내신전 성기사 빌드에, 무기술 신검합일 찍고, 만상의 검 챙기는 빌드인데... 신검합일 찍었고, 만상의 검이랑 아카식의 편린은 아냐가 만든거라 성검기로도 문제없이 쓸 수 있다고 했는데, 아녔음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아예 오러 전용 기술(아카식의 일격)까진 조금 구현률이 떨어지지 않을까 싶음.....이건 오러의 트레이드 마크 같은 거라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 빌드와 기술 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../성검기/facts.html">성검기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../구현율/facts.html">구현율</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../신성/facts.html">신성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14-2. 신성이랑 성검기로 써서 구현율이 떨어지는 아카식의 편린은 독고지아의 흥미를 끌지 못함? 아니면 그것도 충분히 재밌어함? 재밌어한다면, 이 구현율을 끌어올리는 뭔가를 보상으로 받을 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>여전히 흥미를 느낍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 구현율과 독고지아의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../성기사/facts.html">성기사</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../근접기/facts.html">근접기</a>, <a href="../원거리 참격/facts.html">원거리 참격</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_672223620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_672223620</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아카식의 편린을 신성으로 쓰면 원거리 참격으로도 가능은 한데 위력이 약해지는거면, 체내신전 성기사 빌드로 아카식의 편린을 초월기로 100% 위력을 갖기 위해서는 돌진 근접기로 쓰는게 베스트?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 그게 제대로 쓰는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린을 활용하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../기/facts.html">기</a>, <a href="../시전/facts.html">시전</a>, <a href="../근접 전투/facts.html">근접 전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아카식의 편린은 쓸 때 기 모아야함? 아니면 근접 상태에서 기습적으로 시전 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>손가락 까딱이듯이 쉽게 쓸 수 있는 건 당연히 아니죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 사용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../만상의 방패/facts.html">만상의 방패</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../마력/facts.html">마력</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../물리장벽/facts.html">물리장벽</a>, <a href="../마법초월기/facts.html">마법초월기</a>, <a href="../영혼 간섭/facts.html">영혼 간섭</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692813703" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692813703</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만상의 방패 오의 아카식의 편린에 초월기 맞고도 살 수 있을지도라고 나와있던데, 이거 타나토포비아처럼 타겟팅이라 물리장벽으로 못막는다는 마법초월기도 방어 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......방향성이 좀 다르긴 합니다. 물리적 방어라서 기본적으로.....그나마 공간이면 몰라도, 영혼 간섭이라.
+이 간극을 뛰어넘을 능력을 따로 얻으면 된다고 하죠 뭐</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 만상의 방패 오의 아카식의 편린의 방어 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../오러 기술/facts.html">오러 기술</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710990540" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710990540</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇게 오러 기술을 만들면 아카식의 편린 쓸 때 오러 기술들도 같이 사용됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕이가 쓴다면 사용되는 거시다
+당연하잖아!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 새로 만든 오러 기술이 아카식의 편린 사용 시 적용되는지에 대한 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../성검기/facts.html">성검기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../오러/facts.html">오러</a>, <a href="../근접기/facts.html">근접기</a>, <a href="../원거리/facts.html">원거리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_716087932" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_716087932</a></div>
+      <div class="meta-line">날짜: 2025년 06월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 성검기로 아카식의 편린 쓰는건 근접기로 써야한댔는데
+
+오러로는 아카식의 편린 원거리로 쓸 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성검기와 오러를 이용한 아카식의 편린 사용 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../아카식의 편린-검격/facts.html">아카식의 편린-검격</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../무기 사용/facts.html">무기 사용</a>, <a href="../자세 제한 없음/facts.html">자세 제한 없음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736478369" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736478369</a></div>
+      <div class="meta-line">날짜: 2025년 07월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아카식의 편린은 특성상 무기만 맞으면 어떻게 휘두르든 사용할 수 있나요?
+아카식의 편린-검격을 예시로 하자면 베는 자세든 찌르는 자세든 문제 없이 아카식의 편린을 사용 가능한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카식의 편린 사용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../그랜드 랜스/facts.html">그랜드 랜스</a>, <a href="../소드 마스터/facts.html">소드 마스터</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../극점_절단/facts.html">극점:절단</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../검술/facts.html">검술</a>, <a href="../장병기술/facts.html">장병기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764350685" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764350685</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그랜드 랜스,소드 마스터의 초월기로 어빌리티-극점:절단+아카식의 편린처럼 익힌 모든 검술, 장병기술을 일격에 펼치는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 물론 되죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 사용 시 어빌리티와 익힌 기술을 동시에 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../초월기/facts.html">초월기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../오러 빌드/facts.html">오러 빌드</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../보상/facts.html">보상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285010" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285010</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초월기는 아카식의 편린이랑 메커니즘이 비슷하다고 들었는데, 그러면 오러 빌드를 타서 독고지아에게 아카식의 편린, 초월기를 보여주면 보상을 2개 주나요 아니면 비슷한 걸 2번 보여준 거라서 1개만 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 딱히 그건 아닌데. 굳이 그렇게 생각할 필요는 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기와 아카식의 편린을 독고지아에게 보여줄 때 보상 획득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../만상의 검/facts.html">만상의 검</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../독고지아/facts.html">독고지아</a>, <a href="../보상/facts.html">보상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285010" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285010</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 만상의 검+아카식의 편린과 같은 포인트의 기술이라면 대부분 독고지아에게서 보상을 탈 수 있다고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 제대로 펼쳐낼 수 있다면 일단은.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독고지아에게 보상을 얻을 수 있는 기술의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../웨펀마스터/facts.html">웨펀마스터</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../무기 숙련도/facts.html">무기 숙련도</a>, <a href="../컨셉/facts.html">컨셉</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_768676659" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_768676659</a></div>
+      <div class="meta-line">날짜: 2025년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월기를 일종의 개념으로 정할 수도 있음?
+
+예를 들어, 5계통 무기술을 전부 찍고 웨펀마스터로 묶은 제로페일 작가면 모든 무기의 숙련도가 전부 동일할텐데
+
+현재 들고 있는 무기의 종류에 따라, 들고있는 무기로 할 수 있는 최대의 공격을 때려박는다는 개념을 초월기로
+
+검이라면 최강의 검격, 창이라면 최강의 창격, 둔기라면 최강의 파괴로, 들고있는 무기에 따라 그 형태가 달라지는 식으로
+
+그러다 나중에는 아카식의 편린-웨펀마스터로 발전시키겠지만, 그 전까지의 중간단계라는 느낌으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 뭐가 되었든 원래 할 수 있으면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기라는 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../무명일섬/facts.html">무명일섬</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../오러/facts.html">오러</a>, <a href="../검술/facts.html">검술</a>, <a href="../오러 검술/facts.html">오러 검술</a>, <a href="../아카샤의 편린/facts.html">아카샤의 편린</a>, <a href="../신성/facts.html">신성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604568299" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604568299</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 오러의 검술 기술 중 오러를 소모한다는 표시가 있는걸 신성으로 대체해서 사용도 가능한가요?
+
+무명일섬이나 아카샤의 편린 등</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵습니다! 엄연히 다른 종류의 힘이니 말이죠......다만 아카샤의 편린은 될 겁니다. 이건 예외적인 케이스! 왜냐면 제작자가 제작자라서.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 신성력의 대체 가능성에 대한 질문입니다. 아카샤의 편린이 예시로 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../검은 오러/facts.html">검은 오러</a>, <a href="../아카샤의 편린/facts.html">아카샤의 편린</a>, <a href="../마나/facts.html">마나</a>, <a href="../신성/facts.html">신성</a>, <a href="../내공/facts.html">내공</a>, <a href="../순수 마력/facts.html">순수 마력</a>, <a href="../그림자비술/facts.html">그림자비술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604691197" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604691197</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아카샤의 편린을 신성으로도 발동할 수 있으면 내공이나 마나, 순수 마력으로도 쓸 수 있나요?
+아니면 그림자비술의 검은 오러라든지..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>검은 오러는 일단 안 됩니다. 아마 신성까지만 딱 될듯.......아, 마나도 되긴 하려나.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카샤의 편린을 다양한 에너지원으로 사용할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

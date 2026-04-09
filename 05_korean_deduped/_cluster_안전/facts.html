@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">안전  ·  보안</div>
+<div class="total">총 QnA 수: 38</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../남극/facts.html">남극</a>, <a href="../황금기 유적/facts.html">황금기 유적</a>, <a href="../파밍/facts.html">파밍</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영혼 부서짐/facts.html">영혼 부서짐</a>, <a href="../탐험/facts.html">탐험</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579135826" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579135826</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>남극에 황금기 유적 많다고 했는데 진짜 쌍둥이로 죽든 말든 한명 보내는 식으로 파밍해도 괜찮은가요? 
+  그놈에게 걸리면 영혼 부서지거나 그러나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영혼 아작나니까 가지 마세요! 물론 남극남극이만 피한다면 꽤나 안전한 탐험이 될 수는 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 황금기 유적 탐험의 위험성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../간섭/facts.html">간섭</a>, <a href="../역으로 넘어옴/facts.html">역으로 넘어옴</a>, <a href="../안전/facts.html">안전</a>, <a href="../걱정/facts.html">걱정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579253090" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579253090</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 가끔씩, 아주 아주 아주 가끔이긴 한데 말이지. 그 좌표에 공간에 간섭할 수 있는 뭔가가 있다면, &#x27;그게&#x27; 네 아공간을 뚫고 들어올 수도 있거든..... 그 존재가 네 아공간을 약탈할 순 없어. 그냥 네게 역으로 넘어올 수 있는 거야. .......뭐, 별일은 안 생기겠지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그 친구는 관계 없음! 그럴 일 없으니 걱정 마세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공간 침입 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../지능-S/facts.html">지능-S</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../증오/facts.html">증오</a>, <a href="../페리/facts.html">페리</a>, <a href="../협력/facts.html">협력</a>, <a href="../작가/facts.html">작가</a>, <a href="../안전/facts.html">안전</a>, <a href="../정보전/facts.html">정보전</a>, <a href="../전략전투/facts.html">전략전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579591404" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579591404</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지능 S + 이중신분 + 종잡을 수 없는 존재 + 전략전투(정보전) + 페리와 협력중 정도의 개연성이 있으면 증오가 작정하고 작가를 찾으려고 해도 안전할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아 그 정도면 충분하죠........사실 페리의 비호만 잘 받아도 어느 정도 안전은 보장되니 걱정 마세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오가 작가를 찾는 것을 피할 수 있는 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../사고/facts.html">사고</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../안전/facts.html">안전</a>, <a href="../배경 변화/facts.html">배경 변화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582452413" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582452413</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 모르티스보다는 밴시 부부나 착한 흑마법사 쪽이 걱정되서...아무래도 흑마탑에서 손수 제작했다는 설정이 붙어있으니까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안전합니다! 물론 배경이 다소 변화할 수는 있어요. 모종의 사고라든지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑 제작 언데드 인연(밴시 부부, 착한 흑마법사)의 두 번째 기회 사용 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../주인공/facts.html">주인공</a>, <a href="../3초월/facts.html">3초월</a>, <a href="../캐릭터 메이킹/facts.html">캐릭터 메이킹</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../안전/facts.html">안전</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../작가/facts.html">작가</a>, <a href="../꿀빨기/facts.html">꿀빨기</a>, <a href="../평화/facts.html">평화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586552963" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586552963</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주인공찍고 3초월해서 캐릭터 메이킹으로 내려보내면 
+작가는 안전하게 꿀빨면서 평화로운 이데아 가능함?
+아냐한테 딱밤맞을거같긴한데 내목숨이 더 소중하다..
+....10억년 주인공한테도 딱밤맞을려나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 캐릭터 메이킹을 하시면 안전은 이미 보장되는 것이 아닌.......? 그건 당연하죠. 그 이후야 뭐........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공을 3초월하여 캐릭터 메이킹으로 내려보내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../정보/facts.html">정보</a>, <a href="../기밀/facts.html">기밀</a>, <a href="../제거 대상/facts.html">제거 대상</a>, <a href="../안전/facts.html">안전</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589947912" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589947912</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>본질까진 몰라도 괴이 빼고 무슨 정보든 하루에 한 종류씩은 빼먹을 수 있다는 것만으로 정보나 기밀 다루는 집단한테 최우선 제거대상이 될 줄 알았는데 다행히 그것까진 아니었나보네요
+감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220823sac/0e75fa8e966792cccc07dd61ba2a0bdb778f67ac09d370f15bad15d1f997ac88.jpg?expires=1777597200&amp;key=tpg94KmwFbZ85EkoI-JFFw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가의 정보 추출 능력에 대한 우려와 그에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../재앙/facts.html">재앙</a>, <a href="../인공 블랙홀/facts.html">인공 블랙홀</a>, <a href="../블랙홀/facts.html">블랙홀</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../물리 법칙/facts.html">물리 법칙</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600158751" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600158751</a></div>
+      <div class="meta-line">날짜: 2024년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.현실에서도 입자가속기에서 블랙홀생길가능성 있다는이야기가나오고있는데
+황금기정도되면 인공 블랙홀도 만들수있겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 에이 인공 블랙홀을 어케 만듬.........블랙홀 관련은 건드리면 다 뒤지잖어...........1mm짜리가 지구 반파하는데 몇초 안 걸릴 텐데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 블랙홀 생성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../드래곤 알/facts.html">드래곤 알</a>, <a href="../때껄룩/facts.html">때껄룩</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../드래곤 의회/facts.html">드래곤 의회</a>, <a href="../로드/facts.html">로드</a>, <a href="../안전/facts.html">안전</a>, <a href="../성격 함양/facts.html">성격 함양</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../고난/facts.html">고난</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556712409" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556712409</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>드래곤 알과 때껄룩을 선택하고 싶슴다. 근데 짜고 있는 빌드가 증오랑 척을 지는데다가 무슨 고난이란 고난은 다 때려박은 빌드라서 예네가 깨지거나 죽어버릴까 무섭네요. (껄룩이는 다시 살아난다지만 그래도 불쌍햄..) 제가 싸우는 와중에도 예네를 안전하게 지켜줄 방법이 없을까요? 누구한테 맡겨두는게 낫다면 추천할만한 인물이 있나열?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란과 친해져서 제국 수도에 있는 아일란의 집에 놔둔다면 아무 문제도 없을 겁니다!
+아무리 증오나 다른 것들이라 해도, 그쪽이 털린다는 건 이미 세계가 반쯤 작살났다는 뜻이라서.....
+
+나중에 추가될 예정이지만, 천공섬의 메타트론이나 드래곤 의회의 로드에게 맡겨도 잘 돌봐줄듯 싶어요.
+근데 드래곤 로드는 메스가키라서 성격 함양에는 해로움.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 알과 때껄룩을 안전하게 지키는 방법에 대한 질문입니다. 질문자는 현재 빌드가 매우 어렵다고 언급하며, 이들을 안전하게 맡길 만한 인물을 찾고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../슈퍼로봇/facts.html">슈퍼로봇</a>, <a href="../기술력/facts.html">기술력</a>, <a href="../로망/facts.html">로망</a>, <a href="../대기권/facts.html">대기권</a>, <a href="../안전/facts.html">안전</a>, <a href="../혼자/facts.html">혼자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602911324" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602911324</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>슈퍼로봇만 만들정도의 기술력을 뿌리는 것은 문제가 되지않는다 라고 해석하면 될까요?
+그리고 슈퍼로봇을 만들면 로망이라고 좋아할만한 인물이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 여기서 중요한 건 &#x27;혼자&#x27;입니다. 그걸 상용화시키면 얘기가 좀 달라지죠...........
+일단 로봇만, 딱 로봇까지만은 괜찮은데, 로봇이 대기권으로 날아갈 수 있는 그런 거라면 좀 위험할지도.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 거대로봇 제작의 허용 범위에 대한 질문입니다. 앞선 대화에서 거대로봇 제작 자체는 괜찮지만, 상용화되거나 지나치게 강력한 성능을 가지면 문제가 될 수 있다는 점이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../월살/facts.html">월살</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../버프/facts.html">버프</a>, <a href="../안전/facts.html">안전</a>, <a href="../남극/facts.html">남극</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603004996" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603004996</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>난 행운이 ex라서 남극 초입부까진 들어가도 안전하게 나올 수 있어! 하다가 행운 강등으로 죽다 사는 상황이 나올 수 있겠네요
+월살 이놈 되게 위험한데...? 포인트에 아무리 눈 멀어도 역시 얘는 건들 엄두가 안나네요...
+감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래서 월살은 포인트가 버프될 것이다.....임팩트 있게 좀 뒤로 밀리기도 하고....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운ex의 능력과 월살의 위험성에 대한 의견 교환 중 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../탐사/facts.html">탐사</a>, <a href="../미션/facts.html">미션</a>, <a href="../클리어/facts.html">클리어</a>, <a href="../안전/facts.html">안전</a>, <a href="../베이스캠프/facts.html">베이스캠프</a>, <a href="../남극 경계선/facts.html">남극 경계선</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610764642" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610764642</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-4. 베이스캠프를 남극 경계선 근처로 해서 최대한 안전하게 탐사해도 미션 클리어인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 아닙니다. 탐사는 한 번이면 되지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐험대 미션에서 베이스캠프 위치와 탐사 횟수에 대한 질문입니다. 앞선 질문(6)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../플롯 아머/facts.html">플롯 아머</a>, <a href="../남극 탐사/facts.html">남극 탐사</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611094016" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611094016</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 안찍은 상태에서 인과제어로 운 조금씩 수십년 단위로 모아서 남극 탐사에서 무사히 돌아갈 수 있게 한번에 소모하면 무사히 돌아갈 확률 높아지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 보통 그런 경우에는 행운이 EX니, 안전하죠.
+플롯 아머 뚫릴 수도 있으니 전력으로 도망가시길.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐사 성공을 위한 행운과 인과제어 활용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../아벨/facts.html">아벨</a>, <a href="../교통사고/facts.html">교통사고</a>, <a href="../구출/facts.html">구출</a>, <a href="../입양/facts.html">입양</a>, <a href="../안전/facts.html">안전</a>, <a href="../인생/facts.html">인생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사건 하찮은 비극으로 아벨에게 조심하라 해주는 정도가 아니라 몰래 따라다니면서 지켜보다가 아예 구해줘도 되나요?
+
+이렇게 한번 교통사고에서 구해주면 아벨은 이후 입양할 때까지 목숨의 위협은 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그건 당연하죠. 애초에 그게 정상이다! 말만 하면 불안하잔아...물론 말만 해도 피할 수 있겠지만!
+그리고 아벨의 인생은 열린 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;하찮은 비극&#x27; 사건에서 &#x27;아벨&#x27;을 직접 구출하는 행위와 그 이후의 영향에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../안온/facts.html">안온</a>, <a href="../성장/facts.html">성장</a>, <a href="../환생/facts.html">환생</a>, <a href="../환생 특성/facts.html">환생 특성</a>, <a href="../안전/facts.html">안전</a>, <a href="../15살/facts.html">15살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_620543141" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_620543141</a></div>
+      <div class="meta-line">날짜: 2024년 12월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 환생 특성 중 안온(네 가정은 안온할거야, 큰 부정적인 사건이나 사고들은 영원히 안녕이겠지. 넌 안전하게 성장할 수 있어)은 15살까지 반드시 안전하게 성장하는 걸 의미함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단은 그런데, 그건 그런 가정에 가게 되는 거지 어떤 가정으로 간다해도 그게 적용되는 게 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 특성 &#x27;안온&#x27;의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../안전/facts.html">안전</a>, <a href="../위험/facts.html">위험</a>, <a href="../노코멘트/facts.html">노코멘트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625593184" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625593184</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 7서클 아공간에, &#x27;그게&#x27; 넘어올 수도 있다고 하는데, 이거 많이 위험함?
+
+아니면 늘 그렇든 구라냐의 호들갑임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 음.......거기에 대해선 노코멘트.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 7서클 아공간에 &#x27;그게&#x27; 넘어오는 것에 대한 위험성에 대한 질문입니다. &#x27;그게&#x27;는 앞선 대화에서 언급된 대상입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../증오/facts.html">증오</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630102085" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630102085</a></div>
+      <div class="meta-line">날짜: 2024년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중신분 찍으면 증오한테도 어지간해선 안 걸리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>차질을 줄 수는 있는데, 절대 안심할 수 있는 수준은 아닐 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중신분 스킬이 증오 감지 시스템에 얼마나 효과적인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../사고/facts.html">사고</a>, <a href="../혼수/facts.html">혼수</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631708536" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631708536</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>천천히 하쇼...
+작업하다 어디로 사라지지만 말아다오!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 일은 결단코 없다! 없어지면 사고난 거니까 혼수 상태 아니면 죽은 거라 생각하시면 될듯......
+
+설마 사고가 날 일은 없을 테니 그럴 일은 없다는 등식이 성립하는군!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 작업 진행 상황에 대한 걱정에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../이데아 비행/facts.html">이데아 비행</a>, <a href="../암살교실/facts.html">암살교실</a>, <a href="../속도/facts.html">속도</a>, <a href="../안전/facts.html">안전</a>, <a href="../물리 법칙/facts.html">물리 법칙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_784063032" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_784063032</a></div>
+      <div class="meta-line">날짜: 2025년 10월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 암살교실에서, 음속을 뛰어넘는 속도로 날아갈 때, 너무 빠르다보니 공기 중의 먼지가 조금 크기만 해도 칼날처럼 작용해서 위험하댔는데
+
+이데아 비행은 그런거 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그런 건 없다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 비행과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../남극/facts.html">남극</a>, <a href="../완결/facts.html">완결</a>, <a href="../안전/facts.html">안전</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../진신/facts.html">진신</a>, <a href="../네모/facts.html">네모</a>, <a href="../종장/facts.html">종장</a>, <a href="../불가침/facts.html">불가침</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../순애/facts.html">순애</a>, <a href="../서고/facts.html">서고</a>, <a href="../주례/facts.html">주례</a>, <a href="../섹스/facts.html">섹스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_812027694" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_812027694</a></div>
+      <div class="meta-line">날짜: 2025년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 여기 아냐가 위아래로 눈물을 쏟으며 기립박수치는 결말로 이데아를 ㅡ완ㅡ 내고 10억년 채워서 한창 아냐랑 지내고있는 자까가 있읍니다. 
+
+아냐와 작가의 주례를 맡아줬던 에이도스도 같이, 다함께 아냐의 서고에서 순애 섹스나 하며 지내고 있죠. 보통 작가랑 아냐랑 하지만, 작가가 원하면 에이도스도 끼고 하면서..... 
+
+내아내임(진짜)이 가능할 정도인만큼, 아냐도 작가를 너무너무 사랑하는 상태입니다. 전무후무한 최고의 이야기를 보여주기도 했으니까요.
+
+잡설이 긴데, 요는 어찌저찌 남극이 죽이고 완결내서 이런 상황까지 오면 완벽하게 안전하냐, 라는 질문이에용...
+
+10억년 작가의 강함도 천외천인만큼 웨에엔만하면 안그러겠지만, 호오오옥시나 좆된 상황에 처했다면... (운명급들이 떼거지로 와서 다굴하거나, 여타 진신이나, 진신 그 이상인 놈이나, 극단적으로는, 아마 안그럴것 같지만 네모랑 종장이 습격하는 등...)
+
+앞서 설명한 것과 같은 상태일때, 예시처럼 찐으로 위험해지면 아냐는 불가침 깨고 직접 나서줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안전하지 않을 이유가 없군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 결말 상황에서의 안전성과 아냐의 개입 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../증붕이/facts.html">증붕이</a>, <a href="../고환/facts.html">고환</a>, <a href="../검은상아/facts.html">검은상아</a>, <a href="../선택/facts.html">선택</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_867114107" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_867114107</a></div>
+      <div class="meta-line">날짜: 2026년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 증붕이는 고환이 뜯기는것과 검은상아가 털리는것중 뭘 더 지키려고함?
+
+네놈의 작고 소중한것을 내놔라!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 둘 다 안 털리려고 할 겁니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증붕이가 고환과 검은 상아 중 무엇을 더 중요하게 생각하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../루나폴/facts.html">루나폴</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668725265" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668725265</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 제국 수도 루나폴은 괴이에게서 가장 안전하댔는데, 아예 괴이 자체가 안나타남? 아니면 나타나자마자 수도에 머무는 해결사나 경비대가 토벌함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자가 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루나폴의 안전성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../하엘/facts.html">하엘</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../호위/facts.html">호위</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../안전/facts.html">안전</a>, <a href="../위치/facts.html">위치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678252770" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678252770</a></div>
+      <div class="meta-line">날짜: 2025년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 하엘 고르면 엘븐하임 밖으로 나갈 때 호위 따라붙는다는데 하위초월자만 돼도 호위보다 더 쎌거같은데 초월자면 호위나 허락 상관없이 밖에 자유롭게 돌아다닐 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 맞지만, 그래도 웬만하면 붙여주려고 하긴 할 겁니다.....위치가 위치이니.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하엘 선택 시 호위 동행에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../안전/facts.html">안전</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../호위/facts.html">호위</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../기숙사/facts.html">기숙사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_690932360" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_690932360</a></div>
+      <div class="meta-line">날짜: 2025년 04월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 간접적인 스파이들 보내는게 한계라 해결사 고용해서 호위하거나 아카데미 기숙사 안에서 지내게 하면 안전함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 일단 안전</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안전 확보 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../납치/facts.html">납치</a>, <a href="../초차원커뮤/facts.html">초차원커뮤</a>, <a href="../안전/facts.html">안전</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760556356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760556356</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 혹시 납치나 뭔가뭔가 당할 될까요? 초차원커뮤에 이런거 막는 장치가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>적어도 이데아 내부에선 먼저 접촉하지 않는 이상 안전합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초차원 커뮤에서 납치 등의 위험에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../대저택/facts.html">대저택</a>, <a href="../아티팩트/facts.html">아티팩트</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../안전/facts.html">안전</a>, <a href="../돈/facts.html">돈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769712528" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769712528</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 흔하지 않다면, 제국 수도 한복판에 대저택을 지을 땅을 사고 집을 지을 정도의 돈을 쏟아부어서 그런 아티팩티같은 것들을 산다면 초월급 이하 모든 괴이한테서 안전해질 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 단정짓지는 않겠다......근데 그 정도로 결벽적으로 조심할 필요는 없을 것 같은데....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 아이템의 효과와 관련된 후속 질문입니다. &#x27;초월급 이하 모든 괴이&#x27;에 대한 안전성을 묻고 있으며, &#x27;대저택을 짓는 정도의 돈&#x27;이라는 구체적인 조건이 제시되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../구원자/facts.html">구원자</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../안전/facts.html">안전</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557892148" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557892148</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐는 이데아의 구원자이자 이데아를 사랑하며 변함없이 안전합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221026sac2/903a775397f2c28fd2be9291785f94cdf214c3cbe81138b1c07a7d5c2cbcd1d7.jpg?expires=1777597200&amp;key=0lsj_fFBnHhpj4Yq8dxfbQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 역할과 안전성에 대한 진술입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../남극/facts.html">남극</a>, <a href="../안전/facts.html">안전</a>, <a href="../추천/facts.html">추천</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558493487" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558493487</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 순수 힘 EX급의 공격력만으로 남극의 괴이들을 처치할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되는 괴이도, 안 되는 괴이도 있겠죠.
+다만 힘 EX급만으로 남극에서 괴이를 잡고 다니겠다고 한다면 단호히 추천하지 않습니다. 바로 귀신 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 스탯으로 특정 지역의 적을 처치할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../위협/facts.html">위협</a>, <a href="../외모/facts.html">외모</a>, <a href="../심장 마비/facts.html">심장 마비</a>, <a href="../안전/facts.html">안전</a>, <a href="../시민/facts.html">시민</a>, <a href="../합치면/facts.html">합치면</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558544166" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558544166</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>설명을 보면 일반인은 얼굴만 봐도 심장이 멈출거라 적혀있어서.. 얼굴을 가리지 않고 거리를 활보해도 시민들 목숨에 문제는 없는 건가요?
+
+위협하지 않으면 아주 무섭기만 하고 만다던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저거 다 합치면 심장 마비 오긴 할 겁니다......가리세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에서 사회활동이 힘들다는 것에 대한 후속 질문으로, 시민들의 안전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../오두막/facts.html">오두막</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559202869" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559202869</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 소형 오두막은 안전한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 안전이요? 아뇨 그냥 평범한 집입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 &#x27;날씨의 아이&#x27; 효과와 게임 내 특정 상황의 연관성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../아카데미/facts.html">아카데미</a>, <a href="../아카데미물/facts.html">아카데미물</a>, <a href="../습격/facts.html">습격</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562198327" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562198327</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.여기 아카데미는 아카데미물에 나오는 아카데미 습격같은일이 없는거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 글쎄요......없을 이유가 있나? 방심하지 말라고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 내 습격 이벤트 발생 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../생체실험/facts.html">생체실험</a>, <a href="../유도 수단/facts.html">유도 수단</a>, <a href="../안전/facts.html">안전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563431755" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563431755</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 2번은 정령술 아이디어 중 하나였음. 괴이 하나 잡아가지고 생체실험하다보면 유도되는 성분이 있을거고 그걸 기반으로 정령술로 곰팡이류나 박테리아류 개조하다보면 금방일테니, 
+초점은 괴이를 강력하게 유도하는 수단을 네크로폴리스에 잠입시키더라도 안전한가였음.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아하........흠......되려나.......??
+아주 불가능은 아닐 겁니다만, 아주 힘들 거예요.
+괴이가 먹잇감을 찾는 방식이 꽤나 독특해서요.
+
+2. 일단 성공한다면 흑마탑이 터져나가겠죠. 그야말로 충공깽.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이를 유도하는 진균을 네크로폴리스에 잠입시키는 것에 대한 안전성 질문입니다. 앞선 질문에 대한 추가 설명이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../탈피/facts.html">탈피</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../단점/facts.html">단점</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../안전/facts.html">안전</a>, <a href="../위험/facts.html">위험</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563846153" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563846153</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>탈피 골라도 단점을 100개 정도 되면 고르면 위험하다고 들었는데 50~60개 정도 찍는건 안전한 편인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 단점이 ~~개면 위험하다, 는 일단 개인 시각이죠. 
+이런 것은 본인에게 달렸기 때문에 위험하다 아니다를 정할 수는 없을 겁니다.
+
+그렇지만 상식적으로 판단한다면 50개도 단점에 따라서 큰 지장이 될 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 탈피 시 단점 개수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../해킹/facts.html">해킹</a>, <a href="../보안/facts.html">보안</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572726625" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572726625</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해킹당할 일이 흔하진 않아도 있긴하니 고르는게 좋다는 거군요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 *censoredUsername*의 긍정적인 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../메테오 폴/facts.html">메테오 폴</a>, <a href="../마력/facts.html">마력</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../천공섬/facts.html">천공섬</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../보안/facts.html">보안</a>, <a href="../텔레포트/facts.html">텔레포트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578915386" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578915386</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 증오가 작정하고 메테오 폴 테러 갈기려고 하면 막을 방법이 있나요? 시전 시간도 15초밖에 안 되니 텔레포트로 왔다가 시전하고 바로 튀면 답이 없을 거 같은데. 메타트론이 지키고 있는 천공섬이나 프나라+세계수가 지키고 있는 엘븐하임이라면 모를까, 제국 수도조차 아일란이 항상 상주하고 있는 건 아니니 15초 안에 증오 막을 수 있을까 싶고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그냥 어디 나타나서 슥 쓰고 튀는 건 막기 힘들죠. 근데 안 하는 이유가 있습니다. 일단 마력이 작살납니다. 아일란에게 정면 승부를 하기가 매우 힘들어질 수 있는 거죠. 그리고 이걸로 제국이든 적대국이든 결정적인 치명타를 줄 수는 없습니다. 제국 수도 같은 곳에서 이러면 발각 자체는 즉시 될 테고, 황족이든 수뇌부든 3할은 살아남을 거예요. 다른 나라라면 다 죽을 수 있는데, 알카에다가 다 몰려온다고 미국 국회의원이 다 죽지는 않잖아요? 제국 수도의 보안은 차원이 다릅니다. 같은 거죠. 그래서 안 하는 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 메테오 폴 공격과 제국 수도의 방어 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../신분 위장/facts.html">신분 위장</a>, <a href="../황제/facts.html">황제</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../성법/facts.html">성법</a>, <a href="../보안/facts.html">보안</a>, <a href="../제국/facts.html">제국</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624639856" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624639856</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>최상위 초월자가 나서서 신분위장하고 대가리 들이밀면, 엥간한 경호는 전부 비집고 들어갈거 같은데... 
+
+황제랑 접촉하는 인원은 청소부까지 전원 성법사용자로 이뤄지고, 성법으로 인증을 하는구조라서, 제국의 주적인 흑마탑에서 보안을 뚫기 힘든 느낌인가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241201sac/4582a53e834f56370f79023bff2ad3cc28ec6b4daeae3dedae9f3ddebc20abbf.png?expires=1777597200&amp;key=OG1fauTOY8wxBimKytJXJA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황제 경호 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../일기장/facts.html">일기장</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../보안/facts.html">보안</a>, <a href="../능력/facts.html">능력</a>, <a href="../소유주/facts.html">소유주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625267955" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625267955</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.원본 아일란의 일기장에는 보안이능이 걸려있나? 아니면 일기장이 보관된 장소에만 걸려있나? 둘 다 없지는 않을테고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인이 들고다녀서, 소유주 자체가 보안 장치인셈.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 일기장에 걸린 보안 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../실버/facts.html">실버</a>, <a href="../황금기/facts.html">황금기</a>, <a href="../보안/facts.html">보안</a>, <a href="../능력/facts.html">능력</a>, <a href="../연습/facts.html">연습</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14. 실버는 황금기의 보안도 뚫을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14. 관련 매커니즘을 조금만 연습해도 그럴 수 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 실버의 황금기 보안 해킹 가능 여부에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../증오/facts.html">증오</a>, <a href="../철충/facts.html">철충</a>, <a href="../조종/facts.html">조종</a>, <a href="../보안/facts.html">보안</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709542723" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709542723</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 증오를 잡아다가 안드로이드로 만들고 이것저것 보안 걸어두고 절충으로 절여두면 본 실력을 내게하면서도 완벽히 조종할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>철충 박으면 그렇다고 봐도 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오를 이용한 안드로이드 제작 및 조종 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

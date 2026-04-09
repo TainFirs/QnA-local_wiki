@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">흡혈  ·  뱀파이어 흡혈</div>
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../고위 종족/facts.html">고위 종족</a>, <a href="../피/facts.html">피</a>, <a href="../음식/facts.html">음식</a>, <a href="../미각/facts.html">미각</a>, <a href="../고급 와인/facts.html">고급 와인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602505761" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602505761</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 전에 뱀파이어 기준으로 순수하고 마력 많은 피는 맛있다고 했는데 고위 종족 피는 고급 와인같은 느낌인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 글쎄요........그렇다고 보셔도 될지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어가 고위 종족의 피에 대한 맛을 묻는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../흡혈/facts.html">흡혈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557042390" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557042390</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제로가 흡혈당하면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본이 인간형이고, 애초에 피는 있으니까 그냥 피가 빨릴 겁니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../제로/facts.html">제로</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../네버랜드/facts.html">네버랜드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557042390" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557042390</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여기흡혈이용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하. 제로도 무리 없이 뱀파이어가 될 수 있습니다!
+
+다만 종족의 영성이 상당해서, 흡혈 후에 네버랜드가 약간헤롱헤롱해지긴 할 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로의 흡혈 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../식인/facts.html">식인</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../피/facts.html">피</a>, <a href="../생존/facts.html">생존</a>, <a href="../필요량/facts.html">필요량</a>, <a href="../번복 가능/facts.html">번복 가능</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>식인 단점, 주변 사람들에게 양해를 구해 피를 조금씩 받거나 피를 사서 보관해두고 한달에 한번씩 꺼내서 먹는거로도 충족이 가능한가요? 피는 몇리터 정도 마셔야 살 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네 되는데..........이게 저번에 나왔던 질문인가? 얼마나 필요하려나..............
+사람 한 명 몸무게만큼? 필요하려나? 일단은 그렇게 하죠. 번복날 수 있으니 주의.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;식인&#x27; 단점의 충족 방법과 필요한 혈액의 양에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../페티쉬/facts.html">페티쉬</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_616921146" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_616921146</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>화이트루츠 작가가 세계수한테 본인이 흡혈당하는 페티쉬가 있어서 피를 빨아달라하면 어떤 반응이 올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230306sac/9af4f4a877cd91f850cc4e9f115dbb4a71a2f8e1f82791f1274ca8e1a5cc97f9.png?expires=1777597200&amp;key=lx3dT9qA7jqmHJR2uoZNrA</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../초인/facts.html">초인</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_630856261" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_630856261</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 운명은 자기보다 약한 초인의 피를 먹으면 별 도움 안되나요? 약해도 많이 먹다보면 충분히 도움 되나요?
+
+아일란이랑 친해지면, 악인들과 싸워 죽이게 되면 그 피를 조금 담아서 챙겨달라 부탁할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 흠............그건 글쎄요........그다지 좋아할 법한 부탁은 아닙니다만....
+일단 들어 줄 수는 있는데, 쉽지는 않을 듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명 능력과 관련된 질문 및 아일란에게 피를 부탁하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../쾌락/facts.html">쾌락</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638468642" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638468642</a></div>
+      <div class="meta-line">날짜: 2025년 01월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 영화나 만화 보면 뱀파이어가 목으로 흡혈할 때 상대 쾌락 느끼게 하는 경우 종종 있던데
+
+마법 창조로 먹는 속도 엄청 느린 대신 상대한테 쾌락 주는 효과의 혈마법 만들기 가능함?
+
+한시간 동안 먹어도 살짝 어지럽고 끝이지만 그동안 감도 B급 정도의 쾌락을 끊임없이 주는</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 문제는 없을 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어 혈마법 창조 가능성에 대한 질문입니다. 흡혈 시 상대에게 쾌락을 주는 효과를 추가하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../흡혈/facts.html">흡혈</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../회복/facts.html">회복</a>, <a href="../전투 시스템/facts.html">전투 시스템</a>, <a href="../그랜드 오러 마스터/facts.html">그랜드 오러 마스터</a>, <a href="../경지/facts.html">경지</a>, <a href="../피해/facts.html">피해</a>, <a href="../방어/facts.html">방어</a>, <a href="../완성도/facts.html">완성도</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../말레니아/facts.html">말레니아</a>, <a href="../엘든링/facts.html">엘든링</a>, <a href="../자원 회복/facts.html">자원 회복</a>, <a href="../대응/facts.html">대응</a>, <a href="../가드/facts.html">가드</a>, <a href="../회복량/facts.html">회복량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756303237" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756303237</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 흠터레스띵 그렇군 가드는 가능한데도 안되는가 
+
+
+그러면 이런건 가능할까요?
+
+내가 가하는 공격의 완성도(위력, 정밀성, 뭐, 뭐... 아무튼 전투에 있어서 유효한 모든 요소 전부다) - 상대의 방어의 완성도 = 체력, 마력, 정신력 등의 전투에 필요한 모든 자원 회복
+
+패시브형으로 적용되고, 일단 맞추기는 해야 발동함 (&#x27;대응&#x27;이 아니라 &#x27;방어&#x27;. 피해버리면 효과 없음)
+
+평타에 해당하는 영역 내에서 펼칠 수 있는 최고로 완벽한 공격에, 상대가 방어를 완전히 실패했을때의 회복량이 10% 정도. 
+
+최소 회복량으로(어찌되든 일단 맞대지기만 하면) 0.05% 보장.
+
+경지는 마찬가지로 그랜드 오러 마스터.
+
+이름은 뭐 대충 흡혈로... 엘든링의 말레니아 같은 기믹이랄까... 가드해도 피차는 씹년....
+
+
+안된다면 어디를 고쳐야할지 수정해주세용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......그러니까 흡혈의 진화 버전 같은 건가? 합리적이고 인비듀얼리스틱하네오. 되죠. 대신 상대의 수준에 따라 회복량이 달라져야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공격 완성도와 방어 완성도의 차이를 이용한 회복 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../피의 기억/facts.html">피의 기억</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765241149" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765241149</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의 기억은 5L 정도 빨면 기억 일부를 안다고 표기되어 있는데, 성인기준 피를 전부 빨아마셔야 하는건가요? 이데아 인간이라도 피가 많지 않은게, 홍해 텍스트에 10000L 정도일까. 저 정도면 사람 2000명 분의 피야. 라고 되어있으므로, 1인당 5L라는 것인데... 그리고, 피의 운명을 발동하는데 흡혈해야하는 피의 양 또한 5L일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거의 그런 느낌이죠. 딱 5L라고 볼 필요는 없습니다. 느낌만 아시면 됩니다. 일단은</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../흡혈/facts.html">흡혈</a>, <a href="../힘/facts.html">힘</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765241149" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765241149</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 사람 하나를 피 쪽 다 빨면 된다… 로 이해하면 되겠군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그런 느낌이죠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 기억 능력을 위해 필요한 흡혈량(약 5L)에 대한 질문</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../흡혈/facts.html">흡혈</a>, <a href="../크로우/facts.html">크로우</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../부정적인 감정/facts.html">부정적인 감정</a>, <a href="../취향/facts.html">취향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766050668" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766050668</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 크로우는, 자기보다는 약해도 운명급인 애들을 심심하다거나 어 이녀석 성향이 착하네 기분나빠 하고 죽이려 드는 경우가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 취향이 좀 다릅니다. 부정적인 감정을 빨어먹는 걸 좋아하거든.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크로우의 성향과 운명급 존재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../초월/facts.html">초월</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../지울 수 없는 흉터/facts.html">지울 수 없는 흉터</a>, <a href="../화상/facts.html">화상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559690910" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559690910</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하지만 그럼에도 스스로 수명을 깎아가면서 힘을 쓰는건 로망인지라 ㅋㅋ
+
+네버랜드가 초월을 목전에 뒀다는데
+
+만약 극양지체의 엘더 뱀파이어 레드 드래곤(8서클에 화경)을 흡수한다면
+
+초월하나요?
+
+아니면 네버랜드는 그런짓 않해서 못하나요
+
+아니면 상극의 기운이라 오히려 내상을 입#나요?
+
+레드 드래곤에게 지울수 없는 흉터 단점으로  화상으로 인한 흉터를 입힐 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흡혈이요? 흡혈한다고 진화하는 건 아니지만, 좀 강해지고, 벽이 낮아지긴 할 겁니다!
+물론 초월은 자력으로 해야 하지만요. 용피에는 마나가 아주 풍부하니 아마 맛있게 먹을 겁니다.
+
+2. 네! 초월급 이상의 불이라면 화상을 얼마든지 입을 수 있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드가 초월을 목전에 뒀을 때 극양지체의 엘더 뱀파이어 레드 드래곤을 흡수하면 초월하는지, 그리고 레드 드래곤에게 화상 흉터를 입힐 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../식인/facts.html">식인</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564804530" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564804530</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>육체적 단점에서 &#x27;식인&#x27;, 정신적 단점에서 &#x27;무슨 맛일까?&#x27; 단점이 있는데 뱀파이어 피빠는 것도 식인으로 치나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지성체의 피와 살을 먹으라는 뜻이라서 됩니다.
+
+근데 피 같은 경우에는 직접 사람에게 흡혈해야 해서 약간 번거로울 수 있죠.
+상대 건강을 생각한다는 가정 하에, 한 다섯 명을 흡혈하면 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어의 흡혈 행위가 &#x27;식인&#x27; 단점과 관련 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../흡혈/facts.html">흡혈</a>, <a href="../뱀파이어 흡혈/facts.html">뱀파이어 흡혈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568877608" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568877608</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뱀파이어가 뱀파이어를 흡혈하면 어떤 일이 일어나나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놀라울 정도로 아무 일도 일어나지 않습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어 흡혈에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

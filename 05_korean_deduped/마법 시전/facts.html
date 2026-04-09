@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>마법 시전</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>마법 시전</h1>
+
+<div class="total">총 QnA 수: 31</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../체내 신전/facts.html">체내 신전</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../서클/facts.html">서클</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법 학습/facts.html">마법 학습</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575775051" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575775051</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>22. 신성 마법이 마법 시전만 신성으로 가능하지 서클 올리는 건 그대로 마나를 사용해야 가능한가요?
+
+    예를 들어 다른 이능 사용 불가능한 체내 신전 찍고 마법을 처음부터 배운다면 신성만으로 서클을 만들어 사용이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신성 마법이 있다면 마나가 없어도 신성만으로 사용이 가능합니다! 그런 제한은 없으니 안심!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성 마법과 마나 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../베리어/facts.html">베리어</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 범위/facts.html">마법 범위</a>, <a href="../마나 조작/facts.html">마나 조작</a>, <a href="../테크닉/facts.html">테크닉</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602659849" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602659849</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 저번에 마나가 변환되어 쌓이는건 체내지만 마법사용시에 조작하는건 외부에서 이루어진다고 하셨는데 그럼 마나를 상대의 등 뒤에다 미리 깔아놓은 뒤 양쪽에서 마법을 시전해 앞뒤로 공격한다거나 상대가 배리어를 쳤을때 배리어 안에 들어간 마나를 조작해 배리어 내부에서 공격하는 등의 테크닉도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 마법 시전 범위 내라면 됩니다만, 마나를 해당 장소로 보내는 게 아니라, 굳이 따지면 체내에서 마나를 꺼내서 범위 내에 현상을 일으킨다는 느낌입니다. 일단 말씀하신 기술은 그냥 기본임. 마법은 원거리 이능이기 때문...........근데 베리어는 어려울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마나 조작과 마법 시전 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../디스펠/facts.html">디스펠</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../마나/facts.html">마나</a>, <a href="../마나 조작/facts.html">마나 조작</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602659849" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602659849</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.마법사끼리 마나 조작력이 많이 차이나면 디스펠 없이 한쪽이 다른 한쪽의 마나를 조작해 마법시전 자체를 막을수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그게 디스펠이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마나 조작력 차이에 따른 마법 방해 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../화염마법/facts.html">화염마법</a>, <a href="../일반마법/facts.html">일반마법</a>, <a href="../한우물 픽/facts.html">한우물 픽</a>, <a href="../능력/facts.html">능력</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 효과/facts.html">마법 효과</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557068347" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557068347</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>한우물 픽하고 화염마법(한우물)-일반마법 픽하면 일반 마법 사용 시 손해를 봄?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일반 마법이 형편 없이 시전될 거예요.
+
+방향이 시전자 쪽으로 꺾인다거나, 불발이 날 겁니다.....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../피의 기억/facts.html">피의 기억</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../혈액/facts.html">혈액</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602946682" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602946682</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 초월 마법 &#x27;피의 운명&#x27;의 경우 피에다가 시전하는 마법으로 이해했는데 이러면 &#x27;피의 기억&#x27;을 건 혈액을 다른 사람이 먹게 하는 것도 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 씁........네. 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 마법 &#x27;피의 운명&#x27;과 &#x27;피의 기억&#x27;의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../형상 변환/facts.html">형상 변환</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603222947" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603222947</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 혈마법 도플갱어 만들어서
+형상을 검처럼 만든다음 본체에게
+시전하는것도 안될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단은 그렇겠군요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 도플갱어를 이용한 시전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../형상 변환/facts.html">형상 변환</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../본체/facts.html">본체</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603222947" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603222947</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 혈마법 도플갱어 만들어서
+형상을 검처럼 만든다음 본체에게
+시전하는것도 안될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 근데 도플갱어니까</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 도플갱어를 이용한 시전에 대한 질문에 대한 추가적인 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../형상 변환/facts.html">형상 변환</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603222947" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603222947</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 혈마법 도플갱어 만들어서
+형상을 검처럼 만든다음 본체에게
+시전하는것도 안될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.........이건 될듯! 특별한 공정이 없다면 남에게 시전할 수 없는 것으로 하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 도플갱어를 이용한 시전에 대한 질문에 대한 최종 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../베리어/facts.html">베리어</a>, <a href="../베리어차징/facts.html">베리어차징</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../판정/facts.html">판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612720286" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612720286</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 베리어 시전하고 베리어차징으로 지속하는건 마법을 동시에 1개만 쓰는 판정일까요 아님 2개쓰는 판정일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 이게 기억이 안 나는데..........잠깐만.
+아, 베리어가 일반 시전이니 베리어 자체는 한 번 쓰면 끝인 거죠. 그러니 하나만 쓰는 게 실제로 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베리어 시전 후 베리어 차징으로 지속하는 것이 마법 1개 사용 판정인지 2개 사용 판정인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../크리에이션/facts.html">크리에이션</a>, <a href="../마력/facts.html">마력</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../어려움/facts.html">어려움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_627055065" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_627055065</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9서클이면 계열 상관없이 열리는 아브라카다브라나 크리에이션은 다른 계열에 비해 배우기가 더 어렵나요?
+
+마법창조, 메테오폴 같은 창조력 초월마법은 다른 마법들에 비해 익히기가 더 어렵나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 기본기 같은 거라 더더욱 막연하고, 어렵긴 합니다.
+
+2. 당연하죠. 다만 마법 창조는 마법은 아니고 마법 시전 능력에 가까운 녀석입니다.
+
+3. 걔 누군지....몰?루</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../마력/facts.html">마력</a>, <a href="../말/facts.html">말</a>, <a href="../마법/facts.html">마법</a>, <a href="../고위 마법사/facts.html">고위 마법사</a>, <a href="../1서클 마법/facts.html">1서클 마법</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628107123" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628107123</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 아브라카다브라 설명에 고위 마법사는 말 한번에 온도가 낮아지거나 올라간다던데, 그러면 아브라카다브라 없어도 1서클 정도의 마법현상은 말하는 것만으로 시전되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그 정도야 있을 수 있는 일입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아브라카다브라와 고위 마법사의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../타고난 재능/facts.html">타고난 재능</a>, <a href="../순수 학문/facts.html">순수 학문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628460636" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628460636</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매직 리라이트도 마법 시전 능력, 타고난 재능에 가깝나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 순수 학문에 더 가깝습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 매직 리라이트의 활용 가능성을 확인한 후, 그 능력의 근원에 대해 질문합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../마법 구성/facts.html">마법 구성</a>, <a href="../원소/facts.html">원소</a>, <a href="../효과/facts.html">효과</a>, <a href="../대상/facts.html">대상</a>, <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../이매진드 크리쳐/facts.html">이매진드 크리쳐</a>, <a href="../마법 한계/facts.html">마법 한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631728792" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631728792</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 융합(마법 시전 능력의 그거)의 한계가 어떻게 되나요?
+
+주어진 예시는 캐터펄트(돌 날리기) + 블레이즈 쉘(불기둥) = 화산탄 날리기(볼케이노와 동일?)인데, 설마 이렇게 이미 존재하는 마법을 우회적으로 재현하는 정도만 가능?
+
+일단 생각나는 건, 마법이 [원소]+[대상]+[효과]로 구성된다면, [대상] 또는 [효과] 또는 [대상 및 효과]가 어느 정도 동일한 두 마법을 합치는 게 아닌가 싶은데 말이죠
+
+예) 파이어 레인(래인 아님)이랑 클라우드 킬 합쳐서 구름에서 벼락 대신 불벼락이 떨어지는 건 허용될 것 같은데, 힘의 광시곡이랑 클라우드 킬은 허용 안 해 줄 것 같은 느낌적인 느낌이</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 너무 마음대로 합치는 건 안 됩니다..........느낌대로 가시면 되는데, 마치 레고 조립처럼 [대상] [효과]를 구분한다면,
+타나토포비아의 효과와 빛 마법의 이매진드 크리쳐를 합쳐서, 이 환상을 보는 사람들이 다 즉사한다거나 그런 미친 마법이 만들어지기 때문...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 융합의 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../학문 신재/facts.html">학문 신재</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../고점 빌드/facts.html">고점 빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634970737" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634970737</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 화이트 루츠랑 마력강화 초능력으로 마력EX+32=마법 위력 4배찍고
+9서클은 최소조건만 찍어놓고 지능S+학문신재랑 기타 마법시전&amp;재능 선택지로
+마법은 나중에 이데아가서 배우는 빌드 생각해 봤는데
+이정도면 고점은 높은 편일까요?
+
+이데아 사람들이 마력EX+32로 마법쓰는 쵸붕이 보면 어떻게 생각하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마력 스탯이 그렇게 높은데 약할 리가 있니 쵸붕아.........................
+줠라 쎄잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯과 마법 빌드에 대한 질문입니다. 마력EX+32와 9서클 마법, 지능S+학문신재 등의 구체적인 수치와 조건이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../대상/facts.html">대상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_646564791" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_646564791</a></div>
+      <div class="meta-line">날짜: 2025년 01월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법 대기가 가능? ...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 애초에 대상이 없으면 시전 자체가 안 된다 그건.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>타나토포비아 캐스팅과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../시간정지/facts.html">시간정지</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 동시 시전/facts.html">마법 동시 시전</a>, <a href="../능력 제한/facts.html">능력 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774304678" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774304678</a></div>
+      <div class="meta-line">날짜: 2025년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 9서클 시간정지를 발동하고 타나토포비아 캐스팅 가능?
+
+아니면 타나토포비아 캐스팅에 온 정신을 집중해야해서 시간정지 유지하고 타나토포비아 캐스팅은 불가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 불가능함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 시간정지 상태에서의 타나토포비아 캐스팅 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../계약/facts.html">계약</a>, <a href="../대리 시전/facts.html">대리 시전</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779353244" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779353244</a></div>
+      <div class="meta-line">날짜: 2025년 10월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 인보케이션의 계약 선택지를 골라 타인에게 부탁할때 서클이 있어야 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>16. 아뇨 서클은 본인이 마법을 시전할 때 얘기고, 지식은 서클이 없어도 가지고 있으니 대리 시전을 부탁할 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 시 서클 필요 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../신체강화 마법/facts.html">신체강화 마법</a>, <a href="../마법 지속시간/facts.html">마법 지속시간</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669765793" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669765793</a></div>
+      <div class="meta-line">날짜: 2025년 03월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체강화 마법은 효과가 끝난 이후 다시 시전해야함? 아니면 아직 시간이 남긴 했는데 거의 다 끝난 시점에서 시전해서 지속시간 늘릴 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체강화 마법의 재시전 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../디스인티그레이션/facts.html">디스인티그레이션</a>, <a href="../부정/facts.html">부정</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../질서/facts.html">질서</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마법 삭제/facts.html">마법 삭제</a>, <a href="../마법 대미지/facts.html">마법 대미지</a>, <a href="../질문 길이/facts.html">질문 길이</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_685176259" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_685176259</a></div>
+      <div class="meta-line">날짜: 2025년 04월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12-2. 지울 수 없는게 아니라, 이미 시전되서 만들어진 바람, 불, 얼음, 바위, 물 이런것들은 질서에 속해서 부정으로 지우려 하면 대미지 입을거라고 했어서... 디스인티그레이션은 레이저빔이니 부정으로 지운다 쳐도, 다른 초월마법들은 못지우는거 아녔음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그리고 하나 더. 쵸붕. 질문이 너무 길다! 끊어서 올려라! 스크롤 왔다 갔다 해야 해서 오래 걸려!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../사악의 체취/facts.html">사악의 체취</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../극은폐/facts.html">극은폐</a>, <a href="../죽은 마나/facts.html">죽은 마나</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695464236" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695464236</a></div>
+      <div class="meta-line">날짜: 2025년 05월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 흑마법사의 경우 극은폐가 있으면 죽은 마나의 사악의 체취도 감춰지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....가능은 한데, 마법 시전 시엔 티가 날 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 극은폐가 죽은 마나의 사악한 체취를 감추는 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../템퍼쳐 버닝/facts.html">템퍼쳐 버닝</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../마법/facts.html">마법</a>, <a href="../화염 마법/facts.html">화염 마법</a>, <a href="../오버히트/facts.html">오버히트</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_701551078" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_701551078</a></div>
+      <div class="meta-line">날짜: 2025년 05월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 화염 마법의 온도를 올리는 템퍼쳐 버닝이라던가, 주변의 열기를 빨아들여 위력을 강화시키는 오버히트같은건, 마법을 쓴 다음 그 마법에 시전해서 강화시키는식? 아니면 위의 두 마법을 쓰면 그 다음 시전하는 마법이 강화되는 식? 아니면 다중캐스팅으로 동시에 써야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자도 되고, 동시에 써도 되고, 다 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 화염 마법 강화 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../듀라한/facts.html">듀라한</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 강탈/facts.html">능력 강탈</a>, <a href="../육체 기반/facts.html">육체 기반</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../마법 능력/facts.html">마법 능력</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../무공/facts.html">무공</a>, <a href="../깨달음/facts.html">깨달음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725887668" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725887668</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 듀라한에 육체에 기반한 이능은 어느식인가요? 그리고 어디까지 강탈하나요? 오러면 오러 조작 기술까지? 아님 무기술 까지? 그리고 무슨무슨 이능이 육체 기반인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 사실 케바케라서 이거 되나요?라고 물어야 하는 거긴 한데.....기본적으로 육체 자체의 능력이면 강탈 가능입니다. 하지만 무기술이나 마법 능력 등은 사용자가 정신적으로 사용하는 것이기도 하기에 상당히 많은 부분을 강탈할 수 없겠네오.....마법 시전 능력은 아예 강탈이 안 될 테고.....무공도 깨달음이니 마찬가지죠. 뭐 그런 느낌입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 듀라한의 능력 강탈 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마법/facts.html">마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760556356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760556356</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 벤시 처럼 노래로 마법쓰는 패시브 마법은 몇서클 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......마법 시전 능력과 마법의 사이에 있는 건데, 글쎄요. 서클로 보긴 어렵지만 쉬운 마법은 절대 아니죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시처럼 노래로 마법을 쓰는 패시브 마법의 서클 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../초월능력/facts.html">초월능력</a>, <a href="../마법/facts.html">마법</a>, <a href="../서클 마법/facts.html">서클 마법</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../위력/facts.html">위력</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765241149" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765241149</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근원마법은 단순한 마법을 엄청나게 강화하는 초월능력인데, 저 서클 마법도 근원마법으로 사용한다면 초월틱한 위력이 나오나요? 근원마법은 기본부터가 초월하지 않으면 사용불가능한 초월 마법이라고 전에 대답하신지라... 저위계 마법을 근원마법으로 발동하더라도 위력이 초월급으로 나올지 궁금하네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하기에 따라 가능합니다. 하지만 예를 들어 3서클 정도의 마법을 기준으로 하면, 초월급의 마법사는 초당 거의 몇 천 개는 거뜬하게 시전할 수 있을 거란 말이죠. 이 모든 각각의 마법이 9서클 마법과 동등한 위력일 수는 없습니다. 여러 마법 시전 능력을 복합으로 써서 강화하면 가능하겠죠. 예로 들자면 잽 정도의 능력이랄까.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마력/facts.html">마력</a>, <a href="../메타매직/facts.html">메타매직</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../쵸작자/facts.html">쵸작자</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../원거리 마법/facts.html">원거리 마법</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../마법 능력/facts.html">마법 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767626519" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767626519</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 창조로 접촉해야 발동하는 주문을 비접촉 원거리로 가능하게 만드는 메타매직을 만들고 싶은데, 9서클로 만든다 하면 쵸작자 기준으로 최대 얼마 떨어진 거리까지 가능할 것 같음? 밸런스상 이 이상은 안 된다!는 기준으로서.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐가 되었든 일단 상식적으로 보면 됩니다. 애초에 그냥 원거리 마법도 못 쓸 거리에서 마법이 시전된다든지 그런 건 당연히 안 되겠죠. 적당히 가까이 있으면 된다고 봐도 되지 않으려나? 사실 이런 건 적용 대상에 따라 바뀌는 거지만......쵸붕이들은 마법 창조로 특정 마법을 만드는 게 아니라, 자꾸 마법 시전 능력을 만들려고 한단 말이지..............어쨌든 그건 메타매직은 아니니까 적당히 상상해도 좋읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조와 메타매직을 이용한 마법 시전 거리 제한에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../마나/facts.html">마나</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../마력 요구량/facts.html">마력 요구량</a>, <a href="../마력 공급/facts.html">마력 공급</a>, <a href="../마법 시전/facts.html">마법 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414156" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414156</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 죄송합니다. 답변을 이해하지 못했습니다. 다음 내용 중에 답이 있을까요?
+a. 한순간이라도 전체 마나 요구량에 도달하지 못하면 마법이 끊긴다.
+b. 캐스팅 중에는 마나가 모자라더라도, 마법이 완전히 시전되는 그 순간까지만 전체 마나 요구량을 채우면 괜찮다.
+c. 캐스팅 시간에 비례하는 마나가 있다면 괜찮다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 사실 본인도 쵸붕이가 말한 a b c를 잘 모르겠구나.....그냥 본인 표현으로 해보겠다! 마법이란 건물을 만드는 데에, 마나를 재료를 부어야 하는데, 마나의 공급이 중간에 끊기면 건물이 흔들리다가 부서집니다. 뭐 잠깐 정도야 좀 흔들리고 말 텐데, 보통은 몇 초 이상 마나가 끊기는 순간 부서진다고 할 수 있겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마나 공급 중단 시 마법 시전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../정신/facts.html">정신</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../영혼 공격/facts.html">영혼 공격</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../캐스팅 슬롯/facts.html">캐스팅 슬롯</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../저주/facts.html">저주</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772242040" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772242040</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 증오의 영혼공격 수단이 데모니악이랬는데, 증오는 어떻게 평타로 영혼공격이 가능? 모든 마법 시전에 데모니악을 섞어넣는건가? 그래도 영혼공격이면 못해도 8서클은 될텐데, 증오는 캐스팅 슬롯 1개를 상시 데모니악에 소모하면서 공격하는거?
+
+아니면 평타로 영혼공격은 아니고 초월마법으로 강하게 치는식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저주 자체가 기본적으로 정신-영혼 관련의 간섭입니다. 이쪽 극의에 이르면 당연히 이쪽 힘이 생기는 법이라 보시면 된다는 거시다. 보다 구체적으로 말하면 9서클 마법이겠구나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 영혼 공격 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../즉결 심판/facts.html">즉결 심판</a>, <a href="../마력/facts.html">마력</a>, <a href="../증오/facts.html">증오</a>, <a href="../이능/facts.html">이능</a>, <a href="../봉인/facts.html">봉인</a>, <a href="../마법/facts.html">마법</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../원소마법/facts.html">원소마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../성법/facts.html">성법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557745771" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557745771</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 즉결 심판의 봉인되는 이능의 일부가 어느정도 인가요? 만약 성법의 다른 능력들을 이용해 최대한으로 강화한다면 그때는 어느정도인가요? 증오 기준으로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마법의 절반은 봉인될 겁니다. 아니면 범위를 좁혀서 흑마법이나 원소마법을 못 쓰게 할 수도 있고요. 당연히 마법 시전 능력도 낮아질 테니, 꽤나 약화될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 봉인 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558788506" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558788506</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 성법의 신성 마법은 마법 시전을 위해 필요한 서클까지 선택해야 마법 시전이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네! 그렇습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 신성 마법 시전 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../질서/facts.html">질서</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568621039" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568621039</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신성 마법사들은 결과적으로 서클의 마나 보조 없이 그냥 마법 시전 최소 조건인 서클만 가지고 마법 사용하는 만큼 일반적인 마법사보다 마법시전에 더 어려움을 겪고?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래서 신성 마법사가 마냥 우위를 점하기가 쉽지 않죠. 대신 질서의 효과를 받는 거고요.
+일장일단 수준이니 어느쪽이 크게 유리한 건 아니예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성 마법사의 마법 시전 난이도 및 장단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../초은폐/facts.html">초은폐</a>, <a href="../하이드 마나 포스/facts.html">하이드 마나 포스</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../마나/facts.html">마나</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569627590" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569627590</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 마법 시전 능력의 초은폐가 있다면 일반 마법의 하이드 마나 포스는 쓸모가 없을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 당연히 의미가 있습니다! 초은폐는 마법 시전을 숨기는 거고, 하이드 마나 포스는 마나를 가지고 있는 사실 자체를 숨기는 것이니깐요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문은 1부터 11까지 번호가 매겨진 일련의 질문 중 여덟 번째입니다. 초은폐와 하이드 마나 포스의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

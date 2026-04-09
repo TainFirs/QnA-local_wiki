@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">여캐  ·  남캐  ·  여성 캐릭터  ·  눈나 캐릭터</div>
+<div class="total">총 QnA 수: 26</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../인연/facts.html">인연</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../백합/facts.html">백합</a>, <a href="../성적 지향/facts.html">성적 지향</a>, <a href="../관계/facts.html">관계</a>, <a href="../가능성/facts.html">가능성</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583007529" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583007529</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현재 인연에 나온 여캐 중 백합 ㄱㄴ인 인물은 몇명정도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어................그건 정하기 어렵지만, 특별히 그걸 기피하는 인물은 없습니다. 모두 가능성은 있죠...............근데 너 그런 거 보니 쵸붕아?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연에 등장하는 여성 캐릭터와 백합 플레이 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../아이템/facts.html">아이템</a>, <a href="../점액괴물/facts.html">점액괴물</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../심비오트/facts.html">심비오트</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../성적 능력/facts.html">성적 능력</a>, <a href="../여캐/facts.html">여캐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556334246" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556334246</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 아이템중에 점액괴물은 초능력자만 사용가능한건가?
+심비오트 같은 아이템은 없나요?(성적 능력에 있는건 여캐만 가능한데...)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력자에게 반응하는 거라 초능력자만 사용 가능한 것이 맞습니다.....
+
+심비오트는....일단은 없지만 정확히 어떤 기능을 원하시는지 말해주신다면 아마 다음 업데이트에 반영될 겁니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 점액괴물 아이템의 사용 조건과 심비오트 아이템 추가 요청에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../TS/facts.html">TS</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../챈 성향/facts.html">챈 성향</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_621890087" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_621890087</a></div>
+      <div class="meta-line">날짜: 2024년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 솔직히 원판도 반반해서 봐줄만하지마는
+챈 성향상 아무래도 남캐보다 여캐에게 더 관심이 쏠릴수밖에 없는 것...
++ts라는 개꿀맛소재를 끼고 있기도 하고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241203sac/f54df93a395849553742c6fd7234d470f34697e37f5f16458b8e4642fcf3dbbe.png?expires=1777597200&amp;key=euQ2YBn7d9XqUh87TXJAbQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*가 창작물에 대한 자신의 생각을 수정하며, 챈 성향과 TS 소재에 대한 의견을 덧붙이는 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../후타나리/facts.html">후타나리</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../임신/facts.html">임신</a>, <a href="../백합/facts.html">백합</a>, <a href="../전개 불가능/facts.html">전개 불가능</a>, <a href="../성별 설정/facts.html">성별 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_626199783" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_626199783</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 전자가 없으면 여캐로 설정하면 NSFW 미션 임신은 후타나리 아니면 백합으로 아예 클리어가 불가능하지 않음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건.......못 하는 거죠? 당연한 거잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../인연/facts.html">인연</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../S/facts.html">S</a>, <a href="../M/facts.html">M</a>, <a href="../TS침잠암타크슈아땅/facts.html">TS침잠암타크슈아땅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664580437" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664580437</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현재 나온 인연캐 여캐들 중 가장 S쪽에 가까운 인연과 가장 M쬐에 가까운 인연이 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가장 S는 증오고, 가장 M은 TS침잠암타크슈아땅이라고 보는 건 어떨까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연캐 여캐들의 성향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../하렘/facts.html">하렘</a>, <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../인연/facts.html">인연</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../상사상애/facts.html">상사상애</a>, <a href="../알콩달콩/facts.html">알콩달콩</a>, <a href="../순애/facts.html">순애</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666122309" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666122309</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란, 페리를 포함한 인연 여캐들 + 티아매트를 포함한 하렘 만들기 vs 증오와 상사상애 알콩달콩 순애하기, 어느쪽이 더 어려움?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 당연히 큰 도움입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하렘 구축과 순애 사이의 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../바바야가/facts.html">바바야가</a>, <a href="../성별/facts.html">성별</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../남캐/facts.html">남캐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_778325277" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_778325277</a></div>
+      <div class="meta-line">날짜: 2025년 10월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 바바야가 속 의 영혼은 여캐인가요 남캐인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 열려 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바야가의 영혼 성별에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../TS/facts.html">TS</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../미션/facts.html">미션</a>, <a href="../암컷타락/facts.html">암컷타락</a>, <a href="../미션 수정/facts.html">미션 수정</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720050926" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720050926</a></div>
+      <div class="meta-line">날짜: 2025년 06월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 개인적인 피드백 같은 질문인데, 남캐로 하고 NSFW로 가서 장단점 설명들이나 미션 같은 걸 보면 여캐 기준으로 되어있어서 굉장히 어색한 게 있음. 물론 여캐여만 가능한 것도 있는데 미션 몇개가 여캐 기준으로 되어있어서 불편해서 이걸 수정했으면 좋을 것 같아. (안된다면 남캐가 선택했을 경우 TS를 해야만 가능한 건지도 알고 싶어.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 1. 그건 여성으로만 가능한 미션이거나, 또는 &#x27;암컷타락&#x27; 미션이라 그런 것일듯........근데 남자든 여자든 미션의 내용만 달성하면 전혀 문제 없읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 생성 및 미션 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../인간형/facts.html">인간형</a>, <a href="../체격/facts.html">체격</a>, <a href="../크기/facts.html">크기</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../여캐/facts.html">여캐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721116475" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721116475</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-1. 드래곤의 키가 큰 편이거나 매우 크다면 원래 모습과 인간형 모습 각각 대략 cm/m/km인지 알 수 있을까? (남캐랑 여캐 둘다 말해줬음 좋겠음)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8-1. 사람의 형태로 폴리모프했을 때의 세부적 체격은 드래곤 본인의 자유입니다. 기본적으로는 본체의 크기와 인상을 따라가겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤의 키에 대한 질문입니다. 앞선 드래곤 정력 질문의 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아우포트 국왕/facts.html">아우포트 국왕</a>, <a href="../TS물약/facts.html">TS물약</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../성별 전환/facts.html">성별 전환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765568960" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765568960</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아우포트 국왕 남캐인걸 지지하는 쪽도 있음
+
+나처럼
+
+TS물약의 존재도 있겠다, 어차피 남캐도 여캐로 만들 수 있으니
+
+남캐로 나오는 것도 좋지 않을지...
+
+그냥 이런 의견도 있다는걸 알아줬으면</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아우포트 국왕 남캐인걸 지지하는 쪽도 있음
+
+나처럼
+
+TS물약의 존재도 있겠다, 어차피 남캐도 여캐로 만들 수 있으니
+
+남캐로 나오는 것도 좋지 않을지...
+
+그냥 이런 의견도 있다는걸 알아줬으면</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>아우포트의 성별에 대한 지지 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../버그/facts.html">버그</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../조교/facts.html">조교</a>, <a href="../미션/facts.html">미션</a>, <a href="../추가 미션/facts.html">추가 미션</a>, <a href="../캐시/facts.html">캐시</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557871566" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557871566</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>버그? - 여캐 nsfw 미션에서 초월자 조교 미션 고를 때 추가 미션 개수를 2개 안 주고 1개만 줘요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 정상적으로 세 개 다 선택되는걸요? 초월자 미션 골라도 네 개 선택되고요.
+
+혹시 캐시 새로고침 안 하셨나요? 업데이트가 되었으니, 한 번 해보세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 미션 선택 개수 관련 버그 보고에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../성적인 아이템/facts.html">성적인 아이템</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../아이템 개방/facts.html">아이템 개방</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../DLC/facts.html">DLC</a>, <a href="../성적인 장점/facts.html">성적인 장점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558026962" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558026962</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 다들 NSFW에서 성적인 아이템을 고르는거 같던데, 저는 아이템 개방을 눌러도 보이질 않아서....
+
+혹시 아이템 개방은 여캐만 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>NSFW DLC 개방 -&gt; 성적인 장점에서 끝의 두번째 성적인 아이템 선택-&gt; 이후 아이템 선택창에 성적인 아이템 탭이 열립니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 아이템 개방 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../미성년자/facts.html">미성년자</a>, <a href="../아청법/facts.html">아청법</a>, <a href="../환생/facts.html">환생</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../키우기/facts.html">키우기</a>, <a href="../나이/facts.html">나이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565276985" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565276985</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그치만...랑 빈유고...나이도 어리고...예쁜...가? 여튼 나이가 미성년자잖아요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 몰라 그건 중요하지 않아! 어쨌든 쵸붕이도 환생하면 15살이잖아! 그러니까 괜찮아!
+
+물론 난 아청법 걸리기 싫으니까 여캐로 하고 키워만 줄 거야!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 랑의 외모와 나이에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../오빠/facts.html">오빠</a>, <a href="../형/facts.html">형</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../명칭/facts.html">명칭</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565284371" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565284371</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어허! 갈!!
+
+오빠를 부르는 명칭이 &#x27;형&#x27;인 여캐의 참맛을 모르시다니.. 불쌍하군요..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220829sac/5d68cd2f0ca79120f53d6a7e6fa38e047e1fc12813a7c161043499a85ac67ac2.png?expires=1777597200&amp;key=1JP-t0YZzsym1aSyh_Jj8A</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;형&#x27;이라는 호칭에 대한 반박과 관련된 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../차이/facts.html">차이</a>, <a href="../후작/facts.html">후작</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../여캐/facts.html">여캐</a>, <a href="../경계/facts.html">경계</a>, <a href="../아리스/facts.html">아리스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568296261" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568296261</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 후작님은 쵸붕이가 여캐여도 경계하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇다면야 오히려 잘 대해줄듯......&#x27;우리 아리스 친구니? 어 그래그래 어서 들어와! 차라도 줄까?&#x27;라면서요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../남캐/facts.html">남캐</a>, <a href="../쵸작쵸작자/facts.html">쵸작쵸작자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589442948" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589442948</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>내가 남캐라는 이야기는 안 했는데 쵸작쵸작자야 설마...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230804sac/7baf0c962b56c1d5ed925caacaa3c7434919aca2742c15694bcc83da7d887fe1.png?expires=1777597200&amp;key=TdXtiJaoB3GN9rFCEh0ImQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문자가 남성 캐릭터라는 언급에 대한 반박입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../남캐/facts.html">남캐</a>, <a href="../쵸작쵸작자/facts.html">쵸작쵸작자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589442948" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589442948</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>내가 남캐라는 이야기는 안 했는데 쵸작쵸작자야 설마...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/6d/6d9406931b7321180843647b5ac9e9c89b6a78bb4e49132b2ffe80e6e7be6784.gif?expires=1777597200&amp;key=kz1iQ2VSGTPx1WwZDZIKmA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문자가 남성 캐릭터라는 언급에 대한 반박에 대한 추가적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../핫하/facts.html">핫하</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../선동/facts.html">선동</a>, <a href="../날조/facts.html">날조</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589442948" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589442948</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>핫하 공식이 메타트론 공략은 남캐로 하는 거라 했다고 선동과 날조를 해서 머릿속에 박아둬야징!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220825sac2/58f851e6aff0cc194e4665b2a2ce34f6bc34ffe02cebe78f93a1e62a6407936f.jpg?expires=1777597200&amp;key=EVBbHqHV0jSdE1-kRT0Lkw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론 공략에 대한 잘못된 정보에 대한 반박입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../제약/facts.html">제약</a>, <a href="../19금/facts.html">19금</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../남캐/facts.html">남캐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557274061" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557274061</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>힝 인식이 안좋아지고있다니 19금 옵션을...
+켜면 포인트 수급이 더 악화된다 으흑</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>남캐라면 25 창의력밖에 안 되서 괜찮을 겁니다! 제약을 잘 보면 큰 손해는 없을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하렘에 대한 인식 악화와 19금 옵션 사용 시 포인트 수급 감소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../동성애/facts.html">동성애</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../남캐/facts.html">남캐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720050926" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720050926</a></div>
+      <div class="meta-line">날짜: 2025년 06월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 이데아에서는 남캐끼리 동성애를 하는 건 어떻게 생각하고 있어? (NSFW 관련 포함)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. PC하게 그냥 넘어갑니다. 약간 호불호야 갈리겠지만.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 남성 동성애 묘사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../아우포트/facts.html">아우포트</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../폐기/facts.html">폐기</a>, <a href="../전개/facts.html">전개</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765568960" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765568960</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대충 1화 위치가 아우포트고 얘 줘패서 아군만드는 전개였는데 남캐면 그냥 살릴 구석이 없어서 폐기하는게 나을거 같은 상태가 됐어</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230606sac/079d0654c5921427220d971fca17d25b180abce57b0d69a4ad5f16541f877b2f.png?expires=1777597200&amp;key=L84FxHZwQPgHTHHzgvWbYA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>아우포트의 성별에 따른 전개 방향에 대한 의견에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../진천명2/facts.html">진천명2</a>, <a href="../캐릭터성/facts.html">캐릭터성</a>, <a href="../떡밥/facts.html">떡밥</a>, <a href="../논쟁/facts.html">논쟁</a>, <a href="../남캐/facts.html">남캐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765568960" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765568960</a></div>
+      <div class="meta-line">날짜: 2025년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 논쟁이 있으니까 떡밥이 돌고 캐릭터성에 대한 고찰이라도 나오는거지 저 상태로 남캐면 걍 진천명2 아님?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이런 논쟁이 있으니까 떡밥이 돌고 캐릭터성에 대한 고찰이라도 나오는거지 저 상태로 남캐면 걍 진천명2 아님?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>아우포트의 성별에 대한 논쟁에 대한 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../보추/facts.html">보추</a>, <a href="../후타나리/facts.html">후타나리</a>, <a href="../TS/facts.html">TS</a>, <a href="../남캐/facts.html">남캐</a>, <a href="../가슴 크기/facts.html">가슴 크기</a>, <a href="../골반 크기/facts.html">골반 크기</a>, <a href="../성별 전환/facts.html">성별 전환</a>, <a href="../여성기/facts.html">여성기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561663013" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561663013</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 남캐에서 보추, 후타나리, ts를 선택한다면 선택한 가슴이나 골반 크기는 어떻게 취급되나요? 그냥 선택한 그대로 여성기만 생기나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네! 정하신 게 그대로 적용됩니다. 다만 선이 보다 여성적으로 변하긴 할듯...?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남성 캐릭터의 성별 전환 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../천호/facts.html">천호</a>, <a href="../족장/facts.html">족장</a>, <a href="../부족장/facts.html">부족장</a>, <a href="../여성 캐릭터/facts.html">여성 캐릭터</a>, <a href="../외모/facts.html">외모</a>, <a href="../성격/facts.html">성격</a>, <a href="../개방된 설정/facts.html">개방된 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833468277" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833468277</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 어쩐지 천호 죽었는데 족장이 있다는 게 이상하다 싶더니 &#x27;부족&#x27;장이 아니라 &#x27;부&#x27;족장이었구나... 외모/성격은 아직 열린 부분?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아냐아냐.....부족 장 이 맞읍니다. 원래는 천호가 저것도 겸할 수 있는데, 전대는 겸하지 않았다고 볼 수 있겠군아. 현재로썬 열려 있습니다만, 일단 여자라는 거임.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여우 부족장의 호칭과 외모/성격에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../제국 제일검/facts.html">제국 제일검</a>, <a href="../고백/facts.html">고백</a>, <a href="../성별/facts.html">성별</a>, <a href="../여성 캐릭터/facts.html">여성 캐릭터</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557434326" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557434326</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력 EX 찍은 다음 제국 제일검한테 고백해도 받아줄까요?
+비록 여자라도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>굳이 매력 EX를 찍지 않아도, 심지어 여자라도 사랑한다면 받아줄 겁니다. 물론 남자보다는 좀 힘들겠지만요.
+반대로 말하자면, EX급이라도 사랑하지 않는다면 받아주지 않는다는 소리죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 제일검에게 고백 성공 여부에 대한 질문입니다. 매력 스탯과 성별이 중요한 요소로 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../nsfw/facts.html">nsfw</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../캐릭터 해석/facts.html">캐릭터 해석</a>, <a href="../눈나 캐릭터/facts.html">눈나 캐릭터</a>, <a href="../퇴폐적인/facts.html">퇴폐적인</a>, <a href="../음란한 분위기/facts.html">음란한 분위기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569005429" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569005429</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>nsfw의 성적부위 크기 기준이나 육체적 분위기 같은건 제가 마음대로 해석해도 될까요? 분위기가 은근히 야한 눈나 캐릭터를 만들고 싶은데, 퇴폐적인의 사전적 의미를 찾아보니 좀 피폐하고 다크서클 있고...하는 제가 생각한 눈나 분위기랑은 또 다르더라구요. 근데 그 외에 야한 분위기가 없으니 그냥 퇴폐적인 선택하고 맘대로 음란한 분위기다 하고 해석해도 될까 해서요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 설정에 대한 해석의 자유도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

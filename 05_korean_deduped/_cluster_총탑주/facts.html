@@ -1,0 +1,3653 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">총탑주  ·  총마탑주</div>
+<div class="total">총 QnA 수: 163</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../제국/facts.html">제국</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573272286" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573272286</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란 말고 다른 초월자 중에 증오를 적극적으로 죽이려고 하는 사람이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>페리! 총탑주! 제국 측의 초월자들과 일반 나라의 초월자들이 그럴 겁니다! 물론 아일란만큼은 아님....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../천사/facts.html">천사</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../집 파괴/facts.html">집 파괴</a>, <a href="../반응/facts.html">반응</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../암부/facts.html">암부</a>, <a href="../마법책/facts.html">마법책</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573377862" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573377862</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>최상위 초월자들 다섯+페리+총탑주는 누가 자기 집을 고의로 박살냈을 때 각자 반응이 어떨까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란: 익숙함. 몇번 테러당한 적이 있음. 잡아서 족치긴 할 텐데 큰 감정적 동요를 보이지는 않을 것.
+
+증오: 씨발 어떤 새끼야! 잡아 죽인다!
+
+프나라: 하이 엘프 집특-세계수임. 윗분보다 더 분노해서 찢어죽이지 않을까.....
+
+도로시: 집이 없음
+
+메타트론: 그렇군요. 천사들을 불러 수리하세요. -그냥 전혀 동요하지 않음
+
+페리: 자신의 신원이 발각되었다고 판단, 암부로 돌아가서 배후를 찾음!
+
+총탑주: &quot;으아아아아아아! 내 집이!! 내 마법책들이!!! 이게 얼마나 귀한 건데에에!!!&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자들의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../초월/facts.html">초월</a>, <a href="../제국/facts.html">제국</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../페리/facts.html">페리</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초인/facts.html">초인</a>, <a href="../전력/facts.html">전력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575942601" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575942601</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아일란 없으면 제국은 증오 혼자 멸망 가능이라 하셨는데, 그게 페리+프루에늄+총탑주+무수한 준초월과 초인들을 증오 혼자 전멸시킬 수 있다는 건가요, 아니면 아무리 증오라도 혼자서는 안 되지만 흑마탑의 전력까지 동원하면 가능하다는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 후자입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 부재 시 증오의 제국 멸망 가능성에 대한 질문입니다. 증오의 단독 능력과 흑마탑의 지원 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../신재/facts.html">신재</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../학문/facts.html">학문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579107541" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579107541</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가를 제외하고 신재급 재능을 가진 초월자는 누가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란/증오는 전투 신재라고 보셔야 합니다. 전투 경험이 하도 많은데다가 둘 다 편법이 아니라 바닥부터 올라온 친구들이기 때문에 아수라장도 많이 겪어봤거든요.
+
+다만 이외에 다른 애들은.......딱히? 천재는 몰라도 신재는 없습니다. 아, 총탑주가 학문쪽으로는 신재입니다. 전형적인 천재형이거든요. 이외에는 아직은 없음! 물론 차후 추가될 수 있으니 참조........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 재능 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../환생자/facts.html">환생자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../싱클리/facts.html">싱클리</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../랑이/facts.html">랑이</a>, <a href="../나이/facts.html">나이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579735675" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579735675</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 총탑주랑 싱클이는 환생자가 15살일 시점에 몇살이었지? 
+
+아벨이 13, 랑이가 15였고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>20이상!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 등장인물의 나이에 대한 질문입니다. 환생자의 나이가 15세일 때 다른 인물들의 나이를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../미소년/facts.html">미소년</a>, <a href="../미청년/facts.html">미청년</a>, <a href="../초천재/facts.html">초천재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580526392" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580526392</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 총탑주는 이름이 무엇이고 어떻게 생겼고 종족은 무엇이고 특기 마법은 무엇인지 서술하시오(10점)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>총탑주: 20대 남성, 미소년에서 산전수전 다 겪고 성장한 미청년의 외형, 초천재임, 인간임
+
+......이러면 반 적었으니 5점이군.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../황금기 유물/facts.html">황금기 유물</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581402253" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581402253</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 몰라도 메타트론에게 황금기 유물로 관심 끄는건 실패인가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 황금기 유물에 대한 메타트론의 관심 여부를 묻는 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../체력-C/facts.html">체력-C</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../음식/facts.html">음식</a>, <a href="../초딩 입맛/facts.html">초딩 입맛</a>, <a href="../달달한 음식/facts.html">달달한 음식</a>, <a href="../매운 음식/facts.html">매운 음식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586914650" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586914650</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 어떤 음식을 좋아하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>총탑주의 입맛은 지극히 초딩입니다. 달달하고, 자극적인 것을 좋아하죠! 가끔은 매운 것도 먹는데, 매운 걸 잘 못먹어서, 이럴 때마다 몇십 분 정도는 앓는달까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 음식 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../고문/facts.html">고문</a>, <a href="../엔딩/facts.html">엔딩</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587026843" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587026843</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지식이 많은 총탑주를 갈구면 수단을 찾을수 있겠군요!!  나무라서 살았다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>결국 총탑주 고문 엔딩....두 렵 다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주를 이용해 나무를 살리는 방법에 대한 질문입니다. 앞선 답변에서 나무를 살릴 수단을 찾아보라는 내용이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../기억 능력/facts.html">기억 능력</a>, <a href="../학습/facts.html">학습</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589021126" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589021126</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 총탑주에게 배운다면 얼마나...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 딱히 변함 없을지도.........
+
++) 완전 기억 능력은 마법 배우는 것에 의외로 별 도움이 안 됩니다!
+단순히 글자를 외우는 게 아니라, 어떤 의미인지 이해하는 게 더 중요한 느낌이랄까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 마법을 배울 경우의 학습 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../결계술/facts.html">결계술</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589021126" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589021126</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주한테 결계술이나 알려주고 스크롤로 바꿔먹어야겠네...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 결계술을 가르치고 스크롤로 교환하는 것에 대한 의견입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../지능/facts.html">지능</a>, <a href="../증오/facts.html">증오</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../재능/facts.html">재능</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법 초월자/facts.html">마법 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589081637" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589081637</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>나이가 500 언더인 증오가 쵸아 내의 거의 모든 마법을 익히고 있는 거 보면 높은 지능이나 드래곤블러드 종특이나 기타 재능들이 있으면 단축되는 건가용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지능도 중요한데, 온리 지능뿐만 아니라 재능입니다. 마법 재능.
+
+쵸붕이가 마법 선택 시, 해당 마법이 재능이 생기잖아요? 이거임.......증오는 드래곤 블러드 종특에 더해서, 고지능, 노력가, 모든 마법에 큰 재능 보유 -&gt; 라는 시너지를 가진 놈인 것.............이건 여담인데, 20대에 마법 초월자가 된 총탑주는 마법 재능에 한해서 증오보다 더 뛰어나답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 증오의 빠른 마법 습득 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../일/facts.html">일</a>, <a href="../과로/facts.html">과로</a>, <a href="../업무/facts.html">업무</a>, <a href="../흑마탑/facts.html">흑마탑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589583387" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589583387</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 총탑주가 싫어하는건 뭘까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 일, 과로, 업무, 흑마탑</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 싫어하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아일란 황실 암부/facts.html">아일란 황실 암부</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../업무/facts.html">업무</a>, <a href="../X/facts.html">X</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589919781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589919781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란 황실 암부는 킹정이지
+총탑주가 됐으면서 하루종일 업무에 시달리는 총탑주에게 X를</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>X..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 고충에 대한 공감과 함께 &#x27;X&#x27;를 언급하는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아카데미/facts.html">아카데미</a>, <a href="../마법학부/facts.html">마법학부</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../교수/facts.html">교수</a>, <a href="../신입생/facts.html">신입생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589932146" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589932146</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 무공이나 오러 초월자가 아카데미 마법학부 신입생으로 입학하면 아일란과 총탑주, 교수들은 각각 어떻게 생각할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &quot;호. 대화를 해볼까.&quot;  -&gt; 흥미를 가짐
+&quot;저 녀석의 의중은 뭐지..........? 크아아악! 일이.....늘었어!&quot;  -&gt; 불쌍한 업무 노예
+&quot;선생님, 아,아니 학생.........뭐 워,원하시는 거라도.....?&quot;   -&gt; 히익! 반말한다고 죽이는 거 아니야?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 마법학부 신입생으로 초월자가 입학했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../납치/facts.html">납치</a>, <a href="../연구/facts.html">연구</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589936151" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589936151</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 쵸붕이 종족이 화이트 루츠라면 총탑주는 정중하게 납치해서 정중하게 연구해보려고 할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정중하고 신속하게 1초만에 절하면서 &#x27;뭐든 할 테니까 제발 마법 연구에 도움 좀 주십쇼 형님 제발........&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸붕이의 종족에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../침잠크슈아/facts.html">침잠크슈아</a>, <a href="../마법광/facts.html">마법광</a>, <a href="../캐릭터 관계/facts.html">캐릭터 관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589936151" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589936151</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸붕이가 결계술까지 가지고 있다는걸 알게 된 총탑주 그대로 진짜 똥꼬쇼를 하게 되는데
+
+침잠크슈아도 그러고보면 마법광이려나? 총탑주랑 만났을 때가 궁금해지네</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에 이은 버법의 추가적인 언급.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../9서클/facts.html">9서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589962239" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589962239</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 총탑주 마법 창조 할줄 아나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>할 능력은 있는데, 아직 그럴 역량이 안 됩니다. 이미 있는 9서클부터 제대로 다루려고 하는 중......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 마법 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법/facts.html">마법</a>, <a href="../사대원소/facts.html">사대원소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589962239" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589962239</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 총탑주 9서클 마법 뭐 뭐 할줄 아나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확한 건 아닌데, 사대원소 쪽입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 9서클 마법 숙련 분야에 대한 질문입니다. 9서클 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../신념/facts.html">신념</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../일/facts.html">일</a>, <a href="../애국심/facts.html">애국심</a>, <a href="../마법 연구/facts.html">마법 연구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589962239" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589962239</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 총탑주는 일을 싫어 하는데  왜 제국에서 이렇게 구르며 일하나요? 초월자 정도면 일 하기 싫어 비상 상황에만 불러 해도 될건데 아님 일 줄여달라 해도 될거고 애국심? 마법 연구때문에? 호구라?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인의 신념이 있어서요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 제국 내 역할에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../이성 경험/facts.html">이성 경험</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601339054" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601339054</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 페리랑 총탑주는 이성 경험이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 페리는 있다고 보시면 되는데, 총탑주는 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리와 총탑주의 이성 경험에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../연애/facts.html">연애</a>, <a href="../인기/facts.html">인기</a>, <a href="../졸업/facts.html">졸업</a>, <a href="../친구/facts.html">친구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_601339054" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_601339054</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 총탑주가 연애를 못 한 건 이성에 관심이 없었기 때문인가요? 
+아카데미 시절이나 뭐 그럴 때는 적당히 덜 바쁘고 인기도 많았을 것 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>밤새 공부해서 아카데미아는 2년만에 졸업했기 때문에, 친구조차 한 명 없습니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 연애 경험 부재에 대한 질문입니다. 앞선 질문에서 총탑주의 이성 경험이 없다는 답변을 이어받아 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../능력 감지/facts.html">능력 감지</a>, <a href="../마법/facts.html">마법</a>, <a href="../위장/facts.html">위장</a>, <a href="../학생/facts.html">학생</a>, <a href="../초월자 판별/facts.html">초월자 판별</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602385901" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602385901</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 빌드로 아카데미에서 총탑주 마주치면 총탑주도 초월자니까 상대가 초월했다는 건 알아보겠죠? 뭘로 초월했는지나 몇번 초월했는지도 알아보나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정말 특별한 방법으로 숨기는 게 아니면 무조건 알아볼 수밖에 없긴 합니다.
+
+2. 이건 훨씬 알아보기 어렵긴 한데, 이 또한 숨기지 않는다면 마법 몇번으로 걸리는 부분.
+
+3. 머리 빠르게 굴러갈듯.......솔직히 믿기 어려운 현실이라, 이게 학생인지 아니면 위장한 초월자인지부터 확인하려고 하지 않을까......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미에서 총탑주와 마주쳤을 때 초월자임을 알아볼 수 있는지, 그리고 총탑주의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../2초월/facts.html">2초월</a>, <a href="../진흑막/facts.html">진흑막</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../취조/facts.html">취조</a>, <a href="../억울함/facts.html">억울함</a>, <a href="../좌우 롤링/facts.html">좌우 롤링</a>, <a href="../징징/facts.html">징징</a>, <a href="../경계/facts.html">경계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602399687" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602399687</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 빌드에 찍어둔 허접 단점을 보고 생각났는데
+위에서 말한 2초월이랑 진흑막 찍고 16살에 아카데미 입학했다가 총탑주에게 취조당하는 상황에서
+너무 억울해서 바닥에 누워 좌우 롤링 동작을 하면서 믿어달라고 징징대는 모습을 보이면 불쌍해서라도 믿어줄까요 아니면 계속 경계할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 경계는 하는데, 이건 경계하기 어려운 상황이군요................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2초월과 진흑막 빌드를 찍고 16살에 아카데미에 입학한 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../신재/facts.html">신재</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../방어 마법룬/facts.html">방어 마법룬</a>, <a href="../모방/facts.html">모방</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../야금술/facts.html">야금술</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604788080" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604788080</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 약속의 증표로 세 정령왕을 깃들게 하고 정령술의 자연력을 부여한 상태로 총탑주의 도움을 받아 방어 마법룬을 세긴다음 내구 EX+19이면서 모방으로 드레곤들의 내성을 따라한 가죽으로 야금술 신재가 만든 옷은 창조력으로 따지면 몇 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이게 여러가지 따져봐야 할 조건들은 많은데,
+일단 지속성이 어느 정도인가가 중요하죠.
+깃든 정령왕이 영구적인 것인가? 라든지, 방어 마법룬도 지속력이 어떤지 봐야 합니다.
+그리고 제일 중요한 건 이걸 제대로 살릴 수 있었느냐! 인데, 이건 재능은 충분하니 노력과 실력의 영역이긴 합니다.
+물론 제가 봤을 때 이런 재료를 완벽히 소화하려면 신재 이상이 필요할지도 모릅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 재료를 조합하여 만든 옷의 창조력 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../현경/facts.html">현경</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../마법융합/facts.html">마법융합</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../차원추방/facts.html">차원추방</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../디저트/facts.html">디저트</a>, <a href="../마법/facts.html">마법</a>, <a href="../기술/facts.html">기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608424604" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608424604</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아일란은 현경 초입이에요 현경 끝자락이에요?
+
+총탑주 근원마법 사용 가능한가요?
+
+마법융합으로 근원마법이랑 초월마법을 합쳐서 초월마법의 위력을 극대화시킬 수 있나요?
+
+마라역천공으로 칼이 휘둘러진 궤도에 참격을 잔류시켜서 조금씩 공간을 제압해 상대의 이동경로를 제한시키면서 자신은 그 잔류참격에 영향을 받지 않는게 가능한가요?
+
+차원추방으로 아냐한테 과자나 파르페같은 디저트류를 보낸다면 좋아하면서 먹을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 적어도 끝자락은 아니다.
+
+4. 불가능!
+
+5. 근원 마법은 마법이 아니고, 쵸붕이의 몸도 아니다. 기술이다.
+애초에 합칠 수 있는 게 아니라는 말이다.
+
+6. 좀 더 자세히 설명해봐라!
+
+7. 줄 수만 있다면, 고마워 할 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 경지, 총탑주의 근원마법, 마법융합, 마라역천공, 차원추방에 대한 여러 질문이 섞여 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../정신연결/facts.html">정신연결</a>, <a href="../마나/facts.html">마나</a>, <a href="../마력전달/facts.html">마력전달</a>, <a href="../서클/facts.html">서클</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../시간정지/facts.html">시간정지</a>, <a href="../마력배터리/facts.html">마력배터리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609074270" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609074270</a></div>
+      <div class="meta-line">날짜: 2024년 11월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.마법창조로 동료와 정신연결한뒤 나 자신이 마나배터리 같은게 되는 마법 만들어서 
+내 서클을 매개로 총탑주가 시간정지같은거 난사하게 만들수 있음?
+그냥 마력 전달마법 만드는게 효율적인가..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 씁.......네. 가능은 할듯. 다만 서클 매개는 안 되고 마력 전달만 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법창조와 마력 전달에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../지능/facts.html">지능</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법재능/facts.html">마법재능</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../학문/facts.html">학문</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609201341" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609201341</a></div>
+      <div class="meta-line">날짜: 2024년 11월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 증오랑 총탑주의 마법재능을 생각해봤는데, 증오는 드블+지능A고 총탑주는 학문 신재인데 마법재능은 총탑주가 높다고 하더라구요. 둘다 하루종일 마법연구하는 사람들이니 노력을 제외하면 마법재능에는 드블+지능A보다는 학문신재가 좋다고 보면 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 학문 재능, 지능이 아니라, 마법 그 자체에 대한 재능은 또 따로 있습니다.
+드래곤이 모두 똑똑하고 공부 잘 하는 건 아니지만, 다른 생물과 비교하기 어려울 정도로 마법에 재능이 있는 것처럼 말이죠.
+총탑주도 똑같습니다. 그러니 답변하자면 아닌 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 총탑주의 마법 재능 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../아카데미/facts.html">아카데미</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../이복동생/facts.html">이복동생</a>, <a href="../입학 신청/facts.html">입학 신청</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611151195" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611151195</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>최상위 초월자가 나 아카데미 다녀보고 싶어! 하면서 아카데미 입학신청하면 어떤 반응인가요?
+
+아일란과 페리, 총탑주의 반응이 궁금합니다
+
+만약 메타트론, 드래곤 로드와 아빠가 같은 이복동생일 경우의 메타트론과 드래곤 로드의 반응은 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &#x27;배움에 열의가 있다! 이것은 좋은 인재. 당장 영입각을 봐야 하는&#x27;
+&#x27;이 자식 진짜 의도가 뭐지?&#x27;
+&#x27;아끼야아아아아아아악!!!! 일이 세 배로 늘었잖아!!!!!!!!!!!!&#x27;
+
+2. 사실 그쪽 이복동생이 기본 디폴트예요. 한숨을 푹 쉬고 열심히 챙겨주려고 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자의 아카데미 입학 신청에 대한 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613907902" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613907902</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14. 행운EX 작가의 행운을 알게된 최상위 초월자들의 반응은 어떤가요? 덤으로 페리, 총탑주도</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14. 말이 되냐??? 같은 반응일 수밖에 없죠!
+아, 도로시 제외. 얘는 진지하게 고개를 끄덕일듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운EX 작가의 행운에 대한 초월자들의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../싱클리/facts.html">싱클리</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../초월자 인연/facts.html">초월자 인연</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615276556" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615276556</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5) 초월자가 된 싱클이는 누구랑 가장 친해질 수 있을까요? 초월자 인연으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 본인은 총탑주라고 생각하고 있다! 현재 연은 전혀 없지만!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자가 된 싱클이의 인연에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../성확 조작/facts.html">성확 조작</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../빨간책/facts.html">빨간책</a>, <a href="../럭키스케베/facts.html">럭키스케베</a>, <a href="../로리 작가/facts.html">로리 작가</a>, <a href="../제국 초월자/facts.html">제국 초월자</a>, <a href="../성희롱/facts.html">성희롱</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../소아 성범죄/facts.html">소아 성범죄</a>, <a href="../처벌/facts.html">처벌</a>, <a href="../누명/facts.html">누명</a>, <a href="../페도/facts.html">페도</a>, <a href="../범죄/facts.html">범죄</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615846646" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615846646</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 빨간책, 럭키스케베, 성확 조작, 행운 등으로 매력 S의 로리 작가를 제국 초월자들이 성희롱(럭키스케베) 하게 만듬 신고 되나요?
+다들 적어도 민첩A 일건데 실수라기엔 1번만 이여도 일생의 한번 있을 일인데 2~3번 된다면 정왕상 거의 100% 일부로 잖아요?
+1-1. 만약 되면 처벌 받나요?
+1-2. 아동 성희롱(누명) 당한 아일란, 총탑주 반응은 어떨까요? 주위 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어.................아무래도 그건 확실히 소아 성범죄가 맞긴 하죠............
+
+1-1. 흠.................................받아야 할지 안 받아야 할지...............사실 초월자가 대놓고 사람 죽여도 일반적인 공권력 입장에선 제지할 방법이 없음.................근데 소아 성범죄가 나온다? 차라리 살인이면 살인인데.............
+
+.......페도잔아...!
+
+1-2. 씁.................이건 정말로 있을 수 없는 일이 있게 되는 것이긴 하죠........그러니까 본인들 입장에서는 말입니다!
+억울해서 죽으려고 하지 않을까.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빨간책, 럭키스케베, 성확 조작, 행운 등을 이용한 로리 작가 성희롱 사건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../2번/facts.html">2번</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../여론/facts.html">여론</a>, <a href="../나락/facts.html">나락</a>, <a href="../페도라/facts.html">페도라</a>, <a href="../20대/facts.html">20대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615846646" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615846646</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 2번 총탑주면 그냥 바로 여론 나락가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건...........넘모 불쌍하잔아...20대 페도라니........나락은 아닌데 논란은 생길듯.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2번 질문(아일란의 아동 성희롱 누명)에서 언급된 총탑주가 여론에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../텔포 스크롤/facts.html">텔포 스크롤</a>, <a href="../아카데미/facts.html">아카데미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615904923" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615904923</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>간만에 질문임당, 총탑주한테 결계술을 대가로 받을 수 있는 것 중 아카데미로 즉시 이동하는 텔포 스크롤도 가능한가여?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵지 않은 부탁입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 결계술을 대가로 요청할 수 있는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../학장/facts.html">학장</a>, <a href="../유능함/facts.html">유능함</a>, <a href="../야근/facts.html">야근</a>, <a href="../일에 치여 사는/facts.html">일에 치여 사는</a>, <a href="../절규/facts.html">절규</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615957104" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615957104</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 어쩌다가 총탑주랑 아카데미 학장을 겸하게 된 건가요? 여태 답변들 보면 되게 일에 치여 살면서 절규하는 이미지라 아일란이랑 달리 바쁜 삶에 만족하는 거 같진 않은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>유능하기 때문입니다.
+
+쵸붕이가 황제라고 생각해봐라! 미래의 국가를 지탱할 유능한 인재들을 육성하는 아주 중대한 일에 있어서,
+매우 유능하고 이 일에 제격인 사람이 있다면.........심지어 대놓고 시켜도 되는 사람이라면...........이걸 일 안 시켜?
+바로 야근 12913409857배 가야죠</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../업무/facts.html">업무</a>, <a href="../스카웃 제의/facts.html">스카웃 제의</a>, <a href="../아일란 승화제/facts.html">아일란 승화제</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../충신/facts.html">충신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615957104" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615957104</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>즉 제국에선 초월자라도 자기가 원한다고 업무에서 벗어날 수 없고 시키면 시키는 대로 굴러야 한다...
+아일란 승화제 먹인 후 스카웃 제의 받아도 거절해야겠군...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 의미보단..........총탑주가 충신이기 때문.................이런 쪽으로는 모범생이라 말을 잘 들어.......
+사실 초월자쯤 된다면 막 나가도 선 넘는 거 아니면 뭐라 못 하는 게 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 업무 부담과 권한에 대한 이전 대화에 이은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../의지/facts.html">의지</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../소시민/facts.html">소시민</a>, <a href="../왜곡/facts.html">왜곡</a>, <a href="../음해/facts.html">음해</a>, <a href="../이상/facts.html">이상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615957104" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615957104</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아하. 총탑주가 분위기와 압박에 잘 휩쓸리는 소시민이라서 그렇군요(왜곡)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>(음해)
+
+정확히는 나름의 뜻이 있는 사람인데, 본인의 이상과 의지에 이게 포함되서 그러는 것.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 소시민적인 성격 때문이라고 오해한 것에 대한 *censoredUsername*의 반박입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../아티팩트/facts.html">아티팩트</a>, <a href="../공간 이동/facts.html">공간 이동</a>, <a href="../함정/facts.html">함정</a>, <a href="../공간 저항/facts.html">공간 저항</a>, <a href="../제국/facts.html">제국</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616483590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616483590</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. 그렇다면 제국이랑 총탑주한테 부탁해서 공간이동계열 함정 방지 공간저항 아티팩트같은걸 만들어달라 부탁하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-2. 흠........방해 아티팩트는 되는데, &#x27;방지&#x27; &#x27;완전 저항&#x27;은 못 할 겁니다. 얘가 걍 다 뚫을 수도 있어서.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간이동 함정을 방지하는 아티팩트 제작 가능 여부에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../차원추방/facts.html">차원추방</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623636941" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623636941</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 차원 추방으로 아냐가 있는 허수공간에 계속 선물 보내다 보면 아냐가 하나쯤 주워갈 수도 있다 들었는데, 총탑주한테 주기적으로 찾아와서 차원추방 써달라 했을 때 총탑주의 반응!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 귀찮아 하겠죠. 전후 사정을 모른다면 마법사로써 한치의 이성도 없는 행동으로 보일 테니.......
+근데 이 양반은 맨날 굴려지는 게 재밌으니 그냥 겁나 굴리죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 캐릭터의 행동에 대한 다른 캐릭터의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../마력 단련/facts.html">마력 단련</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../단련 방식/facts.html">단련 방식</a>, <a href="../서클/facts.html">서클</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624761956" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624761956</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 어떤 식으로 단련함? 무한실전?
+
+증오는 마력 단련 어떤 식으로 함? 증오나 총탑주는 단련 방식에서 차이남? 아니면 보편적인 단련 방식이 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정답입니다. 딱히 단련의 의도까진 아니지만 이미 계속 하고 계시죠.......
+
+2. 마법은 학문이라, 마법을 익히고, 체화하고, 완벽히 습득하는 과정에서도 마력이 단련됩니다.
+마나의 근원지인 서클을 갈고 닦는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 단련 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../마법 시전 능력/facts.html">마법 시전 능력</a>, <a href="../능력 단계/facts.html">능력 단계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626336827" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626336827</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 총탑주 캐스팅속도는 어느정도로 빠른가요? 마법시전능력에 있는 총 3단계 구성의 선택지 중 몇단계쯤?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 음......아직은 비밀!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 캐스팅 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../문 라이트 아카데미아/facts.html">문 라이트 아카데미아</a>, <a href="../내기/facts.html">내기</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../힘 숨기기/facts.html">힘 숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626530755" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626530755</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.환생으로 15세에 초월자가 된 작가가 친구들과 &#x27;지는 사람이 사족보행하기&#x27;를 걸고 &#x27;문 라이트 아카데미아 입학 성공 여부&#x27;로 내기를 했습니다. 작가는 내기에서 이기기 위해 힘을 숨긴 채 아카데미에 입학하려 합니다. 이때 총탑주와 아일란의 반응을 구하시오.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 대답하지 않아도 그려질 것 같으니 패스.......그나저나 친구들은 바보군아......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 상황에 대한 캐릭터 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../페리/facts.html">페리</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../인테리어/facts.html">인테리어</a>, <a href="../집/facts.html">집</a>, <a href="../저택/facts.html">저택</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626650332" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626650332</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란, 증오, 메타트론, 총탑주, 페리, 프나라의 집 인테리어는 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건........예상 못 한 질문인데.......흠.
+
+아일란: 집이 없음, 개인 저택이 있긴 하지만 집이라고 생각을 안 함. 집에 있는 건 침대밖에 없음. 노숙을 좋아함.
+
+증오: 초호화 저택층이 있음. 금색-검은색 인테리어 원툴에, 대리석 좋아함.
+
+메타트론: 원룸임. 침대, 책장, 의자, 책상밖에 안 들어감.........
+
+총탑주: 집이 있는데 집에 못 들어감........그래도 가장 일반적인 형태의 집에 살고 있음.
+
+페리: 아~주 깔끔한 집. 모던한 인테리어. 그리고 책장에 책을 순서대로 뽑으면 비밀 공간이 열림.
+
+프나라: 세계수 뿌리 안에 살고 있음. 히히 세계수 좋아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 등장인물들의 집 인테리어에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../수호/facts.html">수호</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../골드드블/facts.html">골드드블</a>, <a href="../종족/facts.html">종족</a>, <a href="../성법/facts.html">성법</a>, <a href="../마법/facts.html">마법</a>, <a href="../2초월/facts.html">2초월</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../정신방벽/facts.html">정신방벽</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../초월 조건/facts.html">초월 조건</a>, <a href="../특전/facts.html">특전</a>, <a href="../조율계/facts.html">조율계</a>, <a href="../치유술-광휘/facts.html">치유술-광휘</a>, <a href="../자가치유/facts.html">자가치유</a>, <a href="../신성의 화살/facts.html">신성의 화살</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../다중초월/facts.html">다중초월</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_627050809" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_627050809</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 아래 빌드면 대충 중위 초월자쯤의 전투력을 낼 수 있을까요?
+종족은 골드드블. 성법과 마법으로 2초월인데 신성마법과 체내신전을 찍었습니다.
+능력치는 민첩, 내구, 마력을 EX 찍고 정신은 A에다 정신방벽 더한 빌드입니다. 지능은 S입니다.
+
+마법은 빛마법-환상실체화 빌드고 마법사용능력은 캐스팅 속도 만렙이랑 필요한 것만 찍었습니다.
+익힌 성법은 초월 조건 아슬아슬하게 맞출 정도(보다 약간 더?)로 익혔고 신성 마법 외에는 주로 특전이랑 조율계 위주로 익혔습니다. 
+다만 치유술-광휘랑 자가치유는 익혔고, 신성의 화살로 평타 날리거나 수호로 약간의 방어는 가능할듯.
+
+초월의 영역 탭에서 고르는 스킬은 현인신만 고르고 다른건 창조력 부족해서 못고름...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.............일단 겉으로만 보면 이미 총탑주보다 강할 수밖에 없죠. 다중초월인걸요.
+
+그치만 공격 수단이 초월자 레벨에선 전무한 게 조금 흠이군요........
+마법 실력도 비슷하거나 더 뛰어나려나?
+
+어쨌든 저도 실제로 이렇다!라고 딱 말할 수는 없습니다만, 일단 수치상으로는 더 나을 겁니다.
+아, 마력이나 그런 건 EX++++~정도는 되겠죠? 
+제가 보는 건 선택지의 유무일뿐이고, 쵸붕이가 생각하는 그려진 빌드의 연계까진 헤아릴 수 없으니 일단 제 평가보단 더 강하지 않을까 싶네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 골드드블 종족, 2초월 성법/마법 빌드의 전투력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../대마법사/facts.html">대마법사</a>, <a href="../마도/facts.html">마도</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627108505" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627108505</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 총탑주는 마도의 의지나 마법 융화에 도달한 수준의 대마법사인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 대마법사는 맞는데, 마도의 의지는 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 능력 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../행복/facts.html">행복</a>, <a href="../증오/facts.html">증오</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../제국/facts.html">제국</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../연구/facts.html">연구</a>, <a href="../유산/facts.html">유산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628909595" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628909595</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 선악대전 끝나고 증오의 연구기록들과 유산들을 제국이 얻으면 총탑주가 아주 행복해하나요?
+
+아니면 기껏 얻어도 연구할 시간이 없어서 울부짖나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음........마법사로써는 좋아하는데, 한 명의 사람으로써는 일거리가 어마어마하게 늘어나기 때문에 울면서 웃습니다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전 이후 제국이 증오의 연구 기록과 유산을 얻었을 때 총탑주의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../성향/facts.html">성향</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628909595" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628909595</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 제국에 소속된 초월자 작가가 맹하고 호구에 극선성향이면 총탑주처럼 굴려질 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 저렇게 굴려지기가 쉽지는 않습니다.......그치만 일단 가능하긴 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 소속 초월자 작가의 성향과 총탑주처럼 굴려질 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../초월계통/facts.html">초월계통</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법 캐스팅 수식/facts.html">마법 캐스팅 수식</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631541795" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631541795</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혈마법 초월계통은 총탑주도 모른다는데
+
+총탑주가 모르는 마법의 캐스팅 수식을 설정집으로 찾아서 적어주면 좋아하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......아뇨. 웬만하면 그런 일은 없습니다. 이미 자신에게 맞고, 현재 익히고 있는 초월 마법이 상당히 있는데다가, 혈마법에는 조예가 없기 때문........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법과 총탑주의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../이중신분/facts.html">이중신분</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../나이/facts.html">나이</a>, <a href="../강함/facts.html">강함</a>, <a href="../중위 초월자/facts.html">중위 초월자</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=14#c_631673964" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=14#c_631673964</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 20살 초월이고, 현재 중위 초월자라던데, 지금은 몇살인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 확답한 적은 없다 쵸붕!
+20살 초월은 몰라도 어느 정도로 강한지에 대한 질문에서 중위 초월자라 한 적은 없는걸........그리고 나이는 비밀.
+
++) 굳이 그러지 않아도 이중신분처럼 쵸붕이와 소통할 수 있는 능력이 있으니 딱히 그럴 것 같지는 않네요.
+먼저 간파당한다면 모를까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 나이와 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../조기입학/facts.html">조기입학</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../531기/facts.html">531기</a>, <a href="../환생/facts.html">환생</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633474480" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633474480</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 문득 생각난건데 환생 선택한 후 한 13살~14살쯤에 준초월 찍어서 준초월 스펙으로 아카데미에 조기입학한 뒤에 15세에 아카데미 내에서 초월하면 총탑주는 어떻게 반응하나요?
+(이경우 531기 입학이 아니라서 미션은 못 깨겠지만)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 좋.....았.........쓰............?
+아니 어케 함???????????</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 시나리오에서의 총탑주의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../제국 황제/facts.html">제국 황제</a>, <a href="../세종대왕/facts.html">세종대왕</a>, <a href="../인재 갈구/facts.html">인재 갈구</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../20세 마법 초월자/facts.html">20세 마법 초월자</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../충무공/facts.html">충무공</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633643990" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633643990</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 제국 황제가 세종대왕느낌이라는 거는 통치 성향이나 인재 갈구는거(총탑주라던가 20세 마법 초월자라던가)도 세종과 비슷하다는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아니 그런 말 한 적 없음........아일란의 인식이 세종대왕+충무공 같은 느낌이라고 한 적 있는 것 같긴 한데..........
+킹치만 보니까 비슷하긴 하네..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 황제의 성향과 세종대왕과의 유사성에 대한 질문입니다. 앞선 대화에서 황제에 대한 *censoredUsername*의 언급이 있었던 것으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../신재/facts.html">신재</a>, <a href="../천재/facts.html">천재</a>, <a href="../능력/facts.html">능력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../학문/facts.html">학문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634312615" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634312615</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 증오는 학문 신재인가요 천재인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>총탑주보단 못 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 학문 재능 수준에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../초슈퍼천재/facts.html">초슈퍼천재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634312615" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634312615</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 초슈퍼천재였구나!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>총탑주는 초슈퍼천재였구나!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 재능 수준에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../마법/facts.html">마법</a>, <a href="../재능/facts.html">재능</a>, <a href="../천부적인 재능/facts.html">천부적인 재능</a>, <a href="../체질/facts.html">체질</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634326025" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634326025</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비현현 선택지 중에 총탑주만큼 마법을 잘 배우기 위해 필요한 최소조건은 뭐가 있을까요?
+저번에 마도의 의지가 도움이 된다고 듣긴 했는데 그것만으론 힘들 거 같고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법에 대한 천부적인 재능과 체질. 그리고 알아서 시련이 찾아오는 운명적인 재능?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 선택지에 대한 질문입니다. 총탑주만큼 마법을 잘 배우기 위한 최소 조건을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../결계술/facts.html">결계술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634942121" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634942121</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 언제 어디서든 즉시 아카데미로 이동가능한 스크롤 정도는 만들 수 있겠죠? 그리고 결계술 가르쳐 준다고 하면 고 정도는 만들어 주겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../마법/facts.html">마법</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../일거리/facts.html">일거리</a>, <a href="../취미/facts.html">취미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_635229323" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_635229323</a></div>
+      <div class="meta-line">날짜: 2025년 01월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런 마법들 총탑주한테 가져가서 고쳐달라 하면, 마법사로서는 흥미로운데 인간으로서는 일거리 늘어나서 희비가 교차함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 이건 공무....그러니까 누가 시키는 일은 아니라서 그냥 시간 날 때 취미로 할 거란 말이죠?
+그래서 그냥 좋아할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 실전된 마법을 총탑주에게 가져가서 고쳐달라고 요청했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../학문/facts.html">학문</a>, <a href="../학문 신재/facts.html">학문 신재</a>, <a href="../재능/facts.html">재능</a>, <a href="../마법/facts.html">마법</a>, <a href="../계통/facts.html">계통</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../재능 탭/facts.html">재능 탭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638804041" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638804041</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 소양이 없다는건, 각 마법은 서로 다른 계통의 학문이라고 했었는데, 증오나 총탑주가 모든 학문에 재능이 있는게 아니라 특정 학문에만 재능이 있다, 라고 보면 되는건가요?
+
+재능탭의 학문신재는 모든 학문 전체에 재능을 주는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아. 그 시각에서 보면 맞긴 합니다.
+학문 신재는 다 적용이고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 계통별 재능과 학문 신재의 효과에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../흑마탑 부탑주/facts.html">흑마탑 부탑주</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638808824" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638808824</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가 없이 선악대전이 일어난다면
+
+아일란 - 증오
+
+페리 - 흑마탑 부탑주
+
+총탑주 - 증오 친구
+
+대충 이렇게 매치업이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 그렇게 딱딱 맞아떨어질 것 같지는 않네요. 정정당당한 1대1이 아닌 전쟁이다 보니........다만 첫 번째 매치업은 확실합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전 매치업에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법의 재능/facts.html">마법의 재능</a>, <a href="../학문/facts.html">학문</a>, <a href="../학문 신재/facts.html">학문 신재</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649702037" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649702037</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법의 재능이라는건, 특정 학문에 대한 재능인건가요? 물리학 천재 교수가 천문학의 천재까지는 아닌것처럼?
+
+그러면 재능탭에서 고른 학문 신재는, 총탑주나 증오가 특정 학문에 대해 신재/천재인 것과 달리 모든 학문에 재능을 가지는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법의 재능이 뭘 지칭하느냐에 따라 다른데, 마법 선택지를 골랐을 때 얻는 건 해당 계파에 대한 재능과, 그보다 미량의 마법이라는 이능 자체에 대한 재능입니다. 
+
+학문 신재는 현재로써는 학문에 대한 재능이 맞습니다. 근데 총탑주의 경우는 그냥 학문에 대한 재능이 그 정도는 될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 재능과 학문 신재의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../극양지체/facts.html">극양지체</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../학문신재/facts.html">학문신재</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../마법 초월자/facts.html">마법 초월자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../증오급/facts.html">증오급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650568920" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650568920</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 세라프, 신성마법 9서클, 극양지체, 학문신재면 총탑주나 증오급은 당연히 아니여도 평균적인 마법 초월자급 정도의 재능은 가질 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 애초에 초월자 사이에서 평균 내는 건 의미가 없어오 쵸붕쿤.....이미 천외천인걸.........그리고 이미 9서클이면 그냥 훌륭한 마법 초월자잔아...증오는 몰라도 총탑주랑 조건은 비슷하거나, 더 유리할 것 같은데........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프의 능력치와 마법 초월자급 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../정상화/facts.html">정상화</a>, <a href="../인물/facts.html">인물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655472628" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655472628</a></div>
+      <div class="meta-line">날짜: 2025년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 흰도나 에이도스말고
+
+두번째 기회를 줬을때
+
+이데아 정상?화 하는 다른 인물 있음???</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......총탑주가 회귀한다면 재밌지 않을까 싶음......전생에 과로로 죽은 내가 이번 생엔 회귀자???</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회와 이데아 정상화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-62">
+    <div class="pair-header">
+      <span class="pair-num">QnA 62</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../티배깅/facts.html">티배깅</a>, <a href="../황금기 지식/facts.html">황금기 지식</a>, <a href="../악우/facts.html">악우</a>, <a href="../놀림/facts.html">놀림</a>, <a href="../스트레스/facts.html">스트레스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655472628" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655472628</a></div>
+      <div class="meta-line">날짜: 2025년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 총탑주에게 티배깅이 하고싶군하...
+
+유적에서 찾아낸 황금기 지식 던져주고
+
+&#x27;느집엔 이런거없제? 시간나면 연구해봐라
+
+시간이 나면 말이야 깔깔깔&#x27;
+
+라면서 매일같이 놀려대는 악우가 보고싶군하...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>과로하는데 스트레스까지 사은품으로 주잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주를 놀리는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-63">
+    <div class="pair-header">
+      <span class="pair-num">QnA 63</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../비현계/facts.html">비현계</a>, <a href="../특전/facts.html">특전</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656634353" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656634353</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 비현계 특전 중에서 마법 재능을 고르고 이걸 신재로 강화하면 비현현으로 치면 어느정도 재능인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 흠. 글쎄요. 그건 정하지 않았는데.......그래도 신재라면 엄청난 수준은 되겠죠. 어쩌면 증오나 총탑주에 비견될 수 있을지도? 어쩌면이긴 하지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현계 특전과 신재 강화를 통한 마법 재능의 수준에 대한 질문입니다. 증오와 총탑주가 비교 기준입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-64">
+    <div class="pair-header">
+      <span class="pair-num">QnA 64</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657652687" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657652687</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오 vs 총탑주, 누가 더 바쁨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 비슷하려나.........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 총탑주의 바쁨 정도를 비교하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-65">
+    <div class="pair-header">
+      <span class="pair-num">QnA 65</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../단말/facts.html">단말</a>, <a href="../프/facts.html">프</a>, <a href="../아/facts.html">아</a>, <a href="../동생/facts.html">동생</a>, <a href="../페리/facts.html">페리</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../초월마수/facts.html">초월마수</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657913717" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657913717</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단말기로도 힘 쓸 수 있을 텐데 프vs아, 동생 vs 페리 하고 세계수 단말+초월마수 군단 vs 총탑주... 우리 총탑주가 불쌍해져!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 단말 대수림 밖으로 못나가지 않나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 단말의 활동 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-66">
+    <div class="pair-header">
+      <span class="pair-num">QnA 66</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../재능/facts.html">재능</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657988398" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657988398</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마법 한 계열을 다 찍으면 그 계열에 한해서 어느정도의 재능이 생기나요?클라우디아급? 증오급?총탑주급?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 흠. 글쎄요. 그건 어려운 질문이군요. 다만 한 계열을 다 선택한다고 해당 계열에 있어서 세기의 신재 수준이 되는 건 좀 모자랄 것 같네요. 그거 하나로는 놉.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 계열 숙련도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-67">
+    <div class="pair-header">
+      <span class="pair-num">QnA 67</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../포텐/facts.html">포텐</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../종특/facts.html">종특</a>, <a href="../패리/facts.html">패리</a>, <a href="../재능/facts.html">재능</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../이야기/facts.html">이야기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_659000791" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_659000791</a></div>
+      <div class="meta-line">날짜: 2025년 02월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.현재 초월자들의 포탠이 어느정도 되는지 궁금합니다 특히 아래쪽 친구들 총탑주 같은 경우는 마법재능만 따지면 증오 윗줄이라 했는데 400년쯤 더살면 증오정도 수준이 될까요? 아님 종특의 한계상 힘들까요 그리고 패리도 상위까진 갈만 할까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 그 부분은 알 수 없다,가 정확한 답일 겁니다. 선천적인 재능, 잠재력보다 더 중요한 것은 이야기이니 말이죠. 쉽게 말해서 400년 동안 어떤 일이 있느냐에 따라 천차만별이 될 수 있다는 뜻입니다. 쵸붕이의 이야기에 따라 다를 거예요. 사실 확정이라는 건 QnA에선 말해선 안 되는 개념이다 보니 뭐.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 잠재력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-68">
+    <div class="pair-header">
+      <span class="pair-num">QnA 68</span>
+      <div class="tags">태그: <a href="../매스 텔레포트/facts.html">매스 텔레포트</a>, <a href="../포탈/facts.html">포탈</a>, <a href="../마력/facts.html">마력</a>, <a href="../불사/facts.html">불사</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../태양/facts.html">태양</a>, <a href="../마력 포션/facts.html">마력 포션</a>, <a href="../이데아 마력장/facts.html">이데아 마력장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_659064896" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_659064896</a></div>
+      <div class="meta-line">날짜: 2025년 02월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 매스 텔레포트나 포탈 순간이동 가능한 최대 거리가 얼마나 됨?
+대기권 밖이라 이데아 마력장에 방해 안받는다 가정하면
+
+만약 1억km 이하면 과로로 아디마님 보러 가기 직전인 총탑주 납치해다 마력 포션 꽂아가면서 태양 근처까지 갈때까지 24시간 텔레포트 갈기게 시켜버려요?
+아니면 로프트님한테 사바사바해서 월드맵이나 개념적 불사 얻어서 자살하고 리스폰하고 반복하던지 해야
+
+제한 없으면 대충 아일란 속도가 초속 10km라니까 아일란 타고 172일만 가면 태양 근처에 포탈 열기 가능할텐데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱히 제한을 두지는 않았지만, 아무리 그래도 그 정도는 안 된다고 보는 게 맞죠. 행성 단위를 벗어나는 순간부터 그냥 실력이 안 되서 불가능할 가능성이.........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-69">
+    <div class="pair-header">
+      <span class="pair-num">QnA 69</span>
+      <div class="tags">태그: <a href="../대중의 시선/facts.html">대중의 시선</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659717422" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659717422</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대중의 시선, 아일란, 페리, 프루에늄, 총탑주 순서로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대중의 시선이야 사실.......미친놈이네~가 맞죠. 물론 초월자일 확률이 99%인 작가라서 나름 납득할 테고..........
+
+사실 대부분 비슷하게 보지 않을까요...........? 그나마 총탑주는 순수하게 착한 사람이구나!해줄 것 같군요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 열화황금사과의 가치와 작가의 소비 행태에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-70">
+    <div class="pair-header">
+      <span class="pair-num">QnA 70</span>
+      <div class="tags">태그: <a href="../호구/facts.html">호구</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../미친놈/facts.html">미친놈</a>, <a href="../착함/facts.html">착함</a>, <a href="../곱게 미친/facts.html">곱게 미친</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659717422" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659717422</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런 보물을 공짜로 뿌리고 다니는 호구와, 초월자면서 일에 갈려나가는 호구는 조합이 좋군요!
+
+미친놈이면 어떤가
+
+착하면 좋은거지
+
+이정도면 곱게 미친거잖아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>총탑주는 아직도 불쌍하잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 작가의 소비 행태에 대한 언급에 이어진 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-71">
+    <div class="pair-header">
+      <span class="pair-num">QnA 71</span>
+      <div class="tags">태그: <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../극양지체/facts.html">극양지체</a>, <a href="../증오/facts.html">증오</a>, <a href="../마법의 재능/facts.html">마법의 재능</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../주력 마법/facts.html">주력 마법</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../클라우디아/facts.html">클라우디아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659760282" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659760282</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법의 재능이란게 지능이나 학문재능 말고도 얼마나 빠르게 마법을 완벽히 체화해서 새로운 마법을 주력 마법과 동급의 위력으로 쓰는가도 재능이랬는데
+
+골드 드래곤 + 극양지체 + 신성마법이면, 이 새로 익힌 마법을 주력마법급 위력으로 마스터하는 것에 관한 재능이 총탑주, 클라우디아, 증오급 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....글쎄요. 그건 애매한 영역이긴 하지만, 그것만으로는 모자를듯 싶은데.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 재능과 골드 드래곤, 극양지체, 신성마법 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-72">
+    <div class="pair-header">
+      <span class="pair-num">QnA 72</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../마법 초월자/facts.html">마법 초월자</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../탑티어/facts.html">탑티어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659760282" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659760282</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그래도 이정도면 증오/총탑주/클라우디아같은 탑티어는 아니여도 마법 초월자 평균정도는 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....글쎄요. 그건 애매한 영역이긴 하지만, 그것만으로는 모자를듯 싶은데.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 마법 초월자 평균 정도의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-73">
+    <div class="pair-header">
+      <span class="pair-num">QnA 73</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력진/facts.html">마력진</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../대마법사/facts.html">대마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660560962" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660560962</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 차원 추방을 금역 전체를 대상으로 해서 날려버리는 건 어렵나요?
+주변에 차원 추방 마력진을 여러개 깔아두고 마력을 잔뜩 모아둔 다음에 총탑주와 함께 동반으로 사용해서!
+씁 근데 대상이 너무 큰가..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 가능한 대마법사면 그냥 1대5로 다 이길 수 있을 것...............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 차원 추방 마법의 범위와 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-74">
+    <div class="pair-header">
+      <span class="pair-num">QnA 74</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../증오/facts.html">증오</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../로드/facts.html">로드</a>, <a href="../메타트론/facts.html">메타트론</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666026680" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666026680</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 루시퍼 쵸붕이는 아일란/증오/총탑주/로드에게 어느정도로 관심을 끌까? 세계수나 프나라는 관심 없을 것 같고 메타트론은 연민이었던 것 같고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직 답변이 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼 쵸붕이에 대한 질문입니다. 여러 캐릭터 이름이 언급되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-75">
+    <div class="pair-header">
+      <span class="pair-num">QnA 75</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../백호/facts.html">백호</a>, <a href="../심검/facts.html">심검</a>, <a href="../태극지체/facts.html">태극지체</a>, <a href="../무공/facts.html">무공</a>, <a href="../재능/facts.html">재능</a>, <a href="../무림맹주/facts.html">무림맹주</a>, <a href="../천마/facts.html">천마</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../개파/facts.html">개파</a>, <a href="../무공 초월의 영역/facts.html">무공 초월의 영역</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../현경/facts.html">현경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_775117841" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_775117841</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무공도 선택지들 많이 고를 수록 재능이 상승할텐데
+
+깨달음 53개, 현경, 심검까지 무공능력 전부 선택, 특전 태극지체 계열 제외 전부 선택, 25p짜리 신공 2개, 15p짜리 하나, 종족 백호, 개파 선택, 무공 초월의 영역 3개 전부 선택
+
+이정도로 골랐을 때, 무림맹주/천마/총탑주/루시퍼 넷의 재능과 비교했을 때 어느 정도의 재능을 가질 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이능이 달라서 재능 비교는 일단 어려운 거시다......다른 건 모르겠고, 천마랑 비슷하거나 더 높을 수 있읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 무공 선택에 따른 재능 상승과 다른 캐릭터들의 재능과의 비교에 대한 질문입니다. 구체적인 선택 내역이 제시되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-76">
+    <div class="pair-header">
+      <span class="pair-num">QnA 76</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../학문 신재/facts.html">학문 신재</a>, <a href="../제자/facts.html">제자</a>, <a href="../자문/facts.html">자문</a>, <a href="../검술/facts.html">검술</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782503316" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782503316</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이나 총탑주는 각각 전투/학문 신재라는 것만으로도 관심을 보일까요 ? 전자는 제자로 삼는다거나 후자는 이론적만으로도 자문을 구한다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자는 검술이 중요하고, 후자는 자문을 구할 일은 없습니다. 제자는 가능해도....왜냐면 자기가 더 뛰어나기 때문</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 총탑주에 대한 관심 여부를 묻는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-77">
+    <div class="pair-header">
+      <span class="pair-num">QnA 77</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782503316" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782503316</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주 진짜 씹간지네... 일감 더 줘야겠따</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에 대한 감탄과 추가적인 일감 부여에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-78">
+    <div class="pair-header">
+      <span class="pair-num">QnA 78</span>
+      <div class="tags">태그: <a href="../수정됨 제국/facts.html">수정됨 제국</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../전력/facts.html">전력</a>, <a href="../마법 경지/facts.html">마법 경지</a>, <a href="../국가 정책/facts.html">국가 정책</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785334523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785334523</a></div>
+      <div class="meta-line">날짜: 2025년 10월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 제국은 선악대전이 확정되면 중요 전력인 총탑주를 빠르게 성장시키기 위해 총탑주를 아카데미 교장이랑 여러 잡일 담당에서 빼고 수련시키나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>얘가 일에서 빠지면 국가 정책이 흔들립니다. 전력상으로도 중요한 역할이라 이미 100% 굴려지고 있다는 거심......그리고 얘는 일을 하면서도 마법 경지가 오릅니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국과 선악대전, 총탑주의 역할에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-79">
+    <div class="pair-header">
+      <span class="pair-num">QnA 79</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 경지/facts.html">마법 경지</a>, <a href="../이데아 마법/facts.html">이데아 마법</a>, <a href="../무술/facts.html">무술</a>, <a href="../무투 마법/facts.html">무투 마법</a>, <a href="../정령 마법/facts.html">정령 마법</a>, <a href="../심상 마법/facts.html">심상 마법</a>, <a href="../마법 학파/facts.html">마법 학파</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../제국/facts.html">제국</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785334523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785334523</a></div>
+      <div class="meta-line">날짜: 2025년 10월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아니 한명 빠진다고 국가 정책이 흔들리는 거면...
+총탑주는 운영 신재라도 되는것..?
+
+그나저나 어떻게 일을 하면서 마법 경지를 올리는..?
+이것이 이데아 마법 재능 원탑??
+
+이정도면 무술을 가르치면 그 지식으로 무투 마법 같은거 만들고 정령술 지식을 가르치면 정령 마법 만들고 무공 가르치면 심상 마법 같은걸 만들겠어... 
+
+새로운 마법 학파를 만드는건 어렵다지만 왠지 총탑주면 다른 이능의 원리만 쏙 빼서 마법으로 만들 수 있을 것 같군아..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자니까 당연히 제국의 기둥으로써 중책을 싹 다 맡고 있는 셈이죠.
+
+총탑주는 소설 주인공 같은 놈이라 성장이 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 역할과 능력, 그리고 마법 개발 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-80">
+    <div class="pair-header">
+      <span class="pair-num">QnA 80</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../주인공/facts.html">주인공</a>, <a href="../고난/facts.html">고난</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../서류 작업/facts.html">서류 작업</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785334523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785334523</a></div>
+      <div class="meta-line">날짜: 2025년 10월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하 그러니 총탑주는 주인공같은 놈이니 주인공 선택지급 고난을 잔뜩 멕이면 운명급 찍는다는거죠?
+기다려라 총탑주!!! 서류 작업을 100배로 만들어주마!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250121sac/099e44aec51bf07252e6d489af2321b46f79b1d1127f3b39a280c9d19b91dad3.png?expires=1777597200&amp;key=WwVImDVx3lPzE2aj1pyJ0w</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 고난을 주어 성장시키는 것에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-81">
+    <div class="pair-header">
+      <span class="pair-num">QnA 81</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../TS물약/facts.html">TS물약</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../고난/facts.html">고난</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_785334523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_785334523</a></div>
+      <div class="meta-line">날짜: 2025년 10월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불가능하다는 대답이 아니니 아무튼 내 이데아에서는 가능하다 받아드리겠습니다. 
+환생하자마자 5살 총탑주한테 ts물약 멕이고 온갖 고난을 쥐어주겠으!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 고난을 주는 것에 대한 *censoredUsername*의 추가적인 발언입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-82">
+    <div class="pair-header">
+      <span class="pair-num">QnA 82</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../검은상아/facts.html">검은상아</a>, <a href="../소실된 결계술/facts.html">소실된 결계술</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../정보 수집/facts.html">정보 수집</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801614235" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801614235</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 설정집과 검은상아, 소실된 결계술을 총탑주에게 흔들면서 얼마까지 알아보고 왔냐고 하면 어디까지 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>발을 핥을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 설정 관련 질문을 할 때 어디까지 파고드는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-83">
+    <div class="pair-header">
+      <span class="pair-num">QnA 83</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../의사 반영/facts.html">의사 반영</a>, <a href="../남궁세가/facts.html">남궁세가</a>, <a href="../장문인/facts.html">장문인</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../디테일/facts.html">디테일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802119484" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802119484</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 환생에서 고른 선택지에 기초하되 환생의 디테일한 부분들에서 제 의사를 반영할 수 있을까요?
+예를 들어 강력, 고위층을 골랐다면 남궁세가 장문인의 막내아들로 태어날지 총탑주 딸로 태어날지 정할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>웨않돼
+가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 시 세부 설정 변경 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-84">
+    <div class="pair-header">
+      <span class="pair-num">QnA 84</span>
+      <div class="tags">태그: <a href="../작가진입/facts.html">작가진입</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../15년 전/facts.html">15년 전</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802119484" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802119484</a></div>
+      <div class="meta-line">날짜: 2025년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 작가진입 15년 전 기준으로 총탑주 결혼했나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250529sac/e51ef38978be7dbd445ac386ee21d3c72bd95939392aaa98874c468fae4c167c.png?expires=1777597200&amp;key=oJ6UnJI9rSJJqhb3R8A_IA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 결혼 여부에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-85">
+    <div class="pair-header">
+      <span class="pair-num">QnA 85</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../가정환경/facts.html">가정환경</a>, <a href="../환생/facts.html">환생</a>, <a href="../가족/facts.html">가족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803189372" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803189372</a></div>
+      <div class="meta-line">날짜: 2025년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.총탑주의 가정환경이 어떻게 되나요 ? 환생으로 총탑주와 가족이 되려면 어떤게 필요한지 궁금하군아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>비밀</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 배경과 환생 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-86">
+    <div class="pair-header">
+      <span class="pair-num">QnA 86</span>
+      <div class="tags">태그: <a href="../잭 더 리퍼/facts.html">잭 더 리퍼</a>, <a href="../사자의 서/facts.html">사자의 서</a>, <a href="../진천명/facts.html">진천명</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../황금기 용사/facts.html">황금기 용사</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../상어 부족장 가울/facts.html">상어 부족장 가울</a>, <a href="../아우포트 국왕/facts.html">아우포트 국왕</a>, <a href="../외형 설정/facts.html">외형 설정</a>, <a href="../업데이트 예정/facts.html">업데이트 예정</a>, <a href="../플레이어 상상/facts.html">플레이어 상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803282945" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803282945</a></div>
+      <div class="meta-line">날짜: 2025년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아직 설정으로만 존재하는 인물들 외형 말인데, 외형 자체를 알려달란 질문은 곤란해보이니, 혹시 &#x27;나중에 업뎃이나 설정글로라도 공개할 예정이 있는 부류&#x27;랑 &#x27;완전히 플레이어 상상에 맡기는 부류&#x27;가 누구누구인지 알려주실 수 있읍니까
+일단 지금 물어보고 싶은건 진천명, 잭 더 리퍼(얘넨 선택지 이미지에 있는거 그대로인가?), 바바야가 내용물, 사자의 서 내용물, 황금기 용사, 총탑주, 상어 부족장 가울, 아우포트 국왕 정도</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 스토리에 직접적으로 등장한다면야 다 외형이 설정된다고 볼 수 있겠습니다. 그리고 아마....도 다 등장할 것 같네오. 하지만 현재로썬 다 열려 있으니 어떻게 묘사하든 쵸부이의 마음입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정되지 않은 인물들의 외형 공개 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-87">
+    <div class="pair-header">
+      <span class="pair-num">QnA 87</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../마력/facts.html">마력</a>, <a href="../인력/facts.html">인력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../육체 파츠/facts.html">육체 파츠</a>, <a href="../친해지기/facts.html">친해지기</a>, <a href="../관계 형성/facts.html">관계 형성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803865868" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803865868</a></div>
+      <div class="meta-line">날짜: 2025년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.세라프나 드블 초월자가 총탑주에게 피나 깃털같은 육체 파츠+마력+인력 다 주겠다! 대신 네가 좋으니 따라다니겠다.. 이러면 친해질수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능함ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주와의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-88">
+    <div class="pair-header">
+      <span class="pair-num">QnA 88</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../마력/facts.html">마력</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../시간과 노력/facts.html">시간과 노력</a>, <a href="../천외천/facts.html">천외천</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814111017" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814111017</a></div>
+      <div class="meta-line">날짜: 2025년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월의 경지는 총탑주 같은 천외천의 재능이 아니면 단순 시간과 노력만으로는 도달하지 못하는 것 같은데
+네버랜드가 100년의 시간이면 초월이 반쯤 확정일 수 있는 이유는 불완전하게나마 9서클 마법을 쓸 수 있어서 인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저만한 인물도 확실하지 않다는 점에 주목하는 게 좋답니다. 인간 기준 100년이면 일생 전체라고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 캐릭터 성장 및 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-89">
+    <div class="pair-header">
+      <span class="pair-num">QnA 89</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../연재/facts.html">연재</a>, <a href="../작가 질문/facts.html">작가 질문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_816042089" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_816042089</a></div>
+      <div class="meta-line">날짜: 2025년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 누가 했을 것 같은 질문이긴 한데 QnA 며칠간 뒤져 보기에는 연재에 당장 필요한 내용이라 하는 질문. 총탑주는 언제 총탑주 됐나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 얼마 안 됐습니다. 몇 년 정도랄까...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 취임 시기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-90">
+    <div class="pair-header">
+      <span class="pair-num">QnA 90</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../나이/facts.html">나이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_816268628" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_816268628</a></div>
+      <div class="meta-line">날짜: 2025년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오늘 마지막 질문! 총탑주 현재 나이가 20대 초반, 중반 후반 중 대략 어느 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 후반은 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 나이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-91">
+    <div class="pair-header">
+      <span class="pair-num">QnA 91</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../인선/facts.html">인선</a>, <a href="../유능/facts.html">유능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_816268628" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_816268628</a></div>
+      <div class="meta-line">날짜: 2025년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크아앗... 7, 8살에 환생빌드를 총탑주에게 입양시키려던 계획이...! 그럼 아일란에게 맡기면 되겠군요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>입양은 힘든데, 친해지거나 연을 맺는 것 정도야......근데 이런 인선에 맡겨질 정도면 엄청나게 유능해야 하잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 환생 빌드를 맡기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-92">
+    <div class="pair-header">
+      <span class="pair-num">QnA 92</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../자까아/facts.html">자까아</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../장학금/facts.html">장학금</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../힘순찐/facts.html">힘순찐</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817412622" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817412622</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>알아서 벌어먹을 수 있지만 총탑주를 놀려먹기 위해 힘순찐 입학해서 장학금 뜯어내는 초월자 자까아...
+아냐가 좋아하겠군...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241207sac/e32d7c583957358ec7cac622fe449f9acf0bf184d59f758f74297abc00f121b6.png?expires=1777597200&amp;key=pPfDMemJF4v3oYx8j47sTw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까아의 행동과 아냐의 반응에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-93">
+    <div class="pair-header">
+      <span class="pair-num">QnA 93</span>
+      <div class="tags">태그: <a href="../좀비작가/facts.html">좀비작가</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../고위 흑마법사/facts.html">고위 흑마법사</a>, <a href="../연구/facts.html">연구</a>, <a href="../지식/facts.html">지식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_819518125" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_819518125</a></div>
+      <div class="meta-line">날짜: 2025년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-1. 그리고 총탑주나 고위 흑마법사들이 좀비작가를 연구한다면 실제로 뭔가 지식을 얻어낼 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....뭔가 얻을 수 있긴 할지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 좀비 작가를 연구했을 때 얻을 수 있는 지식에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-94">
+    <div class="pair-header">
+      <span class="pair-num">QnA 94</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../백탑/facts.html">백탑</a>, <a href="../사대마탑/facts.html">사대마탑</a>, <a href="../바람/facts.html">바람</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../백탑주/facts.html">백탑주</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825280252" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825280252</a></div>
+      <div class="meta-line">날짜: 2025년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q) 백탑이 사대마탑 중 바람일 텐데
+빛마법이나 신성마법이나 둘 모두로 초월한 자까아가 왜 빛/신성을 내버려두고 바람이 하얀색이냐 백탑 내놔라 하고 백탑주 잡고 괴롭히면 백탑주나 총탑주나 아일란은 어떻게 반응하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그냥 이름 줄 테니까 그만 깽판쳐잇.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까아와 백탑주, 총탑주, 아일란의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-95">
+    <div class="pair-header">
+      <span class="pair-num">QnA 95</span>
+      <div class="tags">태그: <a href="../시간 동결/facts.html">시간 동결</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../최상위/facts.html">최상위</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827013044" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827013044</a></div>
+      <div class="meta-line">날짜: 2025년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>시간 동결이 오래 유지되면 초월자들(최상위+총탑주) 반응이 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 세상이 멈추면 ?가 나올 수밖에 없긴 하죠. 대부분 몇 초 이내에 원인을 파악하긴 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(시간 동결의 지속 시간)에 대한 후속 질문입니다. &#x27;초월자&#x27;는 앞선 설정에서 언급된 존재입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-96">
+    <div class="pair-header">
+      <span class="pair-num">QnA 96</span>
+      <div class="tags">태그: <a href="../폭주/facts.html">폭주</a>, <a href="../아일란에몽/facts.html">아일란에몽</a>, <a href="../인연구울/facts.html">인연구울</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../목줄/facts.html">목줄</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_831656733" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_831656733</a></div>
+      <div class="meta-line">날짜: 2026년 01월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 인연구울 작가가 아일란에몽 나 폭주 찍었는데 아카데미 가고싶어 목줄 줄테니깐 보내조 하면 보내 줄까요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>의외로 아일란와 친구가 될 수 있다면 간단하게 허락해줍니다. 대신 그만큼 총탑주의 부담이 두 배가 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 캐릭터의 아카데미 진학 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-97">
+    <div class="pair-header">
+      <span class="pair-num">QnA 97</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../이사장/facts.html">이사장</a>, <a href="../케어/facts.html">케어</a>, <a href="../주시/facts.html">주시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_831832937" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_831832937</a></div>
+      <div class="meta-line">날짜: 2026년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월자까아가 아벨 데리고 입학하면 총탑주 이사장은 자까아와 아벨을 모두 주시하며 케어하고 주기적으로 불러서 얘기 나누거나 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 충분히 그럴 것 같군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 자까아와 아벨의 아카데미 입학 후 총탑주 이사장의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-98">
+    <div class="pair-header">
+      <span class="pair-num">QnA 98</span>
+      <div class="tags">태그: <a href="../초월자까아가 아카데미/facts.html">초월자까아가 아카데미</a>, <a href="../아냐냥 인형/facts.html">아냐냥 인형</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../포교/facts.html">포교</a>, <a href="../인형/facts.html">인형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_831832937" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_831832937</a></div>
+      <div class="meta-line">날짜: 2026년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월자까아가 아카데미에서 귀여운 아냐냥 인형을 포교하고 있으면 총탑주는 도대체 이 인형이 무엇이길래 포교하는지 궁금해서라도 하나 얻어갈까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이 또한 그러겠군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 자까아의 아냐냥 인형 포교 활동과 총탑주 이사장의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-99">
+    <div class="pair-header">
+      <span class="pair-num">QnA 99</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../퇴학/facts.html">퇴학</a>, <a href="../입학 시험/facts.html">입학 시험</a>, <a href="../쵸부이/facts.html">쵸부이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_832877422" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_832877422</a></div>
+      <div class="meta-line">날짜: 2026년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그, 그런가...? 근데 아무리 그래도 총탑주가 학장인데 속을까요? 게다가 걸리면 퇴학일텐데?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 입학 시험에서만 대충 사기치면 되지 않으려나......그 이후는 정령술만 쓰면 되고........그리고 일단 쵸부이는 총탑주보다 더 뛰어난 마법사일 확률이 높습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주를 속여서 아카데미아에 입학하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-100">
+    <div class="pair-header">
+      <span class="pair-num">QnA 100</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아황/facts.html">아황</a>, <a href="../미적 기호/facts.html">미적 기호</a>, <a href="../페리/facts.html">페리</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../드래곤로드/facts.html">드래곤로드</a>, <a href="../미감/facts.html">미감</a>, <a href="../고딕/facts.html">고딕</a>, <a href="../맥시멀리즘/facts.html">맥시멀리즘</a>, <a href="../하드 보일드/facts.html">하드 보일드</a>, <a href="../밀덕/facts.html">밀덕</a>, <a href="../미니멀리즘/facts.html">미니멀리즘</a>, <a href="../목가적 자연주의/facts.html">목가적 자연주의</a>, <a href="../깔끔함/facts.html">깔끔함</a>, <a href="../음식/facts.html">음식</a>, <a href="../귀여움/facts.html">귀여움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833388309" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833388309</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월자들 미적인 부분에서의 기호, 미감은 어떤가요?
+
+증오는 딱 봐도 다크다크고딕풍일거고 +맥시멀리즘
+
+페리는 하드 보일드 영화 풍에 밀덕 기질도 있을거 같고
+
+아일란은 미니멀리즘에다가 의외로 미감 특이(괴상)할거 같고
+
+총탑주는 특별한거 없이 뭐라 말하기 힘들게 평범하게 자기 취향 있을거 같고
+
+프나라는 목가적 자연주의 그냥 자연(세계수)가 좋을거고
+
+메타트론은 걍 깔끔함 단정된 정리정된 외 기호란게 희박할거 같고
+
+도로시는 특정 미적 기호가 있나..? 음식도 맛있음 다 먹는거랑 같을듯 싶고
+
+드래곤로드는 귀여운거 좋아하겠지 싶은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 대략 그렇게 해석할 수도 있읍니다. 아황은 참고로 그냥 미적 감각이 안 좋음.....마크 같은 데서 건축시키면 삐뚤어지고 문도 어긋나게 달린 개작은 나무 집 두 개 정도를 지을것.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 미적 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-101">
+    <div class="pair-header">
+      <span class="pair-num">QnA 101</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../자탑/facts.html">자탑</a>, <a href="../일 떠넘기기/facts.html">일 떠넘기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_835024421" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_835024421</a></div>
+      <div class="meta-line">날짜: 2026년 01월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 이러면 총탑주가 자탑 쪽에 일 떠넘기려 할 가능성도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 일을 줄 수도 있는데, 일단 아마 안 그럴 것 같군아.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자탑 운영 방식 변경에 따른 총탑주의 행동 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-102">
+    <div class="pair-header">
+      <span class="pair-num">QnA 102</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../최종결전/facts.html">최종결전</a>, <a href="../과제 제출/facts.html">과제 제출</a>, <a href="../학구열/facts.html">학구열</a>, <a href="../미친놈/facts.html">미친놈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838511919" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838511919</a></div>
+      <div class="meta-line">날짜: 2026년 01월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오가 아카데미를 습격했는데 아일란 없고 총탑주밖에 없는 상황에서 증오랑 맞서 싸우려고 자신과 친구들의 목숨이 걸린 최종결전 하러 가기 전에 잠깐 강의실 들러 과제 제출하고 가면 총탑주는 학구열을 높이 사주나요 아니면 이상한 사람으로 보나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그냥 미친놈이잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 습격 상황에서 과제 제출을 하려는 행동에 대한 총탑주의 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-103">
+    <div class="pair-header">
+      <span class="pair-num">QnA 103</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../인연/facts.html">인연</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자 후보/facts.html">초월자 후보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_854745892" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_854745892</a></div>
+      <div class="meta-line">날짜: 2026년 02월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>적어도 두 세명은 더 생길 것 같다고 하셨는데 혹시 초월자 후보로 생각해두신 인연들이 있으신가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직 얘기를 하지 않은 아이도 있고, 사실 현재 기준으로 이름이나 직위만 등장한 아이들을 따져보면 좀 더 는다는 느낌이네요. 일단 총탑주만 해도 추가될 초월자 인연에 가깝죠. 다만 원래 초월자가 아니었는데 초월자로 변경되는 경우는 없을 것 같군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 인연이 더 생길 것이라는 앞선 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-104">
+    <div class="pair-header">
+      <span class="pair-num">QnA 104</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../인연/facts.html">인연</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자 후보/facts.html">초월자 후보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_854745892" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_854745892</a></div>
+      <div class="meta-line">날짜: 2026년 02월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초월자 두 세명은 더 생길 것 같다고 하셨는데 혹시 초월자 후보로 생각해두신 인연들이 있으신가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아직 얘기를 하지 않은 아이도 있고, 사실 현재 기준으로 이름이나 직위만 등장한 아이들을 따져보면 좀 더 는다는 느낌이네요. 일단 총탑주만 해도 추가될 초월자 인연에 가깝죠. 다만 원래 초월자가 아니었는데 초월자로 변경되는 경우는 없을 것 같군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 후보에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-105">
+    <div class="pair-header">
+      <span class="pair-num">QnA 105</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../습득 가능성/facts.html">습득 가능성</a>, <a href="../새 지식/facts.html">새 지식</a>, <a href="../골수 학자/facts.html">골수 학자</a>, <a href="../연구 협조/facts.html">연구 협조</a>, <a href="../심층적인 연구/facts.html">심층적인 연구</a>, <a href="../증황/facts.html">증황</a>, <a href="../전투/facts.html">전투</a>, <a href="../실마리/facts.html">실마리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871016677" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871016677</a></div>
+      <div class="meta-line">날짜: 2026년 03월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 총탑주한테는 결계술 보면 좋아한다던데 그럼 이쪽은 습득 가능성이 있는 건가요? 아님 그냥 새 지식에 환장하는 골수 학자 무브인건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자입니다. 정확히는 둘 다....그리고 이 경우는 심층적인 연구 협조를 얻을 수 있으니 습득할 가능성이 있다는 거시야. 증황도 마찬가지로 전투 중에 몇 번 보는 정도가 아니라 연구를 할 수 있다면 실마리 정도야 잡고도 남겠죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오가 결계술을 습득할 가능성에 대한 추가 질문입니다. 총탑주와의 비교를 통해 질문의 의도를 명확히 하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-106">
+    <div class="pair-header">
+      <span class="pair-num">QnA 106</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../작가/facts.html">작가</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../100년/facts.html">100년</a>, <a href="../따잇/facts.html">따잇</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=17#c_876782017" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=17#c_876782017</a></div>
+      <div class="meta-line">날짜: 2026년 04월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 15살 이후로 성장 더뎌지면서 차이 좁혀지다가 한 100년 쯤 후에 자기한테 따잇 직전 혹은 따잇당한 작가 를 보는 총탑주는 또 무슨 생각을?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 와 쩐다
+나랑 토론허쉴?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 작가의 재능과 총탑주의 생각을 묻는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-107">
+    <div class="pair-header">
+      <span class="pair-num">QnA 107</span>
+      <div class="tags">태그: <a href="../루나 스티그마/facts.html">루나 스티그마</a>, <a href="../즉사판정/facts.html">즉사판정</a>, <a href="../저항 불가/facts.html">저항 불가</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../페름/facts.html">페름</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../주술/facts.html">주술</a>, <a href="../인장/facts.html">인장</a>, <a href="../승화 아일란/facts.html">승화 아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../희석/facts.html">희석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670528880" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670528880</a></div>
+      <div class="meta-line">날짜: 2025년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>루나 스티그마의 즉사판정은 저항 불가능인가요? 세계수나 페름급 생명력이어도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 걸면 저항 불가이긴 합니다. 근데 술자랑 차이가 너무 나면 또 주술이 점점 부식될지도 모르죠. 예를 들어 총탑주가 승화 아일란에게 인장을 새겨둔다면 점차 희석될 수도 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루나 스티그마의 즉사 판정과 저항 가능성, 그리고 술자와 대상의 격차에 따른 주술의 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-108">
+    <div class="pair-header">
+      <span class="pair-num">QnA 108</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../로드/facts.html">로드</a>, <a href="../카를/facts.html">카를</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671891227" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671891227</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주, 로드, 카를, 루시퍼의 재능을 줄 세웠을 때 순서가 어찌될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음....일단 총탑주를 맨 앞에 세우시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주, 로드, 카를, 루시퍼의 재능 순위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-109">
+    <div class="pair-header">
+      <span class="pair-num">QnA 109</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../20세 초월자/facts.html">20세 초월자</a>, <a href="../제국/facts.html">제국</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../세력 반응/facts.html">세력 반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_688573572" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_688573572</a></div>
+      <div class="meta-line">날짜: 2025년 04월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주가 20세 초월자 찍고 제국, 흑마탑 포함 각 세력별 반응은 어땠나용?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제국: 쵸끼야아아아아앗호우! 역시 인재 양성이 최고시다!
+
+흑마탑: 저거 머임?????
+증황: ㄱㅊ 차피 내가 이김
+
+뭐 대략 이런 느낌의.....다른 곳이야 뭐 경악과 숭배의 현장이었겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 성장과 관련된 세력들의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-110">
+    <div class="pair-header">
+      <span class="pair-num">QnA 110</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693045502" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693045502</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 총탑주는 초월하기 위해 남극방어선 같은 곳이나 해결사같은거로 활동하면서 구르다 초월함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 초월 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-111">
+    <div class="pair-header">
+      <span class="pair-num">QnA 111</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../반응/facts.html">반응</a>, <a href="../미친놈/facts.html">미친놈</a>, <a href="../포섭/facts.html">포섭</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_707778221" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_707778221</a></div>
+      <div class="meta-line">날짜: 2025년 05월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 총탑주랑 아일란의 반응은 대답하지 않아도 그려질 것 같다는 답변을 받았는데 아래 중 어느 쪽인가요?
+A 폭소하며 구경
+B 미친놈 보듯 봄
+C 재밌다고 적극적으로 동참
+D 미친놈이긴 해도 포섭하면 쓸만하겠다 싶어서 동참해줌
+E 초월자고 뭐고 말린다
+F 그 외</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. &#x27;미친놈...........&#x27;
+&#x27;않!!!!!돼!!!!!!!오지 마!!!!!!&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 입학 관련 질문에 대한 답변입니다. 총탑주와 아일란의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-112">
+    <div class="pair-header">
+      <span class="pair-num">QnA 112</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../제국/facts.html">제국</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../협력/facts.html">협력</a>, <a href="../이득/facts.html">이득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_707778221" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_707778221</a></div>
+      <div class="meta-line">날짜: 2025년 05월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 총탑주는 설정집 1년 자유이용권을 대가로 제시하면 이 정도는 협력해줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어차피 제국 입장에선 둘 다 이득이라 얘는 거절할 힘이 없습니다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 설정집 1년 자유이용권을 대가로 협력을 요청하는 것에 대한 질문입니다. 앞선 대화에서 아일란의 반응에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-113">
+    <div class="pair-header">
+      <span class="pair-num">QnA 113</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../악신/facts.html">악신</a>, <a href="../힘순찐 아카데미아물/facts.html">힘순찐 아카데미아물</a>, <a href="../작가/facts.html">작가</a>, <a href="../아카데미/facts.html">아카데미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708104611" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708104611</a></div>
+      <div class="meta-line">날짜: 2025년 05월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주가 아냐의 존재에 대해 알게 되고, 아냐가 힘순찐 아카데미아물 보고 싶다는 이유로 초월 찍은 작가가 아카데미에 입학하는 미션을 내건 탓에 작가가 아카데미에 입학하게 되었다는 사실을 알게 되면
+총탑주는 아냐를 악신이라고 생각할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>???: 크아아아아아아아아아아악 이 간악한 반반 머리 악신아!!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 정체와 총탑주의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-114">
+    <div class="pair-header">
+      <span class="pair-num">QnA 114</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../미친놈/facts.html">미친놈</a>, <a href="../용사/facts.html">용사</a>, <a href="../정상/facts.html">정상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711895857" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711895857</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자=미친놈은 슬슬 공식으로 자리잡힌 것 같은데, 그럼 그 미친놈들에게 고통 받는 포지션인 총탑주는 미친 면 없이 정상인가요?
+아니면 총탑주도 초월자니까 어딘가 미친 곳이 있을까요? 그런 부분이 있다면 궁금해지네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아주 올곧은 쪽이니 미쳤다기보단 용사 스타일이긴 합니다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자와 총탑주의 정신 상태에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-115">
+    <div class="pair-header">
+      <span class="pair-num">QnA 115</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../동네북/facts.html">동네북</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711895857" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711895857</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결국 광기가 부족해서 동네북이 됐군요
+네게는 광기가 부족하다 총탑주...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250602sac/ae5bf0a6cae8f6a4bf78b3b973f2bc55f211552110b25b6cd87590220e104569.png?expires=1777597200&amp;key=cHaPDfvs_Ar66N3c2QLZJw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 광기 부족에 대한 언급에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-116">
+    <div class="pair-header">
+      <span class="pair-num">QnA 116</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../업무/facts.html">업무</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../야근/facts.html">야근</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715695236" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715695236</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 총탑주가 바쁜 가장 큰 이유는 뭐임?
+
+어떤 업무가 그렇게 많길래 초월자가 야근야근열매를 먹은거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 총탑주의 일 기준 =&gt; 
+총탑주가 하면 잘할 수 있는 일이다 O
+-&gt; 그럼 시켜</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 매우 바쁜 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-117">
+    <div class="pair-header">
+      <span class="pair-num">QnA 117</span>
+      <div class="tags">태그: <a href="../좀비/facts.html">좀비</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../네크로맨서/facts.html">네크로맨서</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../미래 예측/facts.html">미래 예측</a>, <a href="../언데드 대책/facts.html">언데드 대책</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725148729" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725148729</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 총탑주는 네크로맨서도 아닌데 이성있는 좀비 연구해서 뭐 하나요? 단순 호기심? 언데드 대책에 대한 일환?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>언데드 대책에 대한 일환일 가능성이 높습니다. 총탑주는 미래를 예측하는 능력이 있기 때문에 언데드의 위협을 감지했을 수 있습니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-118">
+    <div class="pair-header">
+      <span class="pair-num">QnA 118</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../증오/facts.html">증오</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725162033" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725162033</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가는 아냐버프로 이성이 있는건데, 증오나 총탑주가 좀비 작가를 연구하면 뭔가의 성과를 얻을만한게 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......글쎄요. 증오는 뭔가 얻어갈 게 있을 텐데, 총탑주는 몰루겠네요. 흠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이성이 있는 좀비 작가에 대한 연구 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-119">
+    <div class="pair-header">
+      <span class="pair-num">QnA 119</span>
+      <div class="tags">태그: <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../페리/facts.html">페리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725540155" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725540155</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 제국 내의 다른 초월자들은 뭐하고 살음?
+
+지역방어?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자기 할 거 하고 삽니다. 총탑주는 맨날 일만 할 거고, 페리는 맨날 일만 하고.....생각해보니까 일을 많이 하는군........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 내 다른 초월자들의 일상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-120">
+    <div class="pair-header">
+      <span class="pair-num">QnA 120</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../하위초월/facts.html">하위초월</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../친분/facts.html">친분</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725827673" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725827673</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와 댓글이 사천개....
+총탑주는 평범한 하위초월 9서클 마법사 작가를 아카데미 입학생으로 만났을 때 일단 비명을 지른 다음 뭔가 마법적인 이야기를 나누며 친분을 다지고 싶어하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 비명을 지르고, 침착하게 숨을 고르다가 잠시 비명을 더 지릅니다. 그 다음에야.....괜찮은 놈이다 싶으면 일단 친분을 다져야.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 하위초월 9서클 마법사 작가를 만났을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-121">
+    <div class="pair-header">
+      <span class="pair-num">QnA 121</span>
+      <div class="tags">태그: <a href="../상극/facts.html">상극</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 초월자/facts.html">오러 초월자</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 학부/facts.html">마법 학부</a>, <a href="../입학/facts.html">입학</a>, <a href="../제국/facts.html">제국</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725862400" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725862400</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>선악대전에도 참전한 상극에 오러 하트 댕청미 찍은 오러 초월자가 총탑주한테 마법 배우고 싶으니 마법 학부에 입학하게 해달라 때쓰면 마법 학부로 입학 허가해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제국 측에선 무조건 허락이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전에 참전한 특정 캐릭터의 마법 학부 입학 허가 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-122">
+    <div class="pair-header">
+      <span class="pair-num">QnA 122</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../반응/facts.html">반응</a>, <a href="../일거리/facts.html">일거리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725862400" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725862400</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 총탑주는요? 반응이 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕이가 기대하고 있는 그 반응이겠네오.......총끼야아아아아아아앗 일거리 싫어!!!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 총탑주의 반응에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-123">
+    <div class="pair-header">
+      <span class="pair-num">QnA 123</span>
+      <div class="tags">태그: <a href="../킹반인/facts.html">킹반인</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아카데미/facts.html">아카데미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725867746" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725867746</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9서클 마법사 작가가 아카데미에 입학할 때 킹반인을 들고있어서 약해보이는 경우
+총탑주는 비명을 좀 작게 지르나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좀 덜 지를지도.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 입학 시 9서클 마법사의 외형에 따른 총탑주의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-124">
+    <div class="pair-header">
+      <span class="pair-num">QnA 124</span>
+      <div class="tags">태그: <a href="../TS/facts.html">TS</a>, <a href="../침잠/facts.html">침잠</a>, <a href="../크슈아/facts.html">크슈아</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726281383" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726281383</a></div>
+      <div class="meta-line">날짜: 2025년 06월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이러면 저... 총탑주 외모를 ts침잠 크슈아라고 생각해버려요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좋은데?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 외모에 대한 질문에 대한 답변입니다. 앞선 질문에서 이미 총탑주의 이미지가 제시되었고, 이 질문은 그에 대한 반응을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-125">
+    <div class="pair-header">
+      <span class="pair-num">QnA 125</span>
+      <div class="tags">태그: <a href="../보추/facts.html">보추</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726281383" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726281383</a></div>
+      <div class="meta-line">날짜: 2025년 06월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보추 총탑주 ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좋은데!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 총탑주의 외모에 대한 묘사를 더욱 구체화하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-126">
+    <div class="pair-header">
+      <span class="pair-num">QnA 126</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../인물/facts.html">인물</a>, <a href="../외형/facts.html">외형</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726281383" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726281383</a></div>
+      <div class="meta-line">날짜: 2025년 06월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 인상이나 생김새가 어떻게 되나요? 안경 쓰고 가벼워 보이는 학자 타입인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241203sac/44973689e0a4f2ebbdec96dd8b24c3acdf23474aafbec67f8ba0950bc0e2bb5c.png?expires=1777597200&amp;key=DMEiICi98iTxOuGmca0H0g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 외모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-127">
+    <div class="pair-header">
+      <span class="pair-num">QnA 127</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../백탑/facts.html">백탑</a>, <a href="../사대마탑/facts.html">사대마탑</a>, <a href="../바람/facts.html">바람</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../백탑주/facts.html">백탑주</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_727447378" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_727447378</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>백탑이 사대마탑 중 바람일 텐데
+빛마법이나 신성마법이나 둘 모두로 초월한 자까아가 왜 빛/신성을 내버려두고 바람이 하얀색이냐 백탑 내놔라 하고 백탑주 잡고 괴롭히면 백탑주나 총탑주나 아일란은 어떻게 반응하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그냥 이름 줄 테니까 그만 깽판쳐잇.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까아의 초월과 백탑의 색깔에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-128">
+    <div class="pair-header">
+      <span class="pair-num">QnA 128</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../전이/facts.html">전이</a>, <a href="../나이/facts.html">나이</a>, <a href="../설정 추가/facts.html">설정 추가</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../소꿉친구/facts.html">소꿉친구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727910956" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727910956</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 환생은 무조건 전이 시점 기준 15살 스타팅으로만 되나요? 기억 돌아오는 스타팅 시점 그대로라고 하고, 나이만 바꿔서 총탑주랑 비슷한 나이대로 해서 소꿉친구였다가 흑마탑에 잡혀가고 언데드 돼버린 환생자까가 보고 싶은데,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 뭐 딱히 문제는 없읍니다. 그 정도야 설정 추가를 위한 매력 부여일뿐이니........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 시 시작 나이에 대한 질문입니다. 특정 설정을 추가하고 싶다는 의도가 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-129">
+    <div class="pair-header">
+      <span class="pair-num">QnA 129</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../자까아/facts.html">자까아</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../황제/facts.html">황제</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../시체 처리/facts.html">시체 처리</a>, <a href="../능력 설명/facts.html">능력 설명</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_729103377" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_729103377</a></div>
+      <div class="meta-line">날짜: 2025년 07월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자까아가 증오 시체 받는 조건으로 선악대전 참전한 뒤 
+시체 어떻게 처리할 거냐는 물음에 청개구리 성능 설명 안해주고 &#x27;개구리한테 먹일 건데요&#x27;하고 눈앞에서 청개구리한테 먹이는 거 보여주면 
+아일란, 페리, 총탑주, 황제는 어떻게 반응함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래도 예상보단 나은 일이니 결과적으로는 안도하는 쪽일듯.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까아의 행동에 대한 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-130">
+    <div class="pair-header">
+      <span class="pair-num">QnA 130</span>
+      <div class="tags">태그: <a href="../아카데미/facts.html">아카데미</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이능/facts.html">이능</a>, <a href="../6준초월/facts.html">6준초월</a>, <a href="../능력/facts.html">능력</a>, <a href="../입학/facts.html">입학</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_737146618" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_737146618</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 6준초월 이능 들고 여섯 이능 동시에 파는 사람이 아카데미에 입학한다.
+2. 초월자가 아카데미에 입학한다.
+
+사람들은 1번과 2번 중 어느 쪽을 더 이상하게 보나요?
+일단 2번이 총탑주가 더 끼야아악할 거 같긴 한데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 뭐랄까........이상하게 본다기 보단
+이거 진짜에요? 라든지 대략 그런 쪽이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 6준초월 이능을 가진 사람이 아카데미에 입학하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-131">
+    <div class="pair-header">
+      <span class="pair-num">QnA 131</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../나이/facts.html">나이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_738214799" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_738214799</a></div>
+      <div class="meta-line">날짜: 2025년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 총탑주 나이가 30 언저리라 했죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨 싱싱한 갓 20대임........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 나이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-132">
+    <div class="pair-header">
+      <span class="pair-num">QnA 132</span>
+      <div class="tags">태그: <a href="../환생/facts.html">환생</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../동생/facts.html">동생</a>, <a href="../배경/facts.html">배경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_738214799" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_738214799</a></div>
+      <div class="meta-line">날짜: 2025년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 환생으로 총탑주 동생으로 태어날람 무슨 배경이여야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 아직은 열린 부분......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생하여 총탑주의 동생으로 태어나기 위한 배경에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-133">
+    <div class="pair-header">
+      <span class="pair-num">QnA 133</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../일거리/facts.html">일거리</a>, <a href="../자기만의 삶/facts.html">자기만의 삶</a>, <a href="../상부/facts.html">상부</a>, <a href="../일거리 증가/facts.html">일거리 증가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_739173551" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_739173551</a></div>
+      <div class="meta-line">날짜: 2025년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.  총탑주 일거리 절반가량 해결해주면 어떻게 됨?
+
+자기만의 삶을 즐김? 
+
+아니면 상부에서 줄어든만큼 일거리를 더 줘서 도로아미타불 엔딩?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그러면 잠시는 쉴 생각이 생기겠네요.....내일쯤 되면 또 일이 생기겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에게 일거리를 해결해 주었을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-134">
+    <div class="pair-header">
+      <span class="pair-num">QnA 134</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../증오/facts.html">증오</a>, <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../시언/facts.html">시언</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742296034" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742296034</a></div>
+      <div class="meta-line">날짜: 2025년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>평소에 즐겨쓰는 방식은요? 그냥 아무 규칙이나 기호 없이 막 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>무영창이 기본이죠. 마법 영창을 쓸 때가 온다는 건 최소 초월자 사이의 격돌이라는 거라 잘 일어나진 않을 겁니다. 영창을 한다고 치면 증오는 마법 이름을 간결하게 말하는 정도로, 총탑주는 시언을 읊는 쪽이 되겠네요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-135">
+    <div class="pair-header">
+      <span class="pair-num">QnA 135</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../마력/facts.html">마력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../경지/facts.html">경지</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../마법/facts.html">마법</a>, <a href="../업무/facts.html">업무</a>, <a href="../환생/facts.html">환생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743641741" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743641741</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각해보니 총탑주는 그 개쩌는 재능을 갖고도 루시퍼급은 커녕 최하위 초월자에 머물러 있는데, 이게 과중한 업무 때문에 경지 올릴 시간이 없어서 그런 게 클까요?
+만약 그렇다면 총탑주 일을 대신 맡아서 처리해주고 촐탑주가 마법에 집중할 시간을 벌어주면 총탑주가 쭉쭉 클까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놀랍게도 아직 이걸 말하지 않았는데, 총탑주는 초월자가 된지 1년도 되지 않았습니다. 따라서 환생하면 0서클 총탑주를 볼 수도 있을 거예요.....아기 때겠지만!
+
+쉽게 말해서, 너무 빨리 경지가 올라서 그렇게 보이는 거랍니다. 거리만 있다면 알아서 금방 경지가 오를 겁니다...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 경지 상승 속도와 업무량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-136">
+    <div class="pair-header">
+      <span class="pair-num">QnA 136</span>
+      <div class="tags">태그: <a href="../TS/facts.html">TS</a>, <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../환생/facts.html">환생</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../성정체성/facts.html">성정체성</a>, <a href="../마법/facts.html">마법</a>, <a href="../아동/facts.html">아동</a>, <a href="../정체성 확립/facts.html">정체성 확립</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743641741" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743641741</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오오 환생하고 아기때의 총탑주한테 ts 폴리모프 먹여보고 싶어지네....
+음 근데 5살 아이한테 먹이기에는 좀 애매한가... 성정체성 문제도 생길 것 같고...
+아 근데 3살 때부터 마법 공부한 총탑주면 또 괜찮을라나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맥여도 문제는 안 생길....겁니다. 오히려 이땐 정체성 확립이 덜 됐으니까 가능할지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생한 총탑주에게 ts 폴리모프를 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-137">
+    <div class="pair-header">
+      <span class="pair-num">QnA 137</span>
+      <div class="tags">태그: <a href="../설득/facts.html">설득</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../재능/facts.html">재능</a>, <a href="../신뢰/facts.html">신뢰</a>, <a href="../서류 업무/facts.html">서류 업무</a>, <a href="../개처럼 굴리기/facts.html">개처럼 굴리기</a>, <a href="../아일란급 초월자/facts.html">아일란급 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743686344" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743686344</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. &quot;총탑주의 재능은 나와대등하거나 그 이상이야&quot;
+
+라고 이빨털어서 일거리 다 치우고 백년만 구르면
+
+아일란급 초월자 만들어진다고
+
+
+충분한 신뢰를 갖춘상태에서 설득하면
+
+총탑주 서류업무에서 빼고 개처럼 굴리기 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>서류 업무.......음.......원래라면 될 확률이 높습니다. 근데 얘는 몬가몬가.....안 될 것 같기도 하고 그렇군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주를 설득하여 서류 업무에서 빼고 부리는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-138">
+    <div class="pair-header">
+      <span class="pair-num">QnA 138</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법/facts.html">마법</a>, <a href="../화이트루츠/facts.html">화이트루츠</a>, <a href="../환생/facts.html">환생</a>, <a href="../재능/facts.html">재능</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_745402498" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_745402498</a></div>
+      <div class="meta-line">날짜: 2025년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주 재능 따는게 이론상으로 가능하다길래, 마법 관련한걸 아예 다 찍어봤읍니다
+
+마법 네모네모 빼고 모든 선택지, 전투 문학 신재, 화이트루츠, 지능 EX, 마력에 사랑받는, 열린 성문, 마력 성장 2개
+
+이렇게 하고 환생 고르면 총탑주가 벽 씨게 느끼고 증오가 경악하며 비명을 지르는 이데아 전무후무의 마법 재능충이 가능할까요?
+
+(마법 너무 비싸욧... 기본 포인트, 계약해서 받을 수 있는 포인트 등등 다 땡겨서 1200 정도 갖고 시작했는데, 심지어 화이트루츠인데 마법 다 고르니까 -2000은 넘어욧... 몸도 정신도 개박살이 났어욧 ㅠㅠ)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 그 목표는 현재는 불가능함.........근소 우위나 동등이 맞을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 빌드를 극한으로 찍었을 때 총탑주 재능 획득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-139">
+    <div class="pair-header">
+      <span class="pair-num">QnA 139</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../9서클/facts.html">9서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_748150014" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_748150014</a></div>
+      <div class="meta-line">날짜: 2025년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주 설마 아카데미 재학중에 9서클 달았나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그으건 차후 밝혀지게 되는 걸로.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 9서클 달성 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-140">
+    <div class="pair-header">
+      <span class="pair-num">QnA 140</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../2서클/facts.html">2서클</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../재능/facts.html">재능</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_748638655" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_748638655</a></div>
+      <div class="meta-line">날짜: 2025년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>클라우디아, 2서클 주제에 마력이 B나 되는, 경지에 비해 마력스탯이 이상할 정도로 높은데, 이걸 검사하는 사람이 없어서 아무도 모른다던데
+
+총탑주한테 던져놓고 검사 한번 해보라 하면 클라우디아의 재능을 바로 알아봄?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....그럴 수 있습니다. 가능하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아의 마력 스탯이 비정상적으로 높다는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-141">
+    <div class="pair-header">
+      <span class="pair-num">QnA 141</span>
+      <div class="tags">태그: <a href="../괴수화/facts.html">괴수화</a>, <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../신력/facts.html">신력</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_750789946" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_750789946</a></div>
+      <div class="meta-line">날짜: 2025년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 좀 더 세부적으로 알려주십시오 신력 극대화랑 괴수화 정도 가능은 턱걸이 초월(하위 초월자) 기준인가요? 
+
+자까가 잠재 4000 최상위 초월자 그 이상이어도 그 정도가 한계일까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 뭐 쵸아 내 단계상으로는 아일란 같은 초월자든 총탑주 같은 초월자든 같은 초월자라 한 단계 밑은 초월 직전의 경계가 되겠습니다만, 실제로 더 맞게 보자면 쵸붕이가 말한 게 맞긴 하겠죠. 그리고 이능의 상승폭은 그냥 이 정도로만 구체화하는 게 맞으니 여기까지. 어쨌든 쵸붕이가 강해지면 더더욱 강해지는 게 맞겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 질문으로, 신력 극대화와 괴수화의 구체적인 기준과 자까의 잠재력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-142">
+    <div class="pair-header">
+      <span class="pair-num">QnA 142</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../초월/facts.html">초월</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../마법/facts.html">마법</a>, <a href="../제국/facts.html">제국</a>, <a href="../마법 실력/facts.html">마법 실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_754983491" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_754983491</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 증오는 총탑주에 대해서 어떻게 생각하고 있나요? 같은 마법 계열이면서 제국측 사람이고 20대에 초월한 초재능충이니까 꽤 의식하고 있으려나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 물론 의식하고 있습니다만, 많이 무시하는 중이랍니다. 실제로도 현재만 보면 마법 실력은 비할 바가 아닌지라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주에 대한 증오의 생각을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-143">
+    <div class="pair-header">
+      <span class="pair-num">QnA 143</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../수정됨/facts.html">수정됨</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760040679" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760040679</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 총탑주 지능은 스탯상으로 어느정도인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 증오보다 낮습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-144">
+    <div class="pair-header">
+      <span class="pair-num">QnA 144</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../병가/facts.html">병가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760098062" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760098062</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 총탑주가 일주일만에 존재하는 모든 빛마법 혈마법 주술 리스트를 표시한 책을 받았다.
+이 때 총탑주의 3달 병가 신청이 받아들여질 확률을 구하시오.(4점)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......그럴 수 있죠. 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 병가 신청 확률에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-145">
+    <div class="pair-header">
+      <span class="pair-num">QnA 145</span>
+      <div class="tags">태그: <a href="../작가/facts.html">작가</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../전력/facts.html">전력</a>, <a href="../기사단/facts.html">기사단</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_761231412" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_761231412</a></div>
+      <div class="meta-line">날짜: 2025년 09월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 최상위 초월자 작가가 있으면, 작가 + 아일란 + 페리 + 총탑주 넷만으로 네크로폴리스에 쳐들어가서 정면으로 쓸어버리는게 가능한 전력인데
+
+작가가 그냥 소수정예 넷으로 네크로폴리스 가서 다 쓸어버리자고 아일란한테 제안하면, 아일란은 ok함? 아니면 만전을 위해 휘하 기사단까지 동원해서 쳐들어감?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>동원하지 않을 이유가 없다.........그냥 오라고 하면 오는 100% 정당한 합법적인 전력이므로.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스 공격 시 아일란이 기사단을 동원할지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-146">
+    <div class="pair-header">
+      <span class="pair-num">QnA 146</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../작가/facts.html">작가</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../페리/facts.html">페리</a>, <a href="../4 vs 1/facts.html">4 vs 1</a>, <a href="../승산/facts.html">승산</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762932718" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762932718</a></div>
+      <div class="meta-line">날짜: 2025년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 시간 단위로 버틸 수 있는거면... 아일란이 시간 벌어주는 동안 작가랑 총탑주랑 페리가 증오 제외 전부 쓸어버리고 4 vs 1로 다굴하는건 승산이 넘친다는거군...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20240922sac/8b1115f305c93173c9ed307c642c2dbe43f16a6e1fc45fe93257a1f6b977eff3.png?expires=1777597200&amp;key=z8hHcUNuodTWgR0YFFKFuw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 시간을 버는 동안 다른 인물들의 전투 참여 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-147">
+    <div class="pair-header">
+      <span class="pair-num">QnA 147</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../증오/facts.html">증오</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../환생/facts.html">환생</a>, <a href="../무희/facts.html">무희</a>, <a href="../작가/facts.html">작가</a>, <a href="../악연/facts.html">악연</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../인연/facts.html">인연</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../페리/facts.html">페리</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../선제공격/facts.html">선제공격</a>, <a href="../레이드 파티/facts.html">레이드 파티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763907522" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763907522</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 하이엘프 최상위 초월자 환생 무희 작가가
+
+증오 악연 찍고, 아일란 인연 찍었다면
+
+세계수 설득해서, 아일란 + 작가 + 프나라의 3최상위 + 페리 + 총탑주 + 엘븐하임의 다른 초월자까지 해서 초월자 6명 + 정예 준초월들로 구성된 증오 레이드 파티 조직해서
+
+네크로폴리스에 선제공격해서 증오 목 따기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음 그래도 한 명은 남아야 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하이엘프 최상위 초월자 환생 무희 작가의 증오 레이드 파티 구성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-148">
+    <div class="pair-header">
+      <span class="pair-num">QnA 148</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../교과서/facts.html">교과서</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../비주류/facts.html">비주류</a>, <a href="../과로/facts.html">과로</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763938005" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763938005</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 하루에 한묶음이 나온다면 이런 식으로 한 1주일 써서 비주류 이능 교과서를 만들어 주면 총탑주가 기쁨과 과로로 울부짖는 모습을 볼 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집을 활용한 이능 정보 검색에 대한 질문의 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-149">
+    <div class="pair-header">
+      <span class="pair-num">QnA 149</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../미션 아크메이지/facts.html">미션 아크메이지</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../컷/facts.html">컷</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763938005" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763938005</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 미션 아크메이지는 선악대전 끝나고 증오가 죽으면 컷이 엄청 내려가게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞긴 합니다만, 일단 총탑주가 있으니 조금만 방치하면 금방 난이도가 다시 급상승할 것 같군........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미션 아크메이지의 난이도 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-150">
+    <div class="pair-header">
+      <span class="pair-num">QnA 150</span>
+      <div class="tags">태그: <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../전이/facts.html">전이</a>, <a href="../무닌/facts.html">무닌</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../하이엘프 작가/facts.html">하이엘프 작가</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../페리/facts.html">페리</a>, <a href="../메스 텔레포트/facts.html">메스 텔레포트</a>, <a href="../기습 타격/facts.html">기습 타격</a>, <a href="../제국/facts.html">제국</a>, <a href="../정보력/facts.html">정보력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770160584" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770160584</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 제국의 정보력이면, 네크로폴리스가 전이할만한 후보지들을 추리는 정도는 가능?
+
+네크로폴리스는 설정된 조건들을 충족하는 좌표를 자동탐색해서 랜덤으로 전이한다던데
+
+그 후보지들을 핀포인트로 무닌으로 감시하다가, 관측되는 순간 아일란, 하이엘프 작가, 프나라, 총탑주, 페리가 근방으로 메스 텔레포트 하고 기습타격하는게 가능할지 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 이렇게 간단했다면 진작에 특정 되었을 것이다...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 전이 위치 예측 및 기습 공격 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-151">
+    <div class="pair-header">
+      <span class="pair-num">QnA 151</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../마법사용능력/facts.html">마법사용능력</a>, <a href="../학문재능/facts.html">학문재능</a>, <a href="../재능/facts.html">재능</a>, <a href="../한우물/facts.html">한우물</a>, <a href="../레드블/facts.html">레드블</a>, <a href="../불마법 한정/facts.html">불마법 한정</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_771281424" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_771281424</a></div>
+      <div class="meta-line">날짜: 2025년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 한 우물로 지정한 분야의 강화가 생각보다 강한 것 같은데 한우물-불마법에 레드블+불마법,마법사용능력,학문재능 등등고르면 불마법 한정 총탑주 보다 훨씬 뛰어난 재능을 가질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 충분히 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;한 우물&#x27; 시스템의 효율성에 대한 질문입니다. 불마법 특화 캐릭터의 잠재력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-152">
+    <div class="pair-header">
+      <span class="pair-num">QnA 152</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../실험/facts.html">실험</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565284371" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565284371</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 흑마법사들과 증오 이외의 다른 인물들의 반응은 어떠한가요?
+
+사회적으로 살아가는 뱀파이어나 다른 자아가 있는 예외적 언데드들이라던가.. 아카데미 교수들이라던가 교장이라던가.. 아일란이라던가..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아주 신기해 할 겁니다! 특히 아카데미아 교장인 총탑주. 이쪽은 해를 끼치지는 않을 건데.....자꾸 실험에 끌려가게 될 겁니다....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이성을 지닌 좀비에 대한 다른 인물들의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-153">
+    <div class="pair-header">
+      <span class="pair-num">QnA 153</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../천재/facts.html">천재</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../총탑주 성별/facts.html">총탑주 성별</a>, <a href="../총탑주 성격/facts.html">총탑주 성격</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../남성/facts.html">남성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565284371" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565284371</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오와 데이트냐 총탑주와 데이트냐.. 그것이 문제로다.. 그러고보니 총탑주 성별을 모르겠네.
+
+총탑주는 어떻게 생기셨나요? 또 성격은 어떤가요?
+
+(TMI를 열심히 뒤졌는데 어찌 안 나와서.. 내가 못 찾는건지..)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 생각 중입니다만......아마 남성이 될 것 같습니다.
+
+2. 순박하고 성실한 남주형 성격일 거예요. 그리고 아주 어립니다. 이십대 중반 인간이죠.
+천재 중 천재로 이 나이에 초월자에 오른 어마어마한 천재랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 성별과 성격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-154">
+    <div class="pair-header">
+      <span class="pair-num">QnA 154</span>
+      <div class="tags">태그: <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../교장/facts.html">교장</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568406495" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568406495</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>문라이트 아카데미 교장은 정해져있는게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아쉽게도 정해져 있습니다! 초월자인 총탑주님일 예정......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문라이트 아카데미 교장의 존재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-155">
+    <div class="pair-header">
+      <span class="pair-num">QnA 155</span>
+      <div class="tags">태그: <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../공모전/facts.html">공모전</a>, <a href="../흑마탑 탑주/facts.html">흑마탑 탑주</a>, <a href="../탑주 설정/facts.html">탑주 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570186800" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570186800</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흑마탑은 번외구나...
+차기 총탑주를 공모전에 내려고 하는데 혹시 총탑주는 따로 설정을 잡아 놓으신 게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>차기 총탑주...흠....현재 총탑주가 스무살 언저리인데다가, 신입으로 갓 부임해서 아직 후계는 생각도 안 할 나이인지라.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 총탑주에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-156">
+    <div class="pair-header">
+      <span class="pair-num">QnA 156</span>
+      <div class="tags">태그: <a href="../초천재/facts.html">초천재</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../미소년/facts.html">미소년</a>, <a href="../설정 변경/facts.html">설정 변경</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570186800" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570186800</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 개같이 설정 변경...총탑주는 그럼 설정이 대충 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초천재 마법사 미소년?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 총탑주에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-157">
+    <div class="pair-header">
+      <span class="pair-num">QnA 157</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570524942" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570524942</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 증오 대신 네버랜드한테 보내서 혈마법의 대가로 만드는 방안은 가능한가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거야 뭐.....그냥 총탑주한테 보내는 게 나을 것 같긴 한데....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오를 네버랜드에게 보내 혈마법의 대가로 만드는 것에 대한 질문입니다. 앞선 질문에서 클라우디아와의 관계가 불가능하다는 답변을 받은 후의 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-158">
+    <div class="pair-header">
+      <span class="pair-num">QnA 158</span>
+      <div class="tags">태그: <a href="../흑화/facts.html">흑화</a>, <a href="../총탑주/facts.html">총탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570524942" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570524942</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저런에는 어떻게든 흑화시키는게 재밌지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거야 뭐.....그냥 총탑주한테 보내는 게 나을 것 같긴 한데....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 흑화시키는 것에 대한 의견을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-159">
+    <div class="pair-header">
+      <span class="pair-num">QnA 159</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../마법 지식/facts.html">마법 지식</a>, <a href="../총마탑주/facts.html">총마탑주</a>, <a href="../이계의 신/facts.html">이계의 신</a>, <a href="../계약/facts.html">계약</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../경멸/facts.html">경멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579044557" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579044557</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>시너지가 있긴 하네요! 근데 9서클 마법이라곤 아브라카타브라, 크리에이터만 알고 나머진 1~2서클 마법 밖에 모르는
+깡통 9서클 마법사가 마탑 들어가서 총마탑주에게 이계의 신이랑 계약하다가 마법 지식을 대가로 날려 먹어서 마법 몰루! 
+이러면 총마탑주가 믿어주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어어........흔치않게 총탑주에게 경멸의 시선을 받을 수 있겠네요......
+
+&#x27;마법사라는 놈이.....마법 지식을 팔아먹어?&#x27;라는 눈빛을 받지 않을까.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사 캐릭터의 설정과 총마탑주와의 상호작용에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-160">
+    <div class="pair-header">
+      <span class="pair-num">QnA 160</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../총마탑주/facts.html">총마탑주</a>, <a href="../나이/facts.html">나이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579135826" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579135826</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총마탑주는 대체 몇살에 초월 했나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱 스물.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총마탑주의 초월 나이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-161">
+    <div class="pair-header">
+      <span class="pair-num">QnA 161</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../증오/facts.html">증오</a>, <a href="../주술/facts.html">주술</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총마탑주/facts.html">총마탑주</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../칼잡이/facts.html">칼잡이</a>, <a href="../소실된 주술/facts.html">소실된 주술</a>, <a href="../주술 사용자의 초월/facts.html">주술 사용자의 초월</a>, <a href="../탐욕/facts.html">탐욕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581013115" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581013115</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 주술은 실전되었다고 하셨는데
+작가가 소실된 주술 사용자에 주술로 초월을 찍었다면
+아일란이나 증오, 총마탑주나 다른 초월자들 혹은 주술에 관심이 많은 주요인물들의 반응은 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직 나올 질문은 아니군요! 근데 다들 어마어마하게 탐낼 겁니다. 특히 마법사들은 더더욱!
+
+반대로 칼잡이들은 &#x27;예전에 사라졌다는데 신기하넹. 근데 걍 마법 비슷한 거 아님?&#x27; 정도로 넘길 수도 있음.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 주술과 초월에 대한 질문입니다. 주술이 실전된 상황에서 소실된 주술 사용자가 초월을 달성했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-162">
+    <div class="pair-header">
+      <span class="pair-num">QnA 162</span>
+      <div class="tags">태그: <a href="../클라우디야/facts.html">클라우디야</a>, <a href="../총마탑주/facts.html">총마탑주</a>, <a href="../강연권/facts.html">강연권</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588005945" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588005945</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가: 아니, 클라우디야. 이것만 더 놀고 총마탑주 강연권 끊어놨으니까. 좀 놀자꾸나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>작가: 아니, 클라우디야. 이것만 더 놀고 총마탑주 강연권 끊어놨으니까. 좀 놀자꾸나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아에게 오락을 권유하는 작가의 말입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-163">
+    <div class="pair-header">
+      <span class="pair-num">QnA 163</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../9서클 법사/facts.html">9서클 법사</a>, <a href="../차원추방/facts.html">차원추방</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../총마탑주/facts.html">총마탑주</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568603896" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568603896</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이데아에 차원추방쓸수있는 9서클 법사가 대충 몇명쯤되나요?
+총마탑주랑 증오밖에 없던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 2명!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 내 9서클 법사의 수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

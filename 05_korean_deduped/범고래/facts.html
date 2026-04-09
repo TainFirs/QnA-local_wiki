@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>범고래</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>범고래</h1>
+
+<div class="total">총 QnA 수: 10</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../드워프/facts.html">드워프</a>, <a href="../인간/facts.html">인간</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../거인/facts.html">거인</a>, <a href="../환수/facts.html">환수</a>, <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../늑대/facts.html">늑대</a>, <a href="../말/facts.html">말</a>, <a href="../여우/facts.html">여우</a>, <a href="../호랑이/facts.html">호랑이</a>, <a href="../올빼미/facts.html">올빼미</a>, <a href="../독수리/facts.html">독수리</a>, <a href="../뱀/facts.html">뱀</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../지네/facts.html">지네</a>, <a href="../그외/facts.html">그외</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../듀라한/facts.html">듀라한</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../블루 드래곤/facts.html">블루 드래곤</a>, <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../블랙 드래곤/facts.html">블랙 드래곤</a>, <a href="../화이트 드래곤/facts.html">화이트 드래곤</a>, <a href="../골드 드래곤/facts.html">골드 드래곤</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../유일한 존재/facts.html">유일한 존재</a>, <a href="../완전한 어빌리티/facts.html">완전한 어빌리티</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../베히모스/facts.html">베히모스</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../백호/facts.html">백호</a>, <a href="../바스테드/facts.html">바스테드</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../제로/facts.html">제로</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../구미호/facts.html">구미호</a>, <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../불칸/facts.html">불칸</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610788304" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610788304</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>//ac.namu.la/20241009sac/9cfe343f7a57651c72be84cfec5c137ece4175311c56c3611f75c2fe4fb828bc.png?expires=1777597200&amp;key=0rVC2OEUPi2SNaM5NKJBRQ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다면 이제 드워프입니다.(아님)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에 대한 추가적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../혐오/facts.html">혐오</a>, <a href="../인간/facts.html">인간</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../드워프/facts.html">드워프</a>, <a href="../천사/facts.html">천사</a>, <a href="../악마/facts.html">악마</a>, <a href="../환수/facts.html">환수</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../늑대/facts.html">늑대</a>, <a href="../말/facts.html">말</a>, <a href="../여우/facts.html">여우</a>, <a href="../호랑이/facts.html">호랑이</a>, <a href="../올빼미/facts.html">올빼미</a>, <a href="../독수리/facts.html">독수리</a>, <a href="../뱀/facts.html">뱀</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../지네/facts.html">지네</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../듀라한/facts.html">듀라한</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../순수한 영혼/facts.html">순수한 영혼</a>, <a href="../유일한 존재/facts.html">유일한 존재</a>, <a href="../완전한 어빌리티/facts.html">완전한 어빌리티</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../베히모스/facts.html">베히모스</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../백호/facts.html">백호</a>, <a href="../바스테드/facts.html">바스테드</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../제로/facts.html">제로</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../구미호/facts.html">구미호</a>, <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../불칸/facts.html">불칸</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../반응/facts.html">반응</a>, <a href="../드래곤/facts.html">드래곤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614990271" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614990271</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 단점으로 혐오를 찍고 그 대상을 흑마탑으로 하면 사람들은 어떤 반응을 보이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 사람들이 어떤 반응을 보인다는 것은 무슨 말인지 몰루?겠다........
+그러니까 그런 쵸붕이를 본 사람들이 경악하는 그런 반응을 물어보는 것인가 휴먼?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 선택에 따른 NPC 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../상어/facts.html">상어</a>, <a href="../레비아탄/facts.html">레비아탄</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../도시/facts.html">도시</a>, <a href="../미션 달성/facts.html">미션 달성</a>, <a href="../통치/facts.html">통치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615102351" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615102351</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 위에처럼 상어혼혈 레비아탄이 도시 먹어도
+미션달성으로 쳐줄까요? 범고래들은 다시 받아
+들이는걸로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어........그렇긴 하죠. 통치에 공을 좀 들여야 하겠지만!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*가 상어혼혈 레비아탄의 도시 점령과 미션 달성 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../범고래/facts.html">범고래</a>, <a href="../상어/facts.html">상어</a>, <a href="../수인/facts.html">수인</a>, <a href="../인어/facts.html">인어</a>, <a href="../하체/facts.html">하체</a>, <a href="../지느러미/facts.html">지느러미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616899386" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616899386</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 범고래나 상어수인은 하체를 인어형태로 바꿀수 있는데
+이때도 만약 다리가 없으면 하체 지느러미만 사라집니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이것도.........그러는 게 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 범고래 또는 상어수인의 하체 변화와 다리 부재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../범고래/facts.html">범고래</a>, <a href="../수인/facts.html">수인</a>, <a href="../제국/facts.html">제국</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../아틀란티스/facts.html">아틀란티스</a>, <a href="../휴양지/facts.html">휴양지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726581816" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726581816</a></div>
+      <div class="meta-line">날짜: 2025년 06월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 제국...은 아일란 따라 갈거고
+
+범고래 수인이 점거하기 전 아틀란티스는 어땟음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 휴양지로 되게 유명했죠. 바다 속이라 그런지 규제도 널널해서 기업이나 예술인들에게도 인기가 많았답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 범고래 수인 점거 전 아틀란티스의 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../수인/facts.html">수인</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../변신/facts.html">변신</a>, <a href="../종족/facts.html">종족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=5#c_561430158" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=5#c_561430158</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 수인중 완전동물에 모습이나 반인반수에 모습 그러니까
+늑대인간 같이 변신할수 있는 종족은 라이칸슬로프만 있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 변신 능력이 자체적으로 있는 종족은 상어, 범고래 수인이 추가로 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수인 종족의 변신 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../범고래/facts.html">범고래</a>, <a href="../수인/facts.html">수인</a>, <a href="../상어/facts.html">상어</a>, <a href="../반란군/facts.html">반란군</a>, <a href="../작가/facts.html">작가</a>, <a href="../린치/facts.html">린치</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../성적 표현/facts.html">성적 표현</a>, <a href="../수위/facts.html">수위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562148878" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562148878</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>범고래 수인 반란군이 상어 수인(작가) 집단 린치가하는거
+
+단점이나 NSFW 단점이나 제약 서술을 이용해서
+
+ㅎㅌㅁ 물에 나올 집단××로 바꿀수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 에. 대체 왜요........?
+뭐 그런 부분은 굳이 다른 거 쓸 필요 없이 상상하시면 되는 것입니다.....열려 있으니깐요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 관련 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../범고래/facts.html">범고래</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래 반란군/facts.html">범고래 반란군</a>, <a href="../상어수인/facts.html">상어수인</a>, <a href="../팰때/facts.html">팰때</a>, <a href="../혼혈/facts.html">혼혈</a>, <a href="../순혈/facts.html">순혈</a>, <a href="../착한 상어/facts.html">착한 상어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563647446" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563647446</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>범고래 반란군은 상어수인 팰때
+순혈만 패나요 혼혈도 공평하게 패나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 다 팹니다. 근데 착한 상어는 때리지 않아요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상어수인에 대한 범고래 반란군의 공격 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../범고래/facts.html">범고래</a>, <a href="../수인/facts.html">수인</a>, <a href="../인어/facts.html">인어</a>, <a href="../멸종/facts.html">멸종</a>, <a href="../세계관 설정/facts.html">세계관 설정</a>, <a href="../어인/facts.html">어인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565692605" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565692605</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>범고래 설명중에 [인어를 기대한 거야? 아쉽게도 수생 생물 계통 수인은 이게 끝인걸.
+별 능력없는 어인들은 이미 옛날 옛적 생존 경쟁에서 도태된지 오래라구.]
+라고 적혀있는데 인어공주같은 전형적인 인어는 멸종된건가요? 아니면 쇠락했지만 소수일족으로나마 존재하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 건 없다 애송이! 이미 한참 전에 멸종했지......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계관 내 인어의 존재 유무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../상어/facts.html">상어</a>, <a href="../범고래/facts.html">범고래</a>, <a href="../종특/facts.html">종특</a>, <a href="../리메이크/facts.html">리메이크</a>, <a href="../물 마법/facts.html">물 마법</a>, <a href="../육체 특화/facts.html">육체 특화</a>, <a href="../하위 호환/facts.html">하위 호환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566174537" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566174537</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 씨 서펜트는 상어를 고르든 범고래를 고르든 종특은 똑같은데, 육체 특화인 상어와 달리 물 마법 특화인 범고래는 씨 서펜트랑 종특이 겹쳐서 거의 완전한 하위호환이 됩니다. 이것도 리메이크하실 생각 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇군요. 리메이크는......일단 지금은 못 합니다. 너무 바빠서요. 근데 언젠가는 바뀔 가능성이 높을 겁니다. 의미 없는 선택지는 바꾸는 게 좋을 테니.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 씨 서펜트 종족의 상어와 범고래 선택지 간의 밸런스 문제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

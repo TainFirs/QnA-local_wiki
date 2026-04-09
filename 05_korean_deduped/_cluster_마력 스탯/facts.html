@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">마력 스탯  ·  마력 스텟  ·  마법 스탯  ·  스탯 마력</div>
+<div class="total">총 QnA 수: 24</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573062000" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573062000</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.오러 어빌리티의 출력은 일단 오러니까 마력 스탯에 따라 강해지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨! 어느 정도 고정입니다. 출력에 한계가 있죠. 이건 대부분의 기술이 그렇듯 같은 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티의 출력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../메테오 폴/facts.html">메테오 폴</a>, <a href="../마법/facts.html">마법</a>, <a href="../위력/facts.html">위력</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마법 실력/facts.html">마법 실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578915386" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578915386</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 증오가 시전하든 총탑주가 시전하든 충전 시간의 차이만 있을 뿐 메테오 폴의 위력은 똑같나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨! 마력 스탯 차이랑 마법 실력 자체 차이가 있을 테니 위력이 다를 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메테오 폴의 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../반동/facts.html">반동</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../정신적 부담/facts.html">정신적 부담</a>, <a href="../마력 부담/facts.html">마력 부담</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579657300" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579657300</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 운명급 존재 소환해서 힘쓰는데 반동 오는 게 어떤 식의 반동인가요? 육체적으로 피드백? 아니면 마력이 엄청나게 빨려 나가는 느낌인가요? 전자라면 내구, 후자라면 마력 스탯이 높으면 운명급 존재가 좀 더 제약 없이 싸울 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정신적 부담과 마력 부담입니다. 민첩과 마력의 영역이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 존재 소환 시 발생하는 반동의 종류와 스탯과의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마나 하트/facts.html">마나 하트</a>, <a href="../별의 눈물/facts.html">별의 눈물</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../충전/facts.html">충전</a>, <a href="../마력 충전/facts.html">마력 충전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557349963" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557349963</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 마나 하트가 그럼 효율이 더 좋다는 건데, 별의 눈물과 장단점이 뭐가 있나요?
+지금 당장 보면 마력 스텟 투자 할거면 마나 하트, 아니면 별의 눈물 같은데....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 별의 눈물. 마력 소모가 없고 걍 집 근처 물에 담궈둔 촉매를 하나씩 쓰면 그만!
+마나 하트, 단기간 충전은 더 빠름. 다만 마력 스탯 일정 이상을 요구. 또한 몸에 넣고 냅두는 게 아닌,
+마력 계속 충전기로 돌려야함.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤의 동력원(마나 하트 vs 별의 눈물) 효율 비교 및 오토마톤의 번식 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마나포션/facts.html">마나포션</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../포션/facts.html">포션</a>, <a href="../설정/facts.html">설정</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../도핑/facts.html">도핑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632528089" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632528089</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마나포션이 극도로 희귀하고, 상급포션급 마나포션이 영약급인건 밸런스를 위한거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 그냥.....설정이 그런 것이다! 딱히 밸런스 문제는 아님.........
+메타적인 이유를 들자면, 너도 나도 도핑하면서 포션을 물 들이키듯 마시면서 싸우는 건 아주 멋이 없으니깐.
+게다가 마력이 그렇게 남아돌게 된다면 마력 스탯의 존재 의미도 흐릿해지고.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마나 포션의 희귀성과 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../마력/facts.html">마력</a>, <a href="../분신/facts.html">분신</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마법 수련/facts.html">마법 수련</a>, <a href="../마력 회복/facts.html">마력 회복</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_642734564" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_642734564</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>도플갱어로 분신 만들어서 마력 회복 안되는 중에도 마법 수련을 통한 마력스탯 상승은 그대로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네, 도플갱어로 분신을 만들어서 마력 회복이 안되는 중에도 마법 수련을 통한 마력스탯 상승은 그대로 유지됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도플갱어의 마력 수련에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../마력/facts.html">마력</a>, <a href="../증오의 피/facts.html">증오의 피</a>, <a href="../스탯 흡수/facts.html">스탯 흡수</a>, <a href="../마나/facts.html">마나</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../마력 총량/facts.html">마력 총량</a>, <a href="../마력 스탯/facts.html">마력 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_647077559" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_647077559</a></div>
+      <div class="meta-line">날짜: 2025년 01월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-2. 피의 운명으로 증오의 피를 먹고 스탯 흡수할 때, 죽은 마나까지 흡수됨? 아니면 그냥 스탯만 흡수해서 마력 총량, 마력 스탯만 순수하게 늘어남?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자! 원한다면 전자도 되지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명으로 스탯 흡수 시 죽은 마나 흡수 여부에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../마력 스탯/facts.html">마력 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659713075" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659713075</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자가 쓰면 준초월급 마법도 초월급 위력을 내는건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9서클 마법사인 것도 그렇고, 마력 스탯이 원체 높은데다가, 8서클 마법은 애초에 산 하나 날릴 수 있는 녀석이 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자가 준초월급 마법을 사용할 때 위력이 증가하는지에 대한 질문입니다. 이전 질문에서 산을 증발시키는 마법에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../다중캐스팅/facts.html">다중캐스팅</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../마력 해방/facts.html">마력 해방</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_663777507" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_663777507</a></div>
+      <div class="meta-line">날짜: 2025년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 마력스탯이 마력 총량, 마력 제어력, 이능 출력 상승시키는데
+
+9서클 초월마법 3개 다중캐스팅 즉발하기나
+
+이데아의 나라 하나/남극의 절반을 차원 추방의 범위로 지정하기
+
+이런거 하려면 마력 스탯이 Ex에 강화치 몇개 붙은 수준의 마력 제어력이 필요함?
+
+마력스탯 항목에, Ex가 되면 가진 모든 마력 한번에 해방시키가 있는데, 이거 하면 수십년간 모아온 마력을 바닥까지 긁어서 전부 일격에 소모하는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 웬만큼 높아선 시도도 못 합니다. 그러니까 후자를 기준으로.......50개 붙어도 못 할 것 같은데............
+
+2. 맞워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯과 초월 마법, 차원 추방 등의 능력에 필요한 마력 제어력 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../호신강기/facts.html">호신강기</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../이능/facts.html">이능</a>, <a href="../페이즈/facts.html">페이즈</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../수치 감소/facts.html">수치 감소</a>, <a href="../마력 스탯/facts.html">마력 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806540806" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806540806</a></div>
+      <div class="meta-line">날짜: 2025년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신력 극대화처럼 증가 수치가 정해져있는 강화계열 이능, 호신강기처럼 마력스탯 +2단계로 정해져있는 것들도, 페이즈 장점을 찍으면 평소에는 20% 감소한 80%의 수치만큼 강화치가 줄어들고, 최종 페이즈에 120%의 강화치 개수를 가짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페이즈 장점이 신력 극대화, 호신강기와 같은 강화계열 이능에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../캐스팅 속도/facts.html">캐스팅 속도</a>, <a href="../서클/facts.html">서클</a>, <a href="../민첩 스탯/facts.html">민첩 스탯</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../지능 스탯/facts.html">지능 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809959948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809959948</a></div>
+      <div class="meta-line">날짜: 2025년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 고정 캐스팅인 마법을 제외하고 마법의 캐스팅 시간을 줄이는 수단이 마법 사용 능력의 캐스팅 속도 증가, 서클 상승, 마도의 의지, 민첩 스탯, 마력 스탯, 지능 스탯 정도가 끝인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법 실력이 그냥 느시면 됩니다. 하나 더 있네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 캐스팅 시간 단축 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../성장 가속/facts.html">성장 가속</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668685980" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668685980</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오메가급 초능력자 드래곤이 자신의 신체 시간만 가속시킨다면 드래곤 하트의 마력 스탯 증가 효과를 받을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 계속 유지하면 초능력을 정작 중요할 때 못 쓰는 느낌일 텐데.........약간 초능력을 바꾸죠? 그냥 시간 가속은 원체 강한 힘이라 그렇게 쓰시다 보면 영혼이 박살날 겁니다. 성장 가속 같은 초능력이라면 그게 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 초능력자 드래곤의 능력과 드래곤 하트 아이템 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../그래비티 코핀/facts.html">그래비티 코핀</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마력 성장/facts.html">마력 성장</a>, <a href="../마도구/facts.html">마도구</a>, <a href="../8서클 마법/facts.html">8서클 마법</a>, <a href="../단련실/facts.html">단련실</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../지속 발동/facts.html">지속 발동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686006348" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686006348</a></div>
+      <div class="meta-line">날짜: 2025년 04월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마력을 많이 써도 마력스탯이 성장한댔는데, 이건 마력을 소모하기만 하면 됨? 수십개의 마도구를 계속 쓰면서 지속적으로 대량의 마력을 소모하는 식으로도 성장 가능?
+
+8서클 그래비티 코핀을 방 전체에 발동시키는 마도구 수십에서 수백개가 설치된 단련실을 만들고, 그 마도구 발동이 방 안에 들어간 사용자의 마력으로 하는 구조로 해서 8서클 마법 수십개를 동시 지속 발동하는 마력을 단련하는 동안 지속적으로 소모한다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다. 생각보단 효율이 낮겠지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯 성장 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../여의/facts.html">여의</a>, <a href="../마력/facts.html">마력</a>, <a href="../천여주박/facts.html">천여주박</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력 부여/facts.html">마력 부여</a>, <a href="../마력 스탯/facts.html">마력 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_732486985" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_732486985</a></div>
+      <div class="meta-line">날짜: 2025년 07월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 여의에 모든 마력을 부여하고 천여주박 사용해도
+여의강도가 내려가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 한 번 마력을 다 넣은 후에, 마력 스탯을 낮춘다면 부여된 마력이 사라지기 전까진 괜찮을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여의에 마력을 부여한 후 마력 스탯을 낮추는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../호신강기/facts.html">호신강기</a>, <a href="../마력량/facts.html">마력량</a>, <a href="../출력/facts.html">출력</a>, <a href="../이능/facts.html">이능</a>, <a href="../마력 스탯/facts.html">마력 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_738083024" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_738083024</a></div>
+      <div class="meta-line">날짜: 2025년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 제가 알기로 마력량 분배는 각 이능마다 따로 해주지만 성능?은 전체 마력 스탯 따라가는 거라고 아는데 맞을까요? 그렇다면 호신강기도 전체 마력 스탯 기준 +2단계가 적용되는 게 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 출력이라고 하죠. 마력량은 마력의 양이고, 출력은 한 번에 쓸 수 있는 마력의 크기, 정교함, 힘을 말합니다. 그러니 쵸붕이가 말한 게 맞워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력량과 마력 출력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력 스탯/facts.html">마력 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_738927127" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_738927127</a></div>
+      <div class="meta-line">날짜: 2025년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 마력의 회복을 엄청 초과되게 하면 마력 스탯에 좋은 영향이 있을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 회복량 과다 시 마력 스탯에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../신/facts.html">신</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../ai비서/facts.html">ai비서</a>, <a href="../커스텀신/facts.html">커스텀신</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영체/facts.html">영체</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../신체 기반/facts.html">신체 기반</a>, <a href="../정신 기반/facts.html">정신 기반</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744319054" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744319054</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. ai비서를 커스텀신+성장형 신으로 신으로 만들 어떻게 될까요? 영혼을 지니게 될까요? 그리고 벤시 마냥 영체가 될까요?
+
+2. 마력 스탯은 신체 기반인가요 정신 기반인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 당연한 질문이네요. 신이 됩니다. 그 과정에서 영혼이 생기는 것도 당연한 일일듯......영체는 아닙니다만.
+
+2. 마력을 담는 그릇은 신체, 다루는 힘은 정신에서 나옵니다. 하지만 극의에 이르면 정신으로도 마력을 담을 수 있긴 하니, 후자에 더 가까운 힘이라 할 수 있어요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: ai 비서와 신으로 만드는 과정, 그리고 마력 스탯의 기반에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 분배/facts.html">스탯 분배</a>, <a href="../총합/facts.html">총합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569540782" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569540782</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 이해했습니다! 마력 부분이 자꾸 햇갈렸네요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 그런 식이 아니죠. 총합으로 봅니다.
+
+분배된 양은 EX, S+++++, S+++++이지만, 본인의 마력 스탯은 EX+++입니다.
+여기서 성장합니다. 위의 스탯은 나눠둔 것뿐, 결국 본인의 스탯은 EX+++이니깐요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 분배 방식에 대한 이해를 표명하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../마력 제어력/facts.html">마력 제어력</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../마력 총량/facts.html">마력 총량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570268298" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570268298</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마력이 EX+++++++++++++(+13) 정도로 높아지면 기본적인 마법의 위력도 올라가나요?
+아니면 특수한 능력 없으면 똑같나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마력 스탯 설명에 나와있습니다.
+&#x27;이 이상부터는 강화치가 붙을 때마다 마력 제어력, 마력을 사용하는 활동의 위력, 마력 총량이 소폭 증가할 거야.&#x27;이라고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯과 마법 위력 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../빛이 있으라/facts.html">빛이 있으라</a>, <a href="../천여주박/facts.html">천여주박</a>, <a href="../마력량/facts.html">마력량</a>, <a href="../마력 스텟/facts.html">마력 스텟</a>, <a href="../버프/facts.html">버프</a>, <a href="../쐐기/facts.html">쐐기</a>, <a href="../신성도/facts.html">신성도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583435241" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583435241</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.아아 버프기로 최대 버프를 준 상태인 줄 알았는데 힘의 세기도 중요했군요 늘 궁금했는데 이제야 의문이 시원하게 풀렸습니다!
+
+2&amp;3.마력량이랑 마력 스텟이 별개라서 마력량만 따져야 하는 거였군요 빛이 있으라가 지속형인 건 처음 알았습니다 여태 단발기로 쓸 생각만 했었는데...
+
+4.저렇게까지 했는데도 힘이 좀 빠진 상태여야 쐐기가 된다니 상성까지 타는데... 두렵다 페름!
+
+5.마력스텟이 F-가 되면 신성도 역시 막히는군요... 천여주박 꼼수 개같이 멸망
+
+감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>도움이 되었다니 기쁩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 감사의 표현과 추가적인 이해를 나타내는 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../마법/facts.html">마법</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../마력 스텟/facts.html">마력 스텟</a>, <a href="../8서클 마법사/facts.html">8서클 마법사</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../나이/facts.html">나이</a>, <a href="../드래곤 특성/facts.html">드래곤 특성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602560295" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602560295</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하루 10분 공부로 마법 초월은 좀 많이 의외라...
+상한선 감안해도 단순히 마력 스텟 높다고 초월하는 건 아닌 거 같아서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>천부적인 마법 종이고, 하루 10분 X 만 년이면 60833시간이라 드래곤의 평균적인 잠재력을 생각하면 8서클 마법사는 충분히 노릴 수 있다! 그리고 드래곤 하트의 S+5.99999 마력이 초월의 단초가 될 수도 있으니.........아, 그리고 드래곤 특성상 나이를 먹을수록 모든 부분이 강해지기 때문인 것도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤의 마법 성장과 초월에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../악마/facts.html">악마</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../데몬 코어/facts.html">데몬 코어</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../마나 허브/facts.html">마나 허브</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../마력 스텟/facts.html">마력 스텟</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633949039" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633949039</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 다음이 마력에 직접적으로 관련된 놈들인데 다음 중 아무것도 안하는 상태, 명상등으로 마력을 회복하는 상태 2가지 상황에서 &#x27;마력!&#x27;을 빨리 회복하는 순을 알려주세요! (마력 스텟 EX 기준, 마력이 EX라는건 초월자라는 것)
+그림자 비술(&#x27;마력이 금방 금방 차오른다&#x27;)익힌 악마 또는 악마 혼혈(데몬 코어-마력 순환 심장) vs 화이트 루츠(9서클, 마나허브-마력 회복량 상승)
+vs 드래곤(9서클, 드래곤 하트(승화?)-이건 최대 마력통이라 속도는 상관없나?)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......근소한 차이로 마나 허브가 드래곤 하트보단 더 나을 것 같네요. 데몬 코어는 이 둘에 비하면 좀 딸립니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 회복 속도 비교 질문입니다. 마력 스텟, 데몬 코어, 드래곤 하트, 마나 허브 등이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../사고속도/facts.html">사고속도</a>, <a href="../마법 스탯/facts.html">마법 스탯</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_833737301" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_833737301</a></div>
+      <div class="meta-line">날짜: 2026년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 예전 qna 보다가 찾은건데 마법 캐스팅이 개인의 사고속도를 따라간다고 하셔서, 그럼 남들의 1초가 100초인 ex면 마법 캐스팅 속도 100배인건가요. 뭔가 제 상상 이상으로 강력해서 진짜 이정도인게 맞는건지 궁금</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>거진 그렇죠. 물론 그걸 딱 정비례다! 라고 할 수는 없지만, 그 정도의 사고력을 가지면 계산을 필요로 하는 캐스팅의 속도가 매우 직접적으로 올라가는 건 맞습니다. 사실 마법이라는 게 고차원적인 서클로 갈수록 원체 계산이 괴랄해져서 이쯤은 되야 실전에 써먹을 수 있을 정도의 속도가 나오긴 합니다.
+
+아, 물론 EX가 기본이라는 뜻은 절대 아니다만, 괜히 민첩이 마법의 주 스탯이 아니란 말이지...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 캐스팅 속도와 사고 속도의 관계에 대한 질문입니다. &#x27;ex&#x27;는 특정 캐릭터의 사고 속도를 나타내는 것으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../대지 분쇄/facts.html">대지 분쇄</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../페름/facts.html">페름</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../스탯 마력/facts.html">스탯 마력</a>, <a href="../사기/facts.html">사기</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570514584" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570514584</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>솔직히 베히모스의 대지 분쇄의 힘 강화치 두 개당 한 개 추가만 빼도 위에 정도라서 사실 이능이 아니라 베히모스가 사기가 아닌지... 대지 분쇄 빼면 대충 EX 스탯 기준 평균 강화치 20개라서 페름만도 못하고 자기 증강 계열은 스탯 마력 빼고 다 올리고 초능력 강화하는데 창의력 다 쓰는데 이정도는 되어야 한다고 생각합니다. 대지 분쇄가 미친 것이지 초능력이 사기가 아닙니다 !</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220823sac/ba0453b793372a1db33d5068b14e24f535cb3123b4519466a9ed649ac7e3ab6e.jpg?expires=1777597200&amp;key=8vB7SrL-zOmTYmkqqPzbug</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스의 대지 분쇄 능력과 초능력의 밸런스에 대한 의견입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

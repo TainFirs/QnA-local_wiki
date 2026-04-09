@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">자살  ·  자살 시도  ·  자살 충동</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../프리티켓/facts.html">프리티켓</a>, <a href="../악성향/facts.html">악성향</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../부탁/facts.html">부탁</a>, <a href="../자살/facts.html">자살</a>, <a href="../착하게 살기/facts.html">착하게 살기</a>, <a href="../죽이지 않기/facts.html">죽이지 않기</a>, <a href="../회개/facts.html">회개</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572796307" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572796307</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 악성향 작가가 프리티켓 고르면 앞으로 평생 착하게 살기 자살하기 같은 부탁 하나요? 아님 오늘 만큼은 누구도 안 죽이기 지금 죽일라는 마음을 살려주기 같은걸 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 첫번째처럼 무거운 부탁은 하지 않습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581496964" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581496964</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 돌릴 방법이 아예 없다면 주저 없이 자살하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 그건 아닙니다. 근데 생각은 좀 할 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 미각 상실 후 회복 불가능 시 자살 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../민물 장어의 꿈/facts.html">민물 장어의 꿈</a>, <a href="../자살/facts.html">자살</a>, <a href="../셋푸쿠/facts.html">셋푸쿠</a>, <a href="../자결/facts.html">자결</a>, <a href="../참조/facts.html">참조</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=4#c_599802632" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=4#c_599802632</a></div>
+      <div class="meta-line">날짜: 2024년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.자살 충동을 느끼더라도 민물 장어의 꿈이 있으면 목표를 이루기 전까지는 셋푸쿠(자결)하지 않겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>왜 굳이 일본어로.......... https://arca.live/b/cyoa/114086429 이거 참조하세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민물 장어의 꿈과 자살 충동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../치명적 약점/facts.html">치명적 약점</a>, <a href="../자살/facts.html">자살</a>, <a href="../함정/facts.html">함정</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616483590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616483590</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-3. 그럼 &#x27;뇌나 심장에 준하는 치명적인 약점&#x27;이 생기는 치명적 약점 단점과 머리를 동시에 부숴 증오도 막지 못할 정도로 즉각적이고도 확실한 죽음을 맞게 하는 장치를 심어놓고 함정에 걸리자마자 한쪽이 자살할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-3. 죽음으로 함정을 파겠다, 라는 뜻인 것 같은데, 그건 자유죠 뭐. 이런 건 물을 필요 없다! 쵸붕이의 행동이야 쵸붕이의 자유지..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 함정 돌파를 위해 한쪽 쌍둥이가 자살하는 전략의 가능 여부에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../부활/facts.html">부활</a>, <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영혼 추출/facts.html">영혼 추출</a>, <a href="../납치/facts.html">납치</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616653341" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616653341</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 진짜 쌍둥이 한쪽이 납치당했는데, 그 쌍둥이가 즉사자살하고 증오가 그걸 막지 못했으면, 거기서 쌍둥이 영혼 추출해서 부활 못하게 할 수 있음? 아니면 영혼 공유라 알아서 남은 한쪽 곁에서 부활함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영혼을 잡는 데에 성공한다면야 할 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쌍둥이 중 한쪽이 자살했을 경우 영혼 추출 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../명령/facts.html">명령</a>, <a href="../자살/facts.html">자살</a>, <a href="../키워드/facts.html">키워드</a>, <a href="../포획/facts.html">포획</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_633169672" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_633169672</a></div>
+      <div class="meta-line">날짜: 2024년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 도플갱어한테 특정 명령 키워드를 입력해놓을 수 있음? 뭔가 느낌이 이상하다 싶으면 즉시 자살해서 포획될 일 없게 하라같은</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 도플갱어에게 명령 키워드를 입력하여 자살 명령을 내릴 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../자살/facts.html">자살</a>, <a href="../욕/facts.html">욕</a>, <a href="../시도/facts.html">시도</a>, <a href="../막다/facts.html">막다</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635659639" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635659639</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 만약 이런 시도를 한다면 할때마다 완벽히 막는다면 그냥 자살할까요? 아님 욕하면서 살까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 무조건 쵸붕이를 엿먹이는 방향으로 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(5)에 대한 후속 질문입니다. 자살 시도에 대한 반응을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../언변/facts.html">언변</a>, <a href="../설득/facts.html">설득</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../희망/facts.html">희망</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../상담/facts.html">상담</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659720430" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659720430</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 개연성 &#x27;삶&#x27;은 상대를 설득할 언변과 분위기도 제공함? 아니면 상담사같은 언변은 장점 따로 찍어야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 분리하긴 애매하네요. 그러니까 선택지 자체의 능력이 어느정도인지만 생각하도록 하죠.
+자살하려는 사람에게 희망을 심어줄 수 있을 정도입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 &#x27;삶&#x27;의 능력 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../원념/facts.html">원념</a>, <a href="../자연사/facts.html">자연사</a>, <a href="../주술/facts.html">주술</a>, <a href="../사망 원인/facts.html">사망 원인</a>, <a href="../살해/facts.html">살해</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659964185" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659964185</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 흐레스벨그이 자연사한 시체가 필요한 이유는 원념 때문인데. 이건 자연사가 아님 반드시 생기는 건 가요? 아님 살해나 자살이여도 아무 원념 없이 죽음 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다른 시각의 주술적인 의미로 자연사만 가능하다고 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흐레스벨그의 시체가 필요한 이유와 자연사 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../밑 빠진 독/facts.html">밑 빠진 독</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813021030" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813021030</a></div>
+      <div class="meta-line">날짜: 2025년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거보고 대식가 밑빠진 독 주인공 찍었다
+날 지켜봐줘!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 이걸 자살하네</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가 밑빠진 독 주인공 선택에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../원하는 일/facts.html">원하는 일</a>, <a href="../자살/facts.html">자살</a>, <a href="../삶의 의지/facts.html">삶의 의지</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848282997" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848282997</a></div>
+      <div class="meta-line">날짜: 2026년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 행운 스탯은 자신이 원하는 일의 확률이 증가하는거라면 설령 그것이 자신에게 명백하게 해가 되는 행동(상해, 죽음 등)을 원한다고 해도 해당 행위에서 유리한 보정을 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 원한다면 그렇습니다. 그러니까, 그 일이 일어나는 것이 종국에 쵸붕이에게 행운이라고 할 수 있다면 말이죠. 반대로 그게 불운이 된다면 일어나지 않을 겁니다. 예를 들어, 쵸붕이가 실의에 빠져 삶을 포기하려고 한다고 했을 때, 행운이 작용해서 자살 시도가 싹 다 실패하고, 그러다 보니 운명의 누군가를 만나서 새 삶을 살게 된다거나....이런 식이겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 스탯의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../플롯아머/facts.html">플롯아머</a>, <a href="../자살/facts.html">자살</a>, <a href="../선공/facts.html">선공</a>, <a href="../해제/facts.html">해제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848282997" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848282997</a></div>
+      <div class="meta-line">날짜: 2026년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 플롯아머가 걸린 상태로 자살하려는 건, 그 어떤 사람도 해를 끼칠 수 없으니까 무효화되나요 아니면 스스로에 대한 선공으로 치부되어 플롯아머가 해제되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 플롯아머와 관련 없는 행위입니다. 아마도 말이지. 따로 누군가가 개입되는 게 아니면 그렇군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 플롯아머와 자살 시도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../자유 의지/facts.html">자유 의지</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../자살/facts.html">자살</a>, <a href="../가치관/facts.html">가치관</a>, <a href="../선택/facts.html">선택</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_757550521" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_757550521</a></div>
+      <div class="meta-line">날짜: 2025년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.이성이 남아있는 자유 언데드는 보통 언데드가 된 직후, 구차하게 살 수는 없다고 자살하나요? 아니면 기왕 살아난 거 일단 살아가길 택하는 편인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 정말로 각자의 선택이랍니다. 가치관의 문제죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이성을 가진 자유 언데드의 생존 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../자살/facts.html">자살</a>, <a href="../공투/facts.html">공투</a>, <a href="../목표/facts.html">목표</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563371120" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563371120</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 괴이들처럼 모든 생명의 멸망과 최종적으로 자기 자신도 자살하는게 목적인 인물이
+충분히 강하다면 괴이들과 공투하는것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 얘네는 그런 거 없음.......바로 죽일 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이와 자살을 목적으로 하는 강력한 인물의 공투 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../구원자/facts.html">구원자</a>, <a href="../미션/facts.html">미션</a>, <a href="../아이돌/facts.html">아이돌</a>, <a href="../자살/facts.html">자살</a>, <a href="../팬/facts.html">팬</a>, <a href="../간접적인 해결/facts.html">간접적인 해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566280355" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566280355</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>구원자,약자를 위해 휘둘러지는 미션 간접적으로 깰 수 있나요? 아이돌 활동했는데 팬이 되어 자살을 그만둔다거나 그런 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다. 근데 그런 경우가 아주 드물겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구원자 미션의 간접적인 해결 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../신비처형프로토콜/facts.html">신비처형프로토콜</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567148115" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567148115</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.만약 그렇다면 정령화 상태에서 신비처형프로트콜을 쓰면 셀프자살이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비 처형 프로토콜 사용 시 신비 능력에 대한 질문의 후속 질문입니다. 정령화 상태에서의 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../광기/facts.html">광기</a>, <a href="../흑화/facts.html">흑화</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568575632" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568575632</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이렇게 된거.... NSFW 를 제외한 모든 단점을 고른 광기 쵸붕으로 흑화해 주겠어....!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이런. 알아서 자살해버렸군........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 설정을 변경하여 강력해지겠다는 선언에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../회귀 코인/facts.html">회귀 코인</a>, <a href="../두 번째 기회 코인/facts.html">두 번째 기회 코인</a>, <a href="../소유권/facts.html">소유권</a>, <a href="../자살/facts.html">자살</a>, <a href="../동시 회귀/facts.html">동시 회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570686875" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570686875</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 두 번째 기회 코인이 두 개라면 하나를 누군가에게 주고, 자신은 회귀 코인 하나를 가진 채 자살하면 자신도 회귀하고 코인을 준 상대방도 회귀 코인 소유권을 가져서 동시 회귀도 가능한 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 하나라도 주려면 소유권을 완전히 넘겨야 합니다. 소유권을 완전히 넘긴다는 건 죽었다는 뜻이고요.
+하나를 주고, 하나를 가진 채 죽는다면 죽은 사람이 회귀하고 줬던 코인도 다시 손에 들어와 있을 겁니다! 신개념 줬다 뺏기가 아닐까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회 코인과 회귀 코인의 소유권 및 회귀 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../생명의 순환/facts.html">생명의 순환</a>, <a href="../제압/facts.html">제압</a>, <a href="../자살 시도/facts.html">자살 시도</a>, <a href="../치료/facts.html">치료</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635659639" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635659639</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-2. 아무래도 증오의 자실시도를 제압/치료할 1번과 2번 상태/스펙과 생명의 순환과 자살 시도를 읽을 감지+감각EX+민첩EX가 있어도 증오가 각잡고 자살하려 한다면 막는건 무리겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......아뇨? 아예 아무 것도 못 하게 한다면야 막을 수 있죠. 중요한 건 어떻게 그렇게 만들 수 있냐?랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(5-1)에 대한 후속 질문입니다. 증오의 자살 시도에 대한 막을 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../자살 충동/facts.html">자살 충동</a>, <a href="../필멸성/facts.html">필멸성</a>, <a href="../악영향/facts.html">악영향</a>, <a href="../경고/facts.html">경고</a>, <a href="../만류/facts.html">만류</a>, <a href="../응원/facts.html">응원</a>, <a href="../직설적/facts.html">직설적</a>, <a href="../공격적/facts.html">공격적</a>, <a href="../충격요법/facts.html">충격요법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563121955" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563121955</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐가 정신적 단점 항목을 설명할 때 보통은 악영향에 대한 경고와 만류, 응원으로 끝맺는 경우가 대부분인데, 자살 충동만 유독 공격적이고 직설적이란 느낌이 들어요. 이것만은 선택하지 말았으면 하는 충격요법인가요? 필멸성 선택 시 출력되는 대사보면 이것도 약간 괴리가 있긴한데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저렇게 세게 말한다는 건, 직설적으로 강한 경고를 해주는 거죠.
+
+필멸성은 차라리 안타까워 하는 거지만, 이건 대놓고 &#x27;이걸 고르겠다고? 미쳤어?&#x27; 같은 느낌이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 설명하는 정신적 단점 항목의 톤에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

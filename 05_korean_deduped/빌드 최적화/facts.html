@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>빌드 최적화</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>빌드 최적화</h1>
+
+<div class="total">총 QnA 수: 3</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../계산/facts.html">계산</a>, <a href="../빌드 최적화/facts.html">빌드 최적화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583338467" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583338467</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 위에서 말씀하신 방법으로 제가 짰던 빌드를 한번 다시 계산해 봤는데요 https://arca.live/b/cyoa/116226388?target=nickname&amp;keyword=%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%94%A9&amp;p=1 원래 이 글에서는 저의 계산법 대로라면 초기 창조력 5개 제외시 1788로 상위 초월자 였지만
+전투관련 선택지 전부 제외하니 창의력 1314가 남더군요 여기서 창조력12개는 골라야 하니 250 더 빼서
+최종적으로 1064가 남고
+페일 라이더가 창의력 211정도는 아끼게 해주니 
+최종적으로 1275로 중하위초월자 정도가 알맞는 실력일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>우선 올리신 빌드부터 보자면... (full text)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 대화에서 제시된 계산법을 바탕으로 자신의 빌드를 다시 계산하여 확인받으려는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../피드백/facts.html">피드백</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../시간 제한/facts.html">시간 제한</a>, <a href="../굶주림/facts.html">굶주림</a>, <a href="../도움/facts.html">도움</a>, <a href="../빌드 최적화/facts.html">빌드 최적화</a>, <a href="../꼼수/facts.html">꼼수</a>, <a href="../강퇴/facts.html">강퇴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566741118" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566741118</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 시간 정지 상태에 제한이 있나요?
+만약 선택을 최적화하기 위해 1000시간 정도 그 공간에 머물면 아냐는 어떤 반응을 보일까요?
+너무 오래 머물면 굶어 죽을 위험도 있나요?
+빌드를 최적화할 때 잘 모르는 부분이 있으면 아냐가 피드백을 주거나 도와주기도 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음.....그건 고려하지 않은 부분이고 따라서 CYOA에도 반영되지 않은 플레이입니다. 다만 단순히 선택을 고민하거나 생각하는 것뿐이라면 시간 제한이 없다고 보셔도 됩니다. 다른 꼼수를 쓰면 강퇴지만요. 본인 시간은 흐르니 목마름과 굶주림을 느낄 테고, 아냐는 웬만해서는 성심성의껏 도와줄 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 상태의 제한, 장시간 머무를 경우의 반응, 굶주림 위험, 아냐의 도움에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../세계의 깨달음/facts.html">세계의 깨달음</a>, <a href="../기연/facts.html">기연</a>, <a href="../천마/facts.html">천마</a>, <a href="../마라역천공/facts.html">마라역천공</a>, <a href="../극성/facts.html">극성</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../심도/facts.html">심도</a>, <a href="../얽힘/facts.html">얽힘</a>, <a href="../빌드 최적화/facts.html">빌드 최적화</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566971341" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566971341</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 젠장 내 포인트 날먹이!!!! 깨달음 - 심도 25번, 얽힘 4번, 세계의 깨달음, 기연 5번 - 천마 인생 보기로 마라역천공 극성에 다다르려는 내 노력이!!!! 빌드 최적화 다시 들가야겠네 ㅠㅠㅠ 답변 고마워요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 반응 및 빌드 최적화 관련 내용입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

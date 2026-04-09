@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">능력 복사  ·  능력 복제  ·  능력 모방  ·  스킬 복사  ·  능력 카피  ·  초능력 복제</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../능력 이해/facts.html">능력 이해</a>, <a href="../능력 원리/facts.html">능력 원리</a>, <a href="../능력 발동/facts.html">능력 발동</a>, <a href="../능력 작동 방식/facts.html">능력 작동 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573347511" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573347511</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커 장점으로 능력을 베낄 때 이해해야 하는 원리라는 건 얼마나 자세해야 하나요? 이런 수단으로 발동해서 이런 식으로 작동한다, 정도면 충분할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그보다 훨씬 더 자세해야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 장점으로 능력 복사에 대한 이해 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../불사/facts.html">불사</a>, <a href="../드라큘라/facts.html">드라큘라</a>, <a href="../업경/facts.html">업경</a>, <a href="../패시브 능력/facts.html">패시브 능력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../혈마법 조예/facts.html">혈마법 조예</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../상시 적용/facts.html">상시 적용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 숨겨진 개연성의 조커로 불사나 드라큘라, 업경 같은 패시브 능력을 복사하면 상시적용 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생각해보니 그 능력도 한 번 다듬어서 기준을 명확하게 해야 할 필요가 있는데.........어쨌든......일단은 되는 걸로? 그치만 관련 능력이 어느 정도 있으셔야 합니다! 드라큘라의 경우 최소 혈마법 조예 정도는 있어야 한다는 뜻........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성 조커로 패시브 능력을 복사했을 때의 적용 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 복사/facts.html">능력 복사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-4. 조커로 염동력 초능력자의 능력을 복사한다면 염동력을 사용할수 있게되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그건 아닙니다. 그나마 정확하게 설명드리자면, &#x27;어떤 행동을 하는 법&#x27;을 복사하는 것입니다! 염동력을 조커로 복사한다? -&gt; 염동력으로 물건을 움직이는 법을 정확히 알게 된다! -&gt; 어 근데 나는 염동력이 없는데? -&gt; 나락</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 염동력 능력 복사 시 능력 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../신/facts.html">신</a>, <a href="../힘/facts.html">힘</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../초월 능력/facts.html">초월 능력</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../2.0 업데이트/facts.html">2.0 업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-5. 조커가 능력이 있다면 초월 능력도 복사할수 있다고 알고있는데 현인신, 정령화처럼 육체가 완전히 변하는 능력을 얻고 진짜 신이 되거나 정령왕이 되고나서 조커로 복사한 스킬를 없애면 모든 힘을 잃고 원래대로 되돌아오나요? 아니면 힘은 남아있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아마 위와 같이 법을 아는 거지 능력은 없는 판정이니 그런 부분도 어렵지 않을까 싶네요......어쨌든 이게 기준이 다소 들쭉날쭉입니다. 일단은 6-4번대로 알고 있어 주세요! 2.0에 기준이 제대로 잡힐 예정......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 능력 복사 후 스킬 제거 시 힘 유지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../조커/facts.html">조커</a>, <a href="../사건의 지평선/facts.html">사건의 지평선</a>, <a href="../변신/facts.html">변신</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../DNA/facts.html">DNA</a>, <a href="../오메가급/facts.html">오메가급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609486529" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609486529</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 오메가급 변신능력에 +조커+사건의 지평선으로
+상대의 모습을 흉내 낼때 상대의 이능도 어느정도
+흉내내는게 가능하다 같은게 가능할까요? 
+상대가 자신보다 강하면 그만큼 열화되고
+기본적으로 자신이 직접본 이능만 배낄수 있는 식으로
+부족하다면 여기다 DNA를 입수한 상대만 가능하다 
+같은 제약을 붙일까 하는데 이거까지 필요할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제약은 있는 게 맞습니다. 하지만 된다고 치죠 뭐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 변신 능력으로 상대의 이능을 흉내내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../영명형결/facts.html">영명형결</a>, <a href="../무공/facts.html">무공</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../무공 해석/facts.html">무공 해석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650629197" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650629197</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추가로 원리 이해, 사전 준비 필요 없이 상대의 공격을 그대로 복사하는 영명형결은 사용에 민첩이 크게 필요 없는 축에 속할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오히려 이 녀석이야말로 민첩이 가장 중요한 무공 중 하나일 겁니다. 상대의 능력을 복사해야 하니 당연한 일이죠. 물론 무공의 특성상 딱딱 정해진 게 아닌 해석 위주니, 이것의 반대로 이해해도 되기는 하는데.....제가 봤을 때는 민첩이 제일 중요한 무공일 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영명형결의 스탯 요구치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../네크로 라이프/facts.html">네크로 라이프</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../오러/facts.html">오러</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../마력 사용 불가/facts.html">마력 사용 불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861144784" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861144784</a></div>
+      <div class="meta-line">날짜: 2026년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭔가 괜찮은 조합인 듯 하여 묻는 조합 질문! 조커로 오러 기술을 복사했는데 본인이 오러를 못 쓰는 몸이면 네크로 라이프로 휘하 언데드의 몸을 잠시 빌려서 오러 기술을 쓰는 거 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 수 있죠잇</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 기술 복사 및 네크로 라이프 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../스킬 인젝션/facts.html">스킬 인젝션</a>, <a href="../감각 공유/facts.html">감각 공유</a>, <a href="../은총/facts.html">은총</a>, <a href="../나혼렙/facts.html">나혼렙</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../사령술/facts.html">사령술</a>, <a href="../개미인간/facts.html">개미인간</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../지식 공유/facts.html">지식 공유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861144784" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861144784</a></div>
+      <div class="meta-line">날짜: 2026년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>나혼렙의 베르같은 개미인간? 같은 거 정령술로 만들 수 있나요? 먹은 사람 능력 복사는... 사령술 익힌 작가가 스킬 인젝션으로 섭취해서 지식 익히고 은총으로 개미인간에게 조커 넘겨준 다음 감각 공유 같은 걸로 지식 공유해서 비슷하게 구현하는 느낌으로...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 먼지 몰루라는 거시야.....사람을 가공해서 병정으로 만드는 능력인가나........적어도 정령술로 구현할 부분은 아닌 것 같구나. 완전 네크로멘시해</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 개미인간과 능력 복사 메커니즘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../스킬 인젝션/facts.html">스킬 인젝션</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../개미/facts.html">개미</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../반발력/facts.html">반발력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861144784" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861144784</a></div>
+      <div class="meta-line">날짜: 2026년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크기를 키우는 것 정도야 됩니다. 능력이나 지식을 복사하는 건 흠.....차라리 개미 자체한테 스킬 인잭션을 넘기는 게 낫겠구나. 많은 단계를 거치는 거라 좀 희석될 확률이</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하...  고런 방법이. 근데 정령술로 흑마법 넘기면 반발력 때문에 문제 생기는 거 아닌가요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 개미인간 능력 복사 방법에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../멘티스 새우/facts.html">멘티스 새우</a>, <a href="../능력 레벨/facts.html">능력 레벨</a>, <a href="../능력 제한/facts.html">능력 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723886381" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723886381</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런 생물의 장점과 능력들을, 정령술은 열화 없이 완벽하게 카피할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 멘티스 새우한테 사람이 직격으로 맞으면 놀랍게도 손톱이 부서지거나 빠지고 만답니다.
+
+어쨌든 되긴 하겠지만, 그걸 너어무 강하게만 받지는 말라구......? 강한 펀치를 날리는 거지, 그걸 태양 표면 온도를 상시 발산하는 능력으로 본다거나 그러는 건 아냐아냐인 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술을 통해 초능력이라고 보기 어려운 생물들의 능력을 카피할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../환수/facts.html">환수</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../신수/facts.html">신수</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../설정 오류/facts.html">설정 오류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_724208669" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_724208669</a></div>
+      <div class="meta-line">날짜: 2025년 06월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정령술로, 이데아에 있는 신수나 환수의 능력도 카피 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭔가 설정 오류 날 것 같은데 된다고 보죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술과 이데아에 있는 신수/환수의 능력 카피 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../그림자 분신술/facts.html">그림자 분신술</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746401259" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746401259</a></div>
+      <div class="meta-line">날짜: 2025년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위에서 했던 질문인데 못 보신 것 같아서... 그림자 분신술과 다르게 동일시를 가진 제2인격은 본체와 같은 이능을 동시에 사용할 수 있나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몬가 착각이 전제된 질문인데..............제 2인격은 이능이 없습니다. 엄청난 그림자 비술의 &#x27;힘&#x27;을 가진 그림자죠. 인격이 생김으로써 사람이 할 수 있는 일도 할 수 있게 되고, 따로 이능을 배울 수는 있는데, 쵸붕이 능력을 복사해서 가지는 건 아니라고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>앞선 질문에 대한 후속 질문이며, 제2인격의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../영감/facts.html">영감</a>, <a href="../무빙 메디테이션/facts.html">무빙 메디테이션</a>, <a href="../음악/facts.html">음악</a>, <a href="../전투 시스템/facts.html">전투 시스템</a>, <a href="../버프/facts.html">버프</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../침식형 초능력/facts.html">침식형 초능력</a>, <a href="../클라이막스/facts.html">클라이막스</a>, <a href="../연주/facts.html">연주</a>, <a href="../곡/facts.html">곡</a>, <a href="../전투 방식/facts.html">전투 방식</a>, <a href="../즉사 효과/facts.html">즉사 효과</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../몸/facts.html">몸</a>, <a href="../장송곡/facts.html">장송곡</a>, <a href="../마나 회복/facts.html">마나 회복</a>, <a href="../예술적 해석/facts.html">예술적 해석</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../치유술/facts.html">치유술</a>, <a href="../비현현 시스템/facts.html">비현현 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560532133" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560532133</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제가 준비 과정만 말해놓고 결과물에 대해선 설명을 안했군욥... 죄송합니다... 
+
+우선 제가 의도한 전투방식은 곡의 가락 하나하나를 이용하기 보다는 곡의 처음부터 끝까지가 하나의 공격 사이클이 되는 방식입니다
+
+일단 곡이 시작되면 성능이 미묘하거나 패널티가 있는 공격이나 버프들이 곡 연주중에 계속 중첩되면서 점점 효과를 발휘하게 됩니다
+
+곡의 클라이막스로 다다를수록 버프와 공격이 강화되고 단점들이 보완되어서 연주자가 의도한 효과를 내게되고 곡이 끝나며 얻은 버프나 기타 변화들은 사라지게 됩니다
+
+MMORPG 게임에서 흔히 보이는 버프 걸고 공격기 욱여넣고 다시 준비하는 사이클을 좀더 부드럽게 만드는 방식입니다
+
+곡의 전개 양상에 따라 원거리 위주의 전투방식에서 근거리로 전환 되기도 하고 싸우는 환경이 하기도 하며 곡을 연주하면서 계속 싸워나가게 될겁니다
+
+제가 원한건 어떤 강력한 능력을 마구 훔쳐와 사용하기 보다는 전투시에 이용할수 있는 단일로는 약한 수단을 최대한 많이 가지는거라 쵸작자님이 염려하시는 일은 일어나지 않을겁니다...
+
+가령 쵸작자님이 말씀하신 즉사효과를 위해서는 영혼과 몸을 분리하는 효과와 분리된 영혼과 몸이 다시 연결될수 없게 하는 효과등이 필요할것 같은데 
+
+저런 효과를 단일로 내는건 제 무공으로는 절대로 불가능하고 1시간 가까이되는 장송곡을 연주하면서 온갖 디버프를 대상이 알게모르게 덕지덕지 붙여서 결과적으로 완전한 죽음에 이르게 한다 정도가 될것같습니다
+
+단일로 강력한 효과를 내려고 할수록 곡의 클라이막스와 도입부의 효과 편차가 커져 무방비해지는 밑준비 시간이 늘어날겁니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니 일종의 침식형 초능력과 비슷한 원리인 것이군요.............
+
+우선 무공의 표현을 음으로 대체한다는 발상은 아주 훌륭합니다.
+확실히 음악만큼 심상과 대상을 표현하기에 좋은 방식이 없을 정도니깐요.
+
+말씀하신 &#x27;영감&#x27;을 사용하는 방식 또한 창의적입니다.
+영감을 모아 일시적으로 새로운 깨달음을 만들거나, 
+이런 영감을 통해 적재적소에 필요한 효과를 구현하는 것도 구현에 무리가 없을 테고요.
+
+곡을 완벽하게 연주했을 때의 버프량 증가나 연주에 실패했을 때의 캔슬도 말씀하신 것과 같이 구현될 수 있습니다.
+오히려 일장일단이 확실해서 이쪽에는 딱히 문제가 없는 것 같아요.
+
+
+다만 한 가지 문제가 되는 것은, &#x27;영감&#x27;을 획득하는 방법과 응용하는 방식입니다.
+
+영감을 &#x27;깨달음&#x27;의 하위 개념으로 이해한다 치고 보자면 영감을 얻기가 지나치게 간편할 수 있다는 생각이 드네요.
+물론 영감을 획득하는 방법을 자세히 설명하지는 않으셨지만,
+기본적으로 설명하신 문맥에 빗대어 보았을 때, 전투 중에도 영감처럼 얻고 쓸 수 있는 개념으로 여겨집니다.
+
+최소한 깨달음의 하위 개념이라면 이렇게 손쉽게 얻어져서는 안 되는 것이거든요.
+
+그러니 영감의 획득 방식을 이런 식으로 정하셨으면 좋겠습니다.
+
+1. 깨달음보다는 얻기 쉬운 작은 번뜩임에 해당됨.
+2. 깨달음처럼 거창하고 복잡한 고찰이 필요하지는 않지만, 그렇다고 막 얻을 수 있는 것은 아니다.
+3. 예를 들어, &#x27;인상 깊은 적&#x27;과의 전투에서 상대의 모습이나 인생관, 능력의 응용을 유심히 관찰한다면 영감 &#x27;하나&#x27;를 얻을 수 있다.
+평균적으로 하나이며, 강렬한 전투라면 두 개나 세 개. 간단하다면 아예 얻지 않을 수도 있다.
+4. 마치 손패를 수집하듯이 이렇게 영감을 수집하며, 이런 식으로 경험이 쌓일수록 다양하고 많은 영감을 얻게 된다.
+5. 충분한 영감을 수집한다면 본문의 설명처럼 복잡하고 상황에 맞는 운용도 가능해지게 된다.
+
+또한 제약이 하나 더 있었으면 좋겠습니다.
+&#x27;영감은 자신의 예술적인 해석이지, 능력의 복사는 아니다.&#x27;
+즉. 상대에게 깨달음을 얻고 깨달은 &#x27;원리&#x27;를 이용하는 거지, 복사가 아니다.
+
+증오의 마법에서 깨달음을 얻는다면 이와 관련된 응용이 가능한 것이지,
+특정한 마법의 효과를 그대로 복사해올 수는 없다-입니다.
+
+그러니 말씀하신 것처럼 치유술과 무빙 메디테이션을 합쳐서 그냥 마나 회복 기술을 만드는 것은 불가능합니다.
+......사실 이건 마나 회복 기술이 사기라서 불가능한 것이긴 하지만요. 이거랑 비슷한 기믹은 될지도요.
+
+
+
+
+위의 사항을 참조하신다면 빌드에 전혀 문제가 없는 것으로 보입니다!
+이런 참신한 질문은 언제든지 환영이죠.
+
+......그런데 이걸 비현현 속 시스템으로 구현할 수 있나요......?
+이런 참신한 아이디어까지는 염두에 두지 못 했는걸요................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공을 활용하는 음악가 빌드에 대한 질문과 *censoredUsername*의 답변입니다. 영감 시스템의 밸런스 및 구현 가능성에 대한 논의가 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../기술 복사/facts.html">기술 복사</a>, <a href="../무술 복사/facts.html">무술 복사</a>, <a href="../특성 복사/facts.html">특성 복사</a>, <a href="../지식 로드/facts.html">지식 로드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560790136" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560790136</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 저 너머의 가능성으로 지식만 로드하고 조커로 모방 가능하죠 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 네! 그걸 구현할 능력이 있다면 가능하죠.
+다만 조커는 타인의 능력을 통채로 복사하는 게 아니라, 기술이나 무술 같은 것 하나를 복사하는 겁니다.
+아예 특성을 복사할 수도 있긴 하고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 능력으로 지식 로드 후 모방 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../불사/facts.html">불사</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../특성/facts.html">특성</a>, <a href="../화염마법/facts.html">화염마법</a>, <a href="../악마의 열매/facts.html">악마의 열매</a>, <a href="../열매/facts.html">열매</a>, <a href="../능력 복제/facts.html">능력 복제</a>, <a href="../능력 추출/facts.html">능력 추출</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602959624" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602959624</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가 자신이 익힌 이능이나 특성 일부를 복제 -&gt; 열매 형태로 추출 -&gt; 해당 열매를 섭취한 자는 해당 이능/특성을 얻는다 는 식의 초능력을 만들 수 있을까요? 예를 들어 개연성에서 불로+불사를 골랐다면 불로나 불사의 특성을 가진 열매를 만들어 누군가에게 주면, 그 누군가가 불로나 불사를 얻고, 화염마법을 익혀서 해당 요소를 열매로 만든다면 먹은 사람은 몸에서 불을 일으킬 수 있게 되는 식으로요. 악마의 열매 비스무리하게</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 됩니다. 근데 이건 제약이나 구조를 잘 짜야 하겠네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 관련 질문입니다. 열매를 통해 초능력을 복제하고 이전하는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초능력 복제/facts.html">초능력 복제</a>, <a href="../능력 복제/facts.html">능력 복제</a>, <a href="../랭크/facts.html">랭크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564618377" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564618377</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오메가 랭크 - 초능력:초능력 복제 상대방의 동의하에 원리를 이해한 초능력을 최대 3개까지 복제한다. 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 혼자 세 개 쓰면 어케 합니까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가 랭크 초능력 복제 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../다중 능력/facts.html">다중 능력</a>, <a href="../능력 복제/facts.html">능력 복제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565550276" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565550276</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.초능력 복제같은 것을 제외하면 아예 다른 초능력으로 다중 능력은 불가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 절대 불가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 복제 외에 다른 초능력으로 다중 능력을 가질 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../조커/facts.html">조커</a>, <a href="../취조관/facts.html">취조관</a>, <a href="../영명형결/facts.html">영명형결</a>, <a href="../연기/facts.html">연기</a>, <a href="../신재 초월자/facts.html">신재 초월자</a>, <a href="../능력 모방/facts.html">능력 모방</a>, <a href="../외형 모방/facts.html">외형 모방</a>, <a href="../성격 모방/facts.html">성격 모방</a>, <a href="../주화입마/facts.html">주화입마</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776660749" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776660749</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쇼거스 +영명형결 한우물+ 최고의 독자+조커+취조관+연기 신재 초월자로 상대의 공격뿐만 아니라 외형,성격까지 모방해서 싸우는건 영명형결의 방향성에 알맞은 전투법일까요?
+......조금만 잘못하면 주화입마 걸리고 영혼 바사삭되기 딱 좋은 조합이긴 하지만!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알맞다는 기준은 없습니다만, 좋은 조합입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영명형결과 다른 능력들의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../눈폭풍 베기/facts.html">눈폭풍 베기</a>, <a href="../바바 야가/facts.html">바바 야가</a>, <a href="../능력 모방/facts.html">능력 모방</a>, <a href="../기술 이해/facts.html">기술 이해</a>, <a href="../이능 조합/facts.html">이능 조합</a>, <a href="../신비 거부 오토마톤/facts.html">신비 거부 오토마톤</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../냉각기/facts.html">냉각기</a>, <a href="../육체 개조/facts.html">육체 개조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_855165303" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_855165303</a></div>
+      <div class="meta-line">날짜: 2026년 02월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조커 선택지는 능력이 받쳐주는 만큼 원리를 이해한 기술을 모방할 수 있는데 그러면 이해한 기술을 자신의 이능에 맞게 조합해 모방하는 것도 가능할까요?
+
+예를 들자면, 신비 거부 오토마톤이 눈폭풍 베기를 모방해 초월 강화한 냉각기로 발생시킨 냉기를 전용 개조했고 수렴과 응축의 힘이 있는 바바 야가에 담아 날리는 눈폭풍 베기 ver. 육체 개조.
+
+같은 거 라던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕이가 말한 건 되는데, 말한 예시는 다른 느낌입니다. 원리를 이해한 거랑 별개로 원리나 근본이 다를 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커 선택지를 통한 기술 모방 및 조합 가능성에 대한 질문입니다. 구체적인 예시를 들어 설명하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../정령/facts.html">정령</a>, <a href="../스킬 복사/facts.html">스킬 복사</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-3. 조커로 정령 계약 스킬을 복사하여 정령과 계약을 맺으면 나중에 정령 계약 스킬을 없애도 정령을 부릴수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 대신 자연의 힘이 있어야 하겠지만........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 계약 스킬 복사 후 스킬 제거 시 정령 소환 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../약속의 증표/facts.html">약속의 증표</a>, <a href="../정령왕 계약/facts.html">정령왕 계약</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../계약/facts.html">계약</a>, <a href="../스킬 복사/facts.html">스킬 복사</a>, <a href="../보구/facts.html">보구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 조커로 정령왕 계약 스킬을 복사하고 보구에 있는 약속의 증표의 중요한 부탁을 사용하면 3명의 정령왕과 전부 계약을 맺을수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음.........자연의 힘을 정령왕과 계약할 정도로 다룰 능력/또는 수단이 있다면 진짜 가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕 계약 스킬 복사 후 정령왕과의 계약 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능거부/facts.html">이능거부</a>, <a href="../동력원/facts.html">동력원</a>, <a href="../능력 카피/facts.html">능력 카피</a>, <a href="../공격/facts.html">공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622089143" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622089143</a></div>
+      <div class="meta-line">날짜: 2024년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오토마톤 이능거부+조커면
+
+마력 대신 동력원을 매개로 상대 이능 카피해서 공격하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 그건 안 된다!</p>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

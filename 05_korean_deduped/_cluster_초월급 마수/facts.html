@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">초월급 마수  ·  초월 마수  ·  초월급 괴수  ·  최상위 마수</div>
+<div class="total">총 QnA 수: 39</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../소환수/facts.html">소환수</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../인보케이션 학파/facts.html">인보케이션 학파</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../EX 랭크/facts.html">EX 랭크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572318836" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572318836</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>한번 정도만 찾아오지 막 그걸로 초월급 소환수 군단 같은건 못만든다는 건가요?
+
+아니면 EX라도 오랜새월동안 행운을 모아둬야 한다는 건가요?
+
+그리고 인보케이션 학파는 소환할때만 마력을 쓰면 되는거 같던데 소환시 마력을 많이 먹나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다입니다!
+
+다른 마법 정도는 아닌데, 초월급 마수 소환이면 확실히 크게 먹죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 EX로 초월급 마수 소환 가능성, 소환수 군단 생성 가능성, 그리고 인보케이션 학파의 마력 소모량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../마수/facts.html">마수</a>, <a href="../증오 우로보로스/facts.html">증오 우로보로스</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../최상급 마수/facts.html">최상급 마수</a>, <a href="../마수 판정/facts.html">마수 판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581271206" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581271206</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 위의 두 개 질문과 통합해 마수 판정이 난다면 증오 우로보로스를 언데드 마수랑 융합, 그 이후에 다른 마수-초월급이나 최상급-이랑 합칠 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마수 판정을 왜 따지시는지 몰루겠음..........그런 선택지는 없을 텐데? 애초에 마수는 죽여서 쓰는 게 아니라 그냥 쓰는 거고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 판정 및 융합에 대한 연속적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../계약/facts.html">계약</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수/facts.html">마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582178378" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582178378</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 행운으로 아냐가 소개해준 계약 대상 외의 다른 계약 대상을 찾을 때 관대한 계약자와 접촉될 가능성이나, 초월급 마수를 소환할 때 비교적 협조적인 마수가 소환될 가능성을 높일 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 당연하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 능력 사용 시 계약 대상 및 마수 소환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마수/facts.html">마수</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../희귀/facts.html">희귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 초월급 마수 중에 아일란 이상이 꽤나 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>13. 뭐.......제가 정한 부분은 아니지만, 아예 없지는 않겠죠 아마.........그치만 &#x27;꽤나&#x27;는 절대 아니고, 사실상 이런 마수들은 만나지도 못 할 정도로 희귀할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수의 존재 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../소환마법/facts.html">소환마법</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../세계관 설정/facts.html">세계관 설정</a>, <a href="../이유 불명/facts.html">이유 불명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589234421" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589234421</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 왜 그들이 소환마법으로 소환되는 건지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 열어두고 싶은 부분이네요! 다만 각자 이유가 다 다릅니다. 대표적인 것이 초월급의 마수들.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수들이 소환되는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마법/facts.html">마법</a>, <a href="../창조/facts.html">창조</a>, <a href="../이계/facts.html">이계</a>, <a href="../이종족/facts.html">이종족</a>, <a href="../전이/facts.html">전이</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../계약/facts.html">계약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600681150" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600681150</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 인보케이션 계열로 이계에서 특정 이종족을 전이시키는 마법 창조가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>글쎄요.......확률적으로 초월급 마수 계약이 더 쉬울 것 같은데...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 마법을 이용한 이종족 전이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../현현/facts.html">현현</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../소환술/facts.html">소환술</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../계약 대상/facts.html">계약 대상</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../악신/facts.html">악신</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../생명/facts.html">생명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615958434" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615958434</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>강제로 최대한 많은 양의 생명과 영혼을 바친다면
+아무리 하잘것 없는 인간의 생명과 영혼이라도 꽤나 무게가 높은 무게추가 되어서
+악신이나 초월급 마수같은것도 소환가능할거 같은데
+
+목표는 이데아 내부의 초월자를 제거할 수 있는 수준</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 이게 뭔가 개념을 잘못 알고 계신 것 같은데, 계약 대상의 완전 소환, 그러니까 차원에 체류가 가능한 수준의 인보케이션 소환술은 &#x27;없습니다&#x27;. 이건 마수지, 계약자는 달라요.
+
+계약 대상은 소환이 아니라 일시 현현임.........참고로 현현을 읽고 오셨다면 알겠지만 세계수를 통채로 바쳐도 20초 정도의 현현이 한계입니다. 이건 안 되는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대량의 제물을 바쳐 초월자를 소환할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../소환/facts.html">소환</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../잠재력p/facts.html">잠재력p</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../초월의 경지/facts.html">초월의 경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615958434" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615958434</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 추가로 말입니다. 초월급마수를 소환했다고 칩시다
+그러면 아일란이나 그 외의 초월자들을 상대해서 우위를 가져갈려면 초월급 마수 몇은 소환을 성공시켜야합니까?
+
+소환자의 목숨과 관계없이 라는 조건하에서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그 선택지 자체가 마수의 급을 계산한 건 아닙니다.
+근데 초월의 경지에 다다른 마수 자체가 원체 희귀하고 어려운 일이니..........
+
+하급 초월자 정도로 본다면.........그냥 썰리죠 뭐........진짜 백 단위를 넘어가는 게 아니면 아일란 한 명 선에서 컷낼 수 있을 것.........이건 아일란이 넘사로 강해서 그런 게 크긴 합니다.
+물론 당연히 이 과정은 아주 치열한 혈투가 되긴 하겠지만요.
+
+사실 인보케이션 계파 하나만으로 아일란에게 비견할 수는 없을 겁니다!
+잠재력p 차이만 봐도 너무 급 차이가 심함.......밸런스 상으로도 어렵다는 뜻..........
+
+단순히 초월급 마수를 잔뜩 소환해서, 초월자랑 싸움을 붙인다는 건 제대로 된 활용법이라 보기도 어렵고요! 단순히 비교만 했을 때 기준이긴 하죠.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../프나/facts.html">프나</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../초월급 식물/facts.html">초월급 식물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623326937" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623326937</a></div>
+      <div class="meta-line">날짜: 2024년 12월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 프나라는 정령술 끝판왕이고, 정령술에는 초월급 마수 양산이 있던데, 프나라도 초월급 식물들이나 초월급 마수들 양산 중임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 핫하 안 알려줌</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금 사과의 획득 방식, 효능, 정령술을 이용한 마수 양산 및 개연성 부여, 마수화의 부작용, 폴리모프 외형에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../부활/facts.html">부활</a>, <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../부여능력/facts.html">부여능력</a>, <a href="../개연성 부여/facts.html">개연성 부여</a>, <a href="../마수/facts.html">마수</a>, <a href="../기술 카피/facts.html">기술 카피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623326937" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623326937</a></div>
+      <div class="meta-line">날짜: 2024년 12월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 초월급 마수 부여능력으로 개연성도 부여 가능?
+
+완전각성 열화판으로 죽을것같으면 한번 부활하는 초월급 마수들이라던가, 조커 부여해서 서툴게나마 상대 기술 카피하는 마수들이라던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금 사과의 획득 방식, 효능, 정령술을 이용한 마수 양산 및 개연성 부여, 마수화의 부작용, 폴리모프 외형에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마수화/facts.html">마수화</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../소통/facts.html">소통</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../본능/facts.html">본능</a>, <a href="../술사/facts.html">술사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623326937" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623326937</a></div>
+      <div class="meta-line">날짜: 2024년 12월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 마수화가 폭주위험 때문에 세개 이상 스탯 강화 무리라는데, 마수화를 양산 초월급 마수들한테 부여하면, 애초에 본능으로 날뛰는 애들이니까 세개 이상 스탯 강화 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>12. 아뇨. 열화판이라 부작용이 더 심하고, 얘네는 애초에 본능대로 날뛰면 술사랑 소통이 안 되서 폭주할 것......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금 사과의 획득 방식, 효능, 정령술을 이용한 마수 양산 및 개연성 부여, 마수화의 부작용, 폴리모프 외형에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../인성/facts.html">인성</a>, <a href="../증오급/facts.html">증오급</a>, <a href="../마수 소환/facts.html">마수 소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801614235" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801614235</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 인보케이션의 초월급 마수 소환할때 운이 진짜 나쁘면 승화일란이나 루시퍼급의 괴물인데 인성은 증오급인 초월급 마수가 소환될 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엄 그렇지 말란 법은 없는데 일단은 신경 안 써도 될 것 같구나.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 시 인성 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../캐스팅 시간/facts.html">캐스팅 시간</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../낭만의 격앙 라잔/facts.html">낭만의 격앙 라잔</a>, <a href="../이블죠/facts.html">이블죠</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../페름급 스펙/facts.html">페름급 스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801614235" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801614235</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 초월급 마수의 소환에는 어느정도의 시간과 마력이 필요함? 설마 소환되는 대상도 랜덤인데 마력도 메테오폴급으로 들고 캐스팅도 오래걸리는 함정 9서클 마법은 아니라고 믿어 낭만의 격앙 라잔 소환 미친 이블죠 소환 페름급 스펙의 마허라 소환 못참는다고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어떨지 잘 생각해보도록! 이럴 땐 적당히 열려두는 거시...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../명령/facts.html">명령</a>, <a href="../정신/facts.html">정신</a>, <a href="../의지/facts.html">의지</a>, <a href="../마수/facts.html">마수</a>, <a href="../소환/facts.html">소환</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../성공률/facts.html">성공률</a>, <a href="../격차/facts.html">격차</a>, <a href="../지배/facts.html">지배</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_807601729" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_807601729</a></div>
+      <div class="meta-line">날짜: 2025년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&#x27;명령&#x27;은 마수에게 명령하는 마법이야.
+네가 소환한 마수에게만 사용할 수 있어.
+상대와 너의 격차에 따라 성공률이 달라져.
+확실히 네가 이길 수 있는 마수에게는
+거의 확정적으로 먹혀들 거야.
+너와 비슷하다면 그때의 상황에 달렸고,
+너보다 강하다면 귓등으로도 안 들을 거야.
+근본적으로는 의지와 명령을 각인시키는 구조라,
+네 정신이 강건할수록 효과가 올라가.
+참고로, 가끔씩 위의 체계에서 완전히 벗어난
+위험하거나 제멋대로인 마수가 나올 수 있어.
+그런 마수는 그냥 추방하거나 죽이도록 해.
+잘못했다간 주인이 역으로 물릴 테니까.
+
+그냥 강하면 지배할 수 있는거 같은데. 이건 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 저거. 저기에 적혀 있듯이 위의 체계에서 벗어난 제멋대로인 마수, 이게 초월급 마수입니다. 적어도 명령만으로 복속시키려면 힘들다는 거시야.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 &#x27;명령&#x27; 체계에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../현현/facts.html">현현</a>, <a href="../마수/facts.html">마수</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../크룸/facts.html">크룸</a>, <a href="../능이버섯 달팽이/facts.html">능이버섯 달팽이</a>, <a href="../록황/facts.html">록황</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_823383975" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_823383975</a></div>
+      <div class="meta-line">날짜: 2025년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 초월급 마수 소환이 9서클이니까 초월급인 크룸이나 능이버섯 달팽이, 록황은 9서클 초월급 마수 소환 정도의 마력으로 현현이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐. 급이 높습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현현 가능성과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수/facts.html">마수</a>, <a href="../마왕의 여명/facts.html">마왕의 여명</a>, <a href="../핵수호자/facts.html">핵수호자</a>, <a href="../강함/facts.html">강함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827141097" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827141097</a></div>
+      <div class="meta-line">날짜: 2025년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 초월급 마수 소환으로 튀어나오는 마수들의 강함 최소치~최대치는 어느 정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐가 되었든 초월자라고만 아시면 됩니다. 비슷한 뭔가를 보자면...마왕의 여명에서 볼 수 있는 핵수호자라는 느낌이군아</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../마수 성향/facts.html">마수 성향</a>, <a href="../마수 통제/facts.html">마수 통제</a>, <a href="../마수/facts.html">마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827141097" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827141097</a></div>
+      <div class="meta-line">날짜: 2025년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-1. 서술 개변으로 초월급 마수 소환 중 소환되는 마수의 성향을 선으로 고정하거나 강함을 통제 가능한 수준만 나오게 하는 거 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 어렵죠. 열린 부분입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 8번 질문에 대한 후속 질문으로, 초월급 마수 소환의 성향과 강함 통제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수/facts.html">마수</a>, <a href="../계약/facts.html">계약</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../샬리트/facts.html">샬리트</a>, <a href="../두억시니/facts.html">두억시니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848039698" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848039698</a></div>
+      <div class="meta-line">날짜: 2026년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초월급 마수 소환 설명문에서 나온 &#x27;계약&#x27;은 소환시킨 뒤 다른 마수들을 종속시키거나 하는 것과 달리 로프트나 샬리트, 두억시니 같은 존재들처럼 계약하는 거라고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요. 하지만 보다 더 동등한 느낌이네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 시의 &#x27;계약&#x27;의 의미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../계약/facts.html">계약</a>, <a href="../여캐 빌드/facts.html">여캐 빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_872493147" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_872493147</a></div>
+      <div class="meta-line">날짜: 2026년 03월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 매력ex일때 관계를 대가로 
+계약 할 수 있는 초월급 마수를 소환하려면
+행운이 어느정도 되야 할까요?
+마수의 외형이랑 성별은 상관없고
+일단 여캐 빌드 기준이긴한데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠터레스팅. 그 정도로 조건을 맞추고 싶다면 S로도 모자르지 않으려나?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 조건에 대한 질문입니다. 매력ex를 기준으로 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../초월 상위급 마법사/facts.html">초월 상위급 마법사</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../은신 수단/facts.html">은신 수단</a>, <a href="../아크메이지 미션/facts.html">아크메이지 미션</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711709914" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711709914</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월 상위급 마법사가 인보케이션이나 정령술로 소환하거나 만든 초월급 마수나 생명체가 앞에서 증오를 막는 동안 뒤에서 1번 질문에서 사용한 은신 수단 전부 사용하면서 증오랑 싸우면 이길만 한가요? 그리고 정령술은 안쓰고 초월급 마수랑 2:1이나 3:1로 증오 다굴놔서 이겨도 초월급 마수도 인보케이션으로 소환했으니 아무튼 아크메이지 미션 성공 판정이 나나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법 맞아서 미션은 문제 없습니다. 흠 근데 이길 수 있으려나...........열려 있긴 한데, 일단 질문에 명시된 상위 마법사, 라는 것만 보면 벅찰 확률이 높답니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마법사와 마수를 이용해 증오와 싸우는 것에 대한 질문입니다. 아크메이지 미션 성공 판정에 대한 질문도 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../오러 블레이드/facts.html">오러 블레이드</a>, <a href="../참격/facts.html">참격</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../전력 증강/facts.html">전력 증강</a>, <a href="../소환/facts.html">소환</a>, <a href="../굴복종속/facts.html">굴복종속</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../오러엣지/facts.html">오러엣지</a>, <a href="../원거리 공격/facts.html">원거리 공격</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764587419" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764587419</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 1. 증오는 초월급 마수 소환으로 전력 늘리는 것 안하나요?
+
+열심히 소환하고, 줘패서 굴복종속 시키면 영구적으로 초월급 병력이 늘어나고, 병력다양성도 챙길수 있는데, 유지비용있고 모래처럼 쓸려나가는 쓰레기나 늘리는 네크로맨시를 파는 이유가 궁금합니다
+
+흑마법에서 유일하게 다른 이능 이긴다 할만한게 현재로써는 인보케이션으로 전력증강(물론 적대적일 수 있으니, 가챠긴 함 ㅎ) 및 변수창출이라 생각하는데, 왜 초월급이 셋밖에 없나 궁금합니당
+
+
+2. 오러 블레이드 찍었어도 원거리 투사체나 참격 날리고 싶으면 오러엣지도 찍어야하나요?
+참격에 원거리 공격수단이 있긴한데, 그렇다면 오러엣지는 어떻게 되는지…</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 합니다. 근데 초월급 마수가 쉽게 튀어나오지 않았다네요. 얘가 만사 다 제쳐두고 십몇 년 정도 전념했으면 강력한 초월 마수를 사역하는 것이 가능했겠지만 그 정도 시간을 투자할 여유가 없었다고 보죠 뭐. 
+
+그리고 비밀인데 이것도 나중에 바뀔 거래......
+
+2. 엣지는 아예 총탄이나 화살 전용 오러고, 그냥 참격은 참격 관력 능력이 있으면 됩니다. 정확한 이름이 기억나지 않는군</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환 및 오러 블레이드/오러 엣지 스킬에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../마수 성향/facts.html">마수 성향</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../2.0 설정/facts.html">2.0 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765241149" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765241149</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인보케이션의 마수 소환이 불발되는 경우가 있나요? 쵸아 내 텍스트엔 그런 말이 없는 듯한데... 소환된 마수가 말을 듣거나, 친화적일 것이란 보장이 없다는 말은 있으나, 소환을 갈겨도 노쇼하는 경우가 대부분인가요? 증오가 초월급 마수 사역을 못한게 그 이유라고 하시는 듯하여, 제가 제대로 이해한게 맞는지... 만약 그렇다면 &#x27;초월급 마수소환&#x27; 이라는 초월마법을 갈겼는데 십수년 동안 한번 발동 성공 + 소환된 마수 성향은 순 랜덤 이라는 어지러운 성능인건지 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생각해보니 마법 한 번으로 초월급의 존재를 뽑아내면 이데아의 초월자가 40명이 안 될 텐데 이게 밸붕이 아닌가 생각이. 그냥 싹 갈아엎어버려야겠어......쨌든 그건 뭐 2.0의 설정으로 봐도 됩니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../계약/facts.html">계약</a>, <a href="../마수/facts.html">마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562961679" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562961679</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 심지어 초월마법의 초월급 마수도 거의 못쓰는 수준인데 초월급 마수 얼마나 쌔나요? 서술개변으로 적은대가로 계약가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 서술 개변으로......일단 될 것 같긴 합니다만 아예 어림도 없는 각을 되게 해주진 않을 겁니다. 초월급 마수는 말 그대로 초월자임.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수의 능력치와 계약 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수/facts.html">마수</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566932426" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566932426</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 초월급 마수로 소환하는 마수는 어느 정도 수준의 초월자인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 마수에 따라 다르지만 한계는 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수로 소환하는 마수의 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../시체/facts.html">시체</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568018643" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568018643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 정령술의 성장과 진화는 초월급 마수도 만들 수 있다고 명시돼 있는데 네크로맨시는 그런 언급이 없네요. 증오가 만든 페일 라이더도 준초월급이고. 네크로맨시로는 초월급 언데드는 힘든가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 네크로맨시로 초월급 언데드를 만들려면, 초월급 존재의 시체가 필요합니다! 가불가를 물으신다면 당연히 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술과 네크로맨시의 능력 비교에 대한 질문입니다. 네크로맨시로 초월급 언데드를 만들 수 있는지에 대해 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../진화/facts.html">진화</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../군대/facts.html">군대</a>, <a href="../영혼의 피/facts.html">영혼의 피</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568018643" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568018643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 추가로 정령술 진화에 &#x27;초월적인 생명의 군대&#x27;라고 나와있는데, 정말로 자연의 힘과 시간만 충분하면 초월급 마수를 군대 단위로 양성할 수 있나요? 은총이랑 달리 영혼의 피로도 같은 언급도 없고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 네! 그게 아주 어렵겠지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 진화의 &#x27;초월적인 생명의 군대&#x27; 능력에 대한 질문입니다. 초월급 마수를 군대 단위로 양성할 수 있는지에 대해 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../초월급 언데드/facts.html">초월급 언데드</a>, <a href="../마수/facts.html">마수</a>, <a href="../시체/facts.html">시체</a>, <a href="../동물 시체/facts.html">동물 시체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569402508" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569402508</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술로 강화된 초월급 마수의 시체를 언데드로 만든다면 초월급 언데드가 탄생할 수 있을까요? 사람 시체보다는 효율이 떨어져도 동물 시체도 언데드로 만들 수 있다고 하셨으니.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠......네. 문제 없는 것 같습니다! 근데 굳이요? 이미 초월급 생명체가 있다면 그냥 쓰면 되는데.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수의 시체를 언데드로 만들었을 때의 결과에 대한 질문입니다. 앞선 답변에서 동물 시체도 언데드로 만들 수 있다는 언급이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../마수/facts.html">마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570505996" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570505996</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월급 마수는 어느정도로 강한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 초월급이니 초월자급이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수의 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../소환/facts.html">소환</a>, <a href="../대가/facts.html">대가</a>, <a href="../마나/facts.html">마나</a>, <a href="../비용/facts.html">비용</a>, <a href="../소환 빈도/facts.html">소환 빈도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570505996" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570505996</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월급 마수를 소환하는데는 어느정도의 대가가 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠........일단 잘 걸리지가 않을 겁니다. 기회가 안 온다는 거죠. 다만 소환 자체에는 막대한 마나를 제외하고는 큰 비용이 없습니다. 빈도가 문제죠 뭐....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 마수 소환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../인성/facts.html">인성</a>, <a href="../소환/facts.html">소환</a>, <a href="../동기/facts.html">동기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초월 마수 인성이나 소환에 응한 이유는 보통 어떤 느낌인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 인성은 자유, 동기도 자유입니다! 다만 일반적인 이유는 어렵겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 마수의 인성과 소환 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../종속/facts.html">종속</a>, <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../소환/facts.html">소환</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 옆에 아일란 끼고 초월 마수 소환 후 패서 종속 시키기가 대부분한테는 잘 통할까요? 아님 다들 그냥 죽여라 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 초월 마수면 단순 무력으로는 져도 죽여라! 할 겁니다. 뭔가 확고한 이유가 필요하달까.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 함께 초월 마수를 소환하여 종속시키는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../식인/facts.html">식인</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../마수/facts.html">마수</a>, <a href="../섹ㅖ수/facts.html">섹ㅖ수</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../미친놈/facts.html">미친놈</a>, <a href="../판정/facts.html">판정</a>, <a href="../세계관 개념/facts.html">세계관 개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660939902" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660939902</a></div>
+      <div class="meta-line">날짜: 2025년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 정령술로 초월 마수를 양산하면서 자기 자식처럼 대하다가 복속 가능한 수량 넘기면 잡아먹고 다시 만드는걸 반복하는 작가를 보았을때 섹ㅖ수나 아일란의 반응은?
+이걸 어케 판정할지 아닐지를 모르겠어서 그럼
+그걸로 나쁜짓만 안하면 그냥 미친놈인갑다 하려나
+
+1-1. 만든 마수 먹으면 식인 단점 조건도 충족 되는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아니 미친놈 맞잔아...?
+자식을 안 쉬고 계속 낳다가, 키울 여력이 안 되면 먹는 거랑 머가 다름..................???? 쵸끼야아아아아아아아악
+1-1. 불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 마수를 양산하고 잡아먹는 작가에 대한 반응과, 마수를 먹는 행위가 식인 단점 조건에 해당하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../진화/facts.html">진화</a>, <a href="../교육/facts.html">교육</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../마수용 무기술/facts.html">마수용 무기술</a>, <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../중위 초월자/facts.html">중위 초월자</a>, <a href="../경험/facts.html">경험</a>, <a href="../실전/facts.html">실전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.3. 지능ex, 교육 신재, 그랜드 마스터로 무기술 창조에서 마수용 무기술을 창조해 인간 정도의 지능을 가진 초월 마수들을 교육,개조,진화 시키면 중위 초월자 급이상으로 성장 가능할까요? 계속해서 경험과 실전들을 거친다면요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능성이야 열려 있습니다. 대신 굉장히 오래 걸릴 수도 있고, 굉장히 어려울 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월마수 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../키메라/facts.html">키메라</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../마도공학/facts.html">마도공학</a>, <a href="../공학/facts.html">공학</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776263460" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776263460</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 키메라 제작이나 정령술에 의한 초월 마수 제작에 도움이 되는 재능은 연금술, 마도공학, 공학 정도가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대략 그렇군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 키메라 제작 및 초월 마수 제작에 도움이 되는 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../텔레파시/facts.html">텔레파시</a>, <a href="../감각 공유/facts.html">감각 공유</a>, <a href="../진화/facts.html">진화</a>, <a href="../개조/facts.html">개조</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../지휘관형/facts.html">지휘관형</a>, <a href="../초월 마수/facts.html">초월 마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_777358811" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_777358811</a></div>
+      <div class="meta-line">날짜: 2025년 10월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령술로 텔레파시나 감각 공유를하는 지휘관형 초월 마수로 진화나 개조시킬 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 마수로의 진화 및 개조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../유기형 무기체/facts.html">유기형 무기체</a>, <a href="../인간/facts.html">인간</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../황금기의 기술/facts.html">황금기의 기술</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../시술/facts.html">시술</a>, <a href="../이능/facts.html">이능</a>, <a href="../마수/facts.html">마수</a>, <a href="../능력 차이/facts.html">능력 차이</a>, <a href="../유실 기술/facts.html">유실 기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_780057731" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_780057731</a></div>
+      <div class="meta-line">날짜: 2025년 10월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령술의 초월 마수에게 복원한 황금기의 기술(특히 유기형 무기체)로 육체개조 시술을 하면 마수가 아닌 동일한 능력의 사람에게 시술하는것과 차이가 있을까요? 마수가 이능을 배우기 힘든것 처럼요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 차이가 큽니다. 특히 유실 기술의 이식은 난이도가 많이 다를 수밖에 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술과 육체개조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../엘븐헤임/facts.html">엘븐헤임</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월 마수/facts.html">초월 마수</a>, <a href="../이능/facts.html">이능</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../최강국/facts.html">최강국</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861144784" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861144784</a></div>
+      <div class="meta-line">날짜: 2026년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저번에 올스탯 EX만으로는 준초월과 엄대엄 정도라고 하셨는데 정령술로 초월 마수 양산할 수 있는 엘븐헤임이 최강국이 아닌 게 이런 한계 때문이라 봐도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 해석하는 것도 맞긴 합니다. 이능의 유무는 전투에서 굉장히 압도적인 차이를 불러일으키니깐...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘븐헤임의 국력과 이능의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../초월급 괴수/facts.html">초월급 괴수</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../괴수 습격 빈도/facts.html">괴수 습격 빈도</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607045391" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607045391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 제국 전체에 초월급 괴수의 습격은 1년에 어느정도 빈도로 일어날까? 1년에 있을까 말까한 정도? 아니면 열번쯤? 준초월은 그 10배정도 빈도일까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1년으로 보면 안 된다! 그건 전세계적인 이슈가 되고도 남을 일!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급/준초월 괴수 습격 빈도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../마수/facts.html">마수</a>, <a href="../위계/facts.html">위계</a>, <a href="../최상위 마수/facts.html">최상위 마수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_807601729" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_807601729</a></div>
+      <div class="meta-line">날짜: 2025년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그럼 최상위 마수들도 그런가요?
+어디서 부터 위 체계에서 벗어나기 시작할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그쪽은 안 그럴 것 같네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 마수에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

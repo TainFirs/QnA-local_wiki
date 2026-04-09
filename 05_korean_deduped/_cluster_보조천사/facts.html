@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">보조천사  ·  보조 천사</div>
+<div class="total">총 QnA 수: 30</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../성법/facts.html">성법</a>, <a href="../신앙/facts.html">신앙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581357605" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581357605</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 현인신이나 섬기는 신이 없는 경우에 보조천사는 어떻게 나오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 성법은 현인신이 아니거나, 섬기는 신이 없으면 못 쓰죠.......애초에 신앙을 골라야 성법이 나오는 이유가 있음......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신앙과 성법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../보조천사/facts.html">보조천사</a>, <a href="../기억/facts.html">기억</a>, <a href="../과거/facts.html">과거</a>, <a href="../기회/facts.html">기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581357605" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581357605</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 보조천사는 두번째 기회로 과거로 가도 기억이 유지되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.......아...애매한데....일단은 놉.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../신/facts.html">신</a>, <a href="../보조천사/facts.html">보조천사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581357605" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581357605</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 같은 신을 섬기는 경우에 보조천사를 양도할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 이것도 애매하긴 합니다만.................이건 오케이!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사의 양도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../커스텀 신/facts.html">커스텀 신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587082521" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587082521</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.커스텀 신에서 아냐를 지정한 뒤 보조천사를 고르면 어떤 보조천사를 내려주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아냐에겐 아주 당혹스러운 일이네요! 흠........아마 종장의 마침표처럼 적당히 맞춰서 새로운 천사를 내려보내주지 않을까 싶은데.........기본형은 상냥하되, 꽤나 우울한 느낌의 천사가 아닐까 싶군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 커스텀 신에서 아냐를 선택했을 때 내려주는 보조천사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../신/facts.html">신</a>, <a href="../만신/facts.html">만신</a>, <a href="../사도/facts.html">사도</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../권능/facts.html">권능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587362490" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587362490</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 만신의 사도로 신들한테 보조천사를 내려달라 부탁하면 내려줄 수도 있나요? 권능을 일부 가진 천사를 내려달라하거나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 그건 거의 대리인 수준으로 관계를 맺어야 합니다! 그치만 되긴 되죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 만신의 사도와 천사 소환 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../작가/facts.html">작가</a>, <a href="../존재/facts.html">존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587362490" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587362490</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 보조천사는 정신적 단점의 천사처럼 본인의 정신에 속해있는 존재인건가요? 아니면 작가의 정신에 들어가 있는 별개의 존재 취급인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 후자입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사의 존재 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../마력석/facts.html">마력석</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588138908" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588138908</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에 마력석 같은게 있다면 좋으련만...
+
+보조천사나 수호천사는 심상세계에서 진짜 천사급의 스펙을 가지게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>특) 있음.....
+
+심상세계에서? 흠....아뇨. 별 관련 없을 듯....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 마력석 존재 여부와 보조천사의 심상세계 스펙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../성법/facts.html">성법</a>, <a href="../치유술/facts.html">치유술</a>, <a href="../포션 지식/facts.html">포션 지식</a>, <a href="../헤일로 현상/facts.html">헤일로 현상</a>, <a href="../신성충전/facts.html">신성충전</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../독학/facts.html">독학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588138908" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588138908</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㄲㅂ... 보조천사가 천사와 동일한 종특을 가지고 있다면 보조천사한테 성법의 치유술이랑 포션지식 넘겨주고
+가끔 현실 몸 빌려줘서 헤일로 현상으로 신성충전 한 상태로 심상세계의 나에게 치유술을 써주거나 포션을 만들어서 쟁여두거나 해달라고 하려고 했는데...
+
+그나저나 성법도 책이나 인터넷에서 찾아서 독학 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초급은 몰라도 그 이상의 독학은 좀.....어렵겠네요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사의 활용 방안과 성법 독학 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../심상세계/facts.html">심상세계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588605737" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588605737</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 보조천사에 정신적인 힘을 보태준다는건 대충 힘들때 곁에서 지탱해준다는 뜻이지 심상세계에서 활동할 정신력이 부족할때 보태준다거나 그런건 아니겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사의 정신적 지원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../불살주의/facts.html">불살주의</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../불로불사/facts.html">불로불사</a>, <a href="../살생/facts.html">살생</a>, <a href="../정신 공격/facts.html">정신 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589678117" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589678117</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 수호천사나 보조천사는 작가가 죽거나, 작가가 정신공격을 받고 정신이 부서지기 전에 대신 그 공격을 받고 죽거나, 다른 정신세계의 주민에게 맞아죽거나 하는 경우가 아니면 불노불사인가요?
+
+불살주의에 약화를 박으면 한번은 지성체를 죽이는 것만 싫어하게 되고 두번은 지성체를 무의미하게 죽이는 것을 꺼리게 되는 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 기본적으로 불로불사입니다.
+
+2. 한 번 약화하시면, 꼭 필요할 때가 아니라면 웬만해서는 살생을 무조건 피하려고 하는 정도일 것 같네요.
+두 번 약화하신다면, 필요한 것이 아니면 반드시 망설이는 정도. 필요하다고 해도 여전히 찜찜한 정도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사나 보조천사의 불노불사와 불살주의 약화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../선택지/facts.html">선택지</a>, <a href="../양도/facts.html">양도</a>, <a href="../보조천사/facts.html">보조천사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617226818" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617226818</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>선택지를 보조천사한테 양도하는 걸로 이런거 되나요? ...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 더 자세히 설명을 들어봐야 할듯. 어떤 선택지를 양보해서 어떻게 하겠다는 의도인가요?</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../수다/facts.html">수다</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../인식/facts.html">인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보조천사랑 수호천사는 서로 인식한다던데, 보조천사는 나만 보이는 친구도 인식하나요? 인식한다면 둘이서 같이 수호천사 갈구고 둘이서 수다도 떨고 그러나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그건 재밌는 그림이군요........됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사와 수호천사의 인식 관계, 그리고 나만 보이는 친구에 대한 인식 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../정신적 영향력/facts.html">정신적 영향력</a>, <a href="../능력 대결/facts.html">능력 대결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630803679" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630803679</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보조천사 vs 수호천사(0약화), 보조천사 vs 수호천사(2약화) 정신적 영향력 대결 누가 이기나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 막상막하, 한쪽이 짐</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사와 수호천사의 정신적 영향력 대결에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../보조천사/facts.html">보조천사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630813742" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630813742</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수호천사를 [극복]하면 보조천사처럼 변할수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 그럴 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수호천사를 극복했을 때의 변화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../아디마/facts.html">아디마</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../성격/facts.html">성격</a>, <a href="../똘끼/facts.html">똘끼</a>, <a href="../히토미뇌/facts.html">히토미뇌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632525543" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632525543</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아디마의 보조천사는 에이도스 닮아서 좀 똘끼있고 히토미뇌임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 오 그렇죠. 아주 재밌는 성격이겠군.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아디마의 보조천사의 성격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../폭주/facts.html">폭주</a>, <a href="../천사/facts.html">천사</a>, <a href="../마력/facts.html">마력</a>, <a href="../2인격/facts.html">2인격</a>, <a href="../성법/facts.html">성법</a>, <a href="../특전/facts.html">특전</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../인격/facts.html">인격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_655192045" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_655192045</a></div>
+      <div class="meta-line">날짜: 2025년 02월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 나로 생긴 2인격이 폭주를 어느정도 제어 가능하댔는데
+
+성법 특전 보조천사는 불가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다만, 인격에 비해선 좀 많이 밀립니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 나로 생긴 2인격의 폭주 제어 가능성과 성법 특전 보조천사의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../정신간섭/facts.html">정신간섭</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../정신 스탯/facts.html">정신 스탯</a>, <a href="../도움/facts.html">도움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779788548" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779788548</a></div>
+      <div class="meta-line">날짜: 2025년 10월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 보조천사나 나만 보이는 친구 같이 머릿속에 있는 다른 애들이 있으면 정신 스탯 × N 해서 정신간섭 등의 정신적인 어떤 작용이 일어날때 도움될 수 있다는 답변을 본 것 같은데, 그럼 나만 보이는 친구가 아냐면 어떨까요 아냐가 같이 대항해준다니 심상치 않은데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>매우 품격 있고 간단하게 도움을 줄 수 있습니다. 아냐가 대략 한 마디 정도 해주면 정신 조종에 빠지려다가도 갑자기 정신이 든다거나.......근데 정신 스탯 곱하기는 아니고, 도움이 되는 요소죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사 또는 나만 보이는 친구(아냐)의 존재가 정신적인 작용에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../커스텀 신/facts.html">커스텀 신</a>, <a href="../능력 지정/facts.html">능력 지정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_735919043" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_735919043</a></div>
+      <div class="meta-line">날짜: 2025년 07월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어라 원래 커스텀 신으로 아냐 지정이랑 보조천사 받기도 가능하지 않았나요? 전에 보조천사 관련으로 질문 드렸을때 보조천사 성격도 답변해주셨었는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그랬나.......? 흠........생각해보니....오. 될만 하겠군. 네 되는 걸로 하죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 대화에서 커스텀 신으로 아냐를 지정할 수 있는지에 대한 후속 질문입니다. 보조천사 관련 답변 경험에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../커스텀 신/facts.html">커스텀 신</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_735919043" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_735919043</a></div>
+      <div class="meta-line">날짜: 2025년 07월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어라 원래 커스텀 신으로 아냐 지정이랑 보조천사 받기도 가능하지 않았나요? 전에 보조천사 관련으로 질문 드렸을때 보조천사 성격도 답변해주셨었는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241201sac/4582a53e834f56370f79023bff2ad3cc28ec6b4daeae3dedae9f3ddebc20abbf.png?expires=1777597200&amp;key=OG1fauTOY8wxBimKytJXJA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 대화에서 커스텀 신으로 아냐를 지정할 수 있는지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../조언/facts.html">조언</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../종장/facts.html">종장</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../개입/facts.html">개입</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772382609" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772382609</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 신앙으로 종장의 마침표를 고르고 보조천사, 조언을 고르면 어떻게 되나요? 간섭하지 않는다고 했는데 뭔가 해주는게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 딱 해야 하는 만큼은 개입이 있을 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신앙 루트 선택에 따른 보조천사, 조언의 역할에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../조언/facts.html">조언</a>, <a href="../보조천사/facts.html">보조천사</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../창조주/facts.html">창조주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772382609" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772382609</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 만약 해준다면 내려주는 보조천사나 조언은 어떤 느낌일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 조언은 정말로 엄청나게 간결할 거예요. 대략 두 세 단어로 끝나겠지...보조 천사의 경우는 정말로 다 가능하긴 합니다. 어떤 성격도 가능하니 상상의 문제군요. 하지만 이쪽도 자기 창조주에 관해선 단 하나도 모를 거예요. 왜냐면 쵸붕이가 고르는 순간 태어났을 테니깐...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조천사, 조언의 구체적인 역할에 대한 질문입니다. 앞선 질문에서 신앙 루트 선택에 따른 보조천사, 조언의 개입 가능성에 대한 답변이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../심력/facts.html">심력</a>, <a href="../마력/facts.html">마력</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신적 존재/facts.html">정신적 존재</a>, <a href="../수호천사/facts.html">수호천사</a>, <a href="../두번째 나/facts.html">두번째 나</a>, <a href="../에드워드 씨/facts.html">에드워드 씨</a>, <a href="../얍실론 랭크/facts.html">얍실론 랭크</a>, <a href="../능력 습득/facts.html">능력 습득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581268354" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581268354</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심상세계를 만드는 초능력을 가지고 있다면 그곳에서는 수호천사, 나만 보이는 친구, 두번째 나, 보조 천사, 에드워드 씨 같은 자신에게 귀속된 정신적 존재들이 실체를 가지고 존재할 수 있나요?
+
+얍실론 랭크 초능력의 심력 능력은 후천적으로도 습득 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어차피 정신 세계이니, 안 될 것도 없죠!
+
+2. 모두 가능하지만, 초능력의 특성상 얻고 싶다고 얻기는 어렵습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../헤일로/facts.html">헤일로</a>, <a href="../헤일로 현상/facts.html">헤일로 현상</a>, <a href="../천사 종특/facts.html">천사 종특</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588285194" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588285194</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보조 천사에게 몸을 잠시 빌려줄 수 있다는데 이 경우 헤일로가 생기나요?
+헤일로가 생긴다면 이 헤일로는 천사종특인 [헤일로 현상]과 같은 기능을 가지고 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음......................글쎄요.....일단은 그렇다고 보셔도 되긴 합니다. 그치만 보조 천사는 진짜 천사 종족과는 약간 거리가 멀긴 해서..........뭐, 일단은 그런 걸로!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조 천사에게 몸을 빌려주는 상황에서 헤일로 발생 여부와 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../상상 속의 수호천사/facts.html">상상 속의 수호천사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588285194" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588285194</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보조 천사는 쵸붕이에게 간섭할 권한을 좀 더 많이 가지고 있고, 무책임한 전긍정 보다는 곁에서 지지해주고 함께 이겨나갈 방법을 찾아주는 타입일 뿐 사실상 [상상 속의 수호천사]와 거의 동일하다...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 그런 느낌이라고 보셔도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보조 천사의 역할과 특징에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../만신의 사도/facts.html">만신의 사도</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../복사/facts.html">복사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 조커로 만신의 사도나 보조 천사를 복사하면 그들은 어떻게 생각할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 복사 못 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 만신의 사도나 보조 천사를 조커로 복사했을 때의 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../마력/facts.html">마력</a>, <a href="../27 성법/facts.html">27 성법</a>, <a href="../성법/facts.html">성법</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../경지/facts.html">경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617226818" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617226818</a></div>
+      <div class="meta-line">날짜: 2024년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>27 성법을 쓰는데 드는 스탯등도 포함해서 성법 선택지, 경지 등도 준다 했을때</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>27. 음..........보조 천사한테 몸 같은 게 있다면 가능하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선택지를 보조 천사에게 양도하는 것에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../능력 양도/facts.html">능력 양도</a>, <a href="../선행 선택지/facts.html">선행 선택지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631293569" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631293569</a></div>
+      <div class="meta-line">날짜: 2024년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 지능 EX까지 찍은 다음에 지능 EX 선택지를 보조 천사에게 양도하고 본인은 지능 S만 갖고 있는 것도 가능한가요? 아니면 관련 선행 선택지 전체를 양도해야 보조천사가 EX지능을 달 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 능력치와 보조 천사에게 능력치를 양도하는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../분탕/facts.html">분탕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706145970" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706145970</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15-1. 로프트가 보조 천사로 올 수도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 좋은 분탕 방법이군</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트가 보조 천사로 올 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../종장의 마침표/facts.html">종장의 마침표</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_739210181" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_739210181</a></div>
+      <div class="meta-line">날짜: 2025년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>종장의 마침표의 보조 천사는 어떤 느낌일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230804sac/7baf0c962b56c1d5ed925caacaa3c7434919aca2742c15694bcc83da7d887fe1.png?expires=1777597200&amp;key=TdXtiJaoB3GN9rFCEh0ImQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종장의 마침표에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../악마/facts.html">악마</a>, <a href="../보조 천사/facts.html">보조 천사</a>, <a href="../성법/facts.html">성법</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564830090" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564830090</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 단점에 있는 나만의 천사와 성법의 보조 천사가 만나면 무슨일이 벌어지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>졸-라 싸울 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문은 게임 내 캐릭터의 상호작용에 대한 것입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

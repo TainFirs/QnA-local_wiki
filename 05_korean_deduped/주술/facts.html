@@ -1,0 +1,2423 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>주술</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>주술</h1>
+
+<div class="total">총 QnA 수: 111</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../황금기 유물/facts.html">황금기 유물</a>, <a href="../주술/facts.html">주술</a>, <a href="../지식/facts.html">지식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571462564" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571462564</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 황금기 유물에서 주술에 관한 지식을 습득할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....불가능은 아닙니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금기 유물에서 주술 관련 지식을 얻을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../에이도스/facts.html">에이도스</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../주술/facts.html">주술</a>, <a href="../해석/facts.html">해석</a>, <a href="../종장/facts.html">종장</a>, <a href="../성경/facts.html">성경</a>, <a href="../기적/facts.html">기적</a>, <a href="../현실조작/facts.html">현실조작</a>, <a href="../필살기/facts.html">필살기</a>, <a href="../자작/facts.html">자작</a>, <a href="../정사/facts.html">정사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571863175" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571863175</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>에이도스가 짭이라는 건 놀랍네요... 
+뭔가 딱 보니까 그 선택지는 성서 내용을 조건으로 달고 발동 가능한 주술 느낌이고, 그래서 조건이 까다로우니까 해석을 잘 하는 게 실력의 척도인 느낌이고요. 
+종장은 예상대로긴 한데, 그럼 종장의 경우에는 성경에서 이르되 선택지로 기적을 쓰든, 빛이 함께하는 기적 선택지로 현실조작을 하든 똑같은 건가요? 뭔가 발동 조건 제약은 뻥 뚫린 대신에 필살기로서의 위력은 낮아지는 느낌...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일종의 자작? 이라고 보셔야 합니다! 왜냐면 실제로 다 가능한 친구라서 그냥 그대로 하시면 그게 정사가 될 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스와 종장의 마침표 신 선택지에 대한 추가 질문입니다. 특히 종장의 마침표의 발동 조건과 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../창술/facts.html">창술</a>, <a href="../주술/facts.html">주술</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572154858" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572154858</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 루시퍼 쓰러트린 용사의 창술과 아이템에서 그 창까지 같이 쓰면 주술에 대한 실마리를 알 수 있을까요? 창술에도 주술이 섞였다고 그랬고, 창에도 주술 섞인 거 같던데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠......어쩌면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼를 쓰러뜨린 용사의 창술과 아이템, 그리고 주술과의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../제약/facts.html">제약</a>, <a href="../제물/facts.html">제물</a>, <a href="../창술/facts.html">창술</a>, <a href="../검술/facts.html">검술</a>, <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../기아스/facts.html">기아스</a>, <a href="../마법/facts.html">마법</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572154858" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572154858</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 끙!!! 창술은 검술과는 달리 운명급에 걸친 사람이 쓰던 게 없구만!!! 떼잉! 창술 빌드글은 폐기다!!!!
+
+2. 바위 마법에 보이던 결계술 느낌도 그렇고 약간 특수한 제약이나 공간을 구현하는 것, 또는 &#x27;기아스&#x27; 처럼 특수한 제약을 걸거나 제물로 바쳐 효과를 얻는 느낌으로 일단 주술 가닥 잡아봐야지. 감사함다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......어쩌면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창술과 주술의 연관성에 대한 추가적인 질문입니다. 앞선 질문에 대한 답변 이후 이어진 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../혼수상태/facts.html">혼수상태</a>, <a href="../능력치 약화/facts.html">능력치 약화</a>, <a href="../위치표시/facts.html">위치표시</a>, <a href="../주술/facts.html">주술</a>, <a href="../서약/facts.html">서약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575998287" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575998287</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1년 혼수상태+(혼수상태시 전 능력치 F로 약화&lt;-추가할 의향 있음)
+자신을 싫어하는 초월자(인원 선택 가능)에게 항시 위치표시
+넘어온 상대에게 거는 제약 없음
+
+일단 이정도로 생각하는데 더 센 제약 필요할까요?
+주술에 제약과 서약 있던데 초월기에다가 섞으면 될 것 같은 느낌인데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기에 추가할 제약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../혼수상태/facts.html">혼수상태</a>, <a href="../능력치 약화/facts.html">능력치 약화</a>, <a href="../위치표시/facts.html">위치표시</a>, <a href="../주술/facts.html">주술</a>, <a href="../서약/facts.html">서약</a>, <a href="../초월기/facts.html">초월기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575998287" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575998287</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1년 혼수상태+(혼수상태시 전 능력치 F로 약화&lt;-추가할 의향 있음)
+자신을 싫어하는 초월자(인원 선택 가능)에게 항시 위치표시
+넘어온 상대에게 거는 제약 없음
+
+일단 이정도로 생각하는데 더 센 제약 필요할까요?
+주술에 제약과 서약 있던데 초월기에다가 섞으면 될 것 같은 느낌인데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>임의로 구현하시는 게 최선이 아닌가.......데려오는 건 힘들 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기에 추가할 제약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../보구/facts.html">보구</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../권능/facts.html">권능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578573798" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578573798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>몇몇 보구나 아이템에 주술이 깃들어있다고 나와있는데 모두 사라진 이능이 주술을 뜻하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉. &#x27;주술&#x27;이라고 명시된 건 주술. 아닌 건 아닙니다!
+
+아래의 경우를 본다면, 다른 두 개는 주술이 맞지만 낡고 헤진 철검은 그냥 권능이 깃든 물건으로 보셔야 하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현의 보구와 아이템에 깃든 주술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../미스틱/facts.html">미스틱</a>, <a href="../대결/facts.html">대결</a>, <a href="../주술/facts.html">주술</a>, <a href="../오러/facts.html">오러</a>, <a href="../장병기/facts.html">장병기</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 비교/facts.html">능력 비교</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578573798" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578573798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>미스틱에 각인된 주술의 경우 히든 옵션으로 볼때 1:1 대결을 상정하고 각인된 듯한데 오러 사용(장병기 고유 오러: 대결)이 조건으로 걸린 것을 보았는데 혹시 주술이란 비교적으로 다른 이능과의 충돌이 적은 능력인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 특성에 대한 질문입니다. 오러 사용 조건과 관련하여 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../십천간/facts.html">십천간</a>, <a href="../신금/facts.html">신금</a>, <a href="../팔괘/facts.html">팔괘</a>, <a href="../진/facts.html">진</a>, <a href="../보구/facts.html">보구</a>, <a href="../주술/facts.html">주술</a>, <a href="../의미/facts.html">의미</a>, <a href="../행동/facts.html">행동</a>, <a href="../동적인 의미/facts.html">동적인 의미</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578573798" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578573798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 보구중 자비와 무관한 용서의 설명을 보면 주술은 의미를 다루며 현재 행동의 의미가 매우 중시된다고 나와있는데 만약 사람이 초인적인 속도를 내기 위해서 허리와 다리 및 상체 근육을 사용하는 동작의 경우 빠르게 달린다는 의미를 담고 있을때 십천간의 신금(辛金)을 통해 행동의 군더더기를 없애 의미를 강화하고 추가적으로 팔괘의 진(震: ☳, 우레)을 통해서 음양의 충돌을 통한 폭발적인 힘을 통해 동적인 의미를 추가 강화하는 식으로 쓸수도 있을것 같은데 어찌 생각하시는지 여쭙고 싶습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 행동의 의미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../거래/facts.html">거래</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../힘/facts.html">힘</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579044557" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579044557</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 어...그럼 대신 대가로 이데아서 맥이 끊긴 결계술을 받았다고 하면 괜찮을려나요?
+다른 건 이데아에서 배운다치고 딱 결계술만 가져왔는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;그렇다면 얘기가 다르지. 나한테 주술의 원리와 구조를 알려주지 않을래? 그렇다면 나도 네게 마법을 알려주지. 나름 합리적인 거래라고 생각하는데........응? 해줄거지?........해줘. 해줘! 해줘!!! 나도, 나도 주술 배울래!!!&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이계의 신과의 계약 대가로 받은 결계술에 대한 질문과, 총마탑주의 반응에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../봉인술/facts.html">봉인술</a>, <a href="../초월자급 괴이/facts.html">초월자급 괴이</a>, <a href="../쐐기/facts.html">쐐기</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579593973" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579593973</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 쐐기처럼 초월자급 괴이도 봉인 할 수 있는 봉인술...? 같은건 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쐐기는 주술/마법/성법/정령술 심지어 무공까지 섞인 최고위의 복합체입니다! 이 모든 것을 묶어주는 주술이 뼈대고요.
+
+아쉽게도 그건 절대 불가능......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 마법 창조 관련 질문에 대한 후속 질문으로, &#x27;쐐기&#x27;라는 특정 봉인술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../성수/facts.html">성수</a>, <a href="../부적/facts.html">부적</a>, <a href="../여우창문/facts.html">여우창문</a>, <a href="../악령/facts.html">악령</a>, <a href="../주술/facts.html">주술</a>, <a href="../술자/facts.html">술자</a>, <a href="../악귀/facts.html">악귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579947329" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579947329</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 성수나 부적으로 여우창문의 악령들을 얼마나 억제할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>술자의 실력에 달렸습니다만, 진짜 악귀는 이것만으로는 힘들 수 있습니다. 애초에 부적은 성법이 아니라 주술 계열이니, 제대로 쓰는 게 불가능하고.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여우창문의 악령 억제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580709445" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580709445</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주술은 다시 복원이 불가능 한가요?
+연재 주인공한테 주술을 이능으로 쥐여주고 싶은데 호옥시 세계관 내에서 불가능 한가 여쭤봅니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직은 안 될 겁니다!
+
+기껏해야 아주 일부를 조잡하게 다루는 정도......마법으로 치면 7~8서클 수준의 마법 하나를 쓰는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계관 내에서 주술의 복원 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_580965828" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_580965828</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 이능을 추가하고 싶으시다면, 무엇을 제일 먼저 추가하고 싶나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아예 새 계통 추가라면 주술!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 추가에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../증오/facts.html">증오</a>, <a href="../주술/facts.html">주술</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../총마탑주/facts.html">총마탑주</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../칼잡이/facts.html">칼잡이</a>, <a href="../소실된 주술/facts.html">소실된 주술</a>, <a href="../주술 사용자의 초월/facts.html">주술 사용자의 초월</a>, <a href="../탐욕/facts.html">탐욕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581013115" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581013115</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 주술은 실전되었다고 하셨는데
+작가가 소실된 주술 사용자에 주술로 초월을 찍었다면
+아일란이나 증오, 총마탑주나 다른 초월자들 혹은 주술에 관심이 많은 주요인물들의 반응은 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직 나올 질문은 아니군요! 근데 다들 어마어마하게 탐낼 겁니다. 특히 마법사들은 더더욱!
+
+반대로 칼잡이들은 &#x27;예전에 사라졌다는데 신기하넹. 근데 걍 마법 비슷한 거 아님?&#x27; 정도로 넘길 수도 있음.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 주술과 초월에 대한 질문입니다. 주술이 실전된 상황에서 소실된 주술 사용자가 초월을 달성했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../전이/facts.html">전이</a>, <a href="../종족 전용 이능/facts.html">종족 전용 이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581195986" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581195986</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 주술은 마법사들이 관심가지는 것도 그렇고 캐스팅의 원리를 쓴다는 것도 그렇고 마법에 가까운 이능인가요?
+
+2. 마이너한 이능중에 작가가 전이후 후천적으로 익힐 수 있는 이능도 있겠죠.? 왠지 죄다 그림자비술처럼 특정 종족 전용 이능일 것 같은 느낌이...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아직은 알 수 없는 부분!
+
+2. 하하 안 알려줄 건데! 왜냐면 아직 제대로 정해지지 않았거든.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 마이너한 이능의 습득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../신성마법/facts.html">신성마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581195986" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581195986</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 신성마법으로 결계술을 쓸 수 있나요? 쓸 수 있으면 신성-주술인건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성마법으로 결계술을 쓸 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../미스틱/facts.html">미스틱</a>, <a href="../아공간 이동/facts.html">아공간 이동</a>, <a href="../백색 투기장/facts.html">백색 투기장</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581738731" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581738731</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.미스틱의 아공간 이동은 다음 두개중 어떤방식인가요?
+1. 백색 투기장이라는 이미 있는 공간으로 들어간다.(사실상 미스틱 주술이 입장권 같은 느낌?)
+2.  이동 할때마다  일시적으로 아공간을 새로 만들고 시간이 지나면 붕괴되서 팅겨나가진다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 두 번째에 더 가깝다고 생각합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미스틱의 아공간 이동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../마력/facts.html">마력</a>, <a href="../현자의 돌/facts.html">현자의 돌</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../피/facts.html">피</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582914787" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582914787</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 마력만 충분하다면 엘더 뱀파이어로 현자의 돌을 이용해 주변 전부를 피로 바꿔 무한한 전투가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 자주 나오는 질문인데, 혈마법에 사용하는 피는 사람에게 직접 뽑은 피여야 합니다. 원자 구성이 혈액이 아니라! 그래야 주술적 의미가 담기거든요. 즉, 해당 방식으로 만든 피는 혈마법에 사용할 수 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더 뱀파이어와 혈마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../자비/facts.html">자비</a>, <a href="../용서/facts.html">용서</a>, <a href="../선물/facts.html">선물</a>, <a href="../주술/facts.html">주술</a>, <a href="../궁극급/facts.html">궁극급</a>, <a href="../관계 진전/facts.html">관계 진전</a>, <a href="../이해득실/facts.html">이해득실</a>, <a href="../순애/facts.html">순애</a>, <a href="../걱정/facts.html">걱정</a>, <a href="../이벤트/facts.html">이벤트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582990626" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582990626</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페리와 상당히 관계가 진전된 상태에서 자비와 무관한 용서를 선물하면 어떤식으로 반응하나요?
+궁극급의 주술이 새겨져있다고 설명까지 한다면 말이죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>우선 이걸 왜 줬으며, 원하는 게 있는지부터 물을 겁니다. 이해득실을 따지는 깊은 습관이 있을 테니깐요. 이렇게 큰 선물이라면 이해득실부터 묻겠죠. 원하는 게 있다고 하면 깊게 생각한 뒤, 어느 정도 다 들어줄 겁니다.
+
+그런데 만일 그런 건 없고, 그냥 걱정되서 줬다고 한다면.........이건 바로 순애각이네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리와의 관계 진전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../영창/facts.html">영창</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583111275" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583111275</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&quot;~때문에 &#x27;영창&#x27;이라는 기술이 생겼어. 말로도 주문을 외우는 거야.
+캐스팅과 영창을 동시에 함으로써 캐스팅의 과정을 크게 단축시킬 수 있게 되었지.&quot;
+이 구절만 보고 초창기에는 영창 없이도 마법을 쓸 수는 있었나? 싶었는데 딱히 그런 건 아닌가 보네요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주술과 꽤나 관련이 있는 게 마법이긴 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영창의 기원과 마법, 주술의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583111275" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583111275</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 설마 주술이랑 관련이?...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주술과 꽤나 관련이 있는 게 마법이긴 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영창의 기원과 마법, 주술의 관계에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../작가/facts.html">작가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../주술사/facts.html">주술사</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583798173" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583798173</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추후 주술이 쵸아에 추가된다면 주술을 이능을 선택했을시 작가만이 유일한 이데아의 주술사가 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 이능 추가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584012094" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584012094</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 주술 배울 순 있죠? 뭐 설정집으로 찾아 독학하는 식으로 뭔가 아예 배우는게 막힌건 아니죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 당연하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 학습 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../쐐기/facts.html">쐐기</a>, <a href="../분석/facts.html">분석</a>, <a href="../배끼기/facts.html">배끼기</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../초월적인/facts.html">초월적인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584012094" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584012094</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 조커있는 상태에서 감지 감각EX로 주술이 걸렸다는 아이템, 쐐기 같은걸 보고 분석해 배낄 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어느 정도 정보를 파악할 수는 있습니다. 그치만 죄다 초월적인 수준이라..........일반인이 바로 9서클 마법을 보는 꼴이니, 정상적으로 익히는 건 어려울 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커와 감지 감각EX를 이용한 주술 아이템 분석 및 습득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584012094" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584012094</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 주술은 마력이 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 마력 기반입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 사용에 필요한 자원(마력)에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../교과서/facts.html">교과서</a>, <a href="../제공/facts.html">제공</a>, <a href="../복원/facts.html">복원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586132315" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586132315</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 작가가 주술을 복원해서 마탑에 제공하면 교과서로 제작되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럴 수 있다면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 복원과 마탑 교과서 제작에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../이데야/facts.html">이데야</a>, <a href="../이능/facts.html">이능</a>, <a href="../주술/facts.html">주술</a>, <a href="../야메/facts.html">야메</a>, <a href="../아류/facts.html">아류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586985493" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586985493</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 이데야의 이능은 이능탭에 있는거랑 주술이 전부 인가요? 아님 다른 군소 이능들이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있습니다. 다만 대부분 야메에, 99%는 다른 이능의 아류일뿐........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데야의 이능에 대한 추가적인 이능 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../경지/facts.html">경지</a>, <a href="../현경/facts.html">현경</a>, <a href="../고수/facts.html">고수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588017411" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588017411</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.주술은 어떤 이능이였고 또 경지가 높았다면
+현경의 고수처럼 마력 없이 주술을 쓸 수 있었을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 아직은 말씀드리기 어렵습니다! 다만 마력 없이는 어려울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 이능과 마력 없이 주술 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../악마/facts.html">악마</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력 무생성증/facts.html">마력 무생성증</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../데몬코어/facts.html">데몬코어</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../영생의 비약/facts.html">영생의 비약</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../주술/facts.html">주술</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589332576" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589332576</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.악마의 데몬코어는 마력을 순환시키는데 만약 마력 무생성증이라면 어떻게 될까요? 심장병 환자?
+
+2.마력 무생성증이나 신비거부를 가지고 있다면 데몬
+코어를 적출해도 되나요?
+
+3.그림자 비술의 일렁임도 마력을 요구하나요?
+
+4.영생의 비약 같은 건 몇 창의례 일까요?
+
+5.낡고 헤진 철검의 식별할 수 없는 주술도 아냐가 제대로 파헤치면 알 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그런 느낌이군요.......그래도 원래 효과는 적용될 겁니다.
+
+2. 그거 적출하시는 순간 능력도 사라지고, 복구하기도 불가능해지는데.......뭐, 그걸 감수하시겠다면야....
+
+3. 그림자 비술의 모든 능력은 마력이 필요합니다. 
+
+4. 비밀!
+
+5. 분석은 할 수 있는데, 애초에 다른 &#x27;세계관&#x27;의 물건이라.......모르겠네요. 하지만 아마 아냐라면 출처와 능력, 모든 정보를 알아낼 수 있을 겁니다. 다만 그거 주술은 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데몬코어, 마력 무생성증, 신비거부, 그림자 비술, 영생의 비약, 낡고 헤진 철검에 대한 질문들이 이어지는 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../지능/facts.html">지능</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../낡은 철검/facts.html">낡은 철검</a>, <a href="../주술/facts.html">주술</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589332576" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589332576</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.낡고 헤진 철검의 식별할 수 없는 주술도 아냐가 제대로 파헤치면 알 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 분석은 할 수 있는데, 애초에 다른 &#x27;세계관&#x27;의 물건이라.......모르겠네요. 하지만 아마 아냐라면 출처와 능력, 모든 정보를 알아낼 수 있을 겁니다. 다만 그거 주술은 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 낡고 헤진 철검의 주술 식별 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../초월급/facts.html">초월급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589583387" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589583387</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15. 결계술은 주술의 일종이라데 마법 창조로 초월급 결계술을 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 어려울 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술과 마법 창조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../악마/facts.html">악마</a>, <a href="../악마 인식/facts.html">악마 인식</a>, <a href="../민담/facts.html">민담</a>, <a href="../주술/facts.html">주술</a>, <a href="../데빌/facts.html">데빌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602385901" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602385901</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 악마면 선공받음??? 악마 인식 무엇
+내 빌드가 악마는 아니라 다행임다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그 종족적인 악마말고......민담/주술적인 지옥의 데빌..................근데 악마라면 더 경계 받긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악마로 인식될 경우 선공을 받을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../마력단점/facts.html">마력단점</a>, <a href="../마법고자/facts.html">마법고자</a>, <a href="../이능적 효과/facts.html">이능적 효과</a>, <a href="../알 수 없는/facts.html">알 수 없는</a>, <a href="../이계의/facts.html">이계의</a>, <a href="../머글빌드/facts.html">머글빌드</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_556940516" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_556940516</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아이템 파트에서 마력단점 찍은 마법고자도 쓸만한 아이템이 대표적으로 뭐가 있을까요?
+~ 식의 서술이 적힌 템이면 사용 가능하다 처럼 힌트라도 주실 수 있을까요? 머글빌드 개선하는데 감이안옴</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......일단 주술 관련은 안 될 겁니다.
+
+하지만 &#x27;알 수 없는&#x27;, &#x27;이계의&#x27;는 문제가 없습니다.
+사실 이능적 효과가 직접적으로 붙어 있는 것 빼고는 큰 문제가 없을 거예요.
+
+쓸 수 없는 것보다 쓸 수 있는 게 더 많을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법고자 빌드에 사용 가능한 아이템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이능/facts.html">이능</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../신비의 포용/facts.html">신비의 포용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603276378" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603276378</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2) 주술 초월자가 없을 경우 주술에 관한 지식을 가진 초월자는 있나요?
+가령 결계술이나 신비의 포용처럼 주술이 섞인 이능을 익힌 초월자라던지..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-2. 자유로운 부분이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 유실기술-초월 다운로딩에 저장된 초월자의 지식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../미스틱/facts.html">미스틱</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../주술/facts.html">주술</a>, <a href="../검/facts.html">검</a>, <a href="../흑도마뱀/facts.html">흑도마뱀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603388551" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603388551</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.나중에 주술이 복원된다고 하면 아일란은 본인 검을 미스틱마냥 주술 인첸트된 검으로 만들 의향이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.........그게 흑도마뱀 족치는 데에 도움이 된다면 기꺼이 그렇게 할 것 같네요.........흑도백도란..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 검에 주술을 인첸트하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../의지/facts.html">의지</a>, <a href="../장병기술/facts.html">장병기술</a>, <a href="../신비의 포용/facts.html">신비의 포용</a>, <a href="../주술/facts.html">주술</a>, <a href="../무공/facts.html">무공</a>, <a href="../위력/facts.html">위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604788080" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604788080</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 무형검, 독존고검, 신비의 포용 처럼 주술, 무공의 묘리가 들어가 의지에 따라 위력이 강해지는 장병기술을 창조할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이론상 가능은 하다고 열어드리겠습니다만, 무형검 수준은 미치지 못 할 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무형검과 유사한 장병기술 창조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../술법/facts.html">술법</a>, <a href="../부채/facts.html">부채</a>, <a href="../바람/facts.html">바람</a>, <a href="../곰방대/facts.html">곰방대</a>, <a href="../연기/facts.html">연기</a>, <a href="../환상/facts.html">환상</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608286411" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608286411</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 무공으로 술법 같은것도 될까요?
+부채로 바람을 다루고
+곰방대의 연기로 환상을 만드는 그런게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그건 주술이긴 하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공과 술법의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../주술 1인자 미션/facts.html">주술 1인자 미션</a>, <a href="../주술 체계/facts.html">주술 체계</a>, <a href="../작가/facts.html">작가</a>, <a href="../즉흥적인 개발/facts.html">즉흥적인 개발</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610665630" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610665630</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 나중에 주술 나오면 이능 1인자미션은 주술최강이 아니라 주술이능체계의 부활이 될까요?
+대충 황금기 수준으로 주술이능퍼트리기같은걸로
+주술 쓰는놈이 작가밖에없어서 자동으로 주술 1인자일테니..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 주술을 만들지도 않아서 나도 모른다!
+의외로 개발의 많은 부분은 즉흥적으로 간다는 사실..............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 이능체계 부활에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../이능력/facts.html">이능력</a>, <a href="../경지/facts.html">경지</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../성법/facts.html">성법</a>, <a href="../주술/facts.html">주술</a>, <a href="../무공/facts.html">무공</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613538147" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613538147</a></div>
+      <div class="meta-line">날짜: 2024년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아냐는 무공, 성법, 주술, 초능력도 14서클급인가요?
+
+2. 만약 그렇다면 초능력의 종류는 뭐고 성법은 어떻게 사용하나요?(마력 변환이 가능한 세라프 처럼 사용하나요? 아님 현인신 처럼? 아님 그냥 믿음으로?)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 말이죠. 아냐의 경지를 그렇게 나타내는 건 아주 무식한 표현이긴 합니다!
+쵸작자가 어느 정도인지 느껴지게 하려고 표현한 거지.................
+
+애초에 아냐는 이능력자?는 아니고, 아니 맞긴 한데 아니라고 보는 게 맞아요.
+현재 쵸아의 이능력도 이데아를 기준으로 하는 이능력이니 그렇게 나눌 수 없는 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 능력 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../우회사용/facts.html">우회사용</a>, <a href="../슬픔/facts.html">슬픔</a>, <a href="../비애/facts.html">비애</a>, <a href="../동정/facts.html">동정</a>, <a href="../측은함/facts.html">측은함</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615395963" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615395963</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 슬픔, 비애, 동정 같은 측은함의 감정이면 되는 줄 아랐는데 
+크윽 주술 네이놈 우회사용은 허용 못한다는건가..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 감정이 초능력 사용 조건에 부합하는지 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../마나/facts.html">마나</a>, <a href="../체계/facts.html">체계</a>, <a href="../설정 복원/facts.html">설정 복원</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615884783" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615884783</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 초급 결계술의 설명에는 &#x27;결계술은 마법과 체계가 비슷한 주술 중 하나야.&#x27; 라고 되어있는데 이건 결계술이 주술 가운데서도 마법과 체계가 비슷하다는 의미일까? 아니면 주술이 전반적으로 마법과 체계가 비슷하다는 의미일까?
+
+만약 작가가 이데아에서 설정집이나 결계술을 통해 주술을 복원한다면 마법처럼 마나를 소비해서 발동할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자에 가깝긴 한데, 여기서의 의미는 전자입니다! 그리고 주술은 아마 마나가 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술과 주술, 그리고 마법의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../마나/facts.html">마나</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615884783" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615884783</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전반적으로 유사한거구나.. 괜히 다른 이능 사용자들이 그거 마법이랑 비슷한거 아닌가? 소리를 한다는게 아니구나..
+
+친절한 답변 정말 고마워!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자에 가깝긴 한데, 여기서의 의미는 전자입니다! 그리고 주술은 아마 마나가 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../주술/facts.html">주술</a>, <a href="../마살녹/facts.html">마살녹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615884783" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615884783</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마나가 아니라면, 마력 F-에 마살녹까지 찍은 초능력자 작가도 주술을 쓸 수 있는것인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자에 가깝긴 한데, 여기서의 의미는 전자입니다! 그리고 주술은 아마 마나가 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 발동 조건과 마력, 초능력과의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마나/facts.html">마나</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615884783" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615884783</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마나는 마법용으로 정제한 마력이라 마력이 필요없다는거랑은 다를걸?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자에 가깝긴 한데, 여기서의 의미는 전자입니다! 그리고 주술은 아마 마나가 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 마력의 차이점에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../마나/facts.html">마나</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615884783" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615884783</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자에 가깝긴 한데, 여기서의 의미는 전자입니다! 그리고 주술은 아마 마나가 아닐 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 짧은 감탄사입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616396829" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616396829</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 주술은 마법처럼 서클을 쓰나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 아니죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../바위마법/facts.html">바위마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622897120" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622897120</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 바위마법 결계술은 마법이랑 체계가 비슷한 주술에 가깝다는데, 그러면 결계술은 캐스팅이나 영창이 없음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 방식 자체가 아니라고 보시면 됩니다. 그리고 그냥 주술이 맞음........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술의 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622897120" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622897120</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 주술도 서클 기반? 설정집을 통해 주술을 복구한다면, 주술도 신성 마법으로 사용 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 아예 다른 이능입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 서클 기반 여부와 신성 마법으로의 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../체내 신전/facts.html">체내 신전</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622897120" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622897120</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-3. 체내 신전은 주술도 사용 불가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체내 신전과 주술 사용 가능 여부에 대한 질문입니다. 앞선 질문들에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624015138" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624015138</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 업뎃 추가할 계획도 없다는 말씀이군요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 주술은 추가 예정이 있습니다. 좀 나중일뿐.........
+그리고 나중에 추가된다고 해도, 마법이랑 비슷한 거지 많이 달라서 신성 마법으로는 못 쓸 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프의 외형과 주술 추가 계획에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../성물/facts.html">성물</a>, <a href="../제작/facts.html">제작</a>, <a href="../성법/facts.html">성법</a>, <a href="../주술/facts.html">주술</a>, <a href="../은광석/facts.html">은광석</a>, <a href="../교회/facts.html">교회</a>, <a href="../은식기/facts.html">은식기</a>, <a href="../은촛대/facts.html">은촛대</a>, <a href="../상징/facts.html">상징</a>, <a href="../노력/facts.html">노력</a>, <a href="../무형의 요소/facts.html">무형의 요소</a>, <a href="../축성/facts.html">축성</a>, <a href="../신앙/facts.html">신앙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624059601" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624059601</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성물의 제작 과정은 성법이 주술에서 나온 만큼 주술 스러울까요? 대충 그냥 은광석 구해다 만드는것보다 교회 은식기 은촛대 모아다가 만드는게 더 좋고 막 상징, 노력 같은 무형의 요소가 의미를 갖고 그럴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주술스럽다기보단 그것들 모두가 하나의 기원이나 신앙이죠. 그러니 오히려 반드시 그렇게 해야 하는 부분입니다! 물론 축성한 은을 쓴다든지 하지, 교회의 은을 뺏어가서 무기 만들고 그러진 않음........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성물 제작 과정의 성격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마나/facts.html">마나</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624176619" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624176619</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 결계술만 주술중에서 예외로 마나를 쓰나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재는 그렇겠네요. 다만 주술이 따로 나오면 이건 바뀔 거라 약간 의미가 없긴 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 결계술의 마나 사용 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../주술/facts.html">주술</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../마법화/facts.html">마법화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624176619" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624176619</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결계술이 순수 주술이면 서클이 적어도 최상급 결계술을 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이것도 현재는 아닙니다. 사실 주술이 아직 출시 안 했으니, 그냥 현재 쵸아 내 기준으로 보시면 됩니다. 아냐가 마법화해둔 상태라고 생각하시면 OK.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술의 등급과 사용 가능 조건에 대한 질문입니다. 앞선 질문에서 언급된 주술의 출시 여부가 관련되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../성물/facts.html">성물</a>, <a href="../성물 제작/facts.html">성물 제작</a>, <a href="../주술/facts.html">주술</a>, <a href="../지식/facts.html">지식</a>, <a href="../제작 방식/facts.html">제작 방식</a>, <a href="../연구/facts.html">연구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624316586" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624316586</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 성물 제작 찍으면, 성물의 제작 방식, 원하는 성물을 만들려면 어떤 주술적 행동을 해야하는지 등등, 시간과 노력과 돈만 쏟아부으면 원하는 성물만큼은 확실하게 만들 수 있는 지식 얻음? 아니면 따로 연구해야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 너무 과다한 지식이잔아...
+그보단 적죠. 애초에 성물은 아무나 만들 수 있는 게 아닌 어마어마한 고급품이다!
+그런 걸 확정으로 만들 수 있는 지식은 스스로 배워야 할 것. 적어도 지금은. 나중에는 조금 변할 수도 있음......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성물 제작 스킬 습득 시 얻는 지식의 범위에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../무당/facts.html">무당</a>, <a href="../주술/facts.html">주술</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../혼/facts.html">혼</a>, <a href="../귀신/facts.html">귀신</a>, <a href="../능력/facts.html">능력</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628577476" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628577476</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아엔 한 맺혀서 승천 못하는 혼도 있고 귀신보는 체질도 있고 신도 있는데 왜 무당은 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 1. 왜냐면 무당/무녀의 이능이라고 할 수 있는 &#x27;주술&#x27;의 명맥이 완전히 끊겼기 때문이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에 무당이 없는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../신비의 포옹/facts.html">신비의 포옹</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../주술/facts.html">주술</a>, <a href="../창술/facts.html">창술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628893900" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628893900</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오러 - 신비의 포옹은 주술의 원리가 섞였다 = 주술을 안 쓰거나 못 쓴다면 창술을 제대로 펼칠 수 없게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 신비의 포옹, 주술과 창술의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../메모라이징/facts.html">메모라이징</a>, <a href="../모션 캐스팅/facts.html">모션 캐스팅</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../결계/facts.html">결계</a>, <a href="../결붕이/facts.html">결붕이</a>, <a href="../초급 결계_ 활력/facts.html">초급 결계: 활력</a>, <a href="../초급 결계_ 알람/facts.html">초급 결계: 알람</a>, <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법 적용 불가/facts.html">마법 적용 불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631764624" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631764624</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 일루젼은 그렇다 치자. 또다른 힙스터, 결계 전문 결붕이는 어찌해야 하는지? 가령 초급 결계술을 찍은 결붕이가 설치하는 “초급 결계: 활력”과 “초급 결계: 알람”은 메모라이징, 모션 캐스팅, 다중 캐스팅, 멀티플 캐스팅의 목적상 서로 다른 마법으로 치는 건가 아닌 것인가(마법이 아니라 주술이라지만)……</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>결계는 사실상 마법 사용 능력이 하나도 적용되지 않는다고 보시면 됨.........게다가 거의 서술된 게 없는 수준이니 쵸붕이 마음이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술과 마법 사용 능력의 관계에 대한 질문입니다. 일루젼과 비교하며 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../바위 마법/facts.html">바위 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632379390" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632379390</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 나중에 새로운 이능으로 주술이 나오면 결계술은 바위 마법에서 분리되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 정답! 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 미래 업데이트 및 시스템 변경에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../바위 마법/facts.html">바위 마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633381504" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633381504</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 저번 질문에 주술이 나오면 바위 마법에서 결계술을 뺀다고 하셨는데 그 자리는 다른 마법이 들어가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그렇겠죠. 두 자리 비면 불편하고........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술이 추가될 때 바위 마법의 결계술 자리에 다른 마법이 들어가는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633381504" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633381504</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어 주술 나오면 바위마법 결계술 사라지나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 주술로 결계술이 옮겨가는 겁니다.
+결계술은 여전히 쓸 수 있을 테니 빌드 베기는 아닌셈.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 바위 마법의 관계에 대한 질문입니다. 앞선 대화에서 언급된 결계술의 이동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-62">
+    <div class="pair-header">
+      <span class="pair-num">QnA 62</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../사기/facts.html">사기</a>, <a href="../주술/facts.html">주술</a>, <a href="../개념 간섭/facts.html">개념 간섭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634942121" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634942121</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.죽은 마나로 결계술을 치는 걸로 결계에서 사기가 나오게 유도할 수 있습니까? 주술이니 가능하지 않을까 해서 드리는 질문!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>죽음의 공간화?는 너무 거창하지만 그냥 사기를 한 장소에 짙게 응축시키는 건 문제 없습니다.
+다만 말씀하시는 건 공간이라는 개념에 사기를 넣겠다는 뜻 같은데, 이건 개념 간섭이라 에바........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 죽은 마나와 결계술의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-63">
+    <div class="pair-header">
+      <span class="pair-num">QnA 63</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../정신/facts.html">정신</a>, <a href="../자아의식/facts.html">자아의식</a>, <a href="../지성/facts.html">지성</a>, <a href="../짐승인/facts.html">짐승인</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../성법/facts.html">성법</a>, <a href="../신성/facts.html">신성</a>, <a href="../주술/facts.html">주술</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../마음/facts.html">마음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636266116" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636266116</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 인간이 아니고 짐승이지만 자의식과 인간 수준의 지성을 지닌 종족이 한 대상을 신앙해도 인간이 아닌 존재의 믿음은 성법에 영향(신, 신성 등)을 주지 못할까요? 아님 주술적인 건 영혼이 아닌 마음(정신)이 중요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위와 같은 이유로 그런 존재에겐 혼이 있는 겁니다. 그러니 후자가 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인간 수준의 지성을 가진 짐승 종족의 신앙이 성법에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-64">
+    <div class="pair-header">
+      <span class="pair-num">QnA 64</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636466571" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636466571</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주술로 초월자가 될 수 있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 달성 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-65">
+    <div class="pair-header">
+      <span class="pair-num">QnA 65</span>
+      <div class="tags">태그: <a href="../약점/facts.html">약점</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../쐐기/facts.html">쐐기</a>, <a href="../남극/facts.html">남극</a>, <a href="../에뭐시/facts.html">에뭐시</a>, <a href="../주술/facts.html">주술</a>, <a href="../능력/facts.html">능력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638799154" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638799154</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>괴이한테 박는 &#x27;쐐기&#x27;라는게 무엇인가요? 남극에 에뭐시기도 이거때문에 약해지거나 한거 같은데 주술적인 뭔가뭔가인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250121sac/aa1dc352c50d20a599c61924549cf1472ec11d219c85f2738ebff132ee19401f.mp4?expires=1777597200&amp;key=xw6ZGwn9GhS9OtRJxUfd2Q</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이와 &#x27;쐐기&#x27;라는 개념, 그리고 남극 에뭐시의 약화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-66">
+    <div class="pair-header">
+      <span class="pair-num">QnA 66</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../황금기 용사/facts.html">황금기 용사</a>, <a href="../오러/facts.html">오러</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639276385" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639276385</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>황금기 용사는 오러 초월인가요 주술 초월인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 비밀이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금기 용사의 초월 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-67">
+    <div class="pair-header">
+      <span class="pair-num">QnA 67</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../수식어/facts.html">수식어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_652092653" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_652092653</a></div>
+      <div class="meta-line">날짜: 2025년 02월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 1. 그림자 비술, 주술에 &quot;가장 &#x27;xxx&#x27;한 이능&quot;을 붙여넣고자 한다면 각각 수식언은 뭐죵
+[그림자 비술 같은경우에는 &#x27;다른 이능들을 모방하여 만든 악마만의 이능&#x27;이라고 서술되고 있지만, 육체개조처럼 굳이 수식언을 붙여주고 싶은 그런게 있습니다]</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음........주술은 아직 말할 수 없습니다. 그림자 비술의 경우는 가장 번성한 이능, 산재한 이능, 이어지는 이능으로 표현할 수 있을 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술과 주술에 대한 수식어 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-68">
+    <div class="pair-header">
+      <span class="pair-num">QnA 68</span>
+      <div class="tags">태그: <a href="../원념/facts.html">원념</a>, <a href="../자연사/facts.html">자연사</a>, <a href="../주술/facts.html">주술</a>, <a href="../사망 원인/facts.html">사망 원인</a>, <a href="../살해/facts.html">살해</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659964185" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659964185</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 흐레스벨그이 자연사한 시체가 필요한 이유는 원념 때문인데. 이건 자연사가 아님 반드시 생기는 건 가요? 아님 살해나 자살이여도 아무 원념 없이 죽음 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다른 시각의 주술적인 의미로 자연사만 가능하다고 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흐레스벨그의 시체가 필요한 이유와 자연사 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-69">
+    <div class="pair-header">
+      <span class="pair-num">QnA 69</span>
+      <div class="tags">태그: <a href="../2.0/facts.html">2.0</a>, <a href="../주술/facts.html">주술</a>, <a href="../실장/facts.html">실장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825812608" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825812608</a></div>
+      <div class="meta-line">날짜: 2025년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 2.0에 주술 실장되나요...........</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 눈치....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 업데이트 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-70">
+    <div class="pair-header">
+      <span class="pair-num">QnA 70</span>
+      <div class="tags">태그: <a href="../강신/facts.html">강신</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../주술/facts.html">주술</a>, <a href="../의사/facts.html">의사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_841730308" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_841730308</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 다룰 수는 있는데, 사용처가 살아있는 대상이 아닌 이미 죽었어야하는 대상을 순리에 따라 죽음으로 인도할 때만 다룰 수 있는 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 그런 느낌으로 볼 수도 있고, 죽음을 건너서 잠시 불러올 수도 있지 않나 싶네요. 다만 이 경우는 네크로멘시와 다르게 본인의 의사를 묻고 강신시키는 주술에 가까울 겁니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사기를 다루는 방식에 대한 위더의 수정 의견에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-71">
+    <div class="pair-header">
+      <span class="pair-num">QnA 71</span>
+      <div class="tags">태그: <a href="../결계술/facts.html">결계술</a>, <a href="../바위 마법/facts.html">바위 마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../작가/facts.html">작가</a>, <a href="../특권/facts.html">특권</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842944651" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842944651</a></div>
+      <div class="meta-line">날짜: 2026년 01월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 현재 바위 마법 탭에 있는 주술의 일종인 결계술을 배울 수 있는건 작가의 특권인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 특권입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술 습득 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-72">
+    <div class="pair-header">
+      <span class="pair-num">QnA 72</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../주술/facts.html">주술</a>, <a href="../능력/facts.html">능력</a>, <a href="../배우기/facts.html">배우기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842944651" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842944651</a></div>
+      <div class="meta-line">날짜: 2026년 01월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 주술 아는놈이 다 사라져서 설정집으로도 주술 되찾고 배우는거 못하려나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 현재로썬 된다고 봐도 되는 걸로 할까나......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 습득 방법의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-73">
+    <div class="pair-header">
+      <span class="pair-num">QnA 73</span>
+      <div class="tags">태그: <a href="../약속의 증표/facts.html">약속의 증표</a>, <a href="../주술/facts.html">주술</a>, <a href="../물건/facts.html">물건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_845199007" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_845199007</a></div>
+      <div class="meta-line">날짜: 2026년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 주술 관련 물건이나 약속의 증표도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>열린 부분이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히치하이커에 등장하는 아이템의 종류에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-74">
+    <div class="pair-header">
+      <span class="pair-num">QnA 74</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../이명/facts.html">이명</a>, <a href="../이능/facts.html">이능</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848341835" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848341835</a></div>
+      <div class="meta-line">날짜: 2026년 02월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주술의 이명(~~하는 이능)은 뭔가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 이명에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-75">
+    <div class="pair-header">
+      <span class="pair-num">QnA 75</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../비급/facts.html">비급</a>, <a href="../히치하이커/facts.html">히치하이커</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871016677" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871016677</a></div>
+      <div class="meta-line">날짜: 2026년 03월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 히치하이커로 주술을 익힐 수 있는 비급 같은 것도 찾을 가능성이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....가능함 ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히치하이커로서 주술 비급을 찾을 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-76">
+    <div class="pair-header">
+      <span class="pair-num">QnA 76</span>
+      <div class="tags">태그: <a href="../루나 스티그마/facts.html">루나 스티그마</a>, <a href="../즉사판정/facts.html">즉사판정</a>, <a href="../저항 불가/facts.html">저항 불가</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../페름/facts.html">페름</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../주술/facts.html">주술</a>, <a href="../인장/facts.html">인장</a>, <a href="../승화 아일란/facts.html">승화 아일란</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../희석/facts.html">희석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670528880" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670528880</a></div>
+      <div class="meta-line">날짜: 2025년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>루나 스티그마의 즉사판정은 저항 불가능인가요? 세계수나 페름급 생명력이어도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 걸면 저항 불가이긴 합니다. 근데 술자랑 차이가 너무 나면 또 주술이 점점 부식될지도 모르죠. 예를 들어 총탑주가 승화 아일란에게 인장을 새겨둔다면 점차 희석될 수도 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루나 스티그마의 즉사 판정과 저항 가능성, 그리고 술자와 대상의 격차에 따른 주술의 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-77">
+    <div class="pair-header">
+      <span class="pair-num">QnA 77</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../성법/facts.html">성법</a>, <a href="../허신/facts.html">허신</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../주술/facts.html">주술</a>, <a href="../힘의 원천/facts.html">힘의 원천</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_682277826" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_682277826</a></div>
+      <div class="meta-line">날짜: 2025년 04월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법은 허신에게 힘을 빌려오는 형식을 취한 주술에 가깝다 했는데
+
+그러면 실존하는 신인 에이도스의 경우는 어떰?
+
+이 경우에도 허신? 아니면 에이도스가 직접적인 영향을 끼침?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자가 맞죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법과 에이도스의 힘의 근원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-78">
+    <div class="pair-header">
+      <span class="pair-num">QnA 78</span>
+      <div class="tags">태그: <a href="../결계술/facts.html">결계술</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692229076" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692229076</a></div>
+      <div class="meta-line">날짜: 2025년 04월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 결계술은 마법이 아니라 주술이라고 했던 것 같은데 그러면 서클이 없어도 사용할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술 사용 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-79">
+    <div class="pair-header">
+      <span class="pair-num">QnA 79</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../바위마법/facts.html">바위마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../죽은마나/facts.html">죽은마나</a>, <a href="../용언/facts.html">용언</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692737377" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692737377</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 바위마법-결계술은 신성 마법으로는 못쓴다던데 죽은마나로는 쓸 수 있나요?
+
+2. 결계술쪽 지식이 있으면 용언으로는 결계술을 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1./2. 사실 원한다면 현재는 다 된다고 봐도 되긴 함.....주술이 따로 나오는 게 확정이 되어서.......마법이 아닙니다 이제.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바위마법, 신성 마법, 죽은 마나, 용언, 결계술 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-80">
+    <div class="pair-header">
+      <span class="pair-num">QnA 80</span>
+      <div class="tags">태그: <a href="../던전/facts.html">던전</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법 아이디어/facts.html">마법 아이디어</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692737377" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692737377</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 나아아중에 주술이 추가되면 마법에서 결계술이 없어진다던데 주술쪽 결계술이랑 별개로 마법 결계술은 유지시켜 주시면 안될까요....?
+마법 중에 공방이나 비밀기지 같은걸 만들 때 쓸 마법이 흑마법에 던전말고는 결계술 밖에 없어요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 음......까먹을 것 같워요....그때 건의하면 하겠읍니다. 일단 기억해두겠음........저로써는 무조건 좋은 게, 마법 아이디어 바닥나서 결계술 빼면 더 넣을 거 없음.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 결계술 유지에 대한 건의입니다. 마법 아이디어 부족 상황에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-81">
+    <div class="pair-header">
+      <span class="pair-num">QnA 81</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../주술사/facts.html">주술사</a>, <a href="../마법/facts.html">마법</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../질문/facts.html">질문</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713220456" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713220456</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 주술의 맥이 끊긴게 주술사들이 떼몰살을 당했다던지 하는 급격한 사고가 발생해 그렇게 된건가요 아니면 마법과의 경쟁에서 뒤쳐져서 도태되었다던지 같은 점진적이고 자연스러운 현상에 의한 것인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 핫하 그것은 아직 몰라도 될 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 쇠퇴 원인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-82">
+    <div class="pair-header">
+      <span class="pair-num">QnA 82</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../킹림자 비술/facts.html">킹림자 비술</a>, <a href="../비술/facts.html">비술</a>, <a href="../주술/facts.html">주술</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_718907402" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_718907402</a></div>
+      <div class="meta-line">날짜: 2025년 06월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 킹림자 비술에 충분히 숙달되고 관련 지식이 있다면 다른 이능의 원리를 가져오는 새로운 비술을 만들어낼수도 있을까요...? 예를 들면 주술이라던가 아니면 주술이라던가 그것도 아니면 주술이라던가....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음............................가능합니다. 현재로썬 그렇게 봐도 되는 게, 주술이 안 나왔으니 열려 있는 부분이라..........
+
+2. 정령술의 정령술이라니 그것 참 기묘하군.......어쨌든 원소 조작과 같습니다. 누군가가 대신 더 능숙하게 써준다는 장점이 있지만, 역소환이나 외력에게 맡겨진 점이라는 단점이 있죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 킹림자 비술과 주술, 정령술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-83">
+    <div class="pair-header">
+      <span class="pair-num">QnA 83</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../원소 생성/facts.html">원소 생성</a>, <a href="../원소 조작 특화/facts.html">원소 조작 특화</a>, <a href="../정령 조작/facts.html">정령 조작</a>, <a href="../역소환/facts.html">역소환</a>, <a href="../외력/facts.html">외력</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../장단점/facts.html">장단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_718907402" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_718907402</a></div>
+      <div class="meta-line">날짜: 2025년 06월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 하나만 더 묻겠습니다.... 정말 예전에 원소 조작 계열 이능들에 대해서 질문한적이 있었는데 그때
+
+드래곤의 종족특성: 조작력 자체는 그럭저럭인 대신 원소 생성이 자유로움
+
+정령술: 원소 생성보다 섬세한 조작 특화, 특히 원소 에 대한 주도권이 강화됨(안뺏김)
+
+3.초능력: 얘는 이능 하나를 통째로 쓰는거라 올인원
+
+4.마법(번외):마력만 있으면 남들 원소를 느끼고 불러들이고 난리를 칠동안 중얼중얼 딸깍으로 원소공격 가능, 원소 공격 자체의 고점은 낮고 부가효과로 커버
+
+이라는 답변을 받았었습니다 근데 그때 정령술에서 본인이 직접 조종하는 원소조작 말고 정령을 통해 조작하는 원소 조작은 안물어봤더라고용....
+
+그래서 정령술의 정령술은 다른 원소조작 이능에 비해 어떤 장단점이 있는지 알고싶습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음............................가능합니다. 현재로썬 그렇게 봐도 되는 게, 주술이 안 나왔으니 열려 있는 부분이라..........
+
+2. 정령술의 정령술이라니 그것 참 기묘하군.......어쨌든 원소 조작과 같습니다. 누군가가 대신 더 능숙하게 써준다는 장점이 있지만, 역소환이나 외력에게 맡겨진 점이라는 단점이 있죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 원소 조작 이능에 대한 질문에 대한 후속 질문입니다. 정령술을 통한 원소 조작의 장단점에 대해 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-84">
+    <div class="pair-header">
+      <span class="pair-num">QnA 84</span>
+      <div class="tags">태그: <a href="../마도공학 기체/facts.html">마도공학 기체</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_724626523" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_724626523</a></div>
+      <div class="meta-line">날짜: 2025년 06월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마도공학 기체는 그림자비술이나 주술 특화도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마도 공학 기체 초월 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-85">
+    <div class="pair-header">
+      <span class="pair-num">QnA 85</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../무공/facts.html">무공</a>, <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_729448424" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_729448424</a></div>
+      <div class="meta-line">날짜: 2025년 07월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력을 통해 캐스팅 대신 무공의 심상으로 마법을 쓰는 빌드를짰는데 이건 주술과 얼마나 유사할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력을 통해........어떤 초능력인가요?
+
+일단 주술은 아직은 노코멘트인 거시다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력을 이용한 마법 빌드와 주술의 유사성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-86">
+    <div class="pair-header">
+      <span class="pair-num">QnA 86</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758760617" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758760617</a></div>
+      <div class="meta-line">날짜: 2025년 08월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1의 대답은 발생하는 효과(신앙만큼 신이 강해짐) 자체는 넓은 범위에선 유사하나 주술적인 의미 등에서 디테일한 차이가 있다고 받아들이면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 점만 본다면 같다고 봐도 됩니다만, 사실 전자가 훨씬 더 높은 현상이라고 표현할 수 있겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문(1)에 대한 답변에 대한 후속 질문입니다. 신앙과 신의 강함에 대한 효과의 유사성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-87">
+    <div class="pair-header">
+      <span class="pair-num">QnA 87</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../주술/facts.html">주술</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../이능/facts.html">이능</a>, <a href="../흑마탑/facts.html">흑마탑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760098062" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760098062</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 아카데미아에서 가르치지 않(거나 못하)는 이능 과목이 흑마법, 빛마법, 혈마법, 그림자 비술, 주술이 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 맞습니다. 하지만 그림자 비술은 배우려면 또 어떻게든 가르쳐줄 사람을 찾을 수는 있을 거예요. 흑마법은 아예 흑마탑에서 가르치고 있습니다. 범죄 집단이라 그렇지......그러니 이 둘은 공식적으론 없다, 가 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미아에서 가르치지 않는 이능 과목에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-88">
+    <div class="pair-header">
+      <span class="pair-num">QnA 88</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../독학/facts.html">독학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760098062" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760098062</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 만약 이 정도로 비주류 과목들은 흑마법이나 주술을 빼면 평범하게 배우는 사람들은 어떻게 배울까요? 또한 아카데미아 도서관 같은 곳에 독학 할 정보라도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러므로 &#x27;평범하게&#x27;는 배울 수 없다......죄다 이상한 기연 루트겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비주류 과목을 평범하게 배우는 방법에 대한 질문입니다. 앞선 질문(7)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-89">
+    <div class="pair-header">
+      <span class="pair-num">QnA 89</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../병가/facts.html">병가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760098062" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760098062</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 총탑주가 일주일만에 존재하는 모든 빛마법 혈마법 주술 리스트를 표시한 책을 받았다.
+이 때 총탑주의 3달 병가 신청이 받아들여질 확률을 구하시오.(4점)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......그럴 수 있죠. 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 병가 신청 확률에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-90">
+    <div class="pair-header">
+      <span class="pair-num">QnA 90</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../관계도/facts.html">관계도</a>, <a href="../상상/facts.html">상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769151653" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769151653</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아무튼 주술에 관한 정보는 주는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엄 그건........글쎄..........그냥 서로 모르는 사이로 사는 게 좋지 않을까? 뭔가 관계도가 전혀.....상상이 가지 않아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 테크를 타게 된다면 록황이 좋은 스승인지에 대한 질문에 대한 답변 이후, 록황이 주술에 대한 정보를 줄 수 있는지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-91">
+    <div class="pair-header">
+      <span class="pair-num">QnA 91</span>
+      <div class="tags">태그: <a href="../미스틱/facts.html">미스틱</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../신비의 포용/facts.html">신비의 포용</a>, <a href="../투기장/facts.html">투기장</a>, <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../도주/facts.html">도주</a>, <a href="../야비한 사용/facts.html">야비한 사용</a>, <a href="../증황/facts.html">증황</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769154794" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769154794</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>미스틱, 바바야가랑 신비의 포용을 든 작가가 증오나 괴이랑 싸우다 질 것 같을때 바바야가 던지고 바바야가한테 미스틱 써서 투기장으로 도주하는 야비한 사용이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능한데, 다시 증황쯤 된다면 다시 돌아올거라는 걸 알 겁니다. 주술과 마법은 상통하는 부분이 있으니 대충은 읽겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미스틱, 바바야가, 신비의 포용을 사용한 작가가 증오나 괴이랑 싸우다 질 것 같을 때 바바야가 던지고 바바야가에게 미스틱을 써서 투기장으로 도주하는 야비한 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-92">
+    <div class="pair-header">
+      <span class="pair-num">QnA 92</span>
+      <div class="tags">태그: <a href="../록황/facts.html">록황</a>, <a href="../주술/facts.html">주술</a>, <a href="../정보/facts.html">정보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769949058" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769949058</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 저번 질문에서 록황 밈 이야기로 흘러가서 결국 대답을 못 들었는데, 록황을 통해 주술에 관한 정보를 뽑아내는 것이 가능할까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 록황 밈과 주술 정보에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-93">
+    <div class="pair-header">
+      <span class="pair-num">QnA 93</span>
+      <div class="tags">태그: <a href="../미스틸테인/facts.html">미스틸테인</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../주술/facts.html">주술</a>, <a href="../이계의 아이템/facts.html">이계의 아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557471757" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557471757</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 추가로 미스틸테인을 인벤토리에 보관해도 효과가 있을까요?
+그리고 마력 거부증이 있으면 아이템은 거의 사용하지 못할까요? 그럼 과감하게 포기하게요 ㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>들고 있거나, 목걸이 등으로 착용해야 합니다.
+
+미스틸테인은 사용 가능합니다. 그건 마력이 아니라 생명력이라서요.
+사용할 수 있는 템은 많아요! 다만 주술이라고 하는 건 안 될 테고, 알 수 없는, 이계의 라고 된 건 거진 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미스틸테인의 효과 및 마력 거부증 상태에서의 아이템 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-94">
+    <div class="pair-header">
+      <span class="pair-num">QnA 94</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../개발자 질문/facts.html">개발자 질문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562325021" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562325021</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 챈에서 주술 이능이 추가된다 는 말이 나오길래 묻는데 주술 이능이 나온다 하신적 있으시나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;이미 맥이 끊어진 이능&#x27;으로 주술이 많이 언급되었습니다. 그래서인지 관련 질문이 많더라구요!
+저도 그냥 넣어둔 건데 인기랑 관심이 많아서.......아마 아홉번째 이능을 만든다면 주술이 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 새로운 이능 추가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-95">
+    <div class="pair-header">
+      <span class="pair-num">QnA 95</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564575619" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564575619</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기재되어 있는 6개의 이능 외에도 과거에는 또다른 종류의 이능이 있었나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주술!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 이능의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-96">
+    <div class="pair-header">
+      <span class="pair-num">QnA 96</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../마법/facts.html">마법</a>, <a href="../바위 마법/facts.html">바위 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564575619" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564575619</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주술은 마법과 어떤 점에서 다른가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 비밀입니다.......다만 바위 마법에 주술이 실려 있으니 참조해주세요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 마법의 차이점에 대한 질문입니다. 앞선 질문에서 언급된 주술에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-97">
+    <div class="pair-header">
+      <span class="pair-num">QnA 97</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../주술/facts.html">주술</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566551308" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566551308</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추후 업데이트에서 사라졌다는 이능인 주술도 추가할 계획이 있으신가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단은 yes!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 이능인 주술의 업데이트 계획에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-98">
+    <div class="pair-header">
+      <span class="pair-num">QnA 98</span>
+      <div class="tags">태그: <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../주술/facts.html">주술</a>, <a href="../초월 능력/facts.html">초월 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566558009" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566558009</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오, 그런데 최상급 결계술이 현재 찍을수 있는 결계술의 최고봉이고 마법적으로 8서클과 비슷하다는데 그 이상의 경지는 없는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주술이 나오면 초월 능력도 나올 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상급 결계술의 한계와 그 이상의 경지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-99">
+    <div class="pair-header">
+      <span class="pair-num">QnA 99</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../금역/facts.html">금역</a>, <a href="../쐐기/facts.html">쐐기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566558009" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566558009</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그럼 금역에 있는 &#x27;쐐기&#x27;도 주술의 일종인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 금역의 &#x27;쐐기&#x27;와 결계술의 다양한 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-100">
+    <div class="pair-header">
+      <span class="pair-num">QnA 100</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../매개체/facts.html">매개체</a>, <a href="../제물/facts.html">제물</a>, <a href="../결계/facts.html">결계</a>, <a href="../주술/facts.html">주술</a>, <a href="../마석/facts.html">마석</a>, <a href="../흑주술/facts.html">흑주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566558009" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566558009</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>넵. 그런데 저런 결계같은 경우에는 단순히 마력만 있으면 되는건가요? 주술의 일종이라고 하면 매개체라던가 제물같은게 필요할것 같아서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제물이 있으면 보다 좋긴 하겠죠. 질 좋은 마석이나 마법적 의미가 깃든 물건 정도....?
+
+흑주술도 아니고 생물을 바칠 필요까지는 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계 시술에 필요한 자원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-101">
+    <div class="pair-header">
+      <span class="pair-num">QnA 101</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../주술/facts.html">주술</a>, <a href="../능력/facts.html">능력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566896055" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566896055</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 설정집으로 주술을 배울 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230511sac/70c905bb9d02a83d9808c4895e8b5927584ceb3253759e020cd86582874b568e.mp4?expires=1777597200&amp;key=WHj86E-ZWQbiit32BW2cTQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집을 통해 주술을 배울 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-102">
+    <div class="pair-header">
+      <span class="pair-num">QnA 102</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../동대륙/facts.html">동대륙</a>, <a href="../음양/facts.html">음양</a>, <a href="../오행/facts.html">오행</a>, <a href="../팔괘/facts.html">팔괘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566921768" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566921768</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 동대륙에서 음양, 오행, 팔괘 등의 사상에 따른 마법 마법이나 과거 주술이 있었나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 주술입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동대륙의 마법 체계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-103">
+    <div class="pair-header">
+      <span class="pair-num">QnA 103</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566931871" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566931871</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주술이 추후 업데이트 된다면 마법보다는 정적인 느낌의 이능으로 나오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 알 수 없습니다! 아직 틀조차 안 잡힌 부분이라.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술 업데이트 방향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-104">
+    <div class="pair-header">
+      <span class="pair-num">QnA 104</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../잔혹 동화/facts.html">잔혹 동화</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../타임라인/facts.html">타임라인</a>, <a href="../봉인/facts.html">봉인</a>, <a href="../주술 사용자/facts.html">주술 사용자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567873726" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567873726</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>적어놓으신 TMI를 다시 읽고있는데 잔혹 동화 등급의 괴이들이 봉인되었다는 타임라인 대목에서 주술의 명맥이 끊겼다고 나오는데 혹시 이런 잔혹 동화급을 봉인하는데 대규모로 주술 사용자들이 갈려나갔나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잔혹 동화 등급의 괴이 봉인과 주술 명맥 단절에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-105">
+    <div class="pair-header">
+      <span class="pair-num">QnA 105</span>
+      <div class="tags">태그: <a href="../주술사/facts.html">주술사</a>, <a href="../주술/facts.html">주술</a>, <a href="../결정적인 순간/facts.html">결정적인 순간</a>, <a href="../극박한 상황/facts.html">극박한 상황</a>, <a href="../대가/facts.html">대가</a>, <a href="../입문자/facts.html">입문자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567873726" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567873726</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 경우 모든 주술사가 동원되어야할 정도로 결정적인 순간이었고 누구하나 빠져서는 안될정도로 극박한 상황인지라 주술의 대가 부터 주술 입문자들 까지 모두 동원된건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220808sac2/1bcea84dec5cb7d7f0889f1a4f0ff21cd9c4b1b40351f95945f2fd37a69152a9.mp4?expires=1777597200&amp;key=9r6JsR0Lr1OwsTbJUgFomw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 괴이 봉인 시 주술사 동원 규모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-106">
+    <div class="pair-header">
+      <span class="pair-num">QnA 106</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../주술/facts.html">주술</a>, <a href="../마나/facts.html">마나</a>, <a href="../디버프/facts.html">디버프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568416886" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568416886</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결계술은 주술의 일종이고 주술은 마법과는 다른것같은데 결계술을 사용하려면 마력만 있으면 되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마나를 사용하며, 디버프를 걸 수 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술 사용 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-107">
+    <div class="pair-header">
+      <span class="pair-num">QnA 107</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../오행/facts.html">오행</a>, <a href="../팔괘/facts.html">팔괘</a>, <a href="../마법/facts.html">마법</a>, <a href="../지식인/facts.html">지식인</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../현대/facts.html">현대</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569864912" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569864912</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오행이나 팔괘가 주술에 쓰였다고 이전에 답해주셨는데 현대를 살아가는 지식인이나 마법사들도 주술이 음양오행등의 원리로 쓰인거라는걸 알고 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알 리가요. 주술이 없는데 당연히 모름!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 존재 유무와 현대 지식인/마법사들의 인식에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-108">
+    <div class="pair-header">
+      <span class="pair-num">QnA 108</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../신비거부/facts.html">신비거부</a>, <a href="../마력 사용/facts.html">마력 사용</a>, <a href="../주술/facts.html">주술</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570427757" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570427757</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신비거부의 내용 중 마력을 사용하는 아이템이란 마력을 이용하면 XX 할 수 있어 란 말이 없으면 그 아이템을 선택해도 무방한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그보다는 복잡합니다. 알 수 없는, 이계의 는 기본적으로 괜찮습니다. 반대로 주술/이능/마력 은 안 됩니다! 기본적으로 되는 게 더 많으니 상식적으로 보시면 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비거부 아이템 선택 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-109">
+    <div class="pair-header">
+      <span class="pair-num">QnA 109</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../서클마법/facts.html">서클마법</a>, <a href="../땅 마법/facts.html">땅 마법</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570601922" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570601922</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결계술을 포함한 주술은 서클마법인가요? 아니면 편의상 땅 마법에 포함시킨 것?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 서클마법, 땅 마법의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-110">
+    <div class="pair-header">
+      <span class="pair-num">QnA 110</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../피/facts.html">피</a>, <a href="../치유/facts.html">치유</a>, <a href="../자연산/facts.html">자연산</a>, <a href="../주술/facts.html">주술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571008870" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571008870</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 1. 혈마법에 쓸 피가 살아있는 사람에게서 뽑아냈다는 주술적 의미가 중요하다고 하셨는데, 그럼 피를 뽑아낸 후 성법으로 치유하거나 재생력을 극대화해서 손실한 혈액을 보충하는 식으로 피를 수급하는 건 상관없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다만, 딱히 많이는 불가능할 겁니다. 왜냐면 그렇게 만든 피는 자연산이 아니거든요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법의 피 수급 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-111">
+    <div class="pair-header">
+      <span class="pair-num">QnA 111</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../주술/facts.html">주술</a>, <a href="../오행/facts.html">오행</a>, <a href="../팔괘/facts.html">팔괘</a>, <a href="../이능/facts.html">이능</a>, <a href="../조합/facts.html">조합</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571153533" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571153533</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아직 주술이 정해진 것은 없다고 하셨었는데 오행 및 팔괘등의 원리로 작동하는 것이면 이것저것 조합하는 이능(오행의 목을 팔괘의 震(번개)와 겹친다는 식)이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰루!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술의 작동 원리와 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

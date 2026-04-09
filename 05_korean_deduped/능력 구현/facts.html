@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>능력 구현</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>능력 구현</h1>
+
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../주술회전/facts.html">주술회전</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 재현/facts.html">능력 재현</a>, <a href="../적응력/facts.html">적응력</a>, <a href="../내성/facts.html">내성</a>, <a href="../파훼법/facts.html">파훼법</a>, <a href="../능력 분석/facts.html">능력 분석</a>, <a href="../시간 소모/facts.html">시간 소모</a>, <a href="../현상 대처/facts.html">현상 대처</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584572930" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584572930</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 주술회전의 마허라의 능력을 초능력으로 재현가능할까요?
+능력을 요약하면 온갖 사상과 현상, 성질에 대한 적응입니다
+
+한 번 무언가에 접촉하면 시간을 들여 그 성질을 분석합니다.
+분석은 처음 경험한 그 시점부터 시작되며 일정 시간이 소모되지만 같은 현상을 경험할수록 요구 시간이 감소한다. 
+시간이 지나면 점진적으로 내성을 얻어 피해를 점차 둔화시키고, 더 나아가 그에 대처하기 적합한 형태로 자신을 변화시키거나 능력을 구현하여 현상에 대한 파훼법을 만들어낸다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다. 뭐 절대 무적, 몇분만에 드래곤도 우스운 내성! 이런 것만 아니라면........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술회전의 마허라 능력의 초능력 재현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../닌자 슬레이어/facts.html">닌자 슬레이어</a>, <a href="../정신 조작/facts.html">정신 조작</a>, <a href="../공간계열 능력/facts.html">공간계열 능력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마이니유 닌자/facts.html">마이니유 닌자</a>, <a href="../닌자 리얼리티 쇼크/facts.html">닌자 리얼리티 쇼크</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=4#c_599802632" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=4#c_599802632</a></div>
+      <div class="meta-line">날짜: 2024년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음... 저 지평선이 왜 뜬금없이 공간계열 능력에 나오는가 하면... 간단히 말해 이 캐릭터는 엄청나게 미쳐있는 상태이고, 현실과 사이버펑크 닌자소설인 &#x27;닌자 슬레이어&#x27;속의 세상을 구분하지 못하고 있습니다. 그래서 자신에게 각성한 초능력을 &#x27;마이니유 닌자의 닌자 소울이 깃든 것&#x27;이라고 생각하고 있지를 않나, 이데아의 초인들을 닌자라고 생각하고, &#x27;공포의 존재&#x27;때문에 자신을 본 사람들이 기절하는 것을 &#x27;닌자 리얼리티 쇼크&#x27;(일반인의 DNA속에 깊숙히 세겨진 닌자에 대한 공포가 되살아나는 현상)라고 생각하고 있습니다. 그리고 인사는 소설 속에서 닌자들이 싸울때 반드시 지켜야만 하는 예절이며, 그것을 어긴 닌자는 예의없는 사람 취급을 받고 사회적인 린치를 당했기 때문에 저런 디버프가 달려 있습니다. 아니면 무시당한 것에 대한 분노로 초능력이 강해지는 것도 괜찮겠네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기묘하네........단단히 뒤틀렸다!
+
+그치만 제가 말한 개연성은 이게 일종의 정신 조작 능력인데, 공간 조작에서 정신계 능력이 나오면 안 되기 때문에 이쪽 관련 능력이 없는지를 물어본 것................
+
+사실 구현을 원하신다면 다른 방법이 없는 것도 아니고................물론 대체 왜 그런 짓을 해야 하는지는 몰루겠지만!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간 조작 능력과 정신 조작 능력의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../자기증강/facts.html">자기증강</a>, <a href="../타종족/facts.html">타종족</a>, <a href="../종족 특성/facts.html">종족 특성</a>, <a href="../능력 구현/facts.html">능력 구현</a>, <a href="../세계관 법칙/facts.html">세계관 법칙</a>, <a href="../현실 해킹/facts.html">현실 해킹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602863685" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602863685</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.순순히QNA를 올려주면 유혈사태는 일어나지 않을것입니다.
+
+2.광자 질량부여는 초능력으로도 구현안되겠죠.,? 밸런스때문에
+
+3.타종족을 섭취하는것으로 그종족특성이나 특수능력을 자기가 쓸수있는형태로 구현하는 초능력구현가능? 가능하다면 
+자가증강인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네.....순순히 올릴 테니 연재해준다는 거지?
+
+2. 초능력은 현실 해킹이 아니라, 1의 힘을 사용하려면 1의 힘을 써야 하는 느낌에 가깝습니다.
+세계적인 단위의 법칙을 가지고 뭔갈 하는 건 부담도 크고요.......뭐 할 수는 있습니다만, 그 정도로 &#x27;강한&#x27; 신비력을 사용하려면 초월 단계에선 안 된다고 보시면 됨!
+
+3. 네. 됩니다. 다만 이런 초능력 특이 한계나 세세한 부분을 정해둬야 해서, 머리 아플 수는 있음........
+자기증강 맞다 그리고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../제로/facts.html">제로</a>, <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../구미호/facts.html">구미호</a>, <a href="../현이데야/facts.html">현이데야</a>, <a href="../종족/facts.html">종족</a>, <a href="../자가증강/facts.html">자가증강</a>, <a href="../포식/facts.html">포식</a>, <a href="../이능/facts.html">이능</a>, <a href="../종족 특성/facts.html">종족 특성</a>, <a href="../신체기관/facts.html">신체기관</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../영적인 능력/facts.html">영적인 능력</a>, <a href="../능력 구현/facts.html">능력 구현</a>, <a href="../능력 한계/facts.html">능력 한계</a>, <a href="../능력 획득 과정/facts.html">능력 획득 과정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602863685" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602863685</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.아쉽게도 필력이 안된다!!
+
+2.혹시 현이데야에 상위,혼혈 종족중에 존재 안하는종족이 있나요?
+베히모스,쇼거스,요르문간드,제로,루시퍼..? 말고더있나요
+
+
+3.흠 대충 구현해봤습니다.
+이름:포식
+계열:자가증강
+다른 종족의 섭취하는것으로 이능,종족 특성을 
+물리적인 형태로(신체기관) 구현할수있다.
+비슷한신체기관과 특정이능을 결합하여 
+신체기관을 강화시킬수있다
+예)드래곤 먹방기준으로 드래곤의 신체,속성내성,드래곤하트
+정도적용 용언같은 물리적으로 구현안되는이능들은 
+구현안됨
+예)요르문간드 비늘+신목의 피부 로 좀더 단단한비늘 만들기
+이정도면 구현되나오..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 씨 서펜트, 화이트 루츠, 구미호 등등.
+
+3. 오. 그건 약합니다. 더 붙이셔도 됩니다. 아 오메가 기준으로 말이죠.
+영적인 능력의 구현 불가는 괜찮은데, 그보단 더 가셔도 문제 X.
+중요한 건 이렇게 얻은 능력의 한계 수나 그런 것. 얻는 과정이 어떤지도 중요하고 말이죠.......
+비늘 한 장 먹는다고 용의 능력을 모두 없으면 안 되니깐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현이데야에 존재하는 종족과 &#x27;포식&#x27; 초능력 구현에 대한 질문입니다. 앞선 질문에서 제시된 초능력의 세부 사항에 대한 피드백을 요청하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../지능/facts.html">지능</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../상상력/facts.html">상상력</a>, <a href="../신/facts.html">신</a>, <a href="../능력 설계/facts.html">능력 설계</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../제어 능력/facts.html">제어 능력</a>, <a href="../구상 능력/facts.html">구상 능력</a>, <a href="../능력 구현/facts.html">능력 구현</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602936812" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602936812</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 어디선가 작가는 시간만 보내도 창의력을 만들어낸다는 내용을 본거같은대 
+
+그럼 시작할때 못고른 선택지도 시간지나면 추가할수 있는거읾...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 창의력을 유무와는 별개로, 창조력을 단 한치의 오차나 부정확함 없이 정확히 사용할 수 있는 제어 능력, 만들고 싶은 능력을 한치의 오차나 부정확함 없이 구상하고 상상할 수 있는 지성, 만들고자 하는 것에 대한 막대한 지식이 필요합니다.
+
+예를 들어 내가 긍정적인 성격을 만들겠다! 하고 (마음 속의)창의력을 사용하는 손가락을 한 번 절면 100 창의력이 공중 분해되고, 만들고자 하는 긍정적인 성격에 대한 쵸붕이의 의견이 조금만 다르다면 조울증 환자나 본인이 곧 죽어도 웃는 사이코가 될 수 있으며, 애초에 긍적적인 성격이라는 것은 무엇인가? 라는 니체도 10년은 고민할 법한 궁극의 철학적/뇌과학적인 지식이 필요합니다.
+
+네. 위와 같습니다. 즉, 아냐는 신이라는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창의력과 선택지 추가 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../체모 조절/facts.html">체모 조절</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../외모/facts.html">외모</a>, <a href="../성형외과/facts.html">성형외과</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629896598" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629896598</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-2. 불가능한 건 민첩을 어느 정도로 올려야 구현 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 말이죠. 이렇게 봐야 합니다! 
+쵸붕이가 성형외과의가 되었는데, 스스로의 얼굴을 매우 자유롭게 고칠 수 있게 되었어요. 
+
+문제: 이제 스스로 이 살덩이들을 주물러서 지나가는 사람들이 얼굴만 봐도 뇌출혈도 죽을 정도의 외모를 만들어보시오.(100점)
+
+핫하 얼마나 할 수 있을 것 같나? 일단 전 외모는 포기......체모 조절이야 가능하겠지만. 목소리도 직접 성대의 위치를 건드려야 하는 건데, 어떤 위치로 어떻게 배열해야 어떤 목소리가 나는지 모르니까 이것도 포기 또는 어마어마하게 많이 건드려야 감을 잡을 수 있을 것 같고..........섬세함은 섬세함인데, 이걸 하라고 하면 막막할듯.............뭐 이론상 불가능이나 막는 건 아니지만 저라면 안 할듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩을 어느 정도 올려야 생체 개변으로 구현 불가능한 장점을 구현할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../기술 복구/facts.html">기술 복구</a>, <a href="../황금기의 유적/facts.html">황금기의 유적</a>, <a href="../타종족/facts.html">타종족</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636660592" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636660592</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>18.황금기의 유적을 파서 기술을 복구한다면 육체 개조를 타종족으로 구현할 수 있나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이제 원래도 가능하게 될 테니 시도 안 해도 될듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금기의 유적 기술 복구로 타종족 육체 개조가 가능한지에 대한 질문</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../초월급/facts.html">초월급</a>, <a href="../어둠 원소/facts.html">어둠 원소</a>, <a href="../기척 감추기/facts.html">기척 감추기</a>, <a href="../감각 저해/facts.html">감각 저해</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../커스텀/facts.html">커스텀</a>, <a href="../제작자/facts.html">제작자</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651709120" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651709120</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 초월급 어둠 원소면 살상력은 낮아도 소리같은 기척을 감추거나 어둠을 이용한 공격이 극-은폐처럼 감각이 낮으면 제대로 파악이 안되는 효과가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5-1. 이것도 마찬가지. 이건 사실 맥락이 틀림......이런 질문이 들어와야 한다면 지금의 형태가 아니라,
+&#x27;초월급 어둠 원소 조종 초능력으로 기척을 감추는 능력을 구현할 수 있을까요?&#x27;가 맞다.
+초능력 같은 커스텀의 경우 되는지 물어봤을 때 O/X 판별이 제작자의 몫이지,
+어떤 초능력이 될지는 그냥 열려 있으니 뭐.........핫하 그러니 직접 생각해보도록.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 어둠 원소의 효과에 대한 질문입니다. 앞선 질문 5와 연관되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../기적/facts.html">기적</a>, <a href="../능력 구현/facts.html">능력 구현</a>, <a href="../일화 구현/facts.html">일화 구현</a>, <a href="../강력한 기적/facts.html">강력한 기적</a>, <a href="../연재/facts.html">연재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_820102076" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_820102076</a></div>
+      <div class="meta-line">날짜: 2025년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아 이해의 영역이 아니고 진짜 일화나 기적을 구현해버리는 능력이구나 세상에 맙소사 쩔어...!!! 정형화된 대신 훨씬 더 강한 기적을 일으키는 그런 느낌이구나 이해해씀!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이거 짜와서 연재해라! 일루와잇</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;성경에서 이르되&#x27; 스킬의 활용에 대한 추가적인 조언입니다. 앞선 질문에 대한 답변을 바탕으로 합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../자기조작계 정령술/facts.html">자기조작계 정령술</a>, <a href="../드래곤하트 승화/facts.html">드래곤하트 승화</a>, <a href="../언데드계열 마법/facts.html">언데드계열 마법</a>, <a href="../형태 변환/facts.html">형태 변환</a>, <a href="../종족 특성/facts.html">종족 특성</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825141904" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825141904</a></div>
+      <div class="meta-line">날짜: 2025년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-2.같은 계열의 질문이긴 한데 쇼거스가 자기조작계  정령술을 찍고 보통은 얻을 수 없는 드래곤하트 승화 같은 종족특성을 만든다던가 언데드계열 마법을 통해 뜯어서 자신의 몸에 이식하기 적합한 형태로 변화한다던가는 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>형태 변환 능력이 그렇게 뻗어가긴 힘들죠. 형태 변환입니다 그래서. 이 또한 위랑 별반 다르지 않은데, 그걸 어떻게 구현할지가 미지수</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(9)에 대한 후속 질문으로, 쇼거스의 종족 특성 획득 및 신체 변환 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../상상력/facts.html">상상력</a>, <a href="../능력/facts.html">능력</a>, <a href="../능력 구현/facts.html">능력 구현</a>, <a href="../능력 성장/facts.html">능력 성장</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723687325" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723687325</a></div>
+      <div class="meta-line">날짜: 2025년 06월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 어려운 이유는, 능력을 구현하는건 쉬워도 강한 능력일 수록 원하는 수준까지 키우는 데에 오랫동안 보살피고 힘을 집어넣고 부여하고 신경써야 해서?
+
+아니면 강한 능력일 수록 구현하는것 자체에 시행착오를 거쳐야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 그건 알아서 생각해봐야겠지 쵸붕아? 자자 어서 상상력을 굴리도록</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변으로, 동충하초 제작 난이도가 어려운 이유에 대한 구체적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../부가 초능/facts.html">부가 초능</a>, <a href="../경량화/facts.html">경량화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자아 침식/facts.html">자아 침식</a>, <a href="../인격 대체/facts.html">인격 대체</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a>, <a href="../원거리 소통/facts.html">원거리 소통</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_746970575" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_746970575</a></div>
+      <div class="meta-line">날짜: 2025년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 초능 조율로 [자기를 본 사람의 자아를 서서히 침식해서 원래의 인격을 없애고 그 자리를 자신의 인격으로 대체하는 능력] 부분을, 부가 초능 현실 왜곡으로 [이렇게 만들어진 인격하고 원거리 소통이 가능]하게 능력을 경량화 시키면 구현 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다고 무작정 약하게만 하면 이상해지니깐, 절묘한 어딘가를 찾아야 한달까........뭐 일단 얘는 안 되는 건 아닙니다. 밸런스에 맞게 잘 맞추기가 어려워서 그렇지, 구현 가능은 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세뇌 능력 경량화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../키워드/facts.html">키워드</a>, <a href="../조합/facts.html">조합</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766261822" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766261822</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 무공의 깨달음에서 여러 깨달음을 조합하는게 우선 각 깨달음별 키워드를 정하고(예를들어서 하늘-공간, 바다-유능제강) 깨달음을 조합할때는 그 키워드들을 조합해서 능력을 구현하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공의 깨달음 조합 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../그웬/facts.html">그웬</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../현실 왜곡/facts.html">현실 왜곡</a>, <a href="../자기증강/facts.html">자기증강</a>, <a href="../면역/facts.html">면역</a>, <a href="../대상 지정 불가/facts.html">대상 지정 불가</a>, <a href="../능력 구현/facts.html">능력 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769404767" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769404767</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그웬 W를 초능력으로 구현하고 싶어요 
+
+대충 설명하자면 일정 거리 이상 멀어져있는 적들이 가하는 모든 수단의 공격 및 해로운 영향에 완전 면역이 되는겁니다 
+
+막는게 아니라 대상 지정 불가로 구현이 되어서, 그냥 안맞고 통과되버리고, 또 그걸로 인해 일어나는 모든 해로운 영향까지 무시되버리는 형식이에요 
+
+가능할까요? 가능하다면 자기증강일까요, 현실 왜곡일까요?
+
+현실왜곡이라면, 다른 원하는 대상에게도 써줄 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 됩니다. 하지만 늘 그렇듯이 절대는 없습니다. 현실 왜곡이 맞고, 남한테도 쓸 수 있으면 그만큼 약해진다거나 해야하곘죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그웬 W의 초능력 구현 가능성에 대한 질문입니다. 공격 및 해로운 영향에 대한 완전 면역 능력에 대한 논의 중입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

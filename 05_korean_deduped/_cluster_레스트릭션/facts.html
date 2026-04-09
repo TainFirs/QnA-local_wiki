@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">레스트릭션  ·  리스트릭션</div>
+<div class="total">총 QnA 수: 17</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../자유의지/facts.html">자유의지</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../자의식/facts.html">자의식</a>, <a href="../흑마법사/facts.html">흑마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573313703" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573313703</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>언데드가 자유의지를 얻는 경우는 대개 레스트릭션이 잘못 걸린 경우라 하셨는데, 그럼 레스트릭션이 제대로 걸린 경우는 페일 라이더처럼 자아가 있는채로 강제로 흑마법사를 따르게되는 건가요, 아니면 의식이 없는채로 몸만 움직이게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 전자입니다! 자유의지를 얻는 언데드들은 모두 자의식이 남은 언데드들이니깐요! 사실 대부분의 언데드는 자의식이 없는데, 이런 애들은 당연히 탈출의 기회조차 잡을 수 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 자유의지와 레스트릭션에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../조종/facts.html">조종</a>, <a href="../선악대전/facts.html">선악대전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583422795" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583422795</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1-1. 선악대전에서 증오와 싸울 때, 종족이 언데드라면 증오의 레스트릭션맞고, 조종당할 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>증오가 만든 언데드 아니면 그럴 일 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전과 증오, 그리고 언데드 종족에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583422795" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583422795</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 만약 그런 가능성이 존재한다면, 증오의 레스트릭션을 버틸 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>증오가 만든 언데드 아니면 그럴 일 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 증오의 레스트릭션을 버틸 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력시/facts.html">마력시</a>, <a href="../감지/facts.html">감지</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../마법/facts.html">마법</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585634028" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585634028</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 예를 들면 레스트릭션이 걸려있는 언데드와 그렇지 않은 언데드를 구분하는 등 누군가에게 특정 마법이 걸려 있단 것을 감지할 수 있는 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>특별히 숨겨져 있지 않다면 마나가 느껴질 겁니다.
+
+장점의 마력시가 있다면 숨긴 것도 대부분 간파할 수 있겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 대상에게 걸린 마법이나 레스트릭션을 감지하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 상상에 맡기겠다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화와 침잠의 강화 수준 비교 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 실력이 엥간히 차이나지 안 고서야 불가능.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 작가의 제국 합류 시 증오의 반응 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../지성체/facts.html">지성체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. &#x27;다른&#x27; 지성체의</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집 내 오러와 무공 동시사용 단서 존재 여부 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../이터널 라이프/facts.html">이터널 라이프</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. &#x27;이터널 라이프&#x27;를 읽고 오십시오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상태창 퀘스트 보상 및 부탁권을 통한 병행사용 힌트 획득 가능성 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 자기가 언데드가 되면 자유로운 언데드지, 내가 제어권이 있는 언데드는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로맨서 외형의 캐릭터에 대한 아일란과 증오의 반응 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어권/facts.html">제어권</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션을 이용한 언데드 제어권 강탈 가능 여부 관련</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 실력이 엥간히 차이나지 안 고서야 불가능.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 레스트릭션을 이용한 언데드 제어권 강탈의 조건 및 구체적 사례 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../지성체/facts.html">지성체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자유로운 언데드의 레스트릭션 지배 가능 여부 관련</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. &#x27;다른&#x27; 지성체의</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자유로운 언데드의 레스트릭션 지배 가능 여부 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../우로보로스 제조/facts.html">우로보로스 제조</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../자아/facts.html">자아</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_637961910" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_637961910</a></div>
+      <div class="meta-line">날짜: 2025년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그건 마음대로 할 수 있는 게 아닙니다. 지금 당장 옆에 있는 유리컵을 부술 수는 있지만, 이렇게 해서 부서진 유리컵 파편을 즉석에서 다시 유리컵으로 바꿀 수는 없는 것처럼.
+
+이는 자아를 고스란히 살리는 것 자체가 아주 어렵기 때문.
+자아를 살릴 수 있다고 표현되는 마법인 우로보로스 제조가 7서클에 위치한다는 걸로 알 수 있다.
+
+애초에 대부분은 흑마법을 익히고 싶다고 익힐 수도 없고, 그러지도 않으며,
+고위 흑마법사가 아니면 마음대로 자아를 살리거나, 이를 장담할 수도 없기 때문.
+
+게다가 언데드의 자아를 살려두는 것도 신경쓸게 많아서, 살릴 수 있어도 안 살리는 경우도 다반사.
+
+1-1. 그리고 초월자도 얄짤 없다! 걸리는 순간 끝.
+다만 이건 걸려야 성립되는 문제. 어느 정도 흑마법사들은 레스트릭션을 걸 엄두도 못 내는 게 마즘........</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 마음대로 할 수 있는 게 아닙니다. 지금 당장 옆에 있는 유리컵을 부술 수는 있지만, 이렇게 해서 부서진 유리컵 파편을 즉석에서 다시 유리컵으로 바꿀 수는 없는 것처럼.
+
+이는 자아를 고스란히 살리는 것 자체가 아주 어렵기 때문.
+자아를 살릴 수 있다고 표현되는 마법인 우로보로스 제조가 7서클에 위치한다는 걸로 알 수 있다.
+
+애초에 대부분은 흑마법을 익히고 싶다고 익힐 수도 없고, 그러지도 않으며,
+고위 흑마법사가 아니면 마음대로 자아를 살리거나, 이를 장담할 수도 없기 때문.
+
+게다가 언데드의 자아를 살려두는 것도 신경쓸게 많아서, 살릴 수 있어도 안 살리는 경우도 다반사.
+
+1-1. 그리고 초월자도 얄짤 없다! 걸리는 순간 끝.
+다만 이건 걸려야 성립되는 문제. 어느 정도 흑마법사들은 레스트릭션을 걸 엄두도 못 내는 게 마즘........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법으로 망자를 살리는 것에 대한 질문에 대한 답변입니다. 자아를 살리는 것의 어려움과 초월자의 위험성에 대해 설명하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../자유언데드/facts.html">자유언데드</a>, <a href="../정신 부서짐/facts.html">정신 부서짐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_786995505" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_786995505</a></div>
+      <div class="meta-line">날짜: 2025년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 흑마탑에서 흑마법사 죽이면, 그 휘하 언데드는 싹다 자유언데드 됨?
+
+만들 때 정신 부숴놔서 흑마법사 죽여도 언데드들 해방 못시킬 줄 알았는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정신 부서지면 애초에 레스트릭션 안 걸린 언데드라 맞읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑 언데드의 정신 상태와 자유 의지 획득 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../우로보로스/facts.html">우로보로스</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../자아 보존/facts.html">자아 보존</a>, <a href="../마법 서클/facts.html">마법 서클</a>, <a href="../술자의 실력/facts.html">술자의 실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827621384" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827621384</a></div>
+      <div class="meta-line">날짜: 2025년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 마법 창조로 언데드의 생전 자아, 기억을 최대한 보존해주는 마법은 몇 서클 정도 될까요? 레스트릭션이나 우로보로스를 비롯한 자아가 보존되는 최상위 언데드 관련 마법을 참고하면 만들 수는 있을 것 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 마법 창조로 만들 마법은 아닙니다. 그냥 술자의 실력이에요. 게다가 언데드 상태에 따라 실력 무관 그냥 안 되는 경우도 있고.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 자아와 기억 보존 마법의 서클에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../자유의지/facts.html">자유의지</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../흑마법사/facts.html">흑마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558384942" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558384942</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 언데드가 자유의지를 얻게되는 요인이나 계기 같은게 있을까요? 그냥 자연 생성된 언데드인 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 흑마법사가 레스트릭션을 잘못 걸어두는 게 제일 대표적입니다. 주인 죽이고 도주해나온 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드가 자유의지를 얻는 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../주인/facts.html">주인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558556566" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558556566</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>20. 뱀파이여들이 원래 주인이던 흑마법사에게 벗어난 방법은 무엇인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>20. 레스트릭션의 허점을 파고 들어 주인을 죽인 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 뱀파이어들이 주인인 흑마법사로부터 독립한 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../네크로 라이프/facts.html">네크로 라이프</a>, <a href="../복속/facts.html">복속</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../초월의 격/facts.html">초월의 격</a>, <a href="../리스트릭션/facts.html">리스트릭션</a>, <a href="../육체 교환/facts.html">육체 교환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617876391" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617876391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 네크로 라이프를 통해 리스트릭션을 이미 걸어 복속시킨 언데드와 몸을 교체하고, 9서클 지식과 경험이 이미 있으므로 그걸 동원하여, 그 몸을 9서클로 바꾸고, 다시 네크로라이프로 원 육체로 복귀한다면 9서클 언데드를 양산가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 경우엔 언데드가 자기 몸으로 돌아오자마자 9서클을 감당 못 해서 산산조각날 겁니다.
+초월의 격은 아무나 감당할 수 있는 것이 아니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로 라이프와 언데드 육체 교체, 9서클 언데드 양산 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">컨디션  ·  컨티션</div>
+<div class="total">총 QnA 수: 48</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../마나통/facts.html">마나통</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579154717" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579154717</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 신체적 단점 - 컨디션 타는 스타일로 마력 스탯이 감소할 때 쌓아놓은 마력도 줄어든 마나통만큼 증발하진 않겠죠? 제어력만 떨어질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 쌓아놓은 마력 증발합니다. 제어력이 그만큼 떨어지는걸요. 떨어져도 EX라면 괜찮을 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 단점의 마력 감소 시 쌓아놓은 마력 증발 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../수정됨/facts.html">수정됨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579471805" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579471805</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 컨디션 좋은 날은 행운의 영향을받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>룰렛으로 결정되는 게 아니라서 직접적인 영향은 받지 않는데, 행운이 좋으면 아무래도 다음날도 상쾌하지 않겠어요? 운 좋게 좋은 잠자리에 잔다거나.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 컨디션과 행운의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../월살의 운/facts.html">월살의 운</a>, <a href="../운/facts.html">운</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../매우나쁨/facts.html">매우나쁨</a>, <a href="../고난/facts.html">고난</a>, <a href="../엑셀/facts.html">엑셀</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586814560" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586814560</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>월살의 운+컨디션 좋은날이면 항상 매우나쁨이 뜬다고 보면 될까요? 적어도 중대사에는 빠짐없이 매우나쁨 뜨겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 노노. 월살의 운은 운이 나빠지는 게 아닙니다. 운명이 걸리는 거죠. 고난이 찾아오는 거지, 운이 나빠져서 고난이 찾아온다! 가 아니라는 뜻이죠. 컨디션 안 좋을 때 사건이 생길 수는 있는데, 컨디션 자체에는 큰 영향을 주지 않을 것 같네요!
+
+2. 그렇습니다! 엑셀 같은 거죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운과 컨디션, 그리고 중대사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../힘/facts.html">힘</a>, <a href="../독수리 수인/facts.html">독수리 수인</a>, <a href="../가속/facts.html">가속</a>, <a href="../버프/facts.html">버프</a>, <a href="../월살의 운/facts.html">월살의 운</a>, <a href="../운명/facts.html">운명</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586814560" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586814560</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>+독수리 수인 민첩비례 힘 강화는 가속이 끝나면 원상복구 되는거죠? 가속이 트리거인 버프같은게 아니죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 노노. 월살의 운은 운이 나빠지는 게 아닙니다. 운명이 걸리는 거죠. 고난이 찾아오는 거지, 운이 나빠져서 고난이 찾아온다! 가 아니라는 뜻이죠. 컨디션 안 좋을 때 사건이 생길 수는 있는데, 컨디션 자체에는 큰 영향을 주지 않을 것 같네요!
+
+2. 그렇습니다! 엑셀 같은 거죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독수리 수인 민첩비례 힘 강화와 가속 버프에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../휴무일/facts.html">휴무일</a>, <a href="../월살의운/facts.html">월살의운</a>, <a href="../이능조절/facts.html">이능조절</a>, <a href="../단점/facts.html">단점</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586814560" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586814560</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>휴무일이나 컨디션이나 이능조절같은 단점은 월살의운이랑 섞으면 망하는거군욥.....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 아뇨! 생각보다 그렇지 않을 겁니다. 월살의 운이면 그냥 어려운 것이지, 딱히 다른 게 있다고 큰 영향이 있냐?는 아닐듯.......아마? 생각해보니 분명 한 번은 사고가 터질 것 같기는 하네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운과 다른 디버프들의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../블루스타펀/facts.html">블루스타펀</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../nsfw단점/facts.html">nsfw단점</a>, <a href="../수면/facts.html">수면</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../단점류/facts.html">단점류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586990732" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586990732</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.컨디션 좋군 숨겨진 단점은 잘자요 등 숙면에 도움되는 장점의 영향을 안받는다고 했는데 블루스타펀 같은 아이템이나 nsfw단점 수면간 같은 단점류로 컨디션을 좋게 하는건 가능할까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠. 그래요? 내가 그런 대답을 했나..............? 아닐걸요........? 아닌 게 맞나? 나는 나를 믿을 수 없다...........어쨌든 지금 생각해보면 받는 게 맞는 것 같은데.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 좋군 능력과 숙면 관련 장점/단점, 그리고 블루스타펀 아이템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../정신/facts.html">정신</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../단점/facts.html">단점</a>, <a href="../고랭크/facts.html">고랭크</a>, <a href="../육체 컨디션/facts.html">육체 컨디션</a>, <a href="../정신적 컨디션/facts.html">정신적 컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604973635" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604973635</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 컨디션 타는 스타일 단점 이거 체력B 설명에 한시간 정도만 자면 컨디션에 이상이 없다는 걸로 보아 체력이 A ~ S 정도의 고랭크면 그냥 공짜 단점인가요?
+
+막 하루만에 회복이 안되고 다음날 이상까지 이어지는 치명상 같은거 입는날은 제외하면</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 육체의 기능 컨디션인데, 그거 이전에 정신적인 컨디션 같은 것도 포함이라 막 골랐다간 조질 가능성 99%............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 타는 스타일 단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../마력 감소/facts.html">마력 감소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>컨디션 타는 스타일의 스탯 적용 범위 및 마력 감소 수치 관련</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 그렇죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 타는 스타일의 스탯 적용 범위 및 마력 감소 수치 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>컨디션 타는 스타일은 나쁜날에 강화치 하나정도 하락, 좋은 날에 강화치 1/3 정도 상승인데
+
+여기에 약화 두번 박으면 나쁜날에 강화치 1/3 정도 하락, 좋은 날에 강화치 1/9 정도 상승인가요? 아니면 좋은날 강화치는 여전히 1/3일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 좋은 날에 강화치가 9분의 1 상승이면 약화라기 보단 단점 자체가 희미해지는 느낌이고..........
+좋은 날 강화치는 그대로라고 보죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;컨디션 타는 스타일&#x27; 단점에 약화를 적용했을 때의 수치 변화에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../컨디션 좋은 날/facts.html">컨디션 좋은 날</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../극주행성/facts.html">극주행성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615035782" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615035782</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 극주행성과 컨디션 타는 날을 합쳐서 나오는 컨디션 좋은 날을 찍으면 극주행성과 컨디션 타는 날이 컨디션 좋은날에 통합되서 컨디션 좋은날 효과만 적용됨?
+
+아니면 컨디션은 컨디션이고 극주행성의 밤에 체력 떨어지는건 그대로 적용임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 당연히 별개인 것이다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../잘 자요/facts.html">잘 자요</a>, <a href="../행운/facts.html">행운</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../수면/facts.html">수면</a>, <a href="../자기 관리/facts.html">자기 관리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>37. 언제 어디서든 최고, 못해도 양질의 수면을 보장하는 잘 자요 장점이 있다면 컨디션 좋은날을 오히려 강점으로 쓰는게 가능함? 아니면 컨디션 좋은날은 아침마다 랜덤이라 관계 없고, 행운 S라면 안좋을때는 애초에 싸움이 안일어나나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>37. 잠만 컨디션에 영향을 주는 건 당연히 아닌 것이다! 전날의 기분부터 환경, 그냥 운까지 다 컨디션에 영향을 주지 않겠는가?
+컨디션은 특정 단점이 없는 한 랜덤이라기보단 자기 관리에 가까운 부분이 맞기도 하지만. 그리고 행운이 있다면 당연히 그럴 수도 있겠지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장점 &#x27;잘 자요&#x27;와 컨디션 시스템, 행운 스탯의 관계에 관한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../증오/facts.html">증오</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>45. 컨디션 좋은 날에서, 싸우는 날에는 항상 컨디션이 가장 좋고 컨디션이 나쁜 날에는 싸울 일이 아예 없어지려면 스탯 몇정도의 행운이 필요함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>45. 상대에 따라 확확 바뀌는데, 초월자 같은 경우 인과를 제어하는 행운에 면역이 점차 생기기 때문에 증오 같은 녀석를 기준으로는 최소 S가 맞다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장점 &#x27;컨디션 좋은 날&#x27;과 행운 스탯의 관계에 관한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../우울/facts.html">우울</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../단점/facts.html">단점</a>, <a href="../수면 부족/facts.html">수면 부족</a>, <a href="../두통/facts.html">두통</a>, <a href="../통증/facts.html">통증</a>, <a href="../정신적 불안/facts.html">정신적 불안</a>, <a href="../공포/facts.html">공포</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615436336" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615436336</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>37. 컨디션에 영향 주는 특정 단점이 무엇을 얘기하는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>37. 예를 들어 수면 부족을 유발할 수 있는 단점들, 예를 들어 두통이나 통증 등의 질병을 유발할 수 있는 단점들, 예를 들어 정신적으로 불안, 공포, 우울 등을 유발하는 단점들.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션에 영향을 주는 구체적인 단점 예시에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../편두통/facts.html">편두통</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../성법/facts.html">성법</a>, <a href="../미리 시전/facts.html">미리 시전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625256590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625256590</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 미리 성법 잔뜩 자기한테 시전해서 컨디션 끌어올리고, 성물 챙겨서 싸울 때는 편두통 발생 안되도록 미룰 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 음........뭐 그것도 방법입니다만, 단점을 억제하지 못 할 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 편두통을 성법과 성물로 억제하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../버프/facts.html">버프</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625882009" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625882009</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신체적 단점 - 컨디션 타는 스타일에 약화 박을 시 좋은 날 버프도 약화인가요, 아닌가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>버프는 그대로.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변과의 상충에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../증감률/facts.html">증감률</a>, <a href="../감소률/facts.html">감소률</a>, <a href="../확률/facts.html">확률</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>36. 컨디션 좋은 날에 경우 약화를 고름 전채적 증감률이 약화되나요 아님 감소률만 약화되나요. 아님 나쁠 확률이 줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>36. 다 적용되는 걸로 하기로 했던 것 같네요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;컨디션 좋은 날&#x27;과 &#x27;약화&#x27; 선택 시의 적용 방식에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../마살녹/facts.html">마살녹</a>, <a href="../한우물/facts.html">한우물</a>, <a href="../단계 상승/facts.html">단계 상승</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../기술 위력/facts.html">기술 위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>37. 컨디션 좋은 날, 마살녹, 한우물 같이 장점도 있는 단점을 극복함 장점만 남게 되나요? 컨디션에 따라 단계 상승, 마력을 더 소모해 5/1만큼 위력을 증가시킬 수 있음, 해당 기술 위력이 상승하지만 다른 기술도 가능 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>37. 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장점이 포함된 단점을 극복했을 때 장점만 유지되는지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../빛/facts.html">빛</a>, <a href="../마력/facts.html">마력</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능무효/facts.html">이능무효</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../방어/facts.html">방어</a>, <a href="../부담/facts.html">부담</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_665009443" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_665009443</a></div>
+      <div class="meta-line">날짜: 2025년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법 이능무효의 빛을 마력장으로 방어하면, 상대에게 부담이 간다는데
+
+이게 마력장이라는 장벽이 조금씩 무너지는 식의 심리적 부담감?
+
+아니면 실질적인 컨디션 저하가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그보단 누가 날 계속 누르는데, 힘 주고 서 있는 거라고 보면 됩니다. 부담감은 ㄴ!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 이능무효 빛을 마력장으로 방어할 때의 부담감에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../QnA/facts.html">QnA</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../건의/facts.html">건의</a>, <a href="../밸런스 건의/facts.html">밸런스 건의</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../나약한 모드/facts.html">나약한 모드</a>, <a href="../해석 자율성/facts.html">해석 자율성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774520745" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774520745</a></div>
+      <div class="meta-line">날짜: 2025년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>미안...
+
+아무 생각 없다가 갑자기 생각나버렸음...
+
+진짜 미안...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 지금 컨디션으로 복잡하게 이래서 저렇고, 저래서 이렇다는 걸 설명하는 것 자체가 어려운 상태라서 닫았다는 거시다.....물론 이런 것까지 답하는 게 QnA의 의미지만 지금 본인이 너무 나약한 허접 모드라 어쩔 수가 없었다는 거시야.....
+
+어쨌든 요건 그냥 밸런스 건의함에 날려두든지 하세오 쵸붕.....지금은 소화하기가 어렵군아...
+
+아 그리고 딱히 고 정도로 미안할 건 또 아니고.......무엇보다 현재 시점에서 해석은 어느 정도 자율적으로 해도 문제는 없는 것입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문자가 사과하자 *censoredUsername*가 현재 컨디션이 좋지 않아 답변이 어렵다는 점을 설명하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../망상/facts.html">망상</a>, <a href="../편집증/facts.html">편집증</a>, <a href="../NET/facts.html">NET</a>, <a href="../인격 구축/facts.html">인격 구축</a>, <a href="../이성/facts.html">이성</a>, <a href="../허구/facts.html">허구</a>, <a href="../복제 인간/facts.html">복제 인간</a>, <a href="../단점/facts.html">단점</a>, <a href="../설계/facts.html">설계</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../랩틸리언/facts.html">랩틸리언</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774648132" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774648132</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>망상이랑 편집증은 오히려 믿게하는건데, 어째서 더 빨리 느끼게 되는지 궁금합니다.
+
+뭐랄까. 스스로의 감각으로 확인가능한 영역인 유전자단위에 칩이 심어져 어쩌고저쩌고, 아일란은 이계의 랩틸리언이며 은박지 모자를 써야한다 마저 믿게되는게 망상&amp;편집증 아니였나요?
+
+제가 이해한것과 어찌다른지 궁금해용
+
+
++) NET 한테 완전히 같도록, 구분할수 없도록 조형해달라고 or 하는 법을 질문하면 이성의 영역에서 해결가능하면 답을 주거나, 이성으로 해결 불가능하여 인격구축에 연산력을 빌릴수 있을지요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인 컨디션이 좋으면 보다 이해하기 쉽게 설명도 하고, 어째서인지 길게 얘기를 나눌 수 있겠으나, 지금은 컨디션이 영 꽝이니 길게 말할 정신력이 없군.....그냥 그런 거구나 해주도록......
+
+그냥 애초에 단점 자체가 그런 겁니다. 만들 때 설계 자체가 그렇다는 거시다. 단점 우회는 재밌는 부분인데, 설계부터가 그러한 단점마저 온갖 수단이나 시각을 동원해서 비틀고 지나가지는 말아다오......그냥 안 됩니다. 얘는 진짜 성질 자체가 그러한 거임.
+
+상상 속에서만 존재할 수 있는, 태생부터가 허구의 이야기인 겁니다. 자기가 만나로 가는 거면 모를까, 직접 구현한다는 것 자체가 애초에 본인 입장에선 모독이죠. 설령 모든 부분이 같은 복제 인간이라고 하더라도 그 사람 본인은 아니니깐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 망상/편집증 특성의 해석과 NET의 도움을 받아 가상 인격을 완벽하게 구현할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../설득/facts.html">설득</a>, <a href="../캐릭터 설계/facts.html">캐릭터 설계</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../허구/facts.html">허구</a>, <a href="../현실/facts.html">현실</a>, <a href="../인격/facts.html">인격</a>, <a href="../단점 설계/facts.html">단점 설계</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../메타/facts.html">메타</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../단점/facts.html">단점</a>, <a href="../피로/facts.html">피로</a>, <a href="../장문 댓글/facts.html">장문 댓글</a>, <a href="../논박/facts.html">논박</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../업데이트 일정/facts.html">업데이트 일정</a>, <a href="../연재/facts.html">연재</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../인간 관계/facts.html">인간 관계</a>, <a href="../이해/facts.html">이해</a>, <a href="../배신/facts.html">배신</a>, <a href="../모순/facts.html">모순</a>, <a href="../상호작용/facts.html">상호작용</a>, <a href="../독립된 인격/facts.html">독립된 인격</a>, <a href="../이계/facts.html">이계</a>, <a href="../현타/facts.html">현타</a>, <a href="../완벽한 사랑/facts.html">완벽한 사랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774648132" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774648132</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사람은 타인을 기본적으로 &#x27;완전히&#x27; 이해하진 못해요.
+그렇기에 &#x27;우리 □□가 그럴리가 없다&#x27;, &#x27;우리 ㅇㅇ는 착한 아이다&#x27; 같은 말을 하고, 배신이 일어나기도 하고…
+수많은 일들이 일어나는 거죠.
+
+왜냐하믄 완전히 이해하지 못하니까.
+
+그러나 가상의 캐릭터는 다르죠.
+
+&#x27;원하는 성질&#x27; 만을 그냥 모아둘 수도 있고, 아무렇지 않게 모순되는 성질을 모아둘수도 있죠.
+
+&#x27;3000년 산 처녀빗치 미소녀&#x27; 라던지 모순되는 성질이라 하더라도 그냥 구현이 가능합니다.
+그리고 알지 못했던, 기대를 배신하는 특질이 나올 경우, 드리프트 같은 이유로 비난을 받는 것으로 보아, 현실의 사람들과 같이 &#x27;예상하지 못한 특질&#x27; 을 지닐 가능성이 적습니다. 없다봐도 무방하겠지요.
+
+그렇기에 &#x27;완벽한 사랑&#x27; 이라 명명했다고 생각합니다.
+
+사랑은 상호작용이에요.
+서로를 변화시키는 과정이지요.
+허구를 향한 사랑은 그것이 안되기에 슬픈 사랑이 되죠.
+
+그렇다면, 내가 사랑하는 성질만을 모두 보유(인격자체를 설계)하고, 모든 성질을 통제가능하나 독립된 인격이고, 상호작용이 가능하며 서로를 변화시킬 수 있다면.
+
+허구의 캐릭터를 그대로 가져온 것과 어떻게 다를까요?
+
+안 된다는 주장은 알겠는데, 어떤 점에서 안되는 것인지 모르겠습니다.
+
+미묘한 불일치는 정신을 혼동시키거나 맹신을 증폭시키는, 혹은 집념계통으로 뭉갤수도 있으며, 넷넷이가 완벽하게 인격을 설계해준다면… 못할 이유가 없지 않나? 싶은 것.
+
+오히려 이계로 가서 만난다면 상상 속과 다를 가능성이 존재하기에, 오히려 현타 개오질거 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐가 되었든 그게 당신이 사랑하는 그 존재는 아닙니다. 본인이 될 수 없습니다. 말 그대로 본인이 아니니깐. 가져온 것과 다르지 않다는 게 문제입니다. 가져와선 안 되는 것이기 때문.
+
+그리고 무엇보다 쵸붕아. 그냥 단점 설계가 그런 거라고! 전제가 그거라니까 단점을 바꿀 수는 없잖아...
+
+
+
+
+본인을 논박하려고 하지 말고 그냥 단점 설계가 그런 거라니깐......그냥 제가 만들 때 그렇게 만들었다는 겁니다. 그냥 그런 거구나 해달라니까 또 장문 댓글이 왔구나....솔직히 정말로 피곤해지는구나....분명 지금은 컨디션이 안 좋으니까 대략 그렇구나하고 넘어가줬으면 하고 말했다만......
+
+쵸붕이는 예전부터 왜 자꾸 본인을 설득하려는 거임.....거의 항상 복잡한 내용이 담긴 장문 대댓글이나, 기억이 잘 안 나는 예전 QnA 내용까지 나오곤 하는데, QnA는 논박장이 아니란 말임....쵸붕이랑 대화하면 말의 허점을 하나하나 방어하고, 설명하고, 반박해야 해서 너무 피곤하다는 거임.....
+
+그리고 온갖 관점이나 수단을 다 동원해서 단점을 우회하려고 하는 것도 솔직히 원작자 입장에선 얄밉게 보일 때가 있습니다. 요런 식으론 우회 못 한다, 라고 하면 그걸 존중해줬으면 좋겠는데, 여러가지 수단을 계속 들어오면서 이건 어떨까요, 이래서 안 될 것 같습니다 하면, 그럼 이건 어떨까나, 아뇨 이러이러한 이유로 인해서, 제가 봤을 땐 그건 좀 다른데요 그러면 되어야 하는 게 아닐까요?, 하고 반복되는 이 과정이 슬슬 힘들단 말이다.....이전에 똑같은 질문이 있었고, 게다가 쵸붕이가 하는 다른 질문들도 꼭 안 된다고 하면 왜 안 되는지, 이유를 말하면 그에 관한 의문과 반박이 들어옵니다.
+
+물론 당연히 왜 그런지 물을 수 있죠...있는데, 안 된다고 말하면 매번 이유 질문이 들어오고, 쵸붕이만의 이러면 될 수 있지 않냐? 라는 질문이 들어오고, 그로 인해 엄청난 장문 설명을 대부분 붙어야 하고, 이 마저도 나중에 또 질문이 들어올 때가 있고......이게 그래도 조금 어느 정도까지여야지 너무 과하잖아.....QnA가 힘들고 피곤하단 말입니다. 이건 심각한 문제라고.....
+
+누구 말이 옳고 그르고, 되고 안 되고를 떠나서 이게 힘들단 말이다.....뭐 제 상태가 멀쩡했으면 적어도 다섯 번 이상은 더 답변하고 그때부터 이런 말을 했을 텐데.....그게 제 QnA 철학이니깐....근데 지금은 그럴 컨디션이 안 되고, 그래서 그렇군아 하고 생각해달라고 했다만.......
+
+
+어.....쓰고 보니까 또 더럽게 길군....미안합니다 쵸부이. 어쨌든 본인이 쓴 대댓글이 더 장문이 되어버렸구만........요즘 이런 성토 글 쓸 게 많은데, 이런 건 제가 예전부터 쌓아뒀던 생각이 요즘 성토식으로 자꾸 나오는 것 같군요......늘 그랬듯이 딱히 화내는 거나 뭐라 하는 건 아닙니다....그저 원작자의 의견을 좀 존중해줬으면 하는구나..........옳고 그름을 떠나 QnA에서 논박을 하고 싶지는 않다는 것입니다......예전처럼 음해나, 재밌는 질문들, 비현실적 현실 세계관에 관한 알면 재밌는 얘기를 하고 싶지, 특정 단점을 우회할 수 있는 방법에 관한 구체적인 토론은.......하고 싶지 않달까요.......예전에야 정신력이 되니까, 그리고 QnA에서 질문 제한을 할 순 없다고 생각해서 그냥 묵묵히 답변했는데......이젠 정신력도 안 되고, 또 QnA의 본질이 이게 맞나 싶은 생각이 갈수록.......뭐 결국 제가 피곤해서 그런 거긴 합니다. 그치만 제 현생의 힘듦을 쵸붕이에게 푸는 건 아니니 그런 쪽으로 생각하진 말아주세요. 그저 이런 식의 질문은 이제 끊고 싶어서 그런 것이다............사실 예전부터 많이 피곤하고, 재밌지 않은 형태라고 생각했었거든........
+
+어쨌든 이제 구체적인 논박은 여기서 끊어주시길 바랍니다......언제나 고맙고 감사한 쵸붕이지만, 앞으로도 이런 과한 장문 논박은 소화하기 어려울 것 같네요......결국 오늘도 제가 못 끊어버렸는데, 이런 거 할 때마다 단비 같은 휴식 시간이 한두 시간씩 그냥 날라가버렸다는 거임.......뭐 제가 글을 잘못 쓴 탓이긴 하겠죠. 더 능력 있는 쵸작자였다면 더 깔끔하게 답해서 의문도 없었을 거고, 게다가 QnA도 지금보다 훨씬 빠르게 답했으니 스트레스도 없었겠지.......뭐 그렇다는 것이다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가상 캐릭터 구현의 가능성과 &#x27;닿을 수 없는 애정&#x27; 단점의 설계 의도에 대해 원작자와 질문자가 논쟁하는 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../빌드/facts.html">빌드</a>, <a href="../평가/facts.html">평가</a>, <a href="../연재/facts.html">연재</a>, <a href="../능이버섯/facts.html">능이버섯</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_778534267" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_778534267</a></div>
+      <div class="meta-line">날짜: 2025년 10월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. https://arca.live/b/cyoa/149730133 이 빌드 평가 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>언젠가 컨디션이 되면 꼭 읽겠다는 거시야.....사실 빌드 연재 300개는 안 읽고 쌓여 있는듯......근데 지금 능이버섯 상태로 읽기는 넘모 아깝자너라는 생각이 드는구나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 빌드 링크에 대한 평가 요청입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../상쇄/facts.html">상쇄</a>, <a href="../성적 장점/facts.html">성적 장점</a>, <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../버프/facts.html">버프</a>, <a href="../영구 버프/facts.html">영구 버프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802381657" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802381657</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 성적장점의 섹슈얼 컨디션과 신체적 단점의 컨디션 잘 타는 스타일 조합이면 단점을 상쇄하고 반영구 버프가 가능하다 생각하는데 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 도움은 될 수 있지만, 그 정도는 아닐 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성적 장점과 신체적 단점의 조합을 통한 버프 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../컨티션/facts.html">컨티션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861305116" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861305116</a></div>
+      <div class="meta-line">날짜: 2026년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 컨티션 타는 스타일, 컨디션 좋은 날 등의 단점을 찍었을 때
+A~ex 정도로 행운 스탯이 높다면 오히려 중요한 순간들에 스탯 증가효과를 받을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 가능하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨티션 타는 스타일, 컨디션 좋은 날, 행운 스탯, 스탯 증가 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../식혈/facts.html">식혈</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../단점/facts.html">단점</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../피/facts.html">피</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871319572" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871319572</a></div>
+      <div class="meta-line">날짜: 2026년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 단점의 컨디션 타는 스타일을 혈마법의 [식혈]로 보완 가능할까요? 식혈 설명에 피를 마셨을 때 컨디션이 좋아진다는 문장이 있길래</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 보완은 되지만 단점은 여전히 유효합니다. 이것도 도움이 되는 정도인 걸로....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 단점과 혈마법 식혈의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871319572" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871319572</a></div>
+      <div class="meta-line">날짜: 2026년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 숨겨진 개연성의 컨디션 좋은 날에서 랜덤으로 정해지는 컨디션은 행운 스탯의 영향을 받나요? 단순히 행운이 높으면 컨디션 나쁜 날에는 싸움이 안 나고 그런 거 말구 랜덤으로 정해지는 컨디션 자체에 행운 스탯이 개입되는지 궁금</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 행운이 높다면 영향을 줄 순 있을 것 같군아...대략 S 이상부터 말이죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 개연성의 컨디션과 행운 스탯의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../섹슈얼 컨디션/facts.html">섹슈얼 컨디션</a>, <a href="../힘/facts.html">힘</a>, <a href="../성교/facts.html">성교</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871319572" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871319572</a></div>
+      <div class="meta-line">날짜: 2026년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 섹슈얼 컨디션에 성교 시 컨디션이 최상으로 올라옴 &lt; 이것까지 더하면...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 요 녀석도 도움이 될 수 있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 섹슈얼 컨디션과 성교의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../괴이대침공/facts.html">괴이대침공</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../능력 반응/facts.html">능력 반응</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../작가 질문/facts.html">작가 질문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686006348" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686006348</a></div>
+      <div class="meta-line">날짜: 2025년 04월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 소문으로만 있는 괴이의 왕이 실제로 존재하고, 남극이의 강함이 아일란도 1대 1로는 초살나는 수준에, 언제 일어날지 모르지만 이번 세대에 반드시 괴이대침공이 발발할거라는걸 알게 되면
+
+아일란, 페리, 세계수, 티아매트, 메타트론, 프루에늄의 반응이 궁금함
+
+도로시야 도로도로시고, 프나라는 세계수 생각 그대로 따라갈테니 무의미
+
+증오야 자기만 살면 나머진 알빠노일테고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 반응은 굳이 몰라도 된다.....사실 아직 말해주고 싶지 않다는 것이다.
+사실 QnA에서 말로는 전하기 힘든 감성이 좀 있고......사실 지금 컨디션이 안 좋아서 살릴 자신이 없는 것이지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이의 왕의 존재, 남극이의 강함, 괴이대침공 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../컨디션/facts.html">컨디션</a>, <a href="../루틴/facts.html">루틴</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../스타일/facts.html">스타일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730200814" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730200814</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 컨디션 강제 회복을 위한 본인만의 특정 루틴을 매일같이 반복 숙달 및 훈련하는 것으로 &#x27;컨디션 타는 스타일&#x27; 최대한 좋은 쪽으로 치우치게 하는 것이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 시스템과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../몸 상태/facts.html">몸 상태</a>, <a href="../정신 상태/facts.html">정신 상태</a>, <a href="../랜덤성/facts.html">랜덤성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_735256758" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_735256758</a></div>
+      <div class="meta-line">날짜: 2025년 07월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4 숨겨진 개연성 &#x27;컨디션 좋은날&#x27;의 설명을 보면 매일 아침 컨디션이 랜덤하게 정해진다고 적혀있는데, qna에서 거의 일관되게 컨디션은 순수 행운이 아닌 몸상태 정신상태 등으로 정해진다 하셔서... 어떤식으로 보면 될까요? 
+진짜 렌덤이면 빼야지...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잠을 잤는데, 좋은 꿈을 꾸고 잠자리도 편했다. 어제 먹은 저녁 식사가 맛있었다. 어제 하루 동안 아무 스트레스도 받지 않았다. 오늘은 휴일이다 등등 이런 좋은 일들이 쌓이면 전체적으로 컨디션이 좋아지긴 합니다. 반대도 마찬가지고요.
+
+대신 단점이니만큼 이 컨디션에 추가적으로 다소 랜덤성이 부여된다고 보시면 될 것 같습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;컨디션 좋은날&#x27; 개연성의 컨디션 결정 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../섹슈얼 컨디션/facts.html">섹슈얼 컨디션</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../우회/facts.html">우회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_740671450" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_740671450</a></div>
+      <div class="meta-line">날짜: 2025년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 섹슈얼 컨디션으로 컨디션 타는 스타일 우회할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>도움이 될 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 특정 스타일의 컨디션 회피 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../밤 활동/facts.html">밤 활동</a>, <a href="../해결/facts.html">해결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744541212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744541212</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Condition style + Sexual condition -&gt; overcoming via &quot;nightly activities&quot;?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 가능!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../공기/facts.html">공기</a>, <a href="../마력/facts.html">마력</a>, <a href="../적대/facts.html">적대</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../보정/facts.html">보정</a>, <a href="../싸움/facts.html">싸움</a>, <a href="../먼지/facts.html">먼지</a>, <a href="../비/facts.html">비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_768044215" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_768044215</a></div>
+      <div class="meta-line">날짜: 2025년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 보정은 싸울 때도 적용됨?
+
+우연히 바람에 날려온 먼지가 상대의 시야를 가린다던가, 왜인지 하이엘프를 적대하는 상대가 있는 곳에 비가 내리거나 묘하게 공기가 나빠져서 컨디션이 나빠진다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요~`</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하이엘프의 자연 보정이 전투 상황에도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557746973" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557746973</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 행운이 충분히  높으면 컨디션 좋은 날은 완전히 장점처럼 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 아닙니다만, 단점으로 작용하지 않게 될 겁니다. 컨디션이 안 좋은 날에는 싸움이 안 나고,
+컨디션이 좋은 날에 싸움이 몰아서 나겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 수치가 높은 경우 컨디션 좋은 날의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../수호자/facts.html">수호자</a>, <a href="../초월/facts.html">초월</a>, <a href="../강화/facts.html">강화</a>, <a href="../히스테리컬 스트랭스/facts.html">히스테리컬 스트랭스</a>, <a href="../각성/facts.html">각성</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557901987" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557901987</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보면 패시브로 스텟에 + 붙일 수단은
+숨겨진 개연성 중 +
+저 너머를 향해
+수호자(정신 S 이상일때+조건 만족했을때)
+초월 탭의 강화
+얘네가 전부일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>장점의 히스테리컬 스트랭스, 각성, 컨디션 등등 조금 더 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패시브로 스텟에 +를 붙일 수 있는 수단에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../기사/facts.html">기사</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../굶주림/facts.html">굶주림</a>, <a href="../식인귀/facts.html">식인귀</a>, <a href="../성흔/facts.html">성흔</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558184481" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558184481</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자신이 굶주림에 미친 식인귀가 되면 불태워달라고 맹세하는 구울 기사가 끌려서...이런 성흔을 달고다니면 스탯에 영향이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>스탯보다는 컨디션에 영향이 있을 겁니다.
+
+활성화 시에 문제가 생기는 구조라면 이외에 별 이상은 없을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울 기사의 성흔에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../라이프 스톡/facts.html">라이프 스톡</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../빈사/facts.html">빈사</a>, <a href="../흑마탑주/facts.html">흑마탑주</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558772030" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558772030</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 증오를 서술개변으로 빈사로 만들고 그 증오를 이길라면 얼마나 강해야될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 라이프 스톡 전부 소모에 빈사로 컨디션을 잡친다고 보시면 되겠네요.
+그래도 일단 원래 상태에서 뭘 할 수 있어야 이 상태의 흑마탑주도 잡을 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오를 서술개변으로 빈사 상태로 만들고 이기기 위한 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../명상/facts.html">명상</a>, <a href="../아사/facts.html">아사</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559202869" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559202869</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 체력-EX 정도면 먹지 않고 살 수 있나요?
+2. 정신 스탯은 명상으로 올릴 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨. 뭘 먹긴 해야 할 겁니다. 안 먹는다고 몇주만에 죽지는 않겠지만, 아사의 개념도 있을 테고, 컨디션도 낮아질 테니깐요.
+
+2. 아닙니다. 명상만으로 올릴 수는 없죠. 정신적인 고난을 이겨내면 오른다고 보시면 되요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 캐릭터의 생존 및 능력치 획득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../성력/facts.html">성력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../데미지/facts.html">데미지</a>, <a href="../피해/facts.html">피해</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../부위 소멸/facts.html">부위 소멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559752931" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559752931</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 태극지체가 있는 언데드가 성력을 취득하고 담아두는 것만으로 스탯 저하나 데미지가 있을까요? 사용할 경우는요? 있다면 어느정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 스탯 저하는 없겠지만, 주기적으로 피해를 받고, 컨디션도 나빠질 겁니다.
+사용한다면 적어도 매개가 되는 부위가 타거나 소멸하기 시작할 테고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체가 있는 언데드가 성력을 취득하고 담아두는 것만으로 스탯 저하나 데미지가 있는지, 사용할 경우 어느 정도인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../구울/facts.html">구울</a>, <a href="../신진대사 효율화/facts.html">신진대사 효율화</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마력 흡수/facts.html">마력 흡수</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560245295" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560245295</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4 구울처럼 무언가를 먹는다고 확실히 언급되지 않는 언데드들 그러니까 데스나이트이나 페일라이더, 리빙 아머 이런 애들은 무엇을 먹나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 식사가 필요 하지 않습니다. 보통 언데드는 대기 중의 마력을 자동 흡수하여 에너지를 보충합니다!
+여기서 신진대사 효율화 등을 찍으면 흡수량이 변화하여 컨디션이 좋아지거나,
+반대로 대식가를 여러번 찍는다면 대기 중 마력량이 모자라서 굶주리고 컨디션이 나빠지게 되죠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데스나이트, 페일라이더, 리빙 아머 등 식사가 명시되지 않은 언데드의 에너지 보충 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../힘/facts.html">힘</a>, <a href="../도구/facts.html">도구</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../우화/facts.html">우화</a>, <a href="../능력 상승/facts.html">능력 상승</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562236899" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562236899</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 도구의 문장의 비단 거미집은 뱀파이어 같은 언데드도 사용가능한걸까요? 가능하다면 우화 이후 능력이 어느정도로 상승하는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 승화나 벽을 넘는 수준은 아니고, 완전 회복 + 컨디션 최상 + 강해짐(15% 정도?)일 겁니다.ㅏ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도구의 문장의 비단 거미집 사용 가능 여부와 능력 상승폭에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../약화/facts.html">약화</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565302012" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565302012</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>예를 들어 히든 단점인 컨디션 타는 날에 행운을 고르면 컨디션 안 좋은 날에는 행운도 떨어지나요? 행운ex에서 a급으로 떨어지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 약화....는 안 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히든 스탯 약화 가능성에 대한 구체적인 예시 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../섹슈얼 컨디션/facts.html">섹슈얼 컨디션</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565327324" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565327324</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.단점 컨디션 타는 스타일에서 말하는 신체능력은 근력,민첩,체력,내구만 해당되나요?
+  그리고 이거 섹슈얼 컨디션으로 컨디션을 좋게 바꾸거나 행운EX로 항상 컨디션 좋은 상태를 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 정신/마력 제외 스탯, 힘/민/감/체/내입니다. 섹슈얼 컨디션이라면 됩니다. 행운 EX라도 될 거구요. 물론 행운이 EX라면 과정을 직접 상상하셔야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 시스템과 관련된 신체 능력 및 섹슈얼 컨디션, 행운 EX에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../마력/facts.html">마력</a>, <a href="../확률조작/facts.html">확률조작</a>, <a href="../인과조작/facts.html">인과조작</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../운/facts.html">운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565384206" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565384206</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.오늘은 컨디션이 좋군 단점을 행운 B ,인과조작, 확률조작으로 아주 좋음을 거의 확정적으로 뽑을수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠........운을 모아서 쓴다면 그럴 수도요. 근데 컨디션은 매일 아침 가챠를 돌려서 정하는 게 아니잖아요?
+전날의 몸 상태나 잠자리 등.......많은 게 관여되니 솔직히 운 EX도 아니고 힘들 것 같아요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;오늘은 컨디션이 좋군&#x27; 단점을 극복하기 위한 행운, 인과조작, 확률조작 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../버프/facts.html">버프</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568212555" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568212555</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 컨디션 타는 스타일에 약화 쓰면 좋은 날에 받는 버프도 약화되나요?(있을만한 질문인데 검색으로 안 보임. 중복이면 죄송합니다...)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨 없는 질문 맞습니다! 흠......확실히 그럴 것 같기는 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 컨디션 기반 스타일에 약화 효과 사용 시 버프 감소 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../열정/facts.html">열정</a>, <a href="../체력/facts.html">체력</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../작업 과정/facts.html">작업 과정</a>, <a href="../창작/facts.html">창작</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../자기 세뇌/facts.html">자기 세뇌</a>, <a href="../어려움/facts.html">어려움</a>, <a href="../완성/facts.html">완성</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../아이디어/facts.html">아이디어</a>, <a href="../구조/facts.html">구조</a>, <a href="../갈아엎기/facts.html">갈아엎기</a>, <a href="../자기 암시/facts.html">자기 암시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568659131" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568659131</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하.......음. 이건 개인적인 생각인데, 결국 다 심적인 걸로 극복이 되더라구요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저도 만들면서 진짜진짜 하기 싫은 부분이 많았어요. 하다가 엎은 적도 많았고.......비현현의 몇몇 부분은 구조가 네다섯 번은 갈아엎어졌죠.
+
+특히 제일 힘든 건 명확하지 않은 부분을 만들 때였습니다. 여기에 뭔가를 넣어야 하는데 뭘 넣을지 확신도 안 들고, 일단 작업을 하긴 하는데 의구심은 들고, 그러니 당연하게 아이디어도 안 나오고.....결국 하루종일 머리만 아프고 진척은 하나도 안 된 적이 꽤 있었죠. 
+
+심지어 다음날 보니까 별로 있을 필요도 없는 부분처럼 보이더라구요? 그래서 한숨을 내쉬고 어제 한 작업을 다 지워버린 적도 많고요.
+
+그런데 참 신기한 게, 그렇게 하루 하고 나면 무조건 해결법이 생기더라고요? 그것도 보다 깔끔하고 쉬운 해결책이요. 하루동안 노력한 작업물은 그냥 델리트 키 하나로 사라졌는데, 또 결과적으로 보면 하루동안 노력해서 작업물이 나온 셈이 되니.....아이러니하죠.
+
+그러다 보니까 하기 싫거나, 힘든 순간이 닥치면 이런 생각이 듭니다. 이 순간만 버티면 완성이나 다름없는 거라는 생각이요. 왜냐면 실제로 그래왔고, 앞으로도 그렇게 만들면 되는 거잖아요? 결국 다 이런 식으로 이겨내서 완성작까지 냈으니.....
+
+애초에 제가 뭐 대단한 재능이 있는 것도 아닌데, 그냥 열정이랑 자기 세뇌 같은 걸로 만든 게 비현현입니다. 하지만 비현현은 많은 사랑을 받게 되었잖아요?
+
+그러니까 이젠 하고자 하면 할 수 있다는 느낌이 듬.....그래서 작업 속도가 느릴 수가 없는 것 같아요.
+
+.....물론 이건 제가 시간도 많고, 컨디션도 좋아서 그런 거긴 합니다! 피곤하면....이건 체력이라 어쩌기 힘들죠............하지만 체력 문제도 정신적인 게 어느 정도는 도움이 되더라고요! 밤새해도 쌩쌩한 적 많았고......물론 북한식 정신론 마냥 아예 신경 안 쓰면 미친 거지만요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 작업 방식에 대한 공감과 자신의 경험을 공유하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../열정/facts.html">열정</a>, <a href="../체력/facts.html">체력</a>, <a href="../작가/facts.html">작가</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../글쓰기/facts.html">글쓰기</a>, <a href="../창작 과정/facts.html">창작 과정</a>, <a href="../심리적 어려움/facts.html">심리적 어려움</a>, <a href="../자기 세뇌/facts.html">자기 세뇌</a>, <a href="../완성/facts.html">완성</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../메타/facts.html">메타</a>, <a href="../자기 극복/facts.html">자기 극복</a>, <a href="../아이디어/facts.html">아이디어</a>, <a href="../구조/facts.html">구조</a>, <a href="../갈아엎기/facts.html">갈아엎기</a>, <a href="../피로/facts.html">피로</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568659131" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568659131</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>확실히 내가 원하는 그 부분을 쓸 때면 그런 느낌이긴 하지. 누워 있더라도 머릿속에서 이야기의 다음 부분이 떠오르고, 이것만 쓰고 잘까 하다가 새벽을 넘어간 게 한두 번도 아니고.
+하지만 글이라는 건 심력을 많이 잡아먹는 일이니까. 쓰다가 피곤해지면 멍하니 있으면서 유튜브나 보게 되더라.
+
+그런 느낌으로 잘 써지거나 못 써지거나 하는 시기가 왔다갔다 하는데, 길다면 긴 그 많은 분량을 다 쓸 동안 쉬지 않고 할 수 있었단 게 대단하다 싶어.
+물론 html 태그라거나 기술적으로 필요한 더미 선택지 같은 게 있으니 실질 분량은 말하는 것만큼 많진 않겠지만, 그래도 여태껏 쵸챈에서 나왔던 그 누구보다도 많은 것을 단시간만에 만들었으니까.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.......음. 이건 개인적인 생각인데, 결국 다 심적인 걸로 극복이 되더라구요.
+
+저도 만들면서 진짜진짜 하기 싫은 부분이 많았어요. 하다가 엎은 적도 많았고.......비현현의 몇몇 부분은 구조가 네다섯 번은 갈아엎어졌죠.
+
+특히 제일 힘든 건 명확하지 않은 부분을 만들 때였습니다. 여기에 뭔가를 넣어야 하는데 뭘 넣을지 확신도 안 들고, 일단 작업을 하긴 하는데 의구심은 들고, 그러니 당연하게 아이디어도 안 나오고.....결국 하루종일 머리만 아프고 진척은 하나도 안 된 적이 꽤 있었죠. 
+
+심지어 다음날 보니까 별로 있을 필요도 없는 부분처럼 보이더라구요? 그래서 한숨을 내쉬고 어제 한 작업을 다 지워버린 적도 많고요.
+
+그런데 참 신기한 게, 그렇게 하루 하고 나면 무조건 해결법이 생기더라고요? 그것도 보다 깔끔하고 쉬운 해결책이요. 하루동안 노력한 작업물은 그냥 델리트 키 하나로 사라졌는데, 또 결과적으로 보면 하루동안 노력해서 작업물이 나온 셈이 되니.....아이러니하죠.
+
+그러다 보니까 하기 싫거나, 힘든 순간이 닥치면 이런 생각이 듭니다. 이 순간만 버티면 완성이나 다름없는 거라는 생각이요. 왜냐면 실제로 그래왔고, 앞으로도 그렇게 만들면 되는 거잖아요? 결국 다 이런 식으로 이겨내서 완성작까지 냈으니.....
+
+애초에 제가 뭐 대단한 재능이 있는 것도 아닌데, 그냥 열정이랑 자기 세뇌 같은 걸로 만든 게 비현현입니다. 하지만 비현현은 많은 사랑을 받게 되었잖아요?
+
+그러니까 이젠 하고자 하면 할 수 있다는 느낌이 듬.....그래서 작업 속도가 느릴 수가 없는 것 같아요.
+
+.....물론 이건 제가 시간도 많고, 컨디션도 좋아서 그런 거긴 합니다! 피곤하면....이건 체력이라 어쩌기 힘들죠............하지만 체력 문제도 정신적인 게 어느 정도는 도움이 되더라고요! 밤새해도 쌩쌩한 적 많았고......물론 북한식 정신론 마냥 아예 신경 안 쓰면 미친 거지만요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 글쓰기 경험에 대한 공감과 자신의 경험을 공유하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../레비아탄/facts.html">레비아탄</a>, <a href="../열정/facts.html">열정</a>, <a href="../근원 세계/facts.html">근원 세계</a>, <a href="../리메이크/facts.html">리메이크</a>, <a href="../작가/facts.html">작가</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../노력/facts.html">노력</a>, <a href="../인정/facts.html">인정</a>, <a href="../빌드글/facts.html">빌드글</a>, <a href="../CYOA/facts.html">CYOA</a>, <a href="../자신감/facts.html">자신감</a>, <a href="../창작/facts.html">창작</a>, <a href="../실패/facts.html">실패</a>, <a href="../매력적인 인물/facts.html">매력적인 인물</a>, <a href="../작업 과정/facts.html">작업 과정</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568659131" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568659131</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자신의 작업물을 버린다는 게 쉬운 결정은 아니지. 예전의 나도 그랬고, 근원 세계에서 많은 부분이 턱턱 막혔던 것도 그 때문이었고.
+한번 내딛어 본 길은 더 넓은 시야를 가지고 바라볼 수 있기 때문에 때로는 그런 결정이 필요하지만, 그 간의 노력을 허사로 만든다는 느낌은 두려운 법이니까…….
+
+근원 세계를 처음부터 다시 만들겠단 결심도 그래서 한 거기도 해.
+나 자신조차 매력적인지 확신을 못 가졌던 세계와 인물들의 이야기였는데, 어쩌면 실패한 걸지도 모른다는 생각을 가졌던 이야기였는데,
+그런 이야기를 두고 이렇게나 매력적인 인물들의 이야기를 더 듣고 싶다고 해준 사람이 있었으니까.
+
+어쩌면 지금의 나라면, 내가 잘 쓸 수 있는 방식으로 내 모든 것을 풀어낼 수 있다면,
+매일 작업하는 하나하나는 작은 부분일지라도 점차 완성해나가면 언젠간 반드시 마음 속에 그리는 이상적인 그 모습에 도달할 수 있을 거라고 생각한 거지.
+
+대단하다고 생각하는 건 그런 부분도 있어. 그 사실을 깨닫는 것 자체가 어려운 일이고, 그 힘든 구간을 버티는 것 자체가 고통스러운 일인데, 이 모든 것을 열정으로 뛰어넘었다는 부분 말이야.
+
+난 비록 낮 시간에 좋은 컨디션을 만들어서 문서 보는 데 시간을 쏟아야 하기 때문에 같은 방식으로 만들 순 없겠지만...
+그래도 나도 같은 기분이 들어.
+지금의 나라면, 하고자 하면 할 수 있을 거라고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 정말 열심히 만들었죠!
+만들 때는 완성하면 얼마나 기분이 좋을까? 라는 생각을 하면서 버텼지만, 정작 다 만들고 나서는 오히려 큰 감흥이 없을 정도로요.........
+
+사실 아직도 어안이 약간 벙벙한 것 같기도 하고......? 분명히 크릴 새우였던 내가 타칭 레비아탄이 되어버림..........분명히 평범한 쵸붕이 1이었는데 말이죠............
+
+어쨌든 노력을 알아주시는 건 정말로 기쁜 일입니다! 타인의 노력이 어떤 의미와 시간을 가지는지 이해하는 건 아주 어려운 일이니깐요.
+
+그리고 이 말은 결국 저보다 한참은 먼저 이 길을 걷고, 지나쳐오셨다는 뜻이겠고요......노력을 알아봐주셔서 감사합니다!
+
+근원 세계라는 CYOA에게 인정 받은 기분이네요.........여기서 제가 얼마나 근원 세계를 재미있게 했는지 길게 말할 수도 있겠지만, 굳이 그러진 않겠습니다!
+
+아직은 먼 얘기일지는 몰라도, 근원 세계 리메이크가 완전히 나온다면 그때 빌드글이라도 쓰면서 해야할 것 같아서요!
+
+이런 저도 해냈는데 당연히 해내실 거라 생각합니다! 그러니까 한 명의 플레이어로써, 그저 기다리겠습니다! 언젠가 근원 세계가 완전히 태어날 때까지요. 
+
+사실 저는 쵸작자이기 이전에 쵸붕이고.........
+어서 &#x27;줘&#x27;를 외치며 기다릴게요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 노력에 대한 칭찬에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

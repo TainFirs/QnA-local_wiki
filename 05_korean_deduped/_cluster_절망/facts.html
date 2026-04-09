@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">절망  ·  좌절  ·  절망감</div>
+<div class="total">총 QnA 수: 21</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../고난/facts.html">고난</a>, <a href="../절망/facts.html">절망</a>, <a href="../강함/facts.html">강함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572158909" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572158909</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>보통 더 극적이고 절망적인 상황에서 일어섰을때
+좀더 강해질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무래도 더 큰 고난을 이겨낸다면 더 큰 성장이 있겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 극적인 상황에서 승화했을 때의 성장 정도에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../고사/facts.html">고사</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583798173" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583798173</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크아악! 고사 당한다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>고사당한다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종자 보관소 질문에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../고사/facts.html">고사</a>, <a href="../실패/facts.html">실패</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587237425" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587237425</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>젠장! 또 고사당하는겁니까!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>고사해라!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변이 &#x27;비밀&#x27;이었던 것에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../포인트/facts.html">포인트</a>, <a href="../전생/facts.html">전생</a>, <a href="../기믹/facts.html">기믹</a>, <a href="../흥분/facts.html">흥분</a>, <a href="../두려움/facts.html">두려움</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556318041" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556318041</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>안녕하세요 하니 ㅅ탕 받았고, 흥분한다 했더민 +!5 해서 16점.. 두려워한다, 절망한다 등은 +1인체로 남네.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 맞습니다 대충 전생에 바로 수락하면 포인트 주는 기믹이라 보시면 될듯?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 선택에 따른 능력치 변화에 대한 질문입니다. 앞선 질문에서 &#x27;흥분한다&#x27; 선택 시 창의력 +15에 대한 답변을 받은 후, 다른 선택지에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../꿈/facts.html">꿈</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../소망/facts.html">소망</a>, <a href="../절망/facts.html">절망</a>, <a href="../필력/facts.html">필력</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_603915094" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_603915094</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>필력은 안되는구나
+근데 솔직히 절대 원하는 사람이
+될수 없지만 발악하는 도플갱어도 맛도리인데
+
+죽기 직전에 도플갱어 만들고 자신의 못다한
+꿈을 대신 이뤄달라고 하면서 죽는것임...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20240926sac/9cdcd80a52a3ae9173f1c042bf3d9686ca24fbb673f288cead133dda97237127.png?expires=1777597200&amp;key=etx4ymeFsAzoIQgyJOzU5g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도플갱어의 발악하는 모습에 대한 감상과 죽기 직전 도플갱어를 만드는 상황에 대한 이야기입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../체력/facts.html">체력</a>, <a href="../불괴/facts.html">불괴</a>, <a href="../포기/facts.html">포기</a>, <a href="../정신적 회복/facts.html">정신적 회복</a>, <a href="../특성/facts.html">특성</a>, <a href="../노력/facts.html">노력</a>, <a href="../절망/facts.html">절망</a>, <a href="../누더기/facts.html">누더기</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624864812" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624864812</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이전의 불괴&lt;&lt;  만능이 아님할때보면, 불괴도 절망까진 하는 느낌이던데. 딱 포기만 안하지, 포기 직전까진 가는 특성으로 보이던데,
+꺾여버린 무릎을 고르면 그 상태에서 올라오지 못하는 특성같아서 안고륾,,,
+
+
+포기하는 것과 포기하지 않는 것도 똑같습니다.
+저게 있다면 포기는 안 할 겁니다.
+
+근데 정말로 포기만 안 할 뿐, 그 이상은 보조해주지 않아요.
+사람은 포기하지 않으면서도, 속으로는 끊임없이 포기를 원하며,
+잠시 주저앉거나 어쩌면 더 오랫동안 목표를 놔버릴 수도 있습니다. 
+결국 어찌저찌 다시 나아갈 수 있더라도, 이미 누더기가 된 사람이 앞으로 나아가봤자 뭐가 달라지겠습니까?
+
+아주 간절히 모든 것을 포기하고 그만두고 싶어하면서, 결국 아주 마지못해 극도로 하기 싫은 일을 계속 할 텐데요.
+이 노력이 제대로된 방향인지는 둘째치고, 제대로 된 노력을 할 수 있을지나 의문입니다.
+
+여기에 정신적 회복을 막는 특성 붙히는거 같아서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>null</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불괴의 마음과 꺾여버린 무릎의 특성에 대한 상세한 분석입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../멘탈/facts.html">멘탈</a>, <a href="../절망/facts.html">절망</a>, <a href="../감정/facts.html">감정</a>, <a href="../개인차/facts.html">개인차</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 침잠은 멘탈 흔들리면 쉽게 진행됨?
+
+절망하는 정도가 아니라, 진짜 하늘이 찢어지게 절규하고 슬퍼하는 정도는 되야 침잠함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 당연한 거죠.
+그리고 기준이 어떨지는 개인에 따라 다른데, 일단은 둘 사이에 있습니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../감정/facts.html">감정</a>, <a href="../좌절/facts.html">좌절</a>, <a href="../절망/facts.html">절망</a>, <a href="../슬픔/facts.html">슬픔</a>, <a href="../감정 조작/facts.html">감정 조작</a>, <a href="../감정 삭제/facts.html">감정 삭제</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그럼 좌절, 절망 두개의 감정만 지울 수 있으려나? 이 두개만 지우려면 약화 몇번? 슬픔은 느껴도 절망은 안하는거 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이것도 비슷한 감정을 두 개로 치는 경우인데, 금지입니다. &#x27;분노-화&#x27;는 하나의 감정인 것처럼 좌절이랑 절망을 다르게 카운트할 수는 없어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무감 약화를 통해 특정 부정적 감정들만 선택적으로 제거할 수 있는지에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../침잠/facts.html">침잠</a>, <a href="../무감/facts.html">무감</a>, <a href="../좌절/facts.html">좌절</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 무감으로 좌절, 절망을 지우면 침잠 확률 극도로 낮아짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 글쎄요.......딱히 그럴 것 같지는 않습니다. 사람의 정신이 하도 복잡한 물건이라.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무감 능력을 통해 특정 감정을 제거했을 때 침잠 상태로 진입할 확률이 낮아지는지에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../감정/facts.html">감정</a>, <a href="../질투심/facts.html">질투심</a>, <a href="../권태감/facts.html">권태감</a>, <a href="../절망/facts.html">절망</a>, <a href="../감정 제거/facts.html">감정 제거</a>, <a href="../감정 변화/facts.html">감정 변화</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>질투심/권태감/절망/증오 4개 없애기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>말하신 것 중 이외에 나머지는 문제 없습니다만, 권태감은 너무 작고 특징적인 감정이니 저건 더 큰 다른 걸로 바꿔주시고.....
+
+또한 비슷한 감정까지 없어지는 식입니다.
+그러니 누군가를 동경하거나, 질투할 수 없으며,
+화낼 수도 없게 되고 막 그러겠죠?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무감 약화로 제거 가능한 감정의 조합과 그 범위에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../능력 약화/facts.html">능력 약화</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_645933586" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_645933586</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오가 세계수가 사라지면 자기가 강해지는 속도가 느려지고, 오히려 더 약해질 수도 있다는걸 알게 되면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>절망할 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>증오가 세계수가 사라지면 자기가 강해지는 속도가 느려지고, 오히려 더 약해질 수도 있다는걸 알게 되면 어떻게 되나요?</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../미션/facts.html">미션</a>, <a href="../절망/facts.html">절망</a>, <a href="../종장/facts.html">종장</a>, <a href="../네모네모/facts.html">네모네모</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821639614" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821639614</a></div>
+      <div class="meta-line">날짜: 2025년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가를 만나러 오는건 절망 뭐시기 미션 찍었을 때의 아냐뿐인가?
+
+아니면 아냐나 종장이나 네모네모나 거기서 거기이니 셋다 만나러 온다고 할 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20251208sac/d3d9d5a3d085d0aea0da3739c98a699e21b6edcc6de52e826b8faa55fada27c4.png?expires=1777597200&amp;key=ylLsUkwG2BF4TrX3GKhAPA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가를 만나러 오는 캐릭터에 대한 질문입니다. 아냐, 종장, 네모네모 중 누가 작가를 만나러 오는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../미션/facts.html">미션</a>, <a href="../절망/facts.html">절망</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821639614" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821639614</a></div>
+      <div class="meta-line">날짜: 2025년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가를 만나러 오는건 절망 뭐시기 미션 찍었을 때의 아냐뿐인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20251208sac/d3d9d5a3d085d0aea0da3739c98a699e21b6edcc6de52e826b8faa55fada27c4.png?expires=1777597200&amp;key=ylLsUkwG2BF4TrX3GKhAPA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가를 만나러 오는 캐릭터에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../의지/facts.html">의지</a>, <a href="../강화/facts.html">강화</a>, <a href="../우화/facts.html">우화</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862246860" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862246860</a></div>
+      <div class="meta-line">날짜: 2026년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화는 더 큰 절망 속에서 의지를 다 잡고 앞으로 나아갔을 경우에 더 크게 강해진다고 보면 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱히 승화에 차등은 없습니다. 어떻게든 우화에 성공하는 것이기 때문에...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../무기력/facts.html">무기력</a>, <a href="../체념/facts.html">체념</a>, <a href="../절망/facts.html">절망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=17#c_876445371" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=17#c_876445371</a></div>
+      <div class="meta-line">날짜: 2026년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하지만 정말로 신경 쓸 필요 없지.....어차피 신경 쓰든 안 쓰든 차이가 없다는 거시야...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하지만 정말로 신경 쓸 필요 없지.....어차피 신경 쓰든 안 쓰든 차이가 없다는 거시야...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../식인/facts.html">식인</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../실험/facts.html">실험</a>, <a href="../초능력 각성/facts.html">초능력 각성</a>, <a href="../정신조작/facts.html">정신조작</a>, <a href="../인간성 상실/facts.html">인간성 상실</a>, <a href="../절망/facts.html">절망</a>, <a href="../극한 상황/facts.html">극한 상황</a>, <a href="../아일란 위시/facts.html">아일란 위시</a>, <a href="../공격대/facts.html">공격대</a>, <a href="../사고방식/facts.html">사고방식</a>, <a href="../도덕적 상식 개변/facts.html">도덕적 상식 개변</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710984205" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710984205</a></div>
+      <div class="meta-line">날짜: 2025년 06월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이런 서사 가능?
+
+흑마탑에서 아이들을 한 방에 가둬두고, 굶어죽거나 서로 죽이고 잡아먹거나 강요하거나, 기타 다양한 절망과 극한상황에 몰아넣어서 인위적으로 초능력 각성시키는 실험의 생존자
+
+흑마탑식 사고방식에 물들여진 식인괴물이 될뻔했으나, 같은 실험체였으나 인간성을 잃지 않은 아이의 초능력 정신조작으로 도덕적인 상식개변 당하고 멀쩡한 상식 가진 상태에서 아일란 위시한 공격대에 구출
+
+이런 서사에서, 흑마탑은 이런 실험 벌일만 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑에서 초능력 각성 실험을 하는 서사에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../절망/facts.html">절망</a>, <a href="../해방/facts.html">해방</a>, <a href="../마왕 악신/facts.html">마왕 악신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712820756" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712820756</a></div>
+      <div class="meta-line">날짜: 2025년 06월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. &#x27;끝을 맞이할때 어디로 가는가&#x27; 였나
+
+아냐가 장례식해주는거
+
+
+진짜 모든 이야기가 끝나는거임?
+
+아니면 작가만 아냐가 직접 묻어주는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 절망의 끝에서 어디를 바라보는가, 어쨌든 아냐는 마왕 악신이 아니라서 작가를 해방시켜주는 거라고 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 작가의 장례식을 치르는 상황과 이야기의 결말에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../불괴의 마음/facts.html">불괴의 마음</a>, <a href="../절망/facts.html">절망</a>, <a href="../포기/facts.html">포기</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_757534943" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_757534943</a></div>
+      <div class="meta-line">날짜: 2025년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화는 절망을 딛고 일어섰을 때 발생하는거고
+
+불괴의 마음을 절대 꺾이지 않는건데
+
+그럼 꺾이고 다시 일어날 때 발생하는 승화와 꺾이지 않는 불괴는 역시너지?
+
+아니면 불괴는 포기하지 않는거지 절망하지 않는건 아니라, 오히려 절망에도 포기하지 않는거라 승화에 큰 도움이 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐 꼭 그런 것만은 아니니까 역시너지.....라고 보긴 힘들지도? 뭐 일반적으로 그렇게 볼 필요는 없습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화와 불괴의 마음의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../초월/facts.html">초월</a>, <a href="../인간/facts.html">인간</a>, <a href="../주인공 선택/facts.html">주인공 선택</a>, <a href="../캐릭터 메이킹/facts.html">캐릭터 메이킹</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../고난/facts.html">고난</a>, <a href="../절망/facts.html">절망</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../올스텟 C/facts.html">올스텟 C</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../세계관 이벤트/facts.html">세계관 이벤트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557901246" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557901246</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주인공 선택지에서 엄청난 고난과 절망이 있을 거랬는데
+캐릭터 메이킹 과정에선 창의력을 소모해서 개연성 없이 즉시 힘을 얻는거지만 주인공 선택지는 이데아 입성 이후 세계 안에서 선택한 장점, 이능, 초월을 얻는데 걸맞는 개연성을 충족해야 하므로 잠재력이 클수록, 더 강하고 많은 이능을 골랐을 수록 더 큰 시련과 고난으로 찾아온다는 뜻인가요?
+
+반대로 인간 선택지에 올스텟 C 정도에 적당한 이능을 고르고 주인공 선택하면 그냥 무난무난한 이야기가 전개되고?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음, 주인공 선택지에 올스텟 C는 생각해본 적이 없는데, 아마 그럴 거예요!
+
+초월자만 선택해놔도 세계적인 이벤트에 휘말리게 되겠죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공 선택지와 캐릭터 메이킹의 난이도 및 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../감정/facts.html">감정</a>, <a href="../실패/facts.html">실패</a>, <a href="../좌절/facts.html">좌절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654136199" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654136199</a></div>
+      <div class="meta-line">날짜: 2025년 02월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 역시 안되는구나
+ㄲㅂ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 아쉽네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 존재 제거 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../증오/facts.html">증오</a>, <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../자존심/facts.html">자존심</a>, <a href="../절망감/facts.html">절망감</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../속죄/facts.html">속죄</a>, <a href="../정신적 충격/facts.html">정신적 충격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561484618" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561484618</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사실 진심으로 증오를 동정하려는 의도의 대사는 아니고 단죄할 만한 가치도 없는 존재 취급해서 정신적 충격을 유발해 침잠을 유도하려는 생각의 작전이었기에...
+그렇게 자존심이 강하다면 숙적인 아일란이랑 작가에게 패배한 끝에 그냥 힘만 세고 정신이 자라지 못한 안타까운 어른이 취급에 동정까지 받으면 꽤 충격을 받지 않을까요? 이것만으로는 부족하긴 하겠지만 서술 개변까지 곁들인다면...
+아일란에게는 침잠에 대해 설명하고 증오를 착하게 만들어 속죄시키기 위한 작전이라는 것으로 설명하고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 오, 확실히 그건 자존심에 타격이 가죠.
+거기서 자존감이랑 절망감을 확실히 심어준다면 가능할지도요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오에게 동정받는 상황이 자존심에 미치는 영향에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

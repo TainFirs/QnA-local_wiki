@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">EX급  ·  Ex급  ·  EX 등급  ·  EX등급  ·  ex급</div>
+<div class="total">총 QnA 수: 35</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../마력 강화/facts.html">마력 강화</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../오메가/facts.html">오메가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572502917" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572502917</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력의 힘을 쓰면... 마력 강화도 가능한걸까?
+대부분의 스탯 증강 계열 이능은 마력엔 적용 불가던데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력이라면 가능! 그러나 큰 효용을 발휘하기는 힘든 게, 유지 시간이 12시간 한정이니 스탯이 높아봤자 다른 스탯과 달리 쭉쭉 마력이 쌓이지는 않겠죠! 그래도 EX급이라면 제한은 없으니 큰 도움이 되긴 할 겁니다! 오메가치고는 성능이 아쉬운 것뿐......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력으로 마력 강화가 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../진화/facts.html">진화</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체능력/facts.html">신체능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575775051" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575775051</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 정령술 진화로 EX급 신체능력을 부여하는 건 본인이 EX급인 스탯만 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전혀 상관 없습니다! 자유.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 진화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../성장/facts.html">성장</a>, <a href="../주인공/facts.html">주인공</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580935979" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580935979</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 주인공+잠재력 변환 하면 EX급에 다시 도달하기까지 얼마나 걸리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>주인공이 같이 있어서 대답할 수 없는 질문입니다!
+
+근데 웬만한 노력과 시간으로는 힘들죠. 이거 두 개가 같이 있으면.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공과 잠재력 변환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../초월능력/facts.html">초월능력</a>, <a href="../오러/facts.html">오러</a>, <a href="../정량술/facts.html">정량술</a>, <a href="../메이킹/facts.html">메이킹</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../체급/facts.html">체급</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583297624" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583297624</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 쵸작자님이 말씀하신 계산법으로 증오나 아일란급의 전투력을 가지려면 EX급 스탯이랑 초월능력은 하나도 찍지 않고 오러나 정량술등 일반 선택지에 창의력을 소모해 메이킹한 캐릭터가 더 강하다는 모순이 생기는거 같습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네. 다 맞읍니다.......그래서 제가 바꾸려고 하는 거죠! 말하신 건 이미 인지한 사실이며, 그걸 알아서 바꾸려는 것이니 걱정 안 하셔도 됩니다!
+
+아마 보다 직관적이고, 계산도 편하고, 편차가 없는 방식으로 대거 변경될 겁니다!
+
+그러니 바꾸기 전까지는 체급 정도로 생각하시면 좋을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 상세한 질문과 비판입니다. *censoredUsername*는 여러 가지 예시를 들어 현재 계산 방식의 문제점을 지적하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../작가 특수성/facts.html">작가 특수성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583623316" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583623316</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자가 아니라면 ex급은 불가능하고
+s+5.9가 최대라고 하는데 서술개변이나
+비단 거미집 같은 것으로 넘을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉.
+
+근데 한 가지 빠트리신 게, 쵸아 내에서 얻은 힘으로는 EX를 뚫으실 수 있습니다.
+
+기타 다른 방법으로 초월자가 아님에도 장점-단점-아이템 등을 합쳐 EX를 뚫었다? 그러면 가능.
+이건 작가의 특수성이죠.
+
+물론 이데아로 나가면 얄짤 없습니다! 그 이후부터는 이미 뚫어둔 거 빼고는 초월 안 했을 때 EX 못 가죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 없이 EX 등급 달성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../강화/facts.html">강화</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../초월의 영역/facts.html">초월의 영역</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556398744" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556398744</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아 강화치 주는 거였구나... 스텟 한 단계 상승이라고 적혀 있어서 잘못 알아들었네
+일단 ㄱㅅㄱㅅ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 그거는 다른 스탯 상승 수단이 많아서 구현이 좀 힘듭니다......
+그리고 더 너머를 향해는 강화치 두개 정도 아닌가요? 그거 가지고는 EX급이라기엔 무리가.....
+참고로 초월의 영역에서는 EX급 스탯을 얻을 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;저 너머를 향해&#x27; 강화치에 대한 오해를 풀고 감사를 표하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556765422" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556765422</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>EX끼리는 강화치 차이가 몇이면 낮은 쪽이 그 능력치에서 완벽히 압도된다고 볼 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>EX급부터는 강화치의 상승폭이 비교적 저하됩니다.
+
+한 단계, 그러니까 강화치 두 개 정도라면 힘이 EX급인 상대보다 EX++급인 사람이 &#x27;확실히&#x27; 힘이 강한 정도일 겁니다.
+세 개부터는 압도되기는 하지만 그 이하라면 압도까지는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: EX급 능력치 간의 강화치 차이에 따른 압도 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../행운/facts.html">행운</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../원소조작/facts.html">원소조작</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../해양합일/facts.html">해양합일</a>, <a href="../S급/facts.html">S급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../전력/facts.html">전력</a>, <a href="../현실왜곡/facts.html">현실왜곡</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616520199" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616520199</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 행운 A급은 무리고 S급은 되어야한다는 소리군요...S급 너무 비싸다....
+
+혹시 1위계 정령술사의 원소조작이나 오메가급 원소계열, 현실왜곡계열 초능력자면 육지에서 해양합일을 전력으로 발동할수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 중 세 개 정도를 복합 전력으로 발동한다면 가능합니다.
+
+.....사실상 현실성이 아주 적다는 뜻이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해양합일 전력 발동 가능 조건에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../힘/facts.html">힘</a>, <a href="../신체능력/facts.html">신체능력</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../비술사/facts.html">비술사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_635242228" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_635242228</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 제2인격은 정령술의 진화처럼 제2인격이 초월하지 않아도 Ex급 신체능력을 가지게 하는 방법이 없나요?
+EX급 신체능력이 하나도 없으면 초월자끼리의 싸움에서는 계륵일 것 같은데...
+제 2인격 자체가 초월하는 것도 거의 불가능하고..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 애초에 그림자에 신체 능력은 기본적으로 없는 것이다.......대신 살아있는 그림자가 되니 그림자 자체롷 좋아지는 것......그러니까 그냥 혼자서 그림자를 다뤄야 하는 비술사가, 이게 있으면 그림자가 알아서 움직이는 충직한 심복이 되어주는 거죠. 독립적인 개체가 되는 건 별개고. 그러니 방향성이 틀렸답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 제2인격의 신체 능력과 활용 방안에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../이지 모드/facts.html">이지 모드</a>, <a href="../슬로우 라이프/facts.html">슬로우 라이프</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654432819" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654432819</a></div>
+      <div class="meta-line">날짜: 2025년 02월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>나중에 슬로우 라이프 계열 이지모드를 따로 추가할 생각은 없음? 
+초월급에 이를 가능성을 아예 없애버리고 EX급 능력치를 선택 못하게 되는 대신 창의력 +500 같은 거.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>승화제가 이미 있어서 이지 모드가 있는걸.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슬로우 라이프 계열 이지 모드 추가에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../진화/facts.html">진화</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../신체능력/facts.html">신체능력</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.4. 진화로 EX급 신체능력을 하나 만들시 드는 마력과 시간은 어느정도일까요? 마력EX 기준으로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>텍스트에 적힌 문구를 보고 느껴보도록,,,,,</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: EX급 신체능력 진화에 필요한 마력과 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../인공 초월 프로젝트/facts.html">인공 초월 프로젝트</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../넷넷이/facts.html">넷넷이</a>, <a href="../기술적 특이점/facts.html">기술적 특이점</a>, <a href="../기술 발전사/facts.html">기술 발전사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814129031" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814129031</a></div>
+      <div class="meta-line">날짜: 2025년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 황금기 당시의 인공 초월 프로젝트는 말 그대로 초월에만 성공시킨(= EX급의 스탯을 가질 수 있게 됐을 뿐인) 건가요? 아니면 일반적인 초월처럼 특정 이능에 대해 초월의 경지에 다다르게 된 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자랍니다. 과학 기술의 1차 특이점이죠. 넷넷이가 거쳐온 기술적 발전사와 어느 정도 동일합니다. 넷넷이는 이런 기술적 특이점이 14차까지 온 상태랍니다. 아 17차였던가?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 초월 프로젝트의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마수/facts.html">마수</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838826523" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838826523</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술의 강화는 신체 5종 스탯만 가능하다고 나와있는데요. 과거 qna에서 어떤분이 마수 마력 스탯 쭉쭉 ex급으로 올리고, 이렇게 만든 마수와 같이 다시 고마력 마수 새로 만들며 무한 양산 하는거에 곤란하지만 딱히 문제는 없다고 하셨는데 이거 불가능 한 거 아닌가요? 수정됐나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 마수의 스탯과 정령술의 신체 강화는 다릅니다. 쵸붕이가 보는 건 신체 강화 계열 이능이고, 마수를 만들고 강화시키는 건 테이밍 이능이죠. 애초에 다른 이능이라는 거시야.
+
+그리고 현재로썬 저거 되긴 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마수 마력 스탯을 올리고 마수를 양산하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../강화/facts.html">강화</a>, <a href="../부적/facts.html">부적</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756827016" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756827016</a></div>
+      <div class="meta-line">날짜: 2025년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 행운의 부적은 EX급 미만에서 강화치 한개 반이랬는데 EX급이면 어느정도인가요 한개 반의 반?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 굳이 그렇게 세부적으로 따질 필요는 없으니 대략 한 개로 퉁치죠. 굳이 강화치로 환산하기도 애매하고.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운의 부적의 강화치에 대한 질문입니다. EX급과 미만급의 강화치 차이에 대해 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../강화/facts.html">강화</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558378414" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558378414</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.EX급 부터는 강화치 상승폭이 저하된다는데 강화치 하나당 어느정도로 저하되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 힘을 기준으로 설명드리자면, EX급과 EX+가 힘싸움을 한다면 EX+가 EX보다 확실히 힘이 센 정도입니다.
+EX++라면 크게 힘이 센 정도, EX+++이라면 압도하는 정도죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: EX급 이상의 스탯 강화치 상승폭 저하 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../실전 경험/facts.html">실전 경험</a>, <a href="../이능의 경지/facts.html">이능의 경지</a>, <a href="../F급/facts.html">F급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../벽/facts.html">벽</a>, <a href="../스탯 상승/facts.html">스탯 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558493487" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558493487</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이데아에 전생하고나서 오직 훈련만으로 F급에서 운명급 혹은 EX급 스텟을 달성할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>굳이 창의력으로 선택하지 않아도 가능하냐, 고 물으시는 거라면 됩니다.
+하지만 훈련만으로는 불가능할 거예요. EX급이든 S급이든, 하다 못 해 A급까지도 실전 경험이 없으면 힘들 테니깐요.
+보통 스탯은 훈련 + 이능의 경지가 오르며 같이 상승합니다. 어느 정도까지는 경지가 오른다고 쳐도, 일정 이상으로는
+벽에 막히게 되어버릴 겁니다. 이 벽을 뚫으려면 거의 필수적으로 실전 경험이 필요할 거고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 스탯 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../힘/facts.html">힘</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../A급/facts.html">A급</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../남극/facts.html">남극</a>, <a href="../공략/facts.html">공략</a>, <a href="../규모/facts.html">규모</a>, <a href="../잡졸/facts.html">잡졸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558556566" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558556566</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 만약 크로노스티어를 전부 찍은 감각 마력 정신 민첩 EX급 지능 A급 초월자가 시체 등이 아주 기하급수적으로 많다 했을때 홀로 남극을 공략할 수 있나요? 그리고 추가로 가능하다면 어느정도의 규모가 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 안 될 것 같습니다. 잡졸들이 많아 봤자 그쯤에선 한계가 명확할 거예요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../지능/facts.html">지능</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../주스탯/facts.html">주스탯</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559424658" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559424658</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법사는 주스탯이 마력, 정신, 민첩이고 초능력자는 주스탯은 정신, 민첩이 맞나요? 더 필요하거나 필요없는 스탯이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇습니다! 다만 민첩과 정신은 비교적 중요성이 떨어져요. 명확하게 원하는 게 있지 않는 이상, EX급에서 굳이 더 올릴 필요가 없다고 생각합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../현상태/facts.html">현상태</a>, <a href="../얀데레/facts.html">얀데레</a>, <a href="../조교/facts.html">조교</a>, <a href="../쾌감/facts.html">쾌감</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../살의급/facts.html">살의급</a>, <a href="../연기력/facts.html">연기력</a>, <a href="../타겟 캐릭터/facts.html">타겟 캐릭터</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559655055" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559655055</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>큐엔에이에서 현상태 증오는 사랑을 살의급으로 극혐한다고 답변하신걸 봤는데
+그럼 얘가 좋아하고 쾌감을 느끼는(=그나마 사랑하는거 비슷하게 구는) 수단은 싫다고 하는 사람 억지로 붙잡아서 괴롭히고 의지 꺾는 건가요? 조교 과?
+
+얘 타겟으로 한 얀데레 캐릭터는 과연 어떤 방향으로 깎아야하는가 고민하다가 (그냥 네가너무좋아죽을래 하는 일반적 얀데레라면 증오는 &quot;그럼 죽어&quot; 시전할거같아서..)
+&#x27;일부러 증오한테 잡혀서 조교당하면서 EX급 연기력으로 괴로워하는 모습을 보여주는&#x27; 방식을 떠올려서 여쭤봅니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네. 그럴 겁니다.
+
+2. 어................굳이 그렇게까지..................?
+뭐 일단 걔가 좋아할 것 같긴 한데요.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현상태 증오의 성향과 얀데레 캐릭터 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../강화/facts.html">강화</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../정신+/facts.html">정신+</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../강화치/facts.html">강화치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562450928" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562450928</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. EX급 찍고 강화 5번, 저 너머를 향해, 정신+, 공청석유 모두 찍으니 평상시 강화치가 +10인데 EX급은 강화치 제한이 없는게 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: EX급 능력의 강화치 제한에 대한 질문입니다. 특정 능력과 강화 옵션이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../EX++급/facts.html">EX++급</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563145611" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563145611</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 1개와 올 EX++급 스탯과 초월 2개와 EX급 스탯 1개면 어느쪽이 더 좋아요?
+
+혼원일기공은 정신오염의 위험이 있다는데 정신EX 정도면 문제 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰루.....?
+어떤 초월인지도, 어떤 스탯인지도 모르는걸요....
+애초에 이건 빌드 다 봐야 알까 말까고 다 봐도 의도에 따라 본인만 판단할 수 있는 거라.....
+
+혼원일기공에 대한 질문은 이 질문 위쯤에 있습니다! 그쪽에 더 자세히 나와있을 테니 참조해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>초월과 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../드래곤 의회/facts.html">드래곤 의회</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../심해/facts.html">심해</a>, <a href="../EX급/facts.html">EX급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563416268" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563416268</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추가로 혹시 드래곤 의회에서 씨 서펜트도 부름? 
+
+혹시 부른다면 못보던 씨 서펜트가 생긴걸 본 드래곤 의회의 반응은 어떻게 됨? 
+
+그리고 씨 서펜트가 심해 기준 스탯이 4배 가량 상승한다는데 ex급이면 수치가 어디까지 올라감?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 부를 겁니다! 다만 쵸붕이 같은 경우에는 드래곤의 존재를 몰라서 초청이 안 갈 거예요...
+로드가 일일이 편지를 보내는 식이라서요......
+
+2. 정확한 수치를 안 정해서 그건 열려 있는 부분입니다......
+다만 힘을 기준으로 한다면......대략 강화치 다섯 개? 여섯 개? 물론 이건 네배 상승이라 맥락이 다르니, 느낌으로만 받아들여 주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 의회 초청 및 씨 서펜트 스탯 상승에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../자기 증강 계열/facts.html">자기 증강 계열</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../F급/facts.html">F급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../능력치 상승/facts.html">능력치 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569771749" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569771749</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.힘, 민첩, 감각, 체력, 내구 F인 상태에서 정신 EX급, 오메가 랭크, 2차 각성 자기 증강 계열 능력자는 전체적으로 6단계 정도 상승시킨다고 했는데 이건 위 스탯들이 F급이 아니라 A나 S급이라도 6단계 상승하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../스탯/facts.html">스탯</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../EX+++/facts.html">EX+++</a>, <a href="../EX++++++/facts.html">EX++++++</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570204458" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570204458</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.EX급 스탯 기준 EX급의 2배가 EX+++ 정도고 EX+++의 2배가 EX++++++ 맞나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 대략적으로 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 등급 체계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../Ex급/facts.html">Ex급</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../등급/facts.html">등급</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556624216" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556624216</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하 Ex급 잠재력 = 운명이 아니라
+Ex급보다 상위 개념이었구나!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 아예 등급 자체를 올려줍니다.
+
+S는 EX, EX는 운명이 되겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 이해를 확인하는 후속 질문입니다. &#x27;운명&#x27;이라는 단어의 의미에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../인첸팅 매직/facts.html">인첸팅 매직</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../강의주명곡/facts.html">강의주명곡</a>, <a href="../유의주명곡/facts.html">유의주명곡</a>, <a href="../Ex급/facts.html">Ex급</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../버그/facts.html">버그</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_608251591" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_608251591</a></div>
+      <div class="meta-line">날짜: 2024년 11월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 불마법 강의주명곡, 유의주명곡이 Ex급을 &#x27;초과&#x27;하여 강화할수없는거니깐 딱ex급까지만은 강화할수 있는게 맞음?
+그리고 인첸팅 매직 하위마법이 인첸팅 매직인 찐빠가..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞습니다. 근데 그런 찐빠가? 바빠서 나중에 고쳐야지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불마법과 인첸팅 매직의 등급 및 하위 마법 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../변환/facts.html">변환</a>, <a href="../Ex급/facts.html">Ex급</a>, <a href="../A급/facts.html">A급</a>, <a href="../회복 시간/facts.html">회복 시간</a>, <a href="../랭크/facts.html">랭크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626874285" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626874285</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>잠재력 변환 탭에 Ex급이면 몇십년을 노력해야 겨우 되찾을거다, 라고 되어있던데
+
+그럼 딱 A급 턱걸이라면 되찾는 시간이 훨씬 빨라지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 변환을 통한 스탯 회복 시간과 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../부가초능력/facts.html">부가초능력</a>, <a href="../열선/facts.html">열선</a>, <a href="../방어막/facts.html">방어막</a>, <a href="../비행/facts.html">비행</a>, <a href="../위력/facts.html">위력</a>, <a href="../Ex급/facts.html">Ex급</a>, <a href="../준초월급/facts.html">준초월급</a>, <a href="../스탯강화/facts.html">스탯강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_634216732" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_634216732</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>예전에 슈퍼맨처럼, 스탯강화 초능력이 힘스탯 10단계 강화하고
+
+부가초능으로 힘 기반 열선, 힘 기반 방어막, 힘 기반 비행을 붙인다 하는 초능력 얘기가 나왔는데
+
+이건 실제로 가능한 초능력? 아니면 답변과정에서 발생한 찐빠?
+
+그리고 만약 이 초능력이 가능하다면, 열선이랑 방어막이랑 비행은 Ex급 위력?
+
+아니면 만류가 시그마급 부가초능 3개 다는거니까 준초월급?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 안 된다고 보는 게 맞을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘 스탯 강화 초능력과 부가 초능력의 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../에로맨시/facts.html">에로맨시</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../감도/facts.html">감도</a>, <a href="../Ex급/facts.html">Ex급</a>, <a href="../쾌락 상대/facts.html">쾌락 상대</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_651579686" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_651579686</a></div>
+      <div class="meta-line">날짜: 2025년 02월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 에로맨시 9서클이면 감도 Ex급 쾌락 상대한테 주기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아니 딱히 그걸 지금 정하지는 않았는데..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에로맨시의 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../아타락시아/facts.html">아타락시아</a>, <a href="../절정/facts.html">절정</a>, <a href="../Ex급/facts.html">Ex급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657497833" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657497833</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 일시적이라는건 그 상태에서 계속 절정하다보면 한순간 Ex급으로 느껴진다는거? 아니면 아타락시아 마시는 동안 쭉 Ex?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 세부적인 상황에 따라 둘 다 가능하다! 하지만 웬만해선 전자에 가깝지 않을까.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아타락시아 마신 후 감도 변화에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../Ex급/facts.html">Ex급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661389357" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661389357</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 딱 한번 행운 Ex급 발동하려면, 행운이 B/A일 때 E로 낮추고 몇년 정도 모아야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그정도 행운으론 &#x27;몇&#x27;과 &#x27;년&#x27; 사이에 천, 만, 십만, 백만 정도가 들어가야.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 스탯을 낮춰 Ex급 행운 발동에 필요한 시간(년)에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../강화/facts.html">강화</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../Ex급/facts.html">Ex급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../스탯 시스템/facts.html">스탯 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_840363342" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_840363342</a></div>
+      <div class="meta-line">날짜: 2026년 01월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화에서 나오는 한 단계 높은 존재가 강화치 두 개나 Ex급 스탯이 운명급이 되는 그런 건 아닐 듯 한데 대략 스탯이 어느 정도 오른다고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>스탯으로 환산하면 애매해지는군아....현재 스탯 개념이 꽤나 박살나버린 터라
+
+이렇게 보죠. 비등비등하던 상대를 압도할 수 있을 정도로 강해집니다</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../강화/facts.html">강화</a>, <a href="../초월란/facts.html">초월란</a>, <a href="../EX 등급/facts.html">EX 등급</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_784508090" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_784508090</a></div>
+      <div class="meta-line">날짜: 2025년 10월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월란의 [성장] 설명을 보면 다음 단계로 가는 단초를 제공한다고 나와있는데 EX 등급에 [성장] 부여할 수 있나요? 가능하다면 강화치 몇개 만큼 증가되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다음 단계의 벽을 넘기 쉬워진다는 거시지, 단초를 제공하는 건 무공의 다른 능력이랍니다. 이 경우는 성장 보정이므로 계속 적용이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월란의 성장 능력에 대한 질문입니다. EX 등급에 적용 가능 여부와 강화치 증가량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../독수리/facts.html">독수리</a>, <a href="../수인/facts.html">수인</a>, <a href="../능력/facts.html">능력</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../EX등급/facts.html">EX등급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743794101" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743794101</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 독수리 수인 장점인 살아있는 전투기가 두단계에서 네단계로 바뀌었는데, EX등급의 강화치의 경우는 어떻게 판정하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 엣 그거 바뀌었다고..........? 건드렸던가............? 뭐 어쨌든 원래와 똑같읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독수리 수인 장점 &#x27;살아있는 전투기&#x27;의 강화치 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../주인공/facts.html">주인공</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../ex급/facts.html">ex급</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../서사/facts.html">서사</a>, <a href="../강화치/facts.html">강화치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764590317" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764590317</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 주인공을 고르면 빌드에서의 ex급 스탯의 잠재력이 운명급이 된다고 했잖아요. 이게 주인공의 격 자체가 초월을 넘어 운명급이 될 잠재력을 얻는 건가요, 아님 운명급이 아닌데도 운명급 스텟을 가질 수 있다는 건가요?
+
+즉, 주인공을 고르면 빌드상으로 ex를 찍어두지 않았어도 ex에 강화치 200개를 쌓으면 운명급이 될 수 있다는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잠재력, 즉 서사의 문제입니다. 그리고 해당 경지는 고작 그런 방법 따위로는 절대 닿을 수 없워요. 필요한 건 이야기뿐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공 선택과 EX급 스탯 잠재력에 대한 질문에 대한 답변입니다. &#x27;해당 경지&#x27;라는 지시어가 사용되었습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

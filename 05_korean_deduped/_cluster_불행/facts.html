@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">불행  ·  불운  ·  불운아</div>
+<div class="total">총 QnA 수: 30</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../불행/facts.html">불행</a>, <a href="../증오/facts.html">증오</a>, <a href="../마왕/facts.html">마왕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573407834" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573407834</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 행운 S는 마왕이 운나쁘게 병사할 수준이라는데 이게 증오한테도 통할까요? 아니면 병사하는 수준이 아니라도 큰 불행이 생기는 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>큰 불행이 생길 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 S 능력치가 증오에게 적용될 경우의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../대사/facts.html">대사</a>, <a href="../요소/facts.html">요소</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586225013" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586225013</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.불행하네요...
+
+2.아아아아 그런 대사가 있었군요 저도 지금 듣고서야 찾아봐서 봤네요 ㅋㅋㅋㅋㅋ 대사 하나하나에 요소가 다 들어가 있었다니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아벨의 스탯과 아냐의 대사에 대한 답변에 대한 후속 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../행복/facts.html">행복</a>, <a href="../불행/facts.html">불행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589906495" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589906495</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>나도 쵸작자가 맛있는 설정조각글 하나만 입에 넣어주면 배부르고 행복할텐데,,,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어! 난 행복한데 저 사람은 불행하잔아...?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정 조각글에 대한 갈망에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../불행/facts.html">불행</a>, <a href="../월살/facts.html">월살</a>, <a href="../피폐물/facts.html">피폐물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607709920" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607709920</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 겉보기에만 운빨비틱 피폐물은 행운s가 한계인 것인데스..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 걸 원하신다면 행운 A를 가져가시면 됩니다. S라면 서로 반발하면서 눌리기 때문에 위처럼 아예 불행해지는 게 아님. 그리고 애초에 위의 예시는 행운을 아예 월살의 운이 완승해서 역으로 행운을 불행으로 바꾼 거잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 S와 A의 차이점, 그리고 이전 질문에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../불행/facts.html">불행</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../월살/facts.html">월살</a>, <a href="../역행운/facts.html">역행운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607709920" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607709920</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>캐릭터메이킹찍고 나는 아냐도서관에서 니트질할꺼라 안댐..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 걸 원하신다면 행운 A를 가져가시면 됩니다. S라면 서로 반발하면서 눌리기 때문에 위처럼 아예 불행해지는 게 아님. 그리고 애초에 위의 예시는 행운을 아예 월살의 운이 완승해서 역으로 행운을 불행으로 바꾼 거잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹과 니트질에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../불행/facts.html">불행</a>, <a href="../이중인격/facts.html">이중인격</a>, <a href="../니트/facts.html">니트</a>, <a href="../트립/facts.html">트립</a>, <a href="../월살/facts.html">월살</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607709920" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607709920</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이중인격 찍고 한명은 니트 한명은 트립한다면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 걸 원하신다면 행운 A를 가져가시면 됩니다. S라면 서로 반발하면서 눌리기 때문에 위처럼 아예 불행해지는 게 아님. 그리고 애초에 위의 예시는 행운을 아예 월살의 운이 완승해서 역으로 행운을 불행으로 바꾼 거잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이중인격 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../불행/facts.html">불행</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../육체공유/facts.html">육체공유</a>, <a href="../작가영혼/facts.html">작가영혼</a>, <a href="../월살의 운/facts.html">월살의 운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607709920" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607709920</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그건 육체공유당하자나.. 
+캐릭터메이킹찍으면 아냐가 작가영혼만 추출해줌</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 걸 원하신다면 행운 A를 가져가시면 됩니다. S라면 서로 반발하면서 눌리기 때문에 위처럼 아예 불행해지는 게 아님. 그리고 애초에 위의 예시는 행운을 아예 월살의 운이 완승해서 역으로 행운을 불행으로 바꾼 거잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹과 육체 공유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../자살충동/facts.html">자살충동</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../우울/facts.html">우울</a>, <a href="../불행/facts.html">불행</a>, <a href="../부정/facts.html">부정</a>, <a href="../고독/facts.html">고독</a>, <a href="../공허/facts.html">공허</a>, <a href="../자괴감/facts.html">자괴감</a>, <a href="../침울/facts.html">침울</a>, <a href="../무의식적 비교/facts.html">무의식적 비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627988795" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627988795</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>가능한데. 자살충동 조건이 침울, 무의식적 비교, 부정, 고독, 공허, 자괴감, 우울, 불행 중 [네 개 이상 선택]이라 부정 꼭 안 골라도 선택 가능...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 이런 거였구나 이걸 잘못 생각했네...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자살충동과 살아있는 축복의 양립 가능성에 대한 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운의 부적/facts.html">행운의 부적</a>, <a href="../불행/facts.html">불행</a>, <a href="../행운/facts.html">행운</a>, <a href="../운/facts.html">운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632295973" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632295973</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 인과 제어로 운 모으면서 닥쳐오는 불행 행운의부적으로 어느정도 상쇄 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 인과 제어로 딱 평범한 수준까지 운을 내렸다면, 불운도 평범하게 찾아올 테고,
+행운의 부적이 있다면 최종적으로 좀 운이 좋은 사람이 되겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과 제어와 행운의 부적에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../불행/facts.html">불행</a>, <a href="../행복/facts.html">행복</a>, <a href="../월살의 운/facts.html">월살의 운</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a>, <a href="../인생관/facts.html">인생관</a>, <a href="../확률/facts.html">확률</a>, <a href="../추측/facts.html">추측</a>, <a href="../선택/facts.html">선택</a>, <a href="../쵸전생/facts.html">쵸전생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_866576075" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_866576075</a></div>
+      <div class="meta-line">날짜: 2026년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/cyoa/164967432 해당 장점 조합이라면 월살의 운, 불운, 불행 조합끼고도
+그냥 만족하고 긍정적으로 살수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 이런 인생관 쪽으로 들어가면 말이지, 본인도 답을 알 수 없고 쵸붕이도 답을 알 수 없다는 거시야.
+왜냐면 둘 다 저 장단점으로 쵸전생을 안 겪어봤을 테니깐.....뭐 이야기는 열려 있죠. 이건 무조건 인생 망한다! 해도 아닐 수 있고, 할수있다나라면 했다가 그냥 나락 갈 수도 있는 거고......
+
+그러니 대략 짐작하는 시점에서 보자면야, 쵸붕이가 고른 단점은 반드시 불행해지는 게 아니라, 불행해질 확률이 높아지는 선택지입니다. 반대로 장점들은 행복해질 확률이 높아지는 거라고 할 수 있겠습니다. 
+
+근데근데 월살의 운은 불행해질 확률을 엄청 높인다는 거임....때문에 제 추측은 후자입니다. 후자에서 시작해 전자로 가려고 노력을 하는 이야기가 되어야 하겠죠. 일단 쵸붕이 생각보단 더더욱 심한 일이 항상 일어날 수 있다는 거임</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운, 불운, 불행 조합을 선택했을 때의 삶에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../역경/facts.html">역경</a>, <a href="../원피스/facts.html">원피스</a>, <a href="../쿠마/facts.html">쿠마</a>, <a href="../월살/facts.html">월살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_866576075" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_866576075</a></div>
+      <div class="meta-line">날짜: 2026년 03월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>개인적으로는 원피스 쿠마보다 심한 일을 조금도 쉬지 않고 끊임없이 당하는게 월살의 운이라 생각하고 있음
+
+게임/만화/소설을 전부 통틀어 불행 캐릭터 순위를 매길 때 1, 2위를 다투는 수준으로 불행한 역경을 겪는 정도 아닐지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운에 대한 개인적인 의견을 제시하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../자중/facts.html">자중</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678146338" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678146338</a></div>
+      <div class="meta-line">날짜: 2025년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자중 시키지도 못 한다고?...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오히려 안 하면 굉장히 불행해질듯....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 프나라 광신도 성향 완화 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../월살/facts.html">월살</a>, <a href="../불행해지기 쉽다/facts.html">불행해지기 쉽다</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713186018" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713186018</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신적 단점 불행 &lt;&lt; 불행해지기 쉽다는데, 월살 골랐으면 공짜인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 엣 그럴 리가. 불행해질 가능성이 있으니 불행해져도 괜찮아와 같은 건데 완전히 다르죠.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살 빌드에서 정신적 단점 &#x27;불행&#x27;의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../월살/facts.html">월살</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../운/facts.html">운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_732719716" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_732719716</a></div>
+      <div class="meta-line">날짜: 2025년 07월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서 언데드가 되는 건 강제적으로 살아있는 불행한 상태인데 싱클레어가 언데드가 된다면 월살의 운이 좀 잠잠해 질까요? 아님 순전히 주관적으로 싱클레어의 입장에서 불행해야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자기 입장에서 불행해야 하는 것이긴 한데, 음.....언데드라면 이와 관계 없이 확실히 잦아들 수 있을지도......일단 죽는 것이니깐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 싱클레어가 언데드가 될 경우 월살의 운에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../불행/facts.html">불행</a>, <a href="../취미/facts.html">취미</a>, <a href="../고문/facts.html">고문</a>, <a href="../개미/facts.html">개미</a>, <a href="../피해자/facts.html">피해자</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766050668" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766050668</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 와 취향 기분나빠... 그럼 기껏 운명급 찍어도 갑자기 기분 나쁘다며 너 죽어 당할일은 없는건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 일단은........개미 가둬서 고문하기가 취미라고 할 수 있겠군. 어쩌면 그 불행한 피해자가 될지도 모를 일이지만?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크로우의 취향에 대한 질문입니다. 앞선 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../불행/facts.html">불행</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../시스템/facts.html">시스템</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564589497" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564589497</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 ex인데 모르고 불행 찍으면 975 창의력을 날려버리는 선택이 되버리네요;;ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>행운 EX 상태에서 불행 단점을 찍었을 때 발생하는 창의력 손실에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../불행/facts.html">불행</a>, <a href="../자해/facts.html">자해</a>, <a href="../고통/facts.html">고통</a>, <a href="../능력 사용/facts.html">능력 사용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569160047" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569160047</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 행운ex를 스스로의 불행과 고통을 일부러 불러오는 방향으로 사용할 수 있나요(본인이 원한다는 가정 하)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그게 본인의 행운이라면요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운ex의 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../무결한 정신/facts.html">무결한 정신</a>, <a href="../행복/facts.html">행복</a>, <a href="../불행/facts.html">불행</a>, <a href="../오류/facts.html">오류</a>, <a href="../조건/facts.html">조건</a>, <a href="../icc/facts.html">icc</a>, <a href="../파일/facts.html">파일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570134368" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570134368</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무결한 정신이랑 행복이랑 충돌하는 오류가 있네요. 이전에 비슷한 질문이 있어서 해결법대로 해도 안 돼서 icc로 파일 열어보니까
+무결한 정신 선택 조건에 행복이랑 같이 선택 못하게 돼있었습니다. 아마 앞에 불행 선택지를 복사했다가 조건을 안 지우는 실수 하신 것 같아요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 젠장 왠지..........제가 해야 하는 걸 직접 해주셨네요....감사!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 오류 보고 및 수정 관련 대화입니다. 사용자가 오류를 직접 분석하여 원인을 파악하고 보고했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../불운/facts.html">불운</a>, <a href="../사고/facts.html">사고</a>, <a href="../재해/facts.html">재해</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../입양/facts.html">입양</a>, <a href="../남극 탐사/facts.html">남극 탐사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과 제어의 불은은 어느정도 제한이 가능한가요? 집이 불타고, 사고가 일어나는 정도의 불운이 아니라 소소하게 뽑기 운이 나빠지고, 길가다 머리 위로 화분이 떨어지거나 하는 정도의 사소한 불운 정도로요
+아벨 입양하고, 남극 탐사 무사귀환을 위해 수십년 단위로 운 모아서 무사귀한 한정 행운 Ex까지 모으고 남극탐사 가려 했는데, 아벨 입양했는데 집이 불타고 부모자식끼리 외출 나갔는데 사고가 덮치고... 너무 슬프짆아</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 어느 정도의 행운을 억제하느냐에 달린 문제인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;인과 제어&#x27;를 통해 불운의 강도를 조절하거나 제한하는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../고아/facts.html">고아</a>, <a href="../증오/facts.html">증오</a>, <a href="../식인/facts.html">식인</a>, <a href="../환생/facts.html">환생</a>, <a href="../악연/facts.html">악연</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../실험체/facts.html">실험체</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_620234383" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_620234383</a></div>
+      <div class="meta-line">날짜: 2024년 11월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-2. 환생, 불운, 고아, 증오 악연으로, 흑마탑 실험체로 이용당하다 식인단점같은걸 얻게 되었다, 가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>서사 부여는 자유입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 악연 조합과 식인 단점 획득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../사고/facts.html">사고</a>, <a href="../PTSD/facts.html">PTSD</a>, <a href="../자괴감/facts.html">자괴감</a>, <a href="../환생/facts.html">환생</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../트라우마/facts.html">트라우마</a>, <a href="../대량학살/facts.html">대량학살</a>, <a href="../광역 기절/facts.html">광역 기절</a>, <a href="../얼굴 드러내기/facts.html">얼굴 드러내기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623733991" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623733991</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 환생 불운, 사고, PTSD, 자괴감, 매력 Ex 조합해서, 어린 시절 매력 Ex 효과로 대량학살이나 광역 기절 사태가 벌어지고, 그로 인해 자기의 얼굴을 드러내는 데에 트라우마가 생겼다, 라는 서사 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>12. 다시 말하지만 이런 건 그냥 알아서 하시면 됩니다. 물을 필요 X.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 특성 조합을 이용한 캐릭터 서사 설정 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../행운의 부적/facts.html">행운의 부적</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../도구/facts.html">도구</a>, <a href="../성물/facts.html">성물</a>, <a href="../우회/facts.html">우회</a>, <a href="../완화/facts.html">완화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626594596" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626594596</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체적 단점 불운은 아이템 도구탭의 행운의 부적이나, 운을 B~A급으로 만들어주는 성물같은걸 만들어서 우회나 완화가 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>완화는 되는데, 구조상 우회는 안 되지 않을까 싶군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 단점 &#x27;불운&#x27;의 완화 및 우회 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../증오/facts.html">증오</a>, <a href="../IDOL/facts.html">IDOL</a>, <a href="../월살/facts.html">월살</a>, <a href="../완화/facts.html">완화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626594596" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626594596</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>완화는 된다는거군요
+
+나이스
+
+근데 불운은 그냥 사소한 불운인가요? 불운+IDOL 같이 찍으면 증오한테 숨긴 신분 들킬 일이 생기는 그정도까지 가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그 정도는 아닙니다. 그건 월살의 운이고 거의.....그냥 불운 정도</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;불운&#x27; 단점의 정도와 다른 능력과의 조합 시 발생할 수 있는 문제에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../청개구리/facts.html">청개구리</a>, <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../음란 가챠기/facts.html">음란 가챠기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626894554" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626894554</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체적 단점 불운은 음란 가챠기나 청개구리에도 영향을 미치나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 단점 불운이 음란 가챠기나 청개구리에도 영향을 미치는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운/facts.html">행운</a>, <a href="../불운/facts.html">불운</a>, <a href="../악연/facts.html">악연</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_660530249" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_660530249</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 떡밥인데, 증오랑 악연 찍어도 장점 이중신분에 개연성 공기+킹반인 찍고 지능 S 스탯 가질 경우, (행운도 불운도 없다는 가정 하에) 증오가 찾기 어렵겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도로 철저히 숨긴다면야........확실히 어렵죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 악연을 숨기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../미스틸테인/facts.html">미스틸테인</a>, <a href="../불운/facts.html">불운</a>, <a href="../생전 능력/facts.html">생전 능력</a>, <a href="../접촉/facts.html">접촉</a>, <a href="../죽음/facts.html">죽음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775968364" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775968364</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 미스틸테인의 생전 능력은 어땠나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 접촉한 사람에게 어마어마한 불운을 주는 그런 겁니다. 상처라도 입으면 거의 죽습니다. 현재로썬 그렇게 알면 되는 거시다....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 미스틸테인의 생전 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../불운/facts.html">불운</a>, <a href="../고아/facts.html">고아</a>, <a href="../PTSD/facts.html">PTSD</a>, <a href="../어릴때 사고/facts.html">어릴때 사고</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=17#c_876445371" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=17#c_876445371</a></div>
+      <div class="meta-line">날짜: 2026년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 불운, 고아, 어릴때 사고, ptsd까지 골랐다면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 엄 다소 불쾌한 경험을 잔뜩 하게 되겠지....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불운, 고아, 사고, PTSD 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../고아/facts.html">고아</a>, <a href="../불운/facts.html">불운</a>, <a href="../황족/facts.html">황족</a>, <a href="../환생/facts.html">환생</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../부모-강력/facts.html">부모-강력</a>, <a href="../삶-화목함/facts.html">삶-화목함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720884371" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720884371</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 하이엘프 환생으로, 부모 없는 고아에 슬럼가같은 곳에서 불행하게 살다, 우연한 도움으로 엘븐하임에 가게 된걸 세계수가 가엾게 여겨 다른 무희들한테 맡기든, 자기가 직접 키우든 하려면
+
+태생-불운, 고아
+
+삶-화목함
+
+부모-강력
+
+이렇게 가능?
+
+아니면 불운 말고 황족 찍어야 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>황족이 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 시 태생 및 삶의 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../행운/facts.html">행운</a>, <a href="../불운/facts.html">불운</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../단점/facts.html">단점</a>, <a href="../스탯 감소/facts.html">스탯 감소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564589497" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564589497</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레드 드래곤으로 행운 스탯 열면 불행 단점도 찍을 수 있던데 ex면 이 단점은 씹혀서 사라지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....그건 이렇게 생각하시면 됩니다.
+
+&#x27;불운은 행운 스탯을 한 단계 감소시킨다.&#x27;
+
+그러니 행운이 없다면 F에서 F-가 되는 것이고, 행운이 있는데 불운을 찍는다면 S가 A, EX가 S가 되겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>행운 스탯을 열고 불운 단점을 찍을 경우, 행운 EX 상태에서 어떤 효과가 발생하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../불운아/facts.html">불운아</a>, <a href="../음란 가챠기/facts.html">음란 가챠기</a>, <a href="../월살/facts.html">월살</a>, <a href="../운/facts.html">운</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589598762" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589598762</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음란 가챠기는 행운EX 외에는 영향을 받지 않는다하는데,
+그렇다면 단점 - 불운아 와 월살의 운의 영향 또한 받지 않을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 가챠기에 불운과 월살의 운이 영향을 미치는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

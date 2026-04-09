@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">능력치 보정  ·  능력 보정  ·  능력치 수정  ·  능력치 조정  ·  스탯 보정</div>
+<div class="total">총 QnA 수: 9</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../능력치 상쇄/facts.html">능력치 상쇄</a>, <a href="../능력치 보정/facts.html">능력치 보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582955371" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582955371</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 그리고 반대로 위의 경우 매력s로 해당 단점들을 어느정도로 커버가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 말했듯이 서로 중화시키기는 어렵습니다! 미세한 차이로 상반된 감정을 느끼게 할 수 있지 않을까....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 s로 단점을 커버하는 정도에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../하렘/facts.html">하렘</a>, <a href="../집착/facts.html">집착</a>, <a href="../순애보/facts.html">순애보</a>, <a href="../광애/facts.html">광애</a>, <a href="../사랑 포인트/facts.html">사랑 포인트</a>, <a href="../능력치 보정/facts.html">능력치 보정</a>, <a href="../관계/facts.html">관계</a>, <a href="../캐릭터 설정/facts.html">캐릭터 설정</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586888810" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586888810</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>얼어붙은 마음을 약화해서 단 한 명만을 사랑하는 하렘 없는 진정한 순애보를 그려보고 싶었는데 역시 그래버리면 장점이 되니까 쉽지 않겠군요...
+
+감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>해당 분위기를 원하신다면 광애를 약간만 비트시면 됩니다!
+
+그야말로 해당 사람 하나를 정하고, 이 사람의 모든 것을 사랑하게 되는 거죠.
+얘를 들어 대상이 단신이다? 그러면 단신에 사랑 포인트 +1
+눈이 붉다? 그러면 붉은 눈에 사랑 포인트 +1
+노란색 재킷을 입는다? 그러면 노란 색 재킷에 사랑 포인트 +1 이렇게.......결과적으로 해당 인물을 아주아주 사랑하게 되지 않을까요? 완벽히 같은 사람은 없을 테니, 집착 같은 걸로 한 사람만 사랑하게 한다면 가능할 것 같은데.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 얼어붙은 마음 약화의 대안으로 광애를 활용하는 방법에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../하르마게돈/facts.html">하르마게돈</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../카르마/facts.html">카르마</a>, <a href="../마법 수련/facts.html">마법 수련</a>, <a href="../마도사의 의지/facts.html">마도사의 의지</a>, <a href="../다르마/facts.html">다르마</a>, <a href="../능력치 보정/facts.html">능력치 보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629120433" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629120433</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하르마게돈이 정신적인 모든 활동에 보정인데
+
+그러면 마법 수련, 그러니까 마법사로서의 경지를 올려 마도의 의지까지 도달하는 시간까지 단축시켜주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법 수련이라는 일에 뼈빠지게 모은 다르마와 카르마를 사용한다면야........이거 얼마 지속도 안 되는데...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하르마게돈 능력의 효과 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../장르 지정/facts.html">장르 지정</a>, <a href="../헌터물/facts.html">헌터물</a>, <a href="../천마물/facts.html">천마물</a>, <a href="../먼치킨물/facts.html">먼치킨물</a>, <a href="../보정/facts.html">보정</a>, <a href="../능력치 보정/facts.html">능력치 보정</a>, <a href="../전투 보정/facts.html">전투 보정</a>, <a href="../괴이 사냥/facts.html">괴이 사냥</a>, <a href="../마라역천공/facts.html">마라역천공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558272041" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558272041</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>장르 지정으로 헌터물 고르고 괴이 사냥에 보정을 받거나, 천마물 골라서 마라역천공 익히는 데 보정받는다거나, 먼치킨물로 능력치나 전투 관련에 보정받는 등의 사용법은 괜찮을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 그러라고 있는 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: CYOA 게임 내 장르 보정 사용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../오러블레이드/facts.html">오러블레이드</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../마력 위력/facts.html">마력 위력</a>, <a href="../능력 보정/facts.html">능력 보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583152790" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583152790</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마력EX에다 강화치를 붙일경우 마력으로 인한 행동에
+보정이 붙어서 마력의 위력이 강해지잖습니까?
+
+그럼 마력 EX+++의 오러블레이드는
+마력S짜리 오러블레이드에 비해 더 강할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 그렇죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 강화치와 오러블레이드의 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마도공학 기체/facts.html">마도공학 기체</a>, <a href="../초월 기능 강화/facts.html">초월 기능 강화</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 보정/facts.html">능력 보정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813520323" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813520323</a></div>
+      <div class="meta-line">날짜: 2025년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.마도공학 기체를 초월 기능 강화를 통해 크진 않아도 초능력 제외 이능 5개 전부 보정받게 바꾸는 것도 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 가능함ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마도공학 기체의 초월 기능 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../마력/facts.html">마력</a>, <a href="../약화극복/facts.html">약화극복</a>, <a href="../능력치 수정/facts.html">능력치 수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775885276" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775885276</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공식이 뭘알아!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제작 방향을 알고 있지...자 이제부터 약화극복은 15 창의력으로 수정하며</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 약화 극복 조건 변경에 대한 발표입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../약화/facts.html">약화</a>, <a href="../극복/facts.html">극복</a>, <a href="../포인트 소모/facts.html">포인트 소모</a>, <a href="../능력치 조정/facts.html">능력치 조정</a>, <a href="../인생관/facts.html">인생관</a>, <a href="../캐릭터 설정/facts.html">캐릭터 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570506609" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570506609</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결국 약화랑 극복도 포인트를 소모하는건데, 많은 단점들을 커버하느라 약화랑 극복을 많이 고르게 되면 그만큼 +되는 장점들로 인해 포인트 소모가 극심해지지 않나 해서....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하.......저는 이렇게 합니다. 해당 캐릭터의 삶, 인생관을 대충 생각한 뒤에, 이 인물이 어렵지 않게 버틸 수 있을 정도로 단점을 조정해서 선택! 이 조정 과정에서 극복과 약화를 섞는 것이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 약화와 극복을 통한 포인트 소모에 대한 이전 대화에 이어서, 캐릭터 설정에 기반한 단점 조정 방식에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력 스톡/facts.html">마력 스톡</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마나화/facts.html">마나화</a>, <a href="../마력화/facts.html">마력화</a>, <a href="../영체/facts.html">영체</a>, <a href="../마법/facts.html">마법</a>, <a href="../스탯 보정/facts.html">스탯 보정</a>, <a href="../원피스/facts.html">원피스</a>, <a href="../자연계/facts.html">자연계</a>, <a href="../물리적 영향/facts.html">물리적 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583371948" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583371948</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 자기 증강 초능력으로 원피스 자연계마냥 신체를 마나화시켜서 영체 특성+마법 관련 스탯 보정을 받는 게 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마나화는 어렵습니다. 대신 마력화는 될 것 같네요. 영체 특성과 보정........도 받으실 수는 있을 겁니다! 물론 이게 엄청 크지는 않습니다. 영체 특성도 &#x27;일부&#x27;이니 주의하시고요. 완벽한 영체는 아니라는 것. 물체 통과 같은 건 문제 없지만 물리적인 것의 영향을 아예 벗어나지는 않을 겁니다. 혼만 남은 것과 달리 일시적으로 있는 몸을 없애는 것이니 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 증강 초능력과 마나화/마력화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

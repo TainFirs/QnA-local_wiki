@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>능력 강화</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>능력 강화</h1>
+
+<div class="total">총 QnA 수: 57</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../불변/facts.html">불변</a>, <a href="../맹세/facts.html">맹세</a>, <a href="../오러/facts.html">오러</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../반저항/facts.html">반저항</a>, <a href="../적응/facts.html">적응</a>, <a href="../주술회전/facts.html">주술회전</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../트루뎀/facts.html">트루뎀</a>, <a href="../리스크/facts.html">리스크</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../켈트신화/facts.html">켈트신화</a>, <a href="../기아스/facts.html">기아스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573357991" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573357991</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 오러의 어빌리티로 이런게 가능한가요?
+&#x27;불변&#x27; - 외부 요인에 영향을 받지 않거나 적게 받으며 자신이 사용하는 버프나 이능의 지속시간 증가
+
+&#x27;반저항&#x27; - 상대의 방어력, 저항과 상관없이 일정한 데미지를 주고 저항이 클수록 입히는 데미지 증가 
+
+&#x27;적응&#x27; - 주술회전의 마허라 능력 생각하시면 됩니다.
+
+&#x27;맹세&#x27; - 이루고 싶은 목표나 신념을 정하고 리스크를 설정하여 목표가 어려울수록 리스크가 클수록 모든 능력이 강화되거나 오러에 목표 달성에 도움되는 성질을 부여(ex 켈트신화의 기아스) (ex 목표; 페름을 후퇴하지 않고 죽이겠다, 리스크; 실패시 즉사 / 이득; 능력치 증가 및 이능 강화 or 오러에 상대의 방어력 감소나 재생 저하 능력이 부여됨)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불변- 문제 없습니다!
+
+반저항- 이건 트루뎀인 것 같은데.....흠. 어중간하네요. 트루뎀의 기준이 중요한 거라.........저항이 클수록 입히는 피해 증가는 그냥 상시 받을 수 있는 버프 느낌이기도 하고....
+
+적응- 제가 주술회전에서 아는 건 범부밖에 없습니다.....
+
+맹세- 못 어긴다면 문제 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러의 어빌리티 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../기능 강화/facts.html">기능 강화</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../기능강화 초월/facts.html">기능강화 초월</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../강화 방향성/facts.html">강화 방향성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578590200" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578590200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 육체개조의 기능 강화 &amp; 기능강화 초월을 선택하면 여러가지 기능을 강화할수 있는데
+이게 어떻게 강화될지가 정해져 있는건가요? 아님 어느정도 자신이 원하는 방향성으로 강화할수 있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 됩니다! 그냥 성능이 오르는 것이라 보셔야 함.
+그렇게 열어두면 밸런스 문제가 생깁니다. 다만 작동 방법을 약간 바꾸는 것 정도라면 상관 없겠죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../산성피/facts.html">산성피</a>, <a href="../신체 조작계 정령술/facts.html">신체 조작계 정령술</a>, <a href="../자폭/facts.html">자폭</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579037242" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579037242</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>산성피 단점을 신체 조작계 정령술로 일부러 강화하면서 자폭하는 짓을 해보고 싶었는데 ㄲㅂ...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네 명? 다섯 명? 그 정도가 아닐까 싶군요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그린 드래곤의 약점을 이용한 자폭 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579293686" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579293686</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력 재약으로
+
+전력을 내려면 합장등의 특정 손짓을 해야한다
+
+같은 제약을 붙이면 얼마나 강해질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>손짓에 따라 다릅니다만, 아주 강한 제약은 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 재약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../질서와 순리/facts.html">질서와 순리</a>, <a href="../초신성/facts.html">초신성</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../몬스터/facts.html">몬스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582664523" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582664523</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 세라프 
+
+질서와 순리
+세계의 순리와 질서에 따라,
+모든 삿된 것을 순리대로 되돌릴 수 있어.
+법칙을 거스르는 모든 존재에게 가하는 피해가 두배 증가해.
+기본적으로는 언데드와 몬스터 정도가 포함돼.
+특정한 몇몇의 괴이에게도 이 효과를 적용할 수 있어.
+
+초신성
+넌 이치와 순리의 수호자.
+신성의 주관자야.
+네 성법에 적용되는 질서의 위력이 크게 증가할 거야.
+
+질서와 순리 두배 적용이 초신성 크게 증가 안에 포함되는 거임?
+아니면 초신성으로 먼저 질서의 위력이 크게 증가하고, 거기에 더해 질서와 순리로 언데드에게는 2배인거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>더해서 두배.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 버법 님이 질문한 세라프 능력 &#x27;질서와 순리&#x27;와 &#x27;초신성&#x27;의 중첩 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../지네/facts.html">지네</a>, <a href="../수인/facts.html">수인</a>, <a href="../독/facts.html">독</a>, <a href="../무공/facts.html">무공</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583218953" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583218953</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.독공 컨셉으로 무공 능력을 만들면 지네 수인의 독을 더 강화할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독공 컨셉의 무공 능력과 지네 수인의 독 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../고양이/facts.html">고양이</a>, <a href="../초월 정령술/facts.html">초월 정령술</a>, <a href="../자기개조/facts.html">자기개조</a>, <a href="../쓰담쓰담/facts.html">쓰담쓰담</a>, <a href="../집사/facts.html">집사</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../세계관 개념/facts.html">세계관 개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583797893" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583797893</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 정령술의 자기개조로 쓰담쓰담 기능을 초월강화해서 고양이를 홀랑 넘어오게 하는 집사의 꿈은 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오...................귀여우니까 가능한 걸로 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 정령술의 자기개조를 통한 기능 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../수류 마법/facts.html">수류 마법</a>, <a href="../번개 마법/facts.html">번개 마법</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../마법 특화/facts.html">마법 특화</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../한 우물 파기/facts.html">한 우물 파기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584045286" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584045286</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법의 경우에 바람 계열을 고르면 바람, 공간, 번개 마법을 쓸 수 있고, 수류 마법을 고르면 물, 얼음 마법을 쓸 수 있는데,
+범위를 더 좁게 잡아서 번개 마법만 쓰거나 얼음 마법만 쓰고 한 우물의 강화 버프를 더 받는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오 그럼요. 그러면 다양성이 약해서 그렇지........안 될 이유는 전혀 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 계열 선택과 한 우물 버프 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../찬트/facts.html">찬트</a>, <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../노래 실력/facts.html">노래 실력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584225766" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584225766</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 찬트는 노래 실력에 영향을 받는데 신재급 초월적으로 노래를 잘하면 엄청난 수준까지 강화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어...............흠. 없는 신을 만드는 게 아니라, 이미 있는 사람을 신으로 만든다라..............
+개연성상 선택지 하나 더 고르시는 걸로 가능 판정하겠습니다. &#x27;성장형 신&#x27;을 골라주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 찬트의 강화 정도와 노래 실력의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../사랑/facts.html">사랑</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../능력 약화/facts.html">능력 약화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588011911" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588011911</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8.1 위의 경우에 사랑의 경중에 따라 더욱/약하게 강해지고 그럴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8-1. 더 강해지지는 않는데, 약해질 수는 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데우스의 사랑의 정도에 따른 성법 강화 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../성법/facts.html">성법</a>, <a href="../시너지/facts.html">시너지</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588724439" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588724439</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 성법을 사용한다면 얼마나 강해질수
+있나요? 물론 성법을 얼마나 찍었는지에
+따라 다르겠지만 
+츼소 초월까지는 성법 찍었을거고
+현인신 효과에 성법 강화가붙어있는데다
+시너지가 나쁠거 같지도 않으니
+성법 빼고 싸우는건 팔한쪽 빼고 싸우는거나
+다름없지 않을까요? 대략적으로라도
+알려주시면 좋겠습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음.........원래보다 한 단계는 더 강해지지 않을까요? 중위 초월자라면 상위가 된다든지 등등.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법을 사용했을 때 현인신의 힘이 얼마나 강해지는지에 대한 질문입니다. &#x27;중위 초월자&#x27;라는 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../광대적인 능력/facts.html">광대적인 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588950934" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588950934</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기 증강 계열 초능력으로 해서 자신의 광대적인 능력을 강화한다&lt;- 같은거 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>광대적인 능력.......? 조커 같은 건가요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 증강 계열 초능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../극음지체/facts.html">극음지체</a>, <a href="../극양지체/facts.html">극양지체</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603448486" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603448486</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 태극지체가 되면 극음, 극양지체 효과가 강화되는게 맞군요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>태극지체의 효과에 대한 확인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../심상/facts.html">심상</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609988464" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609988464</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하 즉 민첩보다는 심상에 심화를 박는게 더 좋다는 뜻이지요? 물론 둘다 높으면 좋겠지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 수 있는 것이다! 물론 말했듯이 베스트는 둘 다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩과 심상 심화의 우선순위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../초능/facts.html">초능</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../염동막/facts.html">염동막</a>, <a href="../물체 조종/facts.html">물체 조종</a>, <a href="../공격/facts.html">공격</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615035782" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615035782</a></div>
+      <div class="meta-line">날짜: 2024년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초능 연계력으로 물체를 들어올린다&gt;염동막으로 감싼다&gt;물체를 조종하여 공격한다를 지정하면, 염동막의 단단함과 물체의 파괴력과 속력이 올라가서 더 강해지는 식인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그런 느낌이다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615489833" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615489833</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 시간정지 사용할수 있어서 정지된 시간동안 느리게 움직일수 있는
+다른 3명의 초월자도 움직이기 힘든 시간정지가 될까요?
+
+2. 자기만 정지된 시간속에서 보다 자유롭게 움직일수 있게 될까요?
+
+3. 그냥 단순히 시간정지의 지속시간만 올라갈까요?
+
+4. 따로 강해지지 않는다
+
+넷중 어느쪽인지가 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 더 강한 시간 정지가 될 테니, 1번, 3번이 맞습니다. 2번은.......그냥 그대로이겠군요!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../신력/facts.html">신력</a>, <a href="../육체강화/facts.html">육체강화</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../임시 시스템/facts.html">임시 시스템</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_618980905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_618980905</a></div>
+      <div class="meta-line">날짜: 2024년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신력 극대화와 타 육체강화 이능을 같이 쓰려면 멀티태스킹에 무아지경에 민첩 Ex++++ 정도는 되야한다 했었는데
+
+이 민첩 Ex++++가 신력극대화+타 육체강화 이능으로 강화된거 기준인가요, 아니면 강화되기 전에 기본이 Ex++++여야 한다는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 일단 상상에 맡기죠.
+왜냐면 이 부분은 이제 사라질 것이기 때문. 임시로 만들어진 부분이었는데,
+이보다 더 좋은 아이디어가 생각나서 그게 적용될 겁니다.
+그러니 강화되도 OK라고 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신력 극대화와 타 육체강화 이능의 요구 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 초능력 강화 대상으로 &#x27;초월자&#x27;도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히 무슨 소리인지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 강화 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../악마/facts.html">악마</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../바위/facts.html">바위</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 초능력 중에 인간, 악마, 바위같은 특정 대상에게 위력이 증가한다는게 있던데 이걸 초월자로 하는게 가능하냐는 의미였음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>16. 아 그거. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 강화 대상에 &#x27;초월자&#x27;를 포함할 수 있는지에 대한 구체적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../수인/facts.html">수인</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629578424" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629578424</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 수인의 특성을 정령술로 강화하는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 오. 정확히 어떤 방향으로 말이죠?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수인의 특성을 정령술로 강화할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../조건/facts.html">조건</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629897094" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629897094</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-1. 조건이나 단점을 부여하는 것으로 오러 어빌리티를 강화하는 것이 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 안 됩니다. 그게 되면 밑도 끝도 없어짐.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 강화 시 조건 부여 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../공청석유/facts.html">공청석유</a>, <a href="../비단 거미집/facts.html">비단 거미집</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634374816" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634374816</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.아일란에게 승화제뿐만 아니라 공청석유 2개, 비단 거미집까지 주면 얼마나 강해지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 물을 필요가 없다! 느껴야 하는 것. 와! 승화 아일란인데 공청석유에 비단 거미집까지 썼다고? 엄청 쎄지겠는걸!
+애초에 이런 거 설명하기 어렵단 말이야.............</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../권총/facts.html">권총</a>, <a href="../무기/facts.html">무기</a>, <a href="../커스텀 강화/facts.html">커스텀 강화</a>, <a href="../이능/facts.html">이능</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639068749" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639068749</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 그 정도로 강화하면 그냥 아주 강한 총이 되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 밑에 비슷한 질문이 나왔는데, 초월 강화에 대해 정확히 설명하자면, 해당 능력이 초월적으로 강화되는 범위는 OK지만, 해당 능력에 초월적인 뭔가를 부여하는 건 애매해집니다. 권총이 초월적인 위력이 될 수는 있어도, 초월적인 이능을 부여하는 권총이 되기는 어려운 것과 같죠. 이러면 초능력처럼 되버리거든요. 하지만 강화의 방향성은 또 애매한 영역이기도 하니........어느 정도의 커스텀 강화를 그냥 된다고 해야 하나. 일단 일정 이상 과한 개조는 안 되는 걸로 보죠 뭐........
+
+일단 말씀하신 건 조금 방향성이 다릅니다. 다른 건 몰라도 권총은 너무 직관적인 강화밖에 없거든요. 이런 식으로는 안 되는 걸로.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 후속 질문입니다. 초월 강화의 범위와 한계에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../하급 정령 계약/facts.html">하급 정령 계약</a>, <a href="../상급 정령 계약/facts.html">상급 정령 계약</a>, <a href="../수화/facts.html">수화</a>, <a href="../약화/facts.html">약화</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../완전판 부여/facts.html">완전판 부여</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../오러/facts.html">오러</a>, <a href="../신력/facts.html">신력</a>, <a href="../재생/facts.html">재생</a>, <a href="../생존/facts.html">생존</a>, <a href="../상위 능력/facts.html">상위 능력</a>, <a href="../하위 능력/facts.html">하위 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_665025754" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_665025754</a></div>
+      <div class="meta-line">날짜: 2025년 03월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술로 완전판 부여할때. 하급 정령 계약, 상급 정령 계약 처럼 트리에 따라 한 능력이 강화되는 경우(오러의 신력 강화나 정령술의 재생, 수화, 생존 계열 등등)의 상위 능력이 있을때. 하위 능력을 완전판 부여해. 하위 능력이 약화되면 자신의 상위 능력은 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어........무슨 말인지 모르겠다 쵸붕. 주체를 좀 더 자세히 써봐라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 완전판 부여와 하위/상위 능력 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../독수리 수인/facts.html">독수리 수인</a>, <a href="../산극/facts.html">산극</a>, <a href="../종특/facts.html">종특</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../힘-민첩 관계/facts.html">힘-민첩 관계</a>, <a href="../능력 취소 조건/facts.html">능력 취소 조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_831403524" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_831403524</a></div>
+      <div class="meta-line">날짜: 2026년 01월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 독수리 수인의 능력으로 힘이 민첩에 비례해 강화될 때 신력 극대화 등으로 민첩을 강화시켜 힘-민첩이 4단계 초과로 벌어지면 산극이나 종특 중 하나의 사용이 취소되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그렇읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 독수리 수인의 능력과 관련된 규칙에 대한 질문입니다. 힘과 민첩의 단계 차이가 특정 조건을 넘을 때 발생하는 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../구미호/facts.html">구미호</a>, <a href="../매혹/facts.html">매혹</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../여우 수인/facts.html">여우 수인</a>, <a href="../구미호 종특/facts.html">구미호 종특</a>, <a href="../연예계/facts.html">연예계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842629848" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842629848</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>구미호에 원래의 매혹 능력이 엄청나게 강화되고, 라는 문장이 있는데 여우 수인이나 구미호 종특 자체로 메료 능력이 있다는 맥락인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞워요. 그래서 연예계를 먹었지....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구미호의 매혹 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../초능 집중/facts.html">초능 집중</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847689897" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847689897</a></div>
+      <div class="meta-line">날짜: 2026년 02월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초능력의 초능 집중은 어느 정도 강화되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 확실할 정도로</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능 집중 효과의 정도에 대한 짧은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../마력/facts.html">마력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668854847" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668854847</a></div>
+      <div class="meta-line">날짜: 2025년 03월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이걸 하는게 민첩 강화보다 여러 신체 강화를 동시에 사용하게 도와주는 데에 효율이 좋을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 물론 아예 CPU를 더 다는 느낌으로 머리를 여럿 늘리면 낫기야 하죠. 민첩보다야 뭐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 신체 강화를 동시에 사용하는 빌드 효율성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../신력/facts.html">신력</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../수치/facts.html">수치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668854847" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668854847</a></div>
+      <div class="meta-line">날짜: 2025년 03월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그럼 신력 극대화가 3단계가 아니라 4단계 5단계도 증가시킴?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수치적으로 가면 복잡해지지만 신체 강화 이능이 더 강해지는 건 사실입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 홍해 사용 시 신력 극대화 단계 증가에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../익스플로젼/facts.html">익스플로젼</a>, <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../오메가급 초능력/facts.html">오메가급 초능력</a>, <a href="../불과 열 증폭/facts.html">불과 열 증폭</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678859857" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678859857</a></div>
+      <div class="meta-line">날짜: 2025년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 그럼 만약에 익스플로젼을 원소 조작+++와 &#x27;불과 열을 증폭&#x27;시키는 오메가급 초능력으로 강화시키면 대략 얼만큼 강해지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그걸 제가 정하긴 어렵답니다. 상상에 달린 부분이죠. 얼마나,라는 말은 상당히 주관적인 기준인지라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 익스플로젼 강화 정도에 대한 질문입니다. 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../신성 능력/facts.html">신성 능력</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../텍스트 수정/facts.html">텍스트 수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_687570349" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_687570349</a></div>
+      <div class="meta-line">날짜: 2025년 04월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 사실 텍스트에도 신도 비례로 모든 신성 능력이 강해진다 적혀 있었단 사실...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 사실 텍스트에도 신도 비례로 모든 신성 능력이 강해진다 적혀 있었단 사실...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 추가 정보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../성경에서 이르되/facts.html">성경에서 이르되</a>, <a href="../빛이 함께하는 기적/facts.html">빛이 함께하는 기적</a>, <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../상상력/facts.html">상상력</a>, <a href="../기적/facts.html">기적</a>, <a href="../성찬식/facts.html">성찬식</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../자유로운 활용/facts.html">자유로운 활용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_707627681" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_707627681</a></div>
+      <div class="meta-line">날짜: 2025년 05월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성경에서 이르되의 기적을 빛이 함께하는 기적으로 한번 더 강화해서 쓰는건 올바른 활용법?
+
+성경에서 이르되 성찬식 + 피의 운명 + 빛이 함께하는 기적 성찬식처럼</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 자유롭게.
+
+2. 아뇨 상상하기가 편함.......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마법/facts.html">마법</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../분신/facts.html">분신</a>, <a href="../검술/facts.html">검술</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../수치적 능력치/facts.html">수치적 능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_708093206" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_708093206</a></div>
+      <div class="meta-line">날짜: 2025년 05월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 민첩 Ex 기준, 빛마법으로 만든 분신이 제각기 다른 검술을 본체가 쓰는것처럼 완벽하게 쓰게 할 수 있는건 3체가 최대랬는데
+
+그럼 민첩에 강화치 3개 붙으면 2배인 6체로 늘어남?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 뭐 그렇게 봐도 좋습니다. 수치적이라서 지루하고 현학적이지만...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 Ex와 빛마법 분신 개수에 대한 질문입니다. 민첩 강화치에 따른 분신 수 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_712997380" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_712997380</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>원소 조작은 좀더 육각형 적으로 마법을 강화해주는걸로 보면 되는거군용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 마법도 더 강해지는 것 맞고, 말하신 것도 더 나아지는 거랍니다. 그냥 모든 부분에 도움이 되는 강력한 특성이라고 보시면 될 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화이트 루츠의 원소 조작 능력이 마법에 미치는 영향에 대한 *censoredUsername*의 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714279655" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714279655</a></div>
+      <div class="meta-line">날짜: 2025년 06월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-2. 환골탈태로 산성피를 강화하는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 수도 있겠죠?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환골탈태를 이용한 산성피 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../동반자/facts.html">동반자</a>, <a href="../반정령/facts.html">반정령</a>, <a href="../원소조작/facts.html">원소조작</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722493373" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722493373</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 동반자를 통해 육체적 반정령이 되면 원소조작 능력이 더 강해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그렇겠죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동반자를 통한 육체적 반정령화와 원소조작 능력 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../부초능력/facts.html">부초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727862966" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727862966</a></div>
+      <div class="meta-line">날짜: 2025년 07월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력은 하나만 가능할텐데?
+
+무공 잘못말한거 아님?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 약간 말을 애매하게 했는데
+부가초능 2개 고르고 강화 하나 골라서
+융합 선택한거고
+큰 뿌리에서 파생된 가지 3개인 느낌이?라 그냥 3개로 생각해서 그렇게 쓴듯</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 개수에 대한 질문입니다. 부가초능과 강화 초능력의 융합에 대한 설명이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../신력/facts.html">신력</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../괴력/facts.html">괴력</a>, <a href="../극점_ 역발산기개세/facts.html">극점: 역발산기개세</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_733346250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_733346250</a></div>
+      <div class="meta-line">날짜: 2025년 07월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오러 어빌리티 [괴력]이나 [극점: 역발산기개세] 같이
+신력 극대화 상태에서 힘 스탯만 추가로 2~4배
+강화하는것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티와 힘 스탯 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744541212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744541212</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>으으으음... 정령술이라면, 정령화 급속도로 진행시키기?
+
+서술개변으로 정령화 진행시키면 몇백년 뛰어넘을 수 있음?
+
+정령화 진행되면 정령술 자체도 강해질것 같은데... 정령화 진행될 수록 정령술도 강해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>적어도 절반 이상? 그리고 강해집니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술개변을 이용해 정령화 진행 속도를 높이는 것과 그에 따른 정령술의 강화 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../강화 한계/facts.html">강화 한계</a>, <a href="../스펙 개조/facts.html">스펙 개조</a>, <a href="../작가 스펙/facts.html">작가 스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762379597" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762379597</a></div>
+      <div class="meta-line">날짜: 2025년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 막 힘 강화치 1개급, 수십배 빨라지고 정신력을 최소 절반은 인지속도를 두배  같은 것들에 한계치가 있나요? 힘EX면 힘 강화치 1개를 추가로 다는 건 힘들다던가. 같이 아님 아냐가 작가 스펙이 어떻든 동일 스펙을 내도록 스펙에 맞게 개조해 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 굳이 신경 쓸 필요는 없는 주제입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능력치 강화의 한계치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763938005" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763938005</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법을 오러 등 다른 이능과 섞어 쓰려면 성법 자체 강화는 어디까지 찍어 쓰는 게 좋을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 쓰는 게 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법과 다른 이능의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../메타트론/facts.html">메타트론</a>, <a href="../라미엘/facts.html">라미엘</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../성법/facts.html">성법</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764840187" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764840187</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 위처럼 메타트론이 라미엘에게 가르침을 받는다면
+
+신앙에 대한 이해도가 강함에 직결되는 성법이니, 메타트론이 이전보다 훨씬 강해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 가능할 수도 있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론이 라미엘에게 가르침을 받을 경우 신앙 이해도와 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../정령왕의 신궁/facts.html">정령왕의 신궁</a>, <a href="../약속의 증표/facts.html">약속의 증표</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../영구 강화/facts.html">영구 강화</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764917892" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764917892</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.정령왕의 신궁을 약속의 증표의 정령왕들에게 부탁해서 영구적으로 성능을 강화하는게 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 물론 가능하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕의 신궁 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../초능 집중/facts.html">초능 집중</a>, <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정신력통/facts.html">정신력통</a>, <a href="../부가초능/facts.html">부가초능</a>, <a href="../만류/facts.html">만류</a>, <a href="../능력 출력/facts.html">능력 출력</a>, <a href="../능력 할당/facts.html">능력 할당</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285431" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285431</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 부가 초능, 만류 선택지를 찍은 것과 초능 집중, 2차 각성 선택지를 찍은 것을 다음과 같이 이해했는데 맞을까요?
+부가초능, 만류: 정신력통이 1000일때 능력을 한 번에 10만큼 출력할 수 있다. 저 10을 네 가지 초능력으로 분배, 할당하여 사용할 수 있다.
+초능 집중, 2차 각성: 정신력통이 1000일때 능력을 한 번에 20만큼 출력할 수 있다. 저 20을 보다 섬세하게 사용할 수 있다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조금 다릅니다. 총량 같은 건 그냥 배제하고, 전자는 다채로운 여러 능력이 생기는 것, 후자는 한 가지 능력이 훨씬 강하고 위협적으로 변하는 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 부가 초능/만류와 초능 집중/2차 각성 선택지의 효과 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../필력/facts.html">필력</a>, <a href="../서술/facts.html">서술</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557599337" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557599337</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월기 만들 때 필력 합쳐도 되나요?
+예를 들어 서술과 아브라카다브라랑 이것저것 합쳐서 
+아브라카다브라 효과인데 말 대신 서술을 매개로 발동하고 이것저것 강화된 초월기를 만든다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 참신하네요.......하지만 작가로써의 힘은 약해서 큰 도움이.......
+서술 개변을 섞는다면 확실히 엄청나겠지만, 그게 아니라면 할 수 없는 일을 할 수 있게 하는 것까지는 힘들 거예요.
+
+다만 말하신 것처럼 필력을 섞어서 강화한다? 이건 아브라카다브라랑 합쳤을 때 가능성이 충분히 있죠. 연습은 좀 해야겠지만.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월기 제작에 필력을 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../지네수인/facts.html">지네수인</a>, <a href="../독/facts.html">독</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관 설정/facts.html">세계관 설정</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../작가 질문/facts.html">작가 질문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558430524" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558430524</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 지네수인의 독은 따로 강화시킬 수 있는 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이건 비하인드인데...........원래 마법에 독 계열을 넣을 예정이었습니다.
+그래서 지네 수인의 만독불침에 어느 독까지 막을 수 있는지가 서클 단위로 적혀 있죠.
+다만 마법이 너무 힘들어서 분량을 크게 압축했고, 그 과정에서 독 계열이 날아가버렸습니다.
+언젠가는 다시 추가할 수도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지네수인의 독 강화 가능성에 대한 질문입니다. 개발 과정에 대한 설명이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기증강/facts.html">자기증강</a>, <a href="../오러/facts.html">오러</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관 설정/facts.html">세계관 설정</a>, <a href="../초능력 조합/facts.html">초능력 조합</a>, <a href="../오러 증폭/facts.html">오러 증폭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563251935" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563251935</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자기증강 계열 초능력으로
+
+&#x27;증폭: 오러&#x27; 같은것도 가능할까요?
+
+오러의 각종 성질을 휠씬 증폭하는 초능력으로
+
+정신력을 소모해서 보통 자기증강 계열과 똑같은 증폭치를 오러의 신력 극대화등의 강화에 그대로 더해주고 오러블레이드등 오러로쓰는 각종 능력도 강화시켜 주지만
+
+단점으로 원래 자기증강 계열은 정신력만 있으면 육체를 강화시킬수 있는 초능력이지만 이 초능력은 
+오러가 매개체가 되서 오러가 떨어지면 정신력이 있어도 쓸모 없게된다
+
+정도의 초능력을 구상했는데 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 안 될 이유가 없습니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../포커싱/facts.html">포커싱</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564264293" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564264293</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 초능력의 포커싱이 말하는 한 분야는 어떤 것들 말하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그냥 고른 부분이 소폭 강화된다고 보시면 됩니다!
+효율, 위력, 특수한 사용법 등등.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 포커싱의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../마력/facts.html">마력</a>, <a href="../드래곤 브레스/facts.html">드래곤 브레스</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564279577" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564279577</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>드래곤 브레스를 강화할수 있는 방법으로는 어떤게 있나요? 어떤 이능이랑 연계해야지 써먹을수 있을지 감이 잘 잡히지 않습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가장 대표적인 것으로는 원소 조작이죠!
+
+좀 제한적이긴 하나 마력만 무식하게 높여도 브레스가 강해질 테고요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 브레스 능력 강화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../공간 장악/facts.html">공간 장악</a>, <a href="../초능/facts.html">초능</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566981765" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566981765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.공간 장악만을 사용했을 때 내부에서 초능이 얼마나 강화되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>소소합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간 장악 능력만 사용했을 때 초능력 강화 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../공모전/facts.html">공모전</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../추억/facts.html">추억</a>, <a href="../특별한 장소/facts.html">특별한 장소</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567192082" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567192082</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니까 제가 공모전에 냴 캐릭이 자신의 추억이 있는 특별한 장소에서 초능력이 강해진다 는 걸  넣고 싶은데 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 아하.........네! 됩니다. 인 CYOA라면 안 되지만, 공모전이니까 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공모전 작품에 특정 장소에서 초능력이 강화되는 설정을 넣을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../오버 드라이브 프로토콜/facts.html">오버 드라이브 프로토콜</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../수치 정의/facts.html">수치 정의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568006758" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568006758</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1.오버 드라이브 프로토콜은 초월 강화까지 한다면 사용 시 얼마나 강해지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 압도적으로요. 그거 수치 정의하면 재미가 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오버 드라이브 프로토콜의 강화 정도에 대한 질문입니다. 앞선 질문인 육체 개조의 강화 마력장과 연관되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../강화 한계/facts.html">강화 한계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568825899" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568825899</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 오 그러면 민첩 감각은 EX 이상 강화가 가능한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱 EX까지 강화가 됩니다. 그 이상은 안 되죠! EX+부터 막힌다는 뜻.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 EX 초과 불가에 대한 답변 이후, 민첩 감각의 EX 이상 강화 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../흡수/facts.html">흡수</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569042765" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569042765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흡수는 별다른 상위의 권능이 없는데 이 능력도 정령술이 강해짐에 따라 같이 강화되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로 같이 강해지긴 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 흡수 능력의 강화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../능력 효율/facts.html">능력 효율</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../단계 상승/facts.html">단계 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569771749" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569771749</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>체력 EX &#x27;육체를 강화하는 이능이 두배의 효율을 발휘해.&#x27;이거나 정신 EX에 강화치 8개 붙혀서 초능력의 위력을 2배로 높이는 경우 각각 몇 단계 상승이 되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>체력은 &#x27;효율&#x27;입니다. 위력이 아니라 효율이요. 그러니 이건 변화 없고 정신력이 그렇게 높으면....한 두 단계는 더 늘 수도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 능력치 상승 단계에 대한 질문이 이어지고 있으며, 특정 능력(체력 강화 이능, 정신력 강화)이 능력치 상승에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../버스트/facts.html">버스트</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570439345" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570439345</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.그럼 버스트는 초능력과 정신 스탯이 크게 강화된다는데 둘 다 종합적으로 쳐서 대충 어느 정도로 강화되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 절반 이상!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 버스트 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../대상 지정/facts.html">대상 지정</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../유일무이한 개인/facts.html">유일무이한 개인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571123507" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571123507</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력 중 대상 지정시 초능력이 강화되는게 있는데 유일무이한 개인을 대상으로 가능한가요?
+쌍둥이라던가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 될 것 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 초능력의 대상 지정 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

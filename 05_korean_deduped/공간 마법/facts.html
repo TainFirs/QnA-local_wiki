@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>공간 마법</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>공간 마법</h1>
+
+<div class="total">총 QnA 수: 26</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../무형검/facts.html">무형검</a>, <a href="../독존고검/facts.html">독존고검</a>, <a href="../참격/facts.html">참격</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../능력 비교/facts.html">능력 비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579311525" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579311525</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1, 패스파인더+무형검+독존고검+여러 깨달음 정도면 참격 1번으로 바람마법의 아공간과 같은 효과를 얻을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아공간은 공간 사이에 창고를 만드는 건데, 베는 거랑은 별 관계 없죠. 맨땅을 파는 걸로 대리석 궁전을 만들겠다는 느낌.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 참격 능력과 바람마법의 아공간 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../차원 추방/facts.html">차원 추방</a>, <a href="../아케인 에너지/facts.html">아케인 에너지</a>, <a href="../아케인 써지/facts.html">아케인 써지</a>, <a href="../차원/facts.html">차원</a>, <a href="../차원벽/facts.html">차원벽</a>, <a href="../영혼 충격/facts.html">영혼 충격</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579985720" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579985720</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.아케인 써지로 진동을 일으켰을 때, 차원벽의 약화와 영혼 충격으로 남극이를 제압하고 위의 과정을 시전할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 다시 말하지만 위의 콤보는 특이한 케이스이지, 뭐든 차원 추방 형식으로 해결하실 수 없습니다.
+애초에 차원은 운명쪽에 더 가까운 영역이에요. 막 건드리기에는 어림도 없을 겁니다! 아케인 에너지 써지는 공간 마법조차 아니고 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아케인 써지를 이용한 차원벽 약화 및 남극이 제압 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매스 텔레포트/facts.html">매스 텔레포트</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../초월급/facts.html">초월급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582001913" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582001913</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.남극이한테 매스 텔레포트 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 공간 마법이든 초능력이든 본인이 원한다면 무리 없이 적용되고, 아니라면 마력장에 대부분 막힙니다. 초월급이라도 상대가 동급이면 똑같죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극이에게 매스 텔레포트 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아케론/facts.html">아케론</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../공격기/facts.html">공격기</a>, <a href="../공간 마법/facts.html">공간 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602313055" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602313055</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 흑마법의 영향을 받지 않은 것을 아케론에 넣으면 사라진다는 것을 이용해서 공격기로 사용 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱히요? 애초에 그게 그런 식으로 쓸 수 있는 물건이었다면 이미 다른 방식으로 개조해서 공간 마법이 되어 있었을 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아케론의 특성을 이용한 공격기 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../이그니스 윙/facts.html">이그니스 윙</a>, <a href="../플라이/facts.html">플라이</a>, <a href="../마법/facts.html">마법</a>, <a href="../이동기/facts.html">이동기</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../불 마법/facts.html">불 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622947945" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622947945</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 바람 마법에는 플라이나 공간 마법이 있고 불 마법에는 이그니스 윙이 있는데 다른 마법에는 이동기가 없는 것 같아요 따로 이동방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그야.....없는 게 정상이기 때문이다. 애초에 마법의 특성상 기동력을 챙기고 싶다면 바람 마법을 필수로 익혀야 하는 것........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 종류별 이동 수단에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../계통 마법/facts.html">계통 마법</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../번개 마법/facts.html">번개 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../마법 계열/facts.html">마법 계열</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../마법 연관성/facts.html">마법 연관성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_628069046" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_628069046</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>계통 마법을 익히면 그 마법의 재능과 계통 전체의 재능 자체를 같이 얻는다 했었는데
+
+바람 마법을 고르면 그 하위인 바람, 번개, 공간마법 전체의 재능을 얻는건가요, 아니면 바람 마법 안에서도 번개마법/바람마법/공간마법의 세 계통 따로따로인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어느 한쪽에 대한 재능이 크다면, 다른 쪽에서 간접적인 영향을 끼칠 수 있습니다. 이 계열들은 굉장히 밀접하거든요.
+
+아, 그리고 바람 마법이랑 번개 마법은 같은 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 계통 마법과 하위 계통 마법의 재능 획득 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../저항불가/facts.html">저항불가</a>, <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../신비거부/facts.html">신비거부</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능방해/facts.html">이능방해</a>, <a href="../마법 저항/facts.html">마법 저항</a>, <a href="../마법 발동 차단/facts.html">마법 발동 차단</a>, <a href="../출력 싸움/facts.html">출력 싸움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635979168" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635979168</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신비거부 특성을 가진 캐릭터가 신비거부 영역전개를 하는게 아니고서야, 어떻게 발동을 차단할수 있나요?
+
+맞으면 잘린다는건 저항불가로 보이는데...
+
+
+그리고 성법의 이능방해의 경우, 씻어내는 형식이라 했는데
+
+공간계로 성법의 흐름 자체를 휘어 부딪칠수 없게 전개하는것이 가능해보이는데, 이런건 어찌되는지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 몸에 닿는 순간 마법이 흩어질 겁니다. 어찌저찌 이러고도 마법의 여파가 남는다면 이건 어쩔 수 없는 거고........
+이것만 해도 충분한 특혜인 것이, 원래 공간 마법이 날아오면 피하거나, 상쇄해야 합니다. 몸으로 떼울 수 있는 선택지가 생겼달까.
+
+2. 그건 이렇게 볼 수 있습니다. 염산이 쏟아지고 있는데, 이걸 손으로 쳐내서 몸에 안 닿게 하겠다는 거........
+손이 녹고, 그 다음에 몸에 닿는 것이죠. 물론 예시가 좀 살벌하긴 한데, 쉽게 말해서 출력 싸움이 되는 것.
+
+애초에 공간을 휘는 순간 마법이 해당 위치에 존재하는 것이라 보면 되겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비거부와 성법에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../빛/facts.html">빛</a>, <a href="../성법/facts.html">성법</a>, <a href="../공간절단/facts.html">공간절단</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../이능 무효화/facts.html">이능 무효화</a>, <a href="../공간 마법/facts.html">공간 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635979168" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635979168</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공간절단으로 믹서기처럼 빽빡하게 들이밀면 갈릴테니까...
+성법 발사하는데 뒤에다가 갖다 꽂는것도 가능할테니까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>하지만 애초에 성법의 이능 무효화 자체의 매개가 &#x27;빛&#x27;인데 그 방향으로 가면 공간 마법이 더 불리하지 않을까..........대처법이 있다는 건 이런 상황도 막을 수 있다는 뜻이 된다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간절단과 성법의 조합에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../공격/facts.html">공격</a>, <a href="../디멘숀 컨트롤/facts.html">디멘숀 컨트롤</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../유효한 공격/facts.html">유효한 공격</a>, <a href="../유효한 방어/facts.html">유효한 방어</a>, <a href="../마력 간섭/facts.html">마력 간섭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635979168" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635979168</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공격측은 디멘숀 컨트롤이면 참격을 발사하는 형식이 아니라, 뒤통수가 있는 공간에 찢어지는 현상 자체를 일으키는식으로 나오면
+
+유효한 방어가 되는가... 싶은것...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 선으로 긋고 들어가는 게 아니라, 그냥 상대가 있는 공간에 점으로 간섭하는 건 훨~씬 더 어려운 겁니다! 애초에 마력장에 직통으로 막히는 걸.....이런 거 막으라고 있는 용도인데..........
+
+그건 반대로 봐야 하죠. 유효한 공격이 가능하긴 한가?를 봐야 함.........
+애초에 그게 되면 공간 마법 개사기고................
+누구든 다 그걸로 이길 수 있잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디멘숀 컨트롤과 공간 마법의 상호작용에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../매개체 마법/facts.html">매개체 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../베리어 마법/facts.html">베리어 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657988398" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657988398</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 배리어 계 마법이랑 공간 마법을 피를 매개체로 펼치는 마법을 만들라면 몇서클일까요? 아님 이정도는 이미 이데아에 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 매개체로 시전하는 것과 공간 마법/베리어 마법을 시전하는 것은 다릅니다. 단순히 매개체로 시전하는 것 정도는 7서클 수준일듯하네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법/facts.html">마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../계약 마법/facts.html">계약 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../마법 난이도/facts.html">마법 난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659964185" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659964185</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 인보케이션 계파 마법 창조로 자신이 계약의 주체로써 다른 세계에 간섭하는 마법을 만들 수 있을까요? 아님 이건 공간 마법의 영역?
+1-1. 그리고 가능하다면 어느 정도의 난이도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 다 합쳐야 합니다. 메테오폴처럼 말이죠. 이런 마법을 만들 실력이 된다면, 가능하죠.
+1-1. 충분히 메테오폴보다 어려울 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 계파 마법과 다른 세계 간섭 마법의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../제한/facts.html">제한</a>, <a href="../케스팅/facts.html">케스팅</a>, <a href="../격리/facts.html">격리</a>, <a href="../영구 격리/facts.html">영구 격리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_804597885" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_804597885</a></div>
+      <div class="meta-line">날짜: 2025년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-2.
+이름: 공간 격리
+서클: 9서클.
+계열: 공간 마법.
+-제한
+: 30초 고정 케스팅
+: 당연히 푸는게 불가능은 아님
+: 시전자도 간섭 불가
+: 미리 장소를 지정한 후 시전해야함(중간에 바꾸기 불가)
+: 다른 마법과 동시 케스팅이 불가할 정도의 난이도
+효과: 공간을 지정하고 영구적으로 상호간섭 불가하게 격리한다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10-2. 가능함 ㅎㅎ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간 격리라는 9서클 공간 마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../점멸/facts.html">점멸</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806803718" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806803718</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 디멘션 컨트롤로 점멸 제외 다른 공간 마법들이 할 수 있는걸 다 할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>결과적으론 블링크 비슷한 것도 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 디멘션 컨트롤의 능력 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아공간/facts.html">아공간</a>, <a href="../부여/facts.html">부여</a>, <a href="../카드게임/facts.html">카드게임</a>, <a href="../듀얼/facts.html">듀얼</a>, <a href="../이능/facts.html">이능</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../상용화/facts.html">상용화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_824557902" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_824557902</a></div>
+      <div class="meta-line">날짜: 2025년 12월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 비현현 세계에 듀얼이 가능한 카드게임을 만든다고 할 때 이런 이능 조합이면 괜찮을까요? 일단 카드는 스크롤(만 넣으면 찢어야 발동되니 마법 창조로 변형시키고)+빛 마법/인보케이션으로 어떻게 될 것 같고... 듀얼을 위한 공간 분리는 듀얼을 하는 아공간?을 만드는 초능력에 다른사람들이 사용할 수 있어야 하니 부가 초능으로 부여의 능력을 보조로 다는 식의.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아공간은 안 되고, 공간 마법을 응용해서 뭔가 뭔가를 만들어야 하지 않으려나.........근데 이걸 상용화시킬 생각이라면 조금 더.......효율적인 방법이 필요할 겁니다. 나 한 몸 게임하는 거야 어렵지 않죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 세계의 카드 게임 이능 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../킹반인/facts.html">킹반인</a>, <a href="../자까아/facts.html">자까아</a>, <a href="../힘순찐/facts.html">힘순찐</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../백탑주/facts.html">백탑주</a>, <a href="../무력행사/facts.html">무력행사</a>, <a href="../좌우롤링/facts.html">좌우롤링</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../진상/facts.html">진상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825280252" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825280252</a></div>
+      <div class="meta-line">날짜: 2025년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 자까아가 킹반인 힘순찐 빌드라서 비초월따리 백탑주는 자까아의 스펙을 모르고있는 상태에서 
+자까아가 무력행사 없이 그냥 누워서 좌우롤링만 하면 백탑주는 어떻게 반응하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 누군지 모르면 그냥 진상 1. 공간 마법으로 길거리로 보내주는 서비스</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까아의 스펙을 모르는 백탑주가 자까아의 행동에 어떻게 반응할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../물리/facts.html">물리</a>, <a href="../시간 마법/facts.html">시간 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../열 에너지/facts.html">열 에너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692040280" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692040280</a></div>
+      <div class="meta-line">날짜: 2025년 04월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 빛 마법에서 다루는 빛은 시공간이 마법에서는 시간 마법/공간 마법으로 구분되어 있듯이 열 에너지로 전환되지 않는 순수한 마법적인 빛인지...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐야 물리적인 부분으로 깊게 들어가면 오류 나는데......
+적당히 유연하게 열린 걸로 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법의 빛의 성질에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../마수/facts.html">마수</a>, <a href="../이능/facts.html">이능</a>, <a href="../소환/facts.html">소환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709106278" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709106278</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 인보케이션만 파고든 흑마법사는 공간 마법 안 익혔으면 마수들 계속 데리고 다녀야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다른 방법이 있으면 될 텐데, 그게 꼭 공간 마법일 필요는 없긴 합니다. 다른 수단을 찾아야 한다는 뜻이지만.........찾으면 많을 텐데, 진짜로 다른 모든 이능을 싹 다 안 익히고, 인보케이션만 익히면 애매하긴 하죠.........그러니까 어느 정도 소환이 가능하다고 보셔도 되겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션으로 소환된 마수를 계속 데리고 다녀야 하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../디멘션 컨트롤/facts.html">디멘션 컨트롤</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../주술회전/facts.html">주술회전</a>, <a href="../메구미/facts.html">메구미</a>, <a href="../소환/facts.html">소환</a>, <a href="../역소환/facts.html">역소환</a>, <a href="../마수/facts.html">마수</a>, <a href="../마허라/facts.html">마허라</a>, <a href="../축지법/facts.html">축지법</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709106278" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709106278</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 공간 마법 디멘션 컨트롤이랑 아공간을 조합해서 인보케이션 익힌 흑마법사는 주술회전 메구미마냥 소환이나 역소환을 자유롭게 하면서 공격할 수 있나요? 예를 들어서 마허라를 축지법 시키 듯 이동시키거나 상대 주변을 둘러싸듯 소환해서 공격시키거나 상대가 이동할 위치를 예측해 소환해서 요격하거나 하는 식으로 물론 마수랑 손발이 맞는 다는 가정하에서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 뭔지 몰루긴 하는데, 아마 될 겁니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션과 공간 마법 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../원소조작/facts.html">원소조작</a>, <a href="../바람/facts.html">바람</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../번개 마법/facts.html">번개 마법</a>, <a href="../마법 상성/facts.html">마법 상성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714345514" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714345514</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>원소조작 바람이면 바람마법 전체를 막을 수 있음?
+
+아니면 공간마법, 번개마법은 못막음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>걔네는 일단 다르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원소조작의 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../신재/facts.html">신재</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../증오/facts.html">증오</a>, <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../방어 마법/facts.html">방어 마법</a>, <a href="../일반 마법/facts.html">일반 마법</a>, <a href="../마사능/facts.html">마사능</a>, <a href="../원소 마법/facts.html">원소 마법</a>, <a href="../학문/facts.html">학문</a>, <a href="../마법 실력/facts.html">마법 실력</a>, <a href="../능력 비교/facts.html">능력 비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725887668" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725887668</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 증오를 상대로 공간 마법, 방어 마법, 일반 마법, 마사능 전부 찍고 원소 한 계열 풀로 찍은 민첩EX+(9) 마력EX+(10) 지능EX 학문 신재 화이트 루츠면 전투는 몰라도 일단 마법 실력으론 이길까요? 간단히는 아니여도 증오 자존심이 가루가 될 정도로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음........아냐아냐. 비비거나, 그 정도론 못 이길듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 캐릭터의 마법 능력으로 증오를 이길 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../초월/facts.html">초월</a>, <a href="../심력/facts.html">심력</a>, <a href="../공간 장악/facts.html">공간 장악</a>, <a href="../침식성 정신/facts.html">침식성 정신</a>, <a href="../대결/facts.html">대결</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../바위 마법/facts.html">바위 마법</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../신체적 장점/facts.html">신체적 장점</a>, <a href="../페이즈/facts.html">페이즈</a>, <a href="../단점/facts.html">단점</a>, <a href="../마법/facts.html">마법</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_739930538" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_739930538</a></div>
+      <div class="meta-line">날짜: 2025년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 씨 써펜트는 정령술은 물론 바람/바위 마법에도 할인이 없고 초능력은 현재 할인이 있는 종족이 없으니 단점 떡칠을 하지 않는 이상 현실적으로는 2초월이 한계일듯 하고...
+성법의 성역+초능력의 심력, 공간 장악, 대상 지정, 침식성 정신, 당신의 의미 등 조건부로 공간에 간섭할 수 있을법한 것들을 섞어넣거나 초능력 대신 바람 마법의 공간 마법+바위 마법의 결계 마법을 얹어서? 정령술은 생각해보니 공간에 간섭할 수 있는게 없어서 정령화 말고는 내세울게 없구나...
+2초월만으로는 어렵다면 어쩔 수 없이 단점을 떡칠하고 3초월을 버무려야겠지만..?
+
+일단 성역이 공간을 불러온다는 점을 고려하면 공간 마법이나 공간계 초능력을 버무리는게 가장 현실적인 대안일듯 한데...
+초능력 속성 지정에서 공간도 지정이 가능한가..? 공간+물로 하면 이론적으로는 큰 문제 없이 가능할 것 같다는 느낌이 든다!
+신체적 장점의 페이즈나 대결 같은게 도움이 될지 잘 몰루겠군아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230308sac/69b27a93e25edf7d73378c4948ec0f160642d2ee26ae2d1e0f3139bd4bfe6d78.png?expires=1777597200&amp;key=2FA1ZLvRAwImFWtfAHQTbA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 씨 써펜트 종족의 능력 조합과 초월 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../보안 시스템/facts.html">보안 시스템</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../리버스 펜타그램/facts.html">리버스 펜타그램</a>, <a href="../위험 구역/facts.html">위험 구역</a>, <a href="../금역/facts.html">금역</a>, <a href="../오지/facts.html">오지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563405112" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563405112</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 네크로폴리스 내에 인증받지 못한 침입자들이 특정 보안아이템(낙인이라던지,,,) 등이 없다면 이동중에 공간마법으로 네크로폴리스 외부의 위험구역(금역같은 곳이나, 오지같은..)으로 날려버리는 등의 보안시스템이 존재할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 공간 이동진은 없고, 그냥 리버스 펜타그램 같은 게 터져서 몸이 녹아내리게 될 겁니다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 보안 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../매스 텔레포트/facts.html">매스 텔레포트</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../지반 이동/facts.html">지반 이동</a>, <a href="../전이/facts.html">전이</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../순간이동/facts.html">순간이동</a>, <a href="../결계/facts.html">결계</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../빛 마법/facts.html">빛 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563405112" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563405112</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 네크로폴리스는 주기적으로 지반이 이동한다고하는데, 판구조론의 대륙이동마냥 움직이는걸까요, 아니면 하울의 움직이는성마냥 도시가 걸어다니는걸까요, 아님 천공섬마냥 떠다니는 구조일까요? 아니면 좌표만 바뀌고, 극에 다다른 공간마법과 빛마법의 활용한 결계로 그 위치에 흑마탑이 있는것을 일정 이하의 감각 or 탐지능력으로는 인지불가+원래 위치에 있어야 할 것으로 보이게하고선, 마법을 디스펠하거나 정지시키지 않고 결계를 출입시, 원래 그 좌표에 있어야할 도시로 출입되는 시스템일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그냥 주기적으로 안전한 빈공간에 도시가 &#x27;전이&#x27;됩니다. 바람 마법의 &#x27;매스 텔레포트&#x27;의 응용기죠! 그냥 대규모 순간이동인 것....!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 지반 이동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../전투 스타일/facts.html">전투 스타일</a>, <a href="../마법/facts.html">마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../잠재력P/facts.html">잠재력P</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565521796" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565521796</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공간과 바람을 이용해서 마법의 궤도와 포착점을 파악하지 못하게 하는 트릭키한 전투스타일로 생각중입니다.
+
+그리고 정신 ex는 단점을 워낙 많이 찍어놔서;;</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......뭐 고점 자체는 높을 것 같습니다만, 결국 판단은 본인의 몫이 아닌가 싶습니다....어떤 형상을 그리고 계신지 제가 알 수는 없으니깐요. 다만 잠재력p를 이용하시면 대략 평균을 낼 수 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변에 이어, 구체적인 전투 스타일을 설명하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../원견의 마법/facts.html">원견의 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../원격 관측/facts.html">원격 관측</a>, <a href="../범위/facts.html">범위</a>, <a href="../수 킬로미터/facts.html">수 킬로미터</a>, <a href="../수십 킬로미터/facts.html">수십 킬로미터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567391212" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567391212</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>바람마법에서 마법창조로 허공에 네모난 창을 열어서
+멀리있는 공간을 관측할수 있는 원견의 마법을 만들려고 합니다 범위는 수~수십 킬로미터고 그 안에서 창의 시점을 움직일수 있는 원격 카메라 같은 형식인데
+몇서클 정도 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>공간 마법이네요. 7과 8사이일 겁니다.......근데 사용에 감각이 크게 드는</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원견의 마법의 서클에 대한 질문입니다. 수~수십 킬로미터 범위와 원격 카메라 같은 시점 이동 기능을 언급했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../신비 거부/facts.html">신비 거부</a>, <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../멜팅 다운/facts.html">멜팅 다운</a>, <a href="../원소 마법/facts.html">원소 마법</a>, <a href="../불 마법/facts.html">불 마법</a>, <a href="../수계 마법/facts.html">수계 마법</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../신비 처형/facts.html">신비 처형</a>, <a href="../인공 초월/facts.html">인공 초월</a>, <a href="../마법 저항/facts.html">마법 저항</a>, <a href="../질량탄/facts.html">질량탄</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569521295" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569521295</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 신비 거부에 신비 처형 단 인공 초월 오토마톤 상대로 성법 사용자나 바위 마법사를 제외한 원소 마법사는 뭘 할 수 있을까...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 걔랑 애초에 싸우면 안 되죠............
+
+흠....그치만 단순 원소라면 불리할 뿐 가능성은 있다고 봅니다.
+신비 거부와 처형은 이능을 부수는 거지, 그 여파는 못 건드리니깐요.
+
+불 마법을 시전한다고 해도 그 열기는 어쩔 수 없을 테고, 잔열도 그럴 겁니다. 멜팅 다운 같은 것이 대표적이죠.
+파이어볼이 날아오면 이걸 부술 수는 있는데, 마법의 절반은 현상이니 뜨거운 건 여전히 남고요.
+
+특히 수계 마법은 가능할지도요? 그냥 물을 무지막지하게 불러서 가져다 박으면 질량탄이니 무시 못 할 수도 있고.......
+
+하지만 저라면 공간 마법을 주로 사용해서 도망가거나 변수를 노릴 것 같습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 초월 오토마톤과의 전투 상황에서 원소 마법사의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">치명상  ·  치명적  ·  치명적 피해</div>
+<div class="total">총 QnA 수: 24</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../정신/facts.html">정신</a>, <a href="../힘/facts.html">힘</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../육체/facts.html">육체</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../데미지/facts.html">데미지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578413193" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578413193</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>타나토포비아는 자기 증강 계열 초능력 초월자라면 정신, 육체가 둘 다 강할텐데 별 데미지를 못 주나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;정신이나 육체, 둘 중 하나가 극도로 강건하다면
+즉사 대신에 치명상 정도로 약해질 수 있어.&#x27;
+여전히 치명상은 치명상이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 타나토포비아의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../치유의 광휘/facts.html">치유의 광휘</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586289168" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586289168</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>치유의 광휘는 치명상은 순식간에 치료하고 신체적인 단점 같은 건 오래 공들여서 치료하는데
+잘린 팔이나 눈을 자라나게 하는 건 중상이나 치명상 치료 취급인가요, 아니면 신체적 단점 치료 비슷한 취급인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 완전 소실이니까 치명상이죠! 사실 치유력상 단점의 상처도 순식간에 치료할 수 있어야 합니다! 근데 &#x27;단점&#x27;이라서 치료가 안 되는 거죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 치유의 광휘의 치료 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../자체 회복/facts.html">자체 회복</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../오러/facts.html">오러</a>, <a href="../전력/facts.html">전력</a>, <a href="../빡겜/facts.html">빡겜</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602938030" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602938030</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페일라이더의 자체 회복 능력은 연비가 좋지 않은데, &#x27;오러를 많이 사용해서 전력으로 빡겜해야하는 상황&#x27;에서 치명상 치료가 몇번까지 가능할까요? 강화치 없는 마력 ex기준</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>내구에 따라 다르긴 한데, 두자릿수는 아닐듯.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페일라이더의 회복 능력과 관련된 질문입니다. &#x27;오러를 많이 사용해서 전력으로 빡겜해야하는 상황&#x27;이라는 조건과 &#x27;강화치 없는 마력 ex기준&#x27;이라는 조건이 제시되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../각성/facts.html">각성</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../쵸붕/facts.html">쵸붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616205599" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616205599</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>죽기 일보직전에 터지는 각성인만큼, 치명상(회복가능하나, 전투에 장애가 생기며, 몇수~다음수에 확정적으로 죽음)에는 터지지 않는다고 보는게 옳을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맨 마지막의 것 때문에 터진다고 봐도 될 것 같네요.......일반인 기준 치명상-&gt; 사지 절단, 척수 골절 등등엔 상황에 따라 적용되고요.
+
+쉽게 말해서, 쵸붕이 기준에 맞춰서 알맞게 터지니까 굳이 걱정 안 하셔도 될 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다. 치명상에 대한 각성 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../불사/facts.html">불사</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../체력/facts.html">체력</a>, <a href="../라이프 스톡/facts.html">라이프 스톡</a>, <a href="../공생고리/facts.html">공생고리</a>, <a href="../잡초의 뿌리/facts.html">잡초의 뿌리</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../치명상/facts.html">치명상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621223172" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621223172</a></div>
+      <div class="meta-line">날짜: 2024년 12월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체적 단점 - 폭주는 정령술 - 불사, 잡초의 뿌리, 라이프 스톡, 공생고리 등등 다 찍었을 땐 모든 재생수단 다 동원해도 안 될 때 터질까요? 그 정도는 아니어도 머리 심장 한 두 번 날아가는 정도로는 괜찮겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>진짜 죽기 전에 터집니다. 기준은 현재 쵸붕이니까, 일반적으로 치명상 입으면 발동-같은 건 아니라는 점.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../습관/facts.html">습관</a>, <a href="../공격/facts.html">공격</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../강공격/facts.html">강공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625220754" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625220754</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 습관으로, 죽이고 싶다고까진 생각 안하는 상대는 치명상을 입힐만한 부위는 피해서 공격하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>별로 무조건 첫수에 강공격을 날린다 -&gt; 수준의 습관은 아니군요 그건.
+애초에 습관은 정하는 거라고 생각하지 않는 게 맞기도 하고.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 습관 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../이능/facts.html">이능</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../심장/facts.html">심장</a>, <a href="../뇌/facts.html">뇌</a>, <a href="../부위 파괴/facts.html">부위 파괴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650658839" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650658839</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 아 내가 말을 좀 애매하게 했네. 데미지/고통 증가 말고, 파괴시 영향 물어본거였음.. 뇌나 심장같은 부위가 된다고 했는데, 저 이능들은 그런 부위 파괴되도 괜찮으니까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 아. 그 경우는 설명으로 이해하시면 됩니다. 인간이 심장이나 뇌를 파괴당한 것과 같은 피해를 입게 된다.....그러니까 재생력이 있든 없든 얄짤 없이 치명상이라는 뜻이죠. 일시적으로 재생이 멈추거나, 재생이 크게 둔화되거나, 정말 힘이 다 빠진 상태라면 저걸로 죽을 수도 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 6번 질문에 대한 추가 설명 요청입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../사고/facts.html">사고</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../작가/facts.html">작가</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../플마단/facts.html">플마단</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664240695" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664240695</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 해당 상황에서 만약 아벨이 교통사고급의 사?소한 사고로 치명상을 입으면 내구 EX플마단인 작가한테도 그게 치명상으로 작용하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 그건 반 정도는 그럴 겁니다. 원래 쵸붕이는 흠집도 안 날 피해도, 상당한 중상으로 들어올 수 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 생명의 계약 상황에서 아벨에게 가해지는 피해의 정도에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../증오/facts.html">증오</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../급소/facts.html">급소</a>, <a href="../직격/facts.html">직격</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666471903" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666471903</a></div>
+      <div class="meta-line">날짜: 2025년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>남극이는 메테오폴 두방 급소직격이면 치명상일 거랬는데
+
+그럼 증오가 50년치 정도 마력을 마력 Ex 효과로 전부 소모해서 쓴 메테오폴을 급소에 직격시키면 어느정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230606sac/079d0654c5921427220d971fca17d25b180abce57b0d69a4ad5f16541f877b2f.png?expires=1777597200&amp;key=L84FxHZwQPgHTHHzgvWbYA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극이의 체력과 증오의 마력량을 전제로 한 질문입니다. 마력 Ex 효과와 50년치 마력 소모가 급소 직격 시 어떤 결과를 초래하는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../그레이트 힐/facts.html">그레이트 힐</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../신체 손상/facts.html">신체 손상</a>, <a href="../생명 유지 기능/facts.html">생명 유지 기능</a>, <a href="../비가역적 손상/facts.html">비가역적 손상</a>, <a href="../사지절단/facts.html">사지절단</a>, <a href="../심장/facts.html">심장</a>, <a href="../재생 능력/facts.html">재생 능력</a>, <a href="../치료/facts.html">치료</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782546446" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782546446</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 치명상 &lt;&lt; 피해자의 죽음에 바로 연결되는, 매우 심각하고 극심한 부상 이 사전적 정의이고, 치명상의 기준으로
+*신체 손상: 침투성 외상(관통상, 열상 등)이나 심각한 손상이 주요 기준이 됩니다.
+*생명 유지 기능의 위협: 생존에 필수적인 장기(심장, 뇌 등)나 시스템에 심각한 손상을 주어 생명을 위협하는 경우를 포함합니다.
+*비가역적 손상: 회복이 불가능할 정도로 심각한 피해를 입는 경우를 말합니다
+
+라는데... &#x27;중상보다 더 심한 치명상도 치료할 수 있다&#x27; 라고 명시된 그레이트 힐은
+사지절단이나, 심장이 날아간 정도는 그레이트 힐로 치유 가능하다고 이해해도 좋을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아예 날라간 경우는 어렵죠. 뭐 지혈이나, 더 이상 피해가 누적되지 않을 정도론 처치될 순 있으나 재생 능력이랑은 궤가 다릅니다. 팔이 넝마가 됐다거나, 배에 구멍이 뚫렸다거나 그런 건 될 텐데 한 부위 자체가 날아가면 어려울 수 있읍니다. 그게 팔다리 같은 단말부라면 더더욱.....심장은 비슷하겠네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그레이트 힐의 치유 가능 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힐/facts.html">힐</a>, <a href="../그레이트 힐/facts.html">그레이트 힐</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../응급처치/facts.html">응급처치</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../5서클/facts.html">5서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847249841" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847249841</a></div>
+      <div class="meta-line">날짜: 2026년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>힐이 응급처치고 그레이트 힐은 중상을 넘는 치명상도 회복가능인지라.
+
+5서클이니 그냥 입만 털어도 소모없이 치명상도 그냥 회복된다는 계산 나오긴 함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상세 서술 보면 그레이트힐도 어디까지나 응급처치의 연장같음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그레이트힐의 치료 효과에 대한 논쟁입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../그레이트 힐/facts.html">그레이트 힐</a>, <a href="../힐/facts.html">힐</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../부상/facts.html">부상</a>, <a href="../응급처치/facts.html">응급처치</a>, <a href="../상처/facts.html">상처</a>, <a href="../화상/facts.html">화상</a>, <a href="../동상/facts.html">동상</a>, <a href="../치료/facts.html">치료</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847249841" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847249841</a></div>
+      <div class="meta-line">날짜: 2026년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&#x27;그레이트 힐&#x27;은 힐의 고위 마법이야.
+이제 중상보다 더 심한 치명상도 치료할 수 있어.
+효과는 비슷해.
+시전 시, 대상의 상처를 소독하고 지혈해.
+이제 상처의 종류에 따라서 추가 처치가 나갈 거야.
+화상이라면 식히고 동상이라면 데우지.
+
+치명상: 1. 목숨이 위험할 정도의 큰 상처.
+2. 다시 회복하기 어려울 정도의 큰 타격. https://arca.live/b/cyoa/149001630/784657106#c_784657106 이 질문을 보면 소실수준 부상이 아니라면 커버되나봄</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>부상 정도가 치명적인 것도 커버 가능하단 거지, 본질적으로는 응급처치의 연장이라고 봐야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그레이트힐의 상세 설명에 대한 후속 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../그레이트 힐/facts.html">그레이트 힐</a>, <a href="../아브라카다브라/facts.html">아브라카다브라</a>, <a href="../회복/facts.html">회복</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../마법/facts.html">마법</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_852333386" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_852333386</a></div>
+      <div class="meta-line">날짜: 2026년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>치명상조차도 회복하는 그레이트 힐… 
+
+아브라카다브라로 난사할수 있다는 장점까지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241106sac/3c48fe1b9dee78c272ff21597f26387f9b08560d8b17e6e87491d8d27c433407.mp4?expires=1777597200&amp;key=8CSPkpG2As9ppdlwB87NyA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그레이트 힐의 강력함에 대한 감탄에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../생명의 계약/facts.html">생명의 계약</a>, <a href="../마력/facts.html">마력</a>, <a href="../부활/facts.html">부활</a>, <a href="../데미지/facts.html">데미지</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../재정비/facts.html">재정비</a>, <a href="../계약자/facts.html">계약자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557710445" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557710445</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생명의 계약은 죽어야 발동하는거죠? 그렇다면 치명상 입은 동안, 재정비가 가능할까요? 그리고, 생명의 계약은 마력도 회복이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생명의 계약은 목숨을 소모하여 부활하는 것이 아니라, 받은 피해를 억지로 떠넘기는 것에 가깝습니다.
+
+뭐든지 맞아서 몸이 반토막난다 -&gt; 계약자에게 떠넘기고 순식간에 데미지가 사라져서 몸이 붙음
+에 가까워요. 치명상을 입은 동안에 재정비는 효율이 안 좋지만 될 테고, 마력과는 관계가 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생명의 계약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../생명의 계약/facts.html">생명의 계약</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../재정비/facts.html">재정비</a>, <a href="../오체분시/facts.html">오체분시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557710445" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557710445</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오체분시로 살려둔 상태서 재정비하는게 효율이 구리다면, 죽음자체가 트리거가 아니라, 죽을정도의 치명상이 트리거인 모양이군요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생명의 계약은 목숨을 소모하여 부활하는 것이 아니라, 받은 피해를 억지로 떠넘기는 것에 가깝습니다.
+
+뭐든지 맞아서 몸이 반토막난다 -&gt; 계약자에게 떠넘기고 순식간에 데미지가 사라져서 몸이 붙음
+에 가까워요. 치명상을 입은 동안에 재정비는 효율이 안 좋지만 될 테고, 마력과는 관계가 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생명의 계약 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../영혼합일/facts.html">영혼합일</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../피해경감/facts.html">피해경감</a>, <a href="../정신적 피해/facts.html">정신적 피해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_558000859" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_558000859</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.영혼합일 상태에서 타나토포비아에 피격 당하면 치명상인가요 아니면 피해경감인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 이미 설명에 적혀있답니다!
+&#x27;몸에서 강제로 영혼을 분리하는 구조이기 때문에
+관련 능력으로 영혼을 다시 몸에 붙일 수 있다면,
+죽지 않고 되살아날 거야.
+
+하지만 이 경우에는 되살아난다고 해도
+정신적으로 큰 피해를 입고 휘청거리게 돼.&#x27; 라고 되어 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼합일 상태에서 타나토포비아에 피격당했을 때의 피해 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../영차원 이동/facts.html">영차원 이동</a>, <a href="../생명전이/facts.html">생명전이</a>, <a href="../밝은 희생/facts.html">밝은 희생</a>, <a href="../영혼합일/facts.html">영혼합일</a>, <a href="../마력/facts.html">마력</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../부활 성법/facts.html">부활 성법</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../육체 소멸/facts.html">육체 소멸</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../의식 상실/facts.html">의식 상실</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564190399" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564190399</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제일 앞쪽 댓글에서 이어지는 질문인데, 그림자 비술 - 영차원 이동, 생명전이, 밝은 희생을 모두 보유하고 있을 때에 육체만 죽고 생명전이를 이용해 그림자에 옮겨와 있는 상태입니다. 
+1. 다른 위치의 그림자로 영차원 이동이 가능한가요? 마력 혹은 그림자에 대한 통제력이 매우 일시적으로는 남아 있을까요? 
+2. 육체가 완전히 소멸했어도 밝은 희생으로 부활할 수 있나요? 
+3. 육체가 남아있으나 치명상이며 육체의 의식이 사라졌을 때 밝은 희생으로 육체의 상처만 치유한 뒤 부활 성법으로 부활할 수 있나요? 
+이 때 영혼합일 장점이 필요한 경우가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠............네. 될 겁니다.
+
+2. 네!
+
+3. 네! 됩니다!
+
+4. 솔직히 다 줄타기니깐 안전하게 하려면 있는 게 낫겠죠.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술 - 영차원 이동, 생명전이, 밝은 희생을 모두 보유한 상태에서 그림자 이동, 부활 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../초월 강화/facts.html">초월 강화</a>, <a href="../방열/facts.html">방열</a>, <a href="../치명상/facts.html">치명상</a>, <a href="../용암/facts.html">용암</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570507617" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570507617</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 육체개조의 오버히트 초월 강화를 주축으로 한 빌드를 짜는 중인데 내 몸을 가열한다는 방식에서 한계가 있어 보여서요 방열은 어느 정도일까요? 초월자 이상 라인에서도 닿으면 치명상 수준이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 초월 강화한다면 웬만한 용암은 씹어먹을 정도로 뜨거워질 수도 있을 겁니다. 다른 위력 강화 능력과 복합한다면 유효타에는 문제가 없을 수 있습니다. 다만 상대에 따라 좀 달라짐......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체개조 빌드 관련 질문으로, 오버히트 초월 강화의 방열 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../네크로 라이프/facts.html">네크로 라이프</a>, <a href="../증오/facts.html">증오</a>, <a href="../드래곤하트/facts.html">드래곤하트</a>, <a href="../재생/facts.html">재생</a>, <a href="../개조장기/facts.html">개조장기</a>, <a href="../혼 단위/facts.html">혼 단위</a>, <a href="../몸/facts.html">몸</a>, <a href="../치명적/facts.html">치명적</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=1#c_586179197" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=1#c_586179197</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 어제의 질문의 연장입니다만,
+
+혼단위의 변형이 일어나면 재생시 개조장기로 재생된다하지 않으셨습니까?
+
+그렇다면 역으로,
+증오가 네크로 라이프로 페일라이더몸으로 갈아타고 장기를 싹 꺼내고 재생돌리면
+
+드래곤하트부터 전부 재생되는걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨. 잃는 겁니다. 몸을 잃는 거죠. 치명적!
+그러니까 몸을 소중히 여겨야 하는 이유가, 편입은 째째한데 잃을 때는 확사라짐.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼 단위 변형과 재생, 그리고 안면인식장애에 대한 질문입니다. 앞선 대화에서 언급된 &#x27;개조 장기&#x27;, &#x27;네크로 라이프&#x27;, &#x27;페일라이더&#x27;, &#x27;드래곤하트&#x27; 등의 용어가 사용되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../전투/facts.html">전투</a>, <a href="../치명적/facts.html">치명적</a>, <a href="../폼/facts.html">폼</a>, <a href="../발동/facts.html">발동</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627108505" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627108505</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 텍스트가 그리 치명적이진 않은데, 폼이 안살겠네... 고, 전투에서 발생하면 치명적이니까, 전투에서는 발동하지 않는다고 보면 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 어쩌면 전투에서 발생은 하는데, 치명적이지 않고 폼이 안 사는 정도로 발동할 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인간미 단점의 전투 발현 정도에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../심장/facts.html">심장</a>, <a href="../치명적/facts.html">치명적</a>, <a href="../혈액 부족/facts.html">혈액 부족</a>, <a href="../혼/facts.html">혼</a>, <a href="../중추 신경계/facts.html">중추 신경계</a>, <a href="../사망/facts.html">사망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640284195" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640284195</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 혈액 부족으로 사망하지 않는 시점에서 심장은 치명적이지 않은게 아닌지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>혼이 머무는 두 자리 중 하나라 치명적이랍니다. 특히 중추 신경계와 같이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심장의 치명도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../영혼/facts.html">영혼</a>, <a href="../영혼 손상/facts.html">영혼 손상</a>, <a href="../자연치유/facts.html">자연치유</a>, <a href="../치명적/facts.html">치명적</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829597445" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829597445</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-1. 영혼 손상도 자연치유 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8-1. 아주 조금은. 그 이상은 특수한 수단이나 능력이 없는 한 영구적인 결손입니다. 아주 치명적일 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼 손상의 자연 치유 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../오메가/facts.html">오메가</a>, <a href="../최약/facts.html">최약</a>, <a href="../치명적/facts.html">치명적</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569783154" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569783154</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.1번 오직 증오에게만 쓴 다면요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 잠시 동안 오메가 최약 정도가 될 거예요. 회복 안 하면 치명적이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오 대상에게만 초능력을 사용할 경우의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../불사/facts.html">불사</a>, <a href="../내구/facts.html">내구</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../치명적 피해/facts.html">치명적 피해</a>, <a href="../뇌/facts.html">뇌</a>, <a href="../즉사/facts.html">즉사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636660592" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636660592</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니깐 설명보면 &quot;심장과 뇌와 동일한 수준의 치명적 피해&quot;라고 서술됬으니 정령술 불사를 찍으면 어느정돈 우회가 가능한게 아닌지?
+불사여도 내구낮으면 죽음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>치명적이긴 한데, 그 정도의 회복력이라면 다른 부위에 비하면 엄청 느리긴 해도 재생이 충분히 가능.
+하지만 재생 능력이 있어도 뇌가 터지면 즉사하듯이, 잘못하면 즉사할 수도 있는 거랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 불사 능력이 치명적 약점의 피해를 우회할 수 있는지에 대한 질문</p></div>
+    </div>
+  </div>
+</body>
+</html>

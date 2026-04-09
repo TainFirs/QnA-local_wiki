@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>예측</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>예측</h1>
+
+<div class="total">총 QnA 수: 11</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../감각/facts.html">감각</a>, <a href="../예측/facts.html">예측</a>, <a href="../월살/facts.html">월살</a>, <a href="../운명/facts.html">운명</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../운명 극복/facts.html">운명 극복</a>, <a href="../시간회귀/facts.html">시간회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580643853" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580643853</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐야뭐야 &#x27;다가오지마&#x27; 와같이 예측형(정답율 50%) 단점과 아주 좋은 시너지를 내는군요...?
+
+아무튼 좆될거고, 아무튼 총칼차고다녀야하고...
+음~ 그런 느낌?
+
+근데 
+만일 어떤 방식으로든 운명을 극복해낸다면, 월살의 운은 억제되거나 사라지게 돼.
+언급을본다면 억까 버티다보면 소멸하는 식일까요, 아니면 정해진운명을 지능과 감각으로 예측해서 회피하는 식일까요? 시간회귀물 마냥 미리차단하는 느낌으로...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>월살의 운을 이긴가다는 건 이런 거죠. 이전에 밑바닥부터 초월급이 된다면 극복된다고 말한 적이 있습니다.
+
+운명을 이겼다! 라는 느낌입니다. 운명을 이길 정도면 초월급에 자연스럽게 도달하게 되는 역순이고요.
+그러니까 사실 제대로 된 순서로 따진다면, 월살의 운을 극복한다 -&gt; 운명이라는 개념을 찰나나마 극복하며 초월급에 다다른다. 라는 느낌입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 월살의 운을 극복하는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../예측/facts.html">예측</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../아카식 레코드/facts.html">아카식 레코드</a>, <a href="../능지/facts.html">능지</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../능력/facts.html">능력</a>, <a href="../세계관 개념/facts.html">세계관 개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587142097" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587142097</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 지능 EX가 단순 능지 이상의 무언가가 있나요?
+아니면 그냥 아냐가 과장한 것이고 효과 자체는 능지의 영역에서 머무르는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에. 아닙니다. 지능의 효과는 약간 달라요.
+
+이런 맥락에서 지능은 이런 겁니다. 무언가 한 가지 사실을 봤다? 이것을 &#x27;기준&#x27;으로 미래의 일을 &#x27;예측&#x27;하는 것이죠.
+여기서 하나 짚고 가야할 것이, 예측이라 얼마든지 틀릴 수 있다는 것......또한 틀리지 않더라도 다를 수 있다는 겁니다.
+
+말씀하신 예시를 보자면......이건 다 지능으로 알 수 없죠! 애초에 저건 못 하는 겁니다!
+지능 EX가 할 수 있는 건 이런 겁니다.
+
+적대하고 있는 누군가가 자신을 노릴 것을 미리 예상, 저격당하기 가장 취약한 타이밍/장소를 계산하여 공격을 &#x27;예측&#x27;한다.
+
+오늘의 일정, 이전까지 있었던 일, 내게 영향을 끼칠 수 있는 변수를 계산해서 오늘 일어날 일과 잡다한 사건, 그로인해 내가 느낄 감정들과 기분을 미리 &#x27;예측&#x27;한다.
+
+이데아 반대편에서 공수한 상자의 내용물을 가져온 사람의 심리와 현재 상황을 분석, 상자의 크기나 넣을 물건으로 예상되는 심리적 고찰 등등으로, &#x27;예측&#x27;한다.
+
+
+이런 느낌이랄까요? 보시다시피 다 예측입니다! 얼마든지 틀릴 수 있죠. 다만 원체 똑똑해서 예상조차 못 한 거대한 변수가 아니라면 영향을 주지 않는 것뿐.......
+
+또한 이건 우리가 지능 EX가 아니라서 착각할만한 부분인데, 지능이 저 정도라면 한 가지 사건을 예측하는 게 아니라, 여러 가지 루트를 가능성으로 분류해서 예측하지 않을까요? 오늘 일어날 일로 생각되는 루트가 1, 2, 3 이렇게.......아마 이것까지 고려하면 거의 틀리지는 않겠죠. 때문에 아냐가 전지하다! 라고 표현하는 겁니다. 당연히 진짜 전지는 아니죠.
+
+뭐 어쨌든, 답변을 해드리자면 딱히 아카식 레코드와 연결되어 있다든지 하지는 않습니다! 그냥 지능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 EX의 능력에 대한 질문입니다. 아냐가 과장한 것인지, 단순 능지를 넘어서는 능력인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../예측/facts.html">예측</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../아카식 레코드/facts.html">아카식 레코드</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../전지/facts.html">전지</a>, <a href="../루트/facts.html">루트</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587142097" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587142097</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지금까지 본 지능 EX 관련 답변이 틀릴 수도 있다는 뉘앙스가 없어서 혹시나 했는데 아니었군요
+
+정답은 아냐의 과장이었던 걸로...
+루트 여러개를 예측했어도 하나로 좁히지 못하면 상황을 완전히 내다보는 건 아니고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에. 아닙니다. 지능의 효과는 약간 달라요.
+
+이런 맥락에서 지능은 이런 겁니다. 무언가 한 가지 사실을 봤다? 이것을 &#x27;기준&#x27;으로 미래의 일을 &#x27;예측&#x27;하는 것이죠.
+여기서 하나 짚고 가야할 것이, 예측이라 얼마든지 틀릴 수 있다는 것......또한 틀리지 않더라도 다를 수 있다는 겁니다.
+
+말씀하신 예시를 보자면......이건 다 지능으로 알 수 없죠! 애초에 저건 못 하는 겁니다!
+지능 EX가 할 수 있는 건 이런 겁니다.
+
+적대하고 있는 누군가가 자신을 노릴 것을 미리 예상, 저격당하기 가장 취약한 타이밍/장소를 계산하여 공격을 &#x27;예측&#x27;한다.
+
+오늘의 일정, 이전까지 있었던 일, 내게 영향을 끼칠 수 있는 변수를 계산해서 오늘 일어날 일과 잡다한 사건, 그로인해 내가 느낄 감정들과 기분을 미리 &#x27;예측&#x27;한다.
+
+이데아 반대편에서 공수한 상자의 내용물을 가져온 사람의 심리와 현재 상황을 분석, 상자의 크기나 넣을 물건으로 예상되는 심리적 고찰 등등으로, &#x27;예측&#x27;한다.
+
+
+이런 느낌이랄까요? 보시다시피 다 예측입니다! 얼마든지 틀릴 수 있죠. 다만 원체 똑똑해서 예상조차 못 한 거대한 변수가 아니라면 영향을 주지 않는 것뿐.......
+
+또한 이건 우리가 지능 EX가 아니라서 착각할만한 부분인데, 지능이 저 정도라면 한 가지 사건을 예측하는 게 아니라, 여러 가지 루트를 가능성으로 분류해서 예측하지 않을까요? 오늘 일어날 일로 생각되는 루트가 1, 2, 3 이렇게.......아마 이것까지 고려하면 거의 틀리지는 않겠죠. 때문에 아냐가 전지하다! 라고 표현하는 겁니다. 당연히 진짜 전지는 아니죠.
+
+뭐 어쨌든, 답변을 해드리자면 딱히 아카식 레코드와 연결되어 있다든지 하지는 않습니다! 그냥 지능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 EX의 능력에 대한 질문입니다. 아냐가 과장한 것인지, 단순 능지를 넘어서는 능력인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../예측/facts.html">예측</a>, <a href="../통계/facts.html">통계</a>, <a href="../자작 쵸아/facts.html">자작 쵸아</a>, <a href="../데이터/facts.html">데이터</a>, <a href="../구라/facts.html">구라</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587142097" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587142097</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>에이 위 답변에 따르면 그거는 근거 부족으로 예측 못하는 영역이죠
+쵸붕이들 전부 감시하고 있는 건 아니니까요
+
+저걸 경험 기반으로 예측하려면 못해도 자작 쵸아 수십개는 나와서 데이터가 쌓였을 시점일거고
+
+결론은... 아냐 이 구라쟁이!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노노.....저 정도는 통계와 예측으로 할 수 있을 겁니다. 
+&#x27;안 될 것 같은데?&#x27;를 뛰어넘는 게 지능 EX라는 것이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 반박과, 지능 EX의 예측 능력에 대한 논쟁입니다. 쵸아 추천 수 예측이 불가능한 영역인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../예측/facts.html">예측</a>, <a href="../제육감/facts.html">제육감</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607503388" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607503388</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 지능 EX에 정신적 장점 &#x27;예측&#x27;을 사용한 것과 감각S~EX의 숨겨진 개연성 &#x27;제육감&#x27;은 어느쪽이 더 정확도가 높을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 후자는 무조건 맞는 말이고, 전자는 미약하긴 하나 틀릴 가능성이 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능과 예측, 제육감의 정확도 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../예측/facts.html">예측</a>, <a href="../카운터/facts.html">카운터</a>, <a href="../전투/facts.html">전투</a>, <a href="../신재면/facts.html">신재면</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../심리전/facts.html">심리전</a>, <a href="../능력/facts.html">능력</a>, <a href="../상대/facts.html">상대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616520199" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616520199</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 전투-신재면 전투에 있어서는 숨겨진 개연성의 종잡을 수 없는 존재도 예측 할게 있게 되나요?
+2-2. 전투-신재는 종잡을 수 없는 존재나 카운터와 비슷한 효과를 가질수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.....글쎄요. 아마도 아니겠지만, 실마리 정도는 잡을 수 있다고 봐야 할까요.
+아니면 예측과 상관 없이 신재다운 움직임으로 싸울 것이다! 라고 해도 되겠죠.
+2-2. 카운터는 아닌데, 이 정도 되는 존재가 심리전이 불리하다고 쉽게 패배하는 건 어폐가 있는 것입니다!
+아, 물론 상대와 동급이라는 기준 하에 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투-신재 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../예측/facts.html">예측</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../천문학/facts.html">천문학</a>, <a href="../수학/facts.html">수학</a>, <a href="../투사체/facts.html">투사체</a>, <a href="../속도/facts.html">속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616873622" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616873622</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현실 천문학자들은 혜성 속도만 보고 남대문에서 왔군 이런걸 계산할 수 있다던데 증오는 천문학자보다 수학실력이 뛰어날거니까 대충 투사체 속도만 보고 대충 어디서 쐈는지 예측할 수 있을까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>보통 현실 천문학자들은 아주 복잡한 마법식을 계산하며, 피와 살이 튀는 전장에서 암산으로 그걸 계산하지 않으니 아마 비교가 약간 잘못된 것이 아닐까.......그러니까 싸우고 있는 상황이라면 말이죠.
+
+물론 그냥 투사체 방향을 보고 계산하고, 파악하는 것 정도야 이 녀석에게 어려운 일은 절대 아닐 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 투사체 속도와 발사 위치 예측에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../예측/facts.html">예측</a>, <a href="../마력/facts.html">마력</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../사건/facts.html">사건</a>, <a href="../정보량/facts.html">정보량</a>, <a href="../책략가/facts.html">책략가</a>, <a href="../전략가/facts.html">전략가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623828555" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623828555</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 이데아 내에 어떤 사건이 언제 생길지를 예측할 수 있다 정도는 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 가능할 수도 있죠. 예측이니 말입니다! 예측은 무릇 틀릴 수도 있고, 부정확하잖아요.
+
+다만 위와 같은 방식으로는 머리가 폭8해버릴 것임........정보량을 못 받아들일 겁니다........
+그러니 그냥 책략가나 전략가처럼, &#x27;중요한 사건과 인물&#x27;에 더 집중하는 게 좋겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 라플라스의 악마가 될 수 있는지에 대한 답변 이후, 예측 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../감각/facts.html">감각</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../예측/facts.html">예측</a>, <a href="../인지범위/facts.html">인지범위</a>, <a href="../미래예지/facts.html">미래예지</a>, <a href="../마력유동/facts.html">마력유동</a>, <a href="../근육움직임/facts.html">근육움직임</a>, <a href="../혈도/facts.html">혈도</a>, <a href="../전기신호/facts.html">전기신호</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664256533" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664256533</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수십 km는 되는 감각 Ex의 인지범위를 작가 반경 10m 정도로 좁히고 극한으로 집중해서 그 안의 마력유동, 상대의 근육움직임, 혈도를 타고 움직이는 마력의 유동, 전기신호까지 읽어서 유사 미래예지같은게 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 예측이죠. 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감각 Ex의 인지 범위와 집중력을 활용한 미래 예측 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../예측/facts.html">예측</a>, <a href="../지능 EX의 부작용/facts.html">지능 EX의 부작용</a>, <a href="../무료함/facts.html">무료함</a>, <a href="../삶의 무료함/facts.html">삶의 무료함</a>, <a href="../계산/facts.html">계산</a>, <a href="../터무니없는 수치/facts.html">터무니없는 수치</a>, <a href="../정신적 장점/facts.html">정신적 장점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_741722652" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_741722652</a></div>
+      <div class="meta-line">날짜: 2025년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 
+
+아니 맥락이 &#x27;지능 EX의 부작용을 어떻게 하면 막을 수 있는가&#x27;에 초점이 맞춰져있는거 아니었어? 당연히 지능 EX를 버틸 수 있으려면 정신 EX+15라는 터무니없는 수치가 필요하고...
+
+당연히 구라냐이슈로 진짜 전지는 절대 아니겠지만, 기억에 있는 답변상으로는 눈뜨자마자 오늘 일어날 모든일이 이미 머릿속에서 다 계산 및 예측 끝나있고, 그게 99퍼센트 확률로 들어맞는다고 하던데, 그렇게 해서 일어나는 무료함이 문제라면 정신적 장점이 왜 관계가 없는거에요... 삶이 무료한건 무료한거고, 또 따로 너무 머리가 좋아서 생기는 문제가 수두룩하기 때문인가요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그야 보통은 둘이 동일시되서 질문이 들어왔거든......딱히 잘못 질문한 건 아니지만.
+
+애니웨이. 그렇게 이해하는 게 맞겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 EX의 부작용과 정신적 장점의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../식물가/facts.html">식물가</a>, <a href="../예측/facts.html">예측</a>, <a href="../피드백/facts.html">피드백</a>, <a href="../숲/facts.html">숲</a>, <a href="../정신적인 연결/facts.html">정신적인 연결</a>, <a href="../작가/facts.html">작가</a>, <a href="../전투 분석/facts.html">전투 분석</a>, <a href="../패턴 분석/facts.html">패턴 분석</a>, <a href="../가능/facts.html">가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743528556" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743528556</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 위의 두개가 가능하다면, 지능 A인 식물들로 이루어진 숲을 만들고, 정신적인 연결로 중계기 역할을 해줄 나무 하나를 복속하고, 정신적인 연결로 작가의 전투를 실시간으로 받아들여 숲 전체의 식물들이 싸우는 중의 상대방과 작가의 전투를 분석, 상대의 패턴을 분석하고 예측하고 대응방법을 짜내어 작가에게 피드백하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 가능합니다. 다만 본질은 달라요. 머리 좋은 것과 싸우는 일에 관한 재능은 말이죠. 결과적으로 강해진다는 부분은 같겠습니다만.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 정령술 복속 및 지능 부여 가능성에 대한 질문에 이어, 이를 활용한 전투 분석 시스템 구축 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

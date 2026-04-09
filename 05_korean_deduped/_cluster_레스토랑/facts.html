@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">레스토랑  ·  식당  ·  음식점</div>
+<div class="total">총 QnA 수: 16</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../요리/facts.html">요리</a>, <a href="../디자인/facts.html">디자인</a>, <a href="../음악/facts.html">음악</a>, <a href="../레스토랑/facts.html">레스토랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586671798" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586671798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>요리 신재 디자인 음악 상담 기타 등등 신재로 디자인 음악 요리까지 전부 최고인 레스토랑을 만든다면 잘 설득해서 도로시를 선악대전에 참가시킬 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 글쎄요......어려운 일입니다만, 가능성이 있을지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시를 선악대전에 참가시키기 위한 방법 문의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../레스토랑/facts.html">레스토랑</a>, <a href="../신재급 요리/facts.html">신재급 요리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586671798" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586671798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 되다면 그냥 좋은 레스토랑에 신재급 요리로도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그거 가지고는 어려울 것 같군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 레스토랑의 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매음굴/facts.html">매음굴</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../판다/facts.html">판다</a>, <a href="../섹스/facts.html">섹스</a>, <a href="../음식/facts.html">음식</a>, <a href="../레스토랑/facts.html">레스토랑</a>, <a href="../불쾌함/facts.html">불쾌함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586671798" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586671798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매음굴에 있는 음식이 아주 엄청 맛있기로 소문난 레스토랑 음식을 돈 대신 한번 섹스 하는 걸로 판다가 있으면 도로시 와서 한번 뜨나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흠. 아뇨. 이건 불쾌하게 여길 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다소 수위가 높은 상황 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../요리/facts.html">요리</a>, <a href="../레스토랑/facts.html">레스토랑</a>, <a href="../오메가급/facts.html">오메가급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588533538" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588533538</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 오메가급 초능력 조율계 요리 강화(맛, 외형, 향기 복합적)이면 좋은 레스토랑에 요리는 그냥 평범한 요리에 강화 버전으로 별 3성 받기 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에. 무슨 그런 초능력이................?
+
+뭐, 오메가라면 그 정도는 되어야 하겠는데.......낭비잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 초능력 조율계 요리 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../정신 방벽/facts.html">정신 방벽</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../레스토랑/facts.html">레스토랑</a>, <a href="../마법 적용/facts.html">마법 적용</a>, <a href="../취향 파악/facts.html">취향 파악</a>, <a href="../미리 공지/facts.html">미리 공지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588533538" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588533538</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14. 마법창조로 빛마법 대상의 취향을 파악 후 그 취향에 최고로 적합한 레스토랑 디자인을 보여 주는 마법이 걸린 레스토랑에서는 정신 방벽 풀고 마법 걸려 줄까요? 당연히 미리 공지한 상태에서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14. 오. 그건 걸려줘야죠. 좋은 거잖아요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법창조로 빛마법을 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../미식/facts.html">미식</a>, <a href="../레스토랑/facts.html">레스토랑</a>, <a href="../피 맛/facts.html">피 맛</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568823695" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568823695</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>거기 동네에서 피 맛으로 레스토랑 달려보고 싶은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220829sac/5d68cd2f0ca79120f53d6a7e6fa38e047e1fc12813a7c161043499a85ac67ac2.png?expires=1777597200&amp;key=1JP-t0YZzsym1aSyh_Jj8A</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피 맛 레스토랑 창업에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../레스토랑/facts.html">레스토랑</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../음식/facts.html">음식</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../유머/facts.html">유머</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568823695" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568823695</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뱀파이어 사는 곳에 피 전문 레스토랑 차리면 도로시가 별 몇점을 줄까요? ㅋㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마이너스 999점...............
+
+....하지만 의외로 선지국 느낌으로 인간 전용의 맛있는 음식을 만든다면....별 세 개 받을 수 있을지도.....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 레스토랑 평가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../노숙/facts.html">노숙</a>, <a href="../호텔/facts.html">호텔</a>, <a href="../의뢰/facts.html">의뢰</a>, <a href="../식당/facts.html">식당</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573523354" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573523354</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>도로시는 집이 없는데 길거리에서 노숙하나요 아님 호텔에서 숙박하나요 아님 이랬다 저랬다 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 지 마음대로 합니다! 그냥 하늘에서 자기도 함.......물론 체력이 좋아서 대부분의 경우는 잠을 안 자고 그냥 식당을 찾거나 의뢰을 수행할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 숙박 장소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../별점/facts.html">별점</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../자영업/facts.html">자영업</a>, <a href="../식당/facts.html">식당</a>, <a href="../지옥/facts.html">지옥</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579025549" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579025549</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸붕이가 작아오!
+식당하는 자영업자</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하......근데 걱정 마세요! 음식 거지 같이하고 비싸게 받고, 손님한테 진상 대접을 하는 게 아니라면야 별점 -9999점을 받고 지옥까지 중력으로 박힐 일은 없을 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 식당 운영에 대한 걱정에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../식당/facts.html">식당</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../예의/facts.html">예의</a>, <a href="../태도/facts.html">태도</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579025549" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579025549</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>도로시 식당별로면 중력으로 땅에 박아버리나보네 ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좀 많이 별로면........맛은 편의점 수준인데 비싸고, 무례하고 예의 없는 태도를 보이면 약간 눈이 돌아갈 수 있습니다. 
+
+원래 눈이 기본적으로 돌아가 있는 친구라, 이때 눈이 돌아가면 정상 눈으로 잠시 맞춰져서 본인 힘을 상식적인 잣대로 휘두르는 그런 느낌..........솔직히 최상위급의 초월자가 이런 대접을 받으면 안 되는 건 맞으니깐 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 식당 평가에 따른 반응에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../별점/facts.html">별점</a>, <a href="../흑막 빌드/facts.html">흑막 빌드</a>, <a href="../요리/facts.html">요리</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../식당/facts.html">식당</a>, <a href="../정보 수집/facts.html">정보 수집</a>, <a href="../위장업체/facts.html">위장업체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586443668" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586443668</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 흑막 빌드 작가가 요리 재능(신재)를 집으면, 정보 수집용 위장업체로 식당을 열었는데 거기에 도로시가 와서 별점 3점 남기고 가는 일도 생길 가능성도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 오 당연히 올 겁니다. 극한직업처럼.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑막 빌드와 도로시의 식당 방문 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../성법/facts.html">성법</a>, <a href="../성법 초월 작가/facts.html">성법 초월 작가</a>, <a href="../오병이어의 기적/facts.html">오병이어의 기적</a>, <a href="../페름토벌전/facts.html">페름토벌전</a>, <a href="../음식/facts.html">음식</a>, <a href="../무한리필/facts.html">무한리필</a>, <a href="../식당/facts.html">식당</a>, <a href="../배고픔/facts.html">배고픔</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_703948713" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_703948713</a></div>
+      <div class="meta-line">날짜: 2025년 05월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 도로시는 항상 배고파한댔는데
+
+그럼 성법 초월 작가가 오병이어의 기적으로 음식 무한리필이 가능하고
+
+향후 1년간 일주일에 하루, 도로시가 원하는대로 음식점 무한리필 순회를 도는걸 대가로 페름토벌전에 참가시키기 가능?
+
+성법 최상위 작가랑 도로시면 하루컷도 될것같은데
+
+아니면 식당에 민폐라고 거절함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 근데 얘가 배고픈 거지, 재력이 없어서 굶고 다니는 건 아닌걸.........어차피 잘 먹고 다녀서 굳이 메리트가 있나 싶음...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 식습관과 페름토벌전 참가를 대가로 한 음식 제공 제안에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../음식/facts.html">음식</a>, <a href="../식당/facts.html">식당</a>, <a href="../친밀도/facts.html">친밀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=2#c_566940661" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=2#c_566940661</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 어떤 음식을 좋아하나요? 특별히 좋아하는 식당이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전투 식량 까먹고 다녀서 그런 걸 모릅니다.....친해진다면 가르쳐줄 수 있을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 식습관에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../도로시/facts.html">도로시</a>, <a href="../음식/facts.html">음식</a>, <a href="../인생/facts.html">인생</a>, <a href="../음식점/facts.html">음식점</a>, <a href="../망하는 것/facts.html">망하는 것</a>, <a href="../안타까움/facts.html">안타까움</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579020483" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579020483</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 도로시가 음식이 인생이랬는데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어느 정도는 용인할 겁니다. 음식점이 망하는 것 정도야 뭐......사실 없는 일은 아니니깐요. 안타까워 하고 말겠죠.
+근데 도가 지나치다? 흠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시가 음식을 인생이라고 생각하는 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../우주 정거장/facts.html">우주 정거장</a>, <a href="../시설/facts.html">시설</a>, <a href="../수영장/facts.html">수영장</a>, <a href="../헬스장/facts.html">헬스장</a>, <a href="../음식점/facts.html">음식점</a>, <a href="../1인 기준/facts.html">1인 기준</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581083695" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581083695</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아주 뭐가 꽉꽉 차 있다는 것은 우주 정거장에 있을건 다 있다는것인군용!
+예를 들면 수영장이라던가 헬스장이라던가 음식창꼬라던가...(음?)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1인 기준이라면 다 있을 것 같네요, 그 정도는!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안타레스에 수영장, 헬스장, 음식창 등 편의시설이 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../해결사 협회/facts.html">해결사 협회</a>, <a href="../출동/facts.html">출동</a>, <a href="../휴가/facts.html">휴가</a>, <a href="../랑아벨/facts.html">랑아벨</a>, <a href="../생일 파티/facts.html">생일 파티</a>, <a href="../야스/facts.html">야스</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../음식점/facts.html">음식점</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759561867" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759561867</a></div>
+      <div class="meta-line">날짜: 2025년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 해결사 협회는 괴이가 침공하면 무조건 출동에 응해야 한다는데, 휴가 같은 것도 따로 있을까요?
+랑아벨 생일파티 도중이나 목걸이순애야스시작 5초 전에 출동벨이 울린다던가 도로시가 음식점 대기줄 바로 앞에서 출동벨 받고 입꼬리가 &#x27;살짝&#x27; 내려간다던가 같은 끔찍한 일이 일어날 수도 있는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 다치거나, 특정 사유가 있다면 그럴 수 있읍니다. 근데 생일 파티는.......일해야 할 것 같은데.........야스는 좀 인간적으로 끊기 미안하네오.........참고로 도로시는 먹으면서 싸워버릴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사 협회의 출동 규칙과 휴가 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

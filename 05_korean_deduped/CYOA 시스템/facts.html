@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>CYOA 시스템</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>CYOA 시스템</h1>
+
+<div class="total">총 QnA 수: 2</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../열린 가능성/facts.html">열린 가능성</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../확정되지 않은 미래/facts.html">확정되지 않은 미래</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../CYOA 시스템/facts.html">CYOA 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573273558" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573273558</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무엇이 열려있단거지!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 일이 일어날지 안 일어날지 열려 있다는 것이죠! 제가 단정지으면 이벤트가 한정되서 확답하면 안 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변 &#x27;열려 있습니다!&#x27;에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../조커/facts.html">조커</a>, <a href="../인간/facts.html">인간</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../사고 개변/facts.html">사고 개변</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../확률/facts.html">확률</a>, <a href="../심리학/facts.html">심리학</a>, <a href="../다크 나이트/facts.html">다크 나이트</a>, <a href="../합리성/facts.html">합리성</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../뇌/facts.html">뇌</a>, <a href="../오만/facts.html">오만</a>, <a href="../CYOA 시스템/facts.html">CYOA 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579526577" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579526577</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 예측? 그건 어럽지 않습니다 지능 EX면 대상이 가능한 모든 행동과 사고를 계산해 모든 가능성을 염두해 둘 수 있을거죠 그리고 현실에도 많은 정신의 심리학자 상담사들이 인간의 광기를 이해하고 분석하고 있습니다 신재급 재능과 지능 S라면 도로시가 인간으로 지닐것을 지녔고 자아가 있다면 해석하고 이해할 수 있을거라 전 생각합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 확실히 오만한 생각입니다. 그건 도로시의 미학에 아주 중대하게 어긋나는 사안이거든요. 대상이 아주 잘못되었네요.
+
+불가능은 없다곤 하나, 모든 일에 난이도 차이는 분명 존재하죠. 세상 모든 일에는 불가능은 없다고 볼 수 있겠습니다만, 그럼에도 안 될 일은 안 되는 게 이치인 것처럼요. 가끔씩 희박한 확률과 운을 뚫고 &#x27;이게 왜 됨?&#x27;하는 일도 나오지만 이는 결국 아주 일부 중의 일부.
+ 
+솔직히 말해서 CYOA 내의 수단으로 도로시의 사고를 개변하는 건 불가능에 가깝습니다. 오메가 초능력자인걸요. 이 불가능을 할 수 있다고 생각하는 것이 오만이죠. 제가 보증할 테니, 믿으셔도 좋습니다!
+
+그러니 이걸 된다고 표현하는 건 너무 낙관적인 겁니다. 지나치게요. 개인적으로 어떤 수단으로든 도로시의 행동 패턴을 그런 식으로 바꾸는 건 남극 따잇보다 몇십배는 어렵다고 생각합니다. 정신이란 그런 것이니깐요.
+
+로또 한 장 샀을 때, 확률이 있으니 될 거라고 가정하지는 않잖아요? 안 하는 게 정상적이며, 된다고 할지라도 사실 &#x27;우리&#x27;에겐 일어날 수 없죠. 대부분의 사람은 된 사람이 있다!라는 사실만으로도 나도 되지 않을까? 하지만 그렇게 본다면 저희가 왜 돈 걱정하고 삽니까? 로또 당첨되보시진 않았잖아요...저도 그렇고........
+
+애초에 로또에 비교할 수 없을 정도로 확률이, 아니, 이런 건 확률 문제도 아니죠 뭐........
+
+애초에 지능 EX &#x27;따위&#x27;로 그런 일까지 할 수 있다면, 지능 EX는 행운보다도 더한 공인 치트였을 겁니다. 이미 여러 철학적 실험과 연구에서 &#x27;인간은 합리적이지 않다&#x27;는 명제가 증명되었으며, 정신과 심리학자들도 심리적인 예측과 고려를 할 뿐, 인간 광기의 근원을 파악하지는 못 했지 않습니까? 영혼이라는 걸 빼놓고 봐도 심지어 뇌의 작용에 대한 물리적 지식조차 말이죠.
+
+납득은 해도, 이해는 어려울 것이며, 이해와 상대의 주류 사고방식을 상대가 전혀 원하지 않는 쪽으로 바꾸는 것은 불가능합니다. 영화 다크 나이트에 직접 들어가신다면, 조커를 일반적인 사고를 하고, 일상을 누리는 평범한 직장인으로 바꿀 자신이 있으신가요?
+
+전 없다고 생각하며, 할 수 없을 거라 생각합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능 EX 능력과 심리학적 분석을 통해 도로시의 광기를 예측하고 사고를 개변할 수 있는지에 관한 논쟁 중 일부입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">곱연산  ·  곱셈</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../FAQ-4/facts.html">FAQ-4</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571738187" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571738187</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.대충 포커싱, 체력 EX, 제약 3개 전부 다 곱연산일테니 2.15배가... 강화치 3개 넘고도 조금이네... 
+
+2.그럼 FAQ-4 기준이면 네 가지 스탯이 아니라 다섯 가지 스텟이면 몇 단계씩 상승인가요 ? 4단계 씩인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대략 그럴 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: FAQ-4 기준, 이능이 4배 강해질 때 스탯 상승 단계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증강/facts.html">증강</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../최종 데미지/facts.html">최종 데미지</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../공격 위력/facts.html">공격 위력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력/facts.html">능력</a>, <a href="../계산/facts.html">계산</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572227056" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572227056</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.오러 어빌리티중에 &#x27;증강&#x27; 이 최종뎀 2배 증가라고 적혀있는데 이건 오러나 다른 재능들로 강화치 다 붙인다음 마지막에 곱연산 하는건가요? 
+강회치 6개당 4배니까 강화치로 따지면 마지막에 +3개 더 붙이는 식으로?
+아니면 단순하게 최종 강화치가 +6개면 4배해서 +24?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 강화치보다는 공격의 위력에 가깝긴 한데, 계산으로 따지자면 전자! 애초에 후자는 힘이 256배 강해지는 거고 그거.......
+
+2. 음. 못 합니다? 오러탭 신력극대화의 능력은 애초에 스탯 하나를 중복 불가로 최대 세 단계 강화입니다.
+다른 스탯에도 같이 써서 그냥 전 스탯이 오르는 것뿐! 그게 되면 안 됨!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 &#x27;증강&#x27;의 최종 데미지 증가 방식과 아일란의 전투 시 스탯 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../감도/facts.html">감도</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../스탯 적용 방식/facts.html">스탯 적용 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556764050" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556764050</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감도 X배는 그대로 X배인가요 곱연산인가요 합연산인가요?
+
+1번은 걍 16배
+
+2번은 2×4×8×16=1024배
+
+3번은 32배</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1번 누르면 두배, 2번 누르면 네배, 3번 누르면 여덟배, 4번 누르면 열여섯배가 됩니다!
+곱이나 합이 아니라 선택지 중 가장 높은 것으로 적용!
+
+말씀하신 1번이 맞아요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감도 배수에 대한 질문입니다. 질문자가 감도 배수의 계산 방식에 대해 질문하고, *censoredUsername*이 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../위력/facts.html">위력</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../합연산/facts.html">합연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609400257" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609400257</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 여기에 마법 사용 능력 &#x27;언령&#x27;까지 더해지면 위력은 곱연산될까? 아니면 합연산될까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이것은 곱연산인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;추가 영창&#x27;, &#x27;마법진&#x27;, &#x27;언령&#x27;의 위력 증가 방식에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오버 클락 프로토콜/facts.html">오버 클락 프로토콜</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시간 가속/facts.html">시간 가속</a>, <a href="../생체 리듬 가속/facts.html">생체 리듬 가속</a>, <a href="../이능적 가속/facts.html">이능적 가속</a>, <a href="../정신력 소모/facts.html">정신력 소모</a>, <a href="../가속 융합/facts.html">가속 융합</a>, <a href="../육체적 가속/facts.html">육체적 가속</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../능력 시스템/facts.html">능력 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616655475" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616655475</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전에 초능력으로 &#x27;메인:현실 왜곡 계열:시간 가속
+
+부가:자기 증강 계열:생체 리듬 가속:오버 클락 프로토콜과 비슷한 방식으로 이능적 가속이 아닌 순수 육체적 가속에 가까움
+
+부가:초능 조율 계열:가속:생체 리듬 가속과 다르게 이능적인 가속&#x27;
+
+이렇게 신체적 가속 × 이능적 가속 × 시간 가속으로 3단 곱연산 가속하는 초능력이 가능하다고 하셨었는데 이 초능력을 만류로 한다면 3개가 분리되어 있어서 정신력도 생체 × 이능 × 시간 곱연산으로 소모될텐데 융합으로 1개로 합쳐버린다면 가속은 곱연산 정신력 소모는 정상이 될까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸붕아.........미안하지만 대체 무슨 말을 하는지 몰루겠다.......................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 조합 및 정신력 소모량에 대한 복잡한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아이템/facts.html">아이템</a>, <a href="../순서/facts.html">순서</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634374816" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634374816</a></div>
+      <div class="meta-line">날짜: 2024년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1.위에 3개 아이템을 어떤 순서로 사용하는게 가장 강해질까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-1. 순서는 의미가 없답니다. 어떻게 쓰든 똑같죠. 곱연산에서 2X3X5를 3X2X5로 바꿔도 똑같은 것과 같습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 승화제, 공청석유, 비단 거미집을 사용했을 때의 강함에 대한 질문에 이은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마력량/facts.html">마력량</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../절대값/facts.html">절대값</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_635271094" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_635271094</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 꼭 +당 합연산이나 곱연산이 아니라
+마력EX 마력량도 기존 마력량처럼 스탯당 절대값으로
+정해놓는게 좋?지 않을까 싶음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 EX의 MP량 계산 방식에 대한 개선 제안입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../신의 손길/facts.html">신의 손길</a>, <a href="../마력/facts.html">마력</a>, <a href="../종특/facts.html">종특</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659708119" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659708119</a></div>
+      <div class="meta-line">날짜: 2025년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세라프 종특과 신의 손길은 곱연산임?
+
+그러니까, 세라프 종특으로 2배 + 신의 손길 2배면 곱연산으로 4배?
+
+아니면 원래위력 1, 세라프 종특으로 +1, 신의 손길로 +1 해서 3배?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전자입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 종특과 신의 손길의 효과 계산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../삶/facts.html">삶</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../능력/facts.html">능력</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_662149388" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_662149388</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>합연산이 아니라 곱연산?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놉. 원래도 삶은 삶에 서술된 것만큼의 일을 할 수 있지만, 그것들이 있으면 분야가 겹치니 더 한 일도 할 수 있다는 뜻</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;삶&#x27; 효과와 언변 장점의 시너지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-B/facts.html">매력-B</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../매력 보정/facts.html">매력 보정</a>, <a href="../고운 목소리/facts.html">고운 목소리</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_662902174" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_662902174</a></div>
+      <div class="meta-line">날짜: 2025년 02월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력스탯과 고운 목소리는 합연산? 아니면 곱연산?
+
+그러니까, 매력 Ex로 좋아진 목소리 100에 고운 목소리로 좋아진 목소리 5를 더해 105? 아니면 곱해서 500?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 그런식으로 나눌 필요 없을 것이다 쵸붕. 과하게 수치적이므로 기각!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 스탯과 목소리 향상 효과의 연산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../야벅지/facts.html">야벅지</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../겨드랑이/facts.html">겨드랑이</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../시너지/facts.html">시너지</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../합연산/facts.html">합연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_662902174" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_662902174</a></div>
+      <div class="meta-line">날짜: 2025년 02월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>NSFW 야벅지나 겨드랑이는 매력 스탯과 시너지 있댔는데, 이건 곱연산? 아니면 합연산?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 이 또한 마찬가지.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 야벅지나 겨드랑이 효과와 매력 스탯의 연산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../성법/facts.html">성법</a>, <a href="../버프/facts.html">버프</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../시전자/facts.html">시전자</a>, <a href="../역량/facts.html">역량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666036272" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666036272</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법의 버프는 곱연산임 합연산임?
+
+합연산이면 버프 대상이 강할 수록 효율이 떨어질것 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 아님. 상대가 아니라 시전자의 역량에 달린 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 버프의 연산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../강화/facts.html">강화</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829369031" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829369031</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>강화 수치가 몇배수쯤 늘어날 거라고 답하신건 대개 곱연산인가요 합연산인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대부분은 곱연산이겠군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 강화 수치 증가 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../극양지체/facts.html">극양지체</a>, <a href="../강화/facts.html">강화</a>, <a href="../성법/facts.html">성법</a>, <a href="../격/facts.html">격</a>, <a href="../현인신의 신앙/facts.html">현인신의 신앙</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../황금사과/facts.html">황금사과</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713265595" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713265595</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법을 익힐 때마다 격이 올라가는 것, 현인신의 신앙 수집, 체내신전, 극양지체, 황금사과, 아냐가 귀여움 등이 있는데 이런 강화들은 전부 합연산인가요, 아니면 곱연산 비슷한 강화도 이 목록에 섞여 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로는 성장폭과 메커니즘이 다를 뿐 합연산에 가깝게 이해하는 게 맞읍니다만, 체내 신전과 황금 사과는 곱연산에 더 가깝읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 강화를 위한 수단들의 연산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../극양지체/facts.html">극양지체</a>, <a href="../성법/facts.html">성법</a>, <a href="../양기/facts.html">양기</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713265595" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713265595</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>극양지체는 굳이 안 골라도 나중에 성법 추가로 익혀서 대체 가능한건가...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>양기 부분이라 좋은 건 맞다만.....애초에 말했듯이 합연산에 &#x27;가까운&#x27;, 곱연산에 &#x27;가까운&#x27;이지 그렇게 보는 것 자체가 좀 틀리다는 거시에오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 극양지체의 대체 가능성과 연산 방식에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../이종간/facts.html">이종간</a>, <a href="../선호/facts.html">선호</a>, <a href="../수간/facts.html">수간</a>, <a href="../성적 행위/facts.html">성적 행위</a>, <a href="../단점/facts.html">단점</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559226820" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559226820</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제로는 멸종한 종족이라 쵸붕이 유일하니 이종간 선호가 공짜 단점에 가깝나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 사실 이종간은 수간 같은 걸 염두에 둔 선택지입니다......
+다만 제로라면 이종이긴 하니.......&#x27;그냥 모든 성적인 행위에 추가로 선호가 생긴다&#x27;라고 보시면 되겠네요.
+흠. 근데 이러면 곱연산이 될 텐데. 더한 단점이 된 것이 아닌지........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로 종족과 이종간 선호도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../초월의 영역/facts.html">초월의 영역</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../제로 개화/facts.html">제로 개화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../영성 가속/facts.html">영성 가속</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561916939" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561916939</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월의 영역 성장/잠재력/제로 개화(합연산) vs 초능력 영성 가속(곱연산)?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 영역 성장/잠재력/제로의 개화(합연산)와 초능력을 통한 영성 가속(곱연산)의 계산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../인내심/facts.html">인내심</a>, <a href="../마력/facts.html">마력</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../위력/facts.html">위력</a>, <a href="../효율/facts.html">효율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563339301" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563339301</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.1번은 오메가 랭크 쪽에 있는 것치고는 너무 약한 듯한...? 인내심 테크만 봐도 랭크 하나 당  1.5배는 증가하는데 각 분야별이 아니라 전체로 바뀌나요...? 
+
+2.2번은 서술 삭제에 &#x27;마력이나 정신력&#x27;이라고 되어 있어서 둘 중에 한 개만 사용하는 줄...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨. 중요한 건 저게 곱연산 적용이라는 거죠. 인내심은 지속시간이고요.
+위력에 투자한다면 위력 곱연산 15%, 효율 곱연산 15% 이런 느낌이라 충분히 강할 겁니다.
+
+2. 에.........잠깐! 그렇다면 과거의 저를 믿어야 합니다. 적힌 대로 보죠......둘 중 하나만 쓰는 걸로 합시다! 원하는 걸로 정하세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가 랭크 포커싱의 상승폭과 서술 삭제 시 마력/정신력 사용에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../곱연산/facts.html">곱연산</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=4#c_565964970" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=4#c_565964970</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하아하 그렇다면, 초기에 정한 스탯에서 그 이상으로 넘어갈 때 더 쉽게 성장이 가능한... 롱런 능력이라고 봐도 좋을까요?
+잠재력 같은거 골랐으면 곱연산으로 더 쉽게 성장할 수 있는거고
+
+감사합니당</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../관념/facts.html">관념</a>, <a href="../강화/facts.html">강화</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../곱연산/facts.html">곱연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569837151" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569837151</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.관념으로 인한 초능력 강화는 곱연산인가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 관념으로 인한 초능력 강화 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../곱셈/facts.html">곱셈</a>, <a href="../고점/facts.html">고점</a>, <a href="../이능 조합/facts.html">이능 조합</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584284965" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584284965</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>여러 이능을 합쳐서 쏘면 사실상 한 이능 극성한거랑 고점이 같나요? 아니면 어려운 만큼 곱셈 정도로 강해지긴 하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 제대로 쓰면 곱셈이고, 잘 못 어우러지면 합연산에 가깝지 않을까 싶네요. 전자가 더럽게 어려울 뿐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 합체의 효율 및 강도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../변신/facts.html">변신</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../덧셈/facts.html">덧셈</a>, <a href="../곱셈/facts.html">곱셈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609486529" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609486529</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이런식으로 변화하는건 본래 내구스탯이
+높을수록 큰 도움이 될까요? 만약 도움된다면
+더해지는 식일까요 곱해지는 식일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 단순 변신이면 안 되는 게 맞긴 하죠. 몸의 특성을 유지한 채로 변신 같은 거면 되지 않을지?
+그리고 곱하기는 항하사 수준의 뭔가가 나올 수 있으니 덧셈에 더 가까운 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스의 변신 능력과 내구 스탯의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>회귀</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>회귀</h1>
+
+<div class="total">총 QnA 수: 58</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../신체 스텟/facts.html">신체 스텟</a>, <a href="../전이 시점/facts.html">전이 시점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583281826" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583281826</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 기회로 회귀했을때 신체스텟도 회귀했던 기준으로 계승되나요? 아니면 전이시점으로 돌아가나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신체는 이전으로 돌아갑니다. 전이시점인 것이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 시스템에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../무공/facts.html">무공</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583281826" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583281826</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거 무공이면 깨달음은 그대로니 바로 환골탈태 하고 회귀 전 스펙으로 돌아갈 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 그건 어려울 겁니다! 다만 다른 이유로 환골탈태한다면, 이전의 성취가 소폭 돌아오는 식일 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공과 환골탈태, 그리고 회귀 시스템의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../기억/facts.html">기억</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585218807" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585218807</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>동전으로 회귀하면 진짜 쌍둥이도 같이 회귀하나요? 아니면 애는 아무것도 기억 못 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 같이 회귀하고, 기억도 그대로입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동전 회귀 능력 사용 시 쌍둥이의 회귀 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../황금기 연구/facts.html">황금기 연구</a>, <a href="../회귀/facts.html">회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585218807" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585218807</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불칸으로 쌍둥이에게 황금기 연구 짬 때리고 난 놀면 되겠다. 회귀 몇 번 하면 알아서 연구 끝냈을 거야</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 동전 회귀 후 불칸을 이용해 쌍둥이가 황금기 연구를 완료하도록 하는 전략에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../정신파괴/facts.html">정신파괴</a>, <a href="../꽃무덤/facts.html">꽃무덤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586572224" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586572224</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 1. 꽃무덤에서 정신파괴 당하고 두번째 기회로 회귀하면 정신 바사삭인 상태로 회귀하나요? 이정도는 아냐가 고쳐주나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠...............사실 그냥 죽는 게 맞습니다. 다만 이건 아냐가 해결해줄듯.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤에서 정신파괴를 당하고 회귀하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587042172" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587042172</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진즉에 죽였다가 운명급 얻어서 회귀한다고 하면...?
+언젠가 10억년 쯤 버텨서 과거로 회귀하는 빌드가 있었던 것 같은데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 회귀...........뭐 그거라면 논외군요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과거로 회귀하는 빌드에 대한 대화 중 일부입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../메타/facts.html">메타</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../세계관 개변/facts.html">세계관 개변</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../인식/facts.html">인식</a>, <a href="../작가/facts.html">작가</a>, <a href="../모니터 너머의 당신/facts.html">모니터 너머의 당신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587042172" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587042172</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐는 메타써서 이데아 세계관 개변하는 것과
+작가의 힘으로 과거로 회귀하는 등으로 이것저것 시도하는 것의 각각의 인식에 차이를 두나요?
+
+메타에 대해서는 약간의 실망과 안타까움을 담아 본다고 했는데, 결과적으로는 차이가 없어보여서 말입니다.
+역시 과정이 중요하다는 느낌이려나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 딱히 안 둘 겁니다!
+
+2. 중요한 것은 이겁니다. 아냐가 &#x27;모니터 너머의 당신&#x27;을 인지하고 말하느냐, 아니냐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 메타인지 능력과 관련된 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../코인/facts.html">코인</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../쪽지/facts.html">쪽지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589981818" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589981818</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 이게 질문이 들어온적 있는지 모르겠는데
+코인을 사용하기 전에, 아냐에게 회귀 후의 나에게 전해달라면서 쪽지 건네주면 아냐가 건네줄까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음.....굳이요? 어차피 기억은 다 가지고 가는데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 코인을 다른 사람에게 사용하게 하고 싶다는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../□□■■■/facts.html">□□■■■</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601026557" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601026557</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시 □□■■■이야! 아냐의 회귀도 쌩까다니!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241020sac/ab512dd79d969bf4fa09de4a273ef7e55feefaf84fbb832a70a6bed19763af20.png?expires=1777597200&amp;key=vVAWwqHbVQSiQBF2hDnk9Q</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: □□■■■의 행동에 대한 *censoredUsername*의 반응에 대한 *censoredUsername*의 이모티콘 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607110415" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607110415</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 기회로 회귀한 후에 설정집에는 회귀전의 이데아의 기록이 남아있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠...........두 번째 기회를 쵸붕이가 사용했다면 그럴 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 및 설정집에 기록되는 이데아에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../영혼/facts.html">영혼</a>, <a href="../자아/facts.html">자아</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../침잠 크슈아/facts.html">침잠 크슈아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_618502338" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_618502338</a></div>
+      <div class="meta-line">날짜: 2024년 12월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그러면 일반적으로는 새로 생긴 자아로 과거로 가는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 영혼이 온전하다면, 해당 영혼을 기준으로 자아는 현재를 유지한채 돌아갈 겁니다.
+침잠 크슈아가 회귀하는 거랑 같은 원리.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소울 디비전 후 과거 이동 시 자아 유지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../상태창/facts.html">상태창</a>, <a href="../성장성/facts.html">성장성</a>, <a href="../성장형 주인공/facts.html">성장형 주인공</a>, <a href="../먼치킨/facts.html">먼치킨</a>, <a href="../서클/facts.html">서클</a>, <a href="../세계관 최강자/facts.html">세계관 최강자</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../인자강/facts.html">인자강</a>, <a href="../미친 재능/facts.html">미친 재능</a>, <a href="../특혜/facts.html">특혜</a>, <a href="../경지/facts.html">경지</a>, <a href="../무패/facts.html">무패</a>, <a href="../재능/facts.html">재능</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624478114" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624478114</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>의외로 성장형 먼치킨 장르가 많긴 합니다
+
+성장형 주인공이긴 한데 3서클 시절에 4, 5서클을 따잇하고 동일 경지에선 무패급, 미친 재능과 성장성으로 압도적인 강자에겐 밀리지만 나중에 빠르게 성장해서 위로 올라가 최강 찍는 작품이 많습니다.
+
+세계관 최강자는 시작부터 굴리기 힘드니까 대신 성장형 주인공을 쓰되, 회귀자라든지 인자강이라든지 미친재능충이라든지 상태창이라든지 온갖 특혜를 줘서 동일 경지~한 두단계 윗 경지까진 쌈싸먹을 수 있을 만큼 강한 주인공이 나오는 느낌</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성장형 먼치킨 장르에 대한 설명에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../마법/facts.html">마법</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628327812" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628327812</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법으로 운명급 되어도 회귀하면 지식만 있고 사용불가능한 것?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨아뇨. 오해할 수 있게 말했네요.
+
+그러니까 운명적인 상태 &#x27;그대로&#x27; 회귀합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 운명급 회귀자의 회귀 후 상태에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628327812" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628327812</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니 운명급 달고 회귀 사용하면 운명급으로 2회차?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문과 답변을 바탕으로 운명급 회귀 후 2회차에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../정상화/facts.html">정상화</a>, <a href="../인물/facts.html">인물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655472628" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655472628</a></div>
+      <div class="meta-line">날짜: 2025년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 흰도나 에이도스말고
+
+두번째 기회를 줬을때
+
+이데아 정상?화 하는 다른 인물 있음???</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......총탑주가 회귀한다면 재밌지 않을까 싶음......전생에 과로로 죽은 내가 이번 생엔 회귀자???</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회와 이데아 정상화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../피의 운명/facts.html">피의 운명</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../선 성향/facts.html">선 성향</a>, <a href="../악 성향/facts.html">악 성향</a>, <a href="../해피엔딩/facts.html">해피엔딩</a>, <a href="../학살/facts.html">학살</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../지식인/facts.html">지식인</a>, <a href="../강자/facts.html">강자</a>, <a href="../재능/facts.html">재능</a>, <a href="../지식/facts.html">지식</a>, <a href="../기억 소거/facts.html">기억 소거</a>, <a href="../기억 보유/facts.html">기억 보유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656622187" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656622187</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 두번째 기회를 가진 선 성향 작가가 여러이유로 1회차는 망했다고 판단하고 악성향으로 돌변해서 이데아의 온갖 지식인과 강자를 마구잡이로 죽이고 피의 운명으로 재능과 지식을 잔뜩 빨아먹은 상태로 회귀해서 만들어낸 해피엔딩은 아냐가 싫어하는 이야기?
+학살했던 기록은 사라지는데 아냐는 다 알고있으니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기뻐할 이야기는 아니죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선 성향 작가가 악성향으로 돌변하여 회귀한 후 만들어낸 해피엔딩에 대한 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../TS침잠크슈아땅/facts.html">TS침잠크슈아땅</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../선행/facts.html">선행</a>, <a href="../악인 조지기/facts.html">악인 조지기</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../선악 개념/facts.html">선악 개념</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659935564" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659935564</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오 침잠시키고 두번째 기회 양도하고 회귀시켜서 착해지면, 아일란이랑 목숨 걸고 싸울 일이 없어서 아일란이 좀 약해질 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 그럴 수도 있지만, 아닐 수도 있습니다. 증황이 TS침잠크슈아땅이 된다면 라이벌이 없으니 내가 최강!이 아니라, 생긴 여유 시간으로 다른 곳에서 선행+악인 조지기하고 다녔을 것 같아서..........쵸붕이의 마음인 걸로 해도 되겠군요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오, 두 번째 기회, 회귀를 통한 성격 변화가 아일란의 강함에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../침잠 상태/facts.html">침잠 상태</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664128172" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664128172</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 침잠 골라서 침잠하고 두번째 기회로 회귀하면 침잠상태로 회귀? 아니면 침잠 초기화시켜줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>침잠 유지입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: CYOA 게임 &#x27;기억의 도서관&#x27;의 침잠 및 회귀 규칙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../환생/facts.html">환생</a>, <a href="../회귀 전 강함/facts.html">회귀 전 강함</a>, <a href="../환생 법칙/facts.html">환생 법칙</a>, <a href="../15세/facts.html">15세</a>, <a href="../갓 태어난 시점/facts.html">갓 태어난 시점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_667009189" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_667009189</a></div>
+      <div class="meta-line">날짜: 2025년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 기회로 회귀하면 회귀 전 강함을 유지한 채 회귀하게 되는데, 커가면서 15세가 될 때까지 천천히 힘을 되찾는 환생을 고른 후 갓 태어난 시점으로 회귀할 경우에는 갓 태어난 시점부터 회귀 전 힘을 전부 휘두를 수 있는 건가요?
+아니면 환생의 법칙이 더 우선해서 15세가 될 때까지 회귀 전의 강함을 서서히 되찾는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....후자라고 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀와 환생 선택지에 따른 능력 발현 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../인보케이션 계약/facts.html">인보케이션 계약</a>, <a href="../계약자/facts.html">계약자</a>, <a href="../기억/facts.html">기억</a>, <a href="../빛 (빚)/facts.html">빛 (빚)</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774574125" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774574125</a></div>
+      <div class="meta-line">날짜: 2025년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 두번째 기회로 회귀함 인보케이션 계약이랑 계약자 기억도 사라지겠죠? 빛(빚) 등등도</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 사라집니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 시 인보케이션 계약과 관련된 기억 및 빛(빚)의 소멸 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../양도/facts.html">양도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776428642" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776428642</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 번째 기회를 불칸 종특으로 여러 번 골라서 2개 있다고 한다면 죽을 때 한 개는 타인에게 양도하고 쵸부이는 남은 한 개로 회귀할 수 있나오 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그게 여러 개 고를 수 있던가......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 종특과 회귀 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../쵸부이/facts.html">쵸부이</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../양도/facts.html">양도</a>, <a href="../종특/facts.html">종특</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776428642" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776428642</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 번째 기회를 불칸 종특으로 여러 번 골라서 2개 있다고 한다면 죽을 때 한 개는 타인에게 양도하고 쵸부이는 남은 한 개로 회귀할 수 있나오 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>킹치만 여러 개가 있다고 해도 불가능합니다. 쵸붕이가 소유권을 양도하고 죽어야 타인도 쓸 수 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 종특과 회귀 관련 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../쵸부이/facts.html">쵸부이</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../악신/facts.html">악신</a>, <a href="../회귀자/facts.html">회귀자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776428642" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776428642</a></div>
+      <div class="meta-line">날짜: 2025년 10월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 않이... 지인이 먼저 회귀해서 모든 걸 끝낸 다음 밝은 미소를 지으며 뒤늦게 회귀한 쵸부이를 맞이해주는 이야기를 완성시키지 못하게 하다니 이건 악신이 맞따...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20250712sac/c2ae641357a714b9de69372e6e4e66acbdba0072d16e6ca8b19d0c628cefe959.png?expires=1777597200&amp;key=KxGaRgfpb-IjKheasFIIhA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸부이 회귀 관련 상황에 대한 불만 표현에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813047236" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813047236</a></div>
+      <div class="meta-line">날짜: 2025년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화제를 사용한 아일란이 두번째 기회를 양도받아 회귀하게 되면 승화하기 더 쉬워질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 두 번 승화를 못 하죠. 이미 했을 테니깐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 승화와 회귀에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../무기 링크/facts.html">무기 링크</a>, <a href="../매개체/facts.html">매개체</a>, <a href="../나만 보이는 친구/facts.html">나만 보이는 친구</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../바바야가/facts.html">바바야가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_815184666" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_815184666</a></div>
+      <div class="meta-line">날짜: 2025년 12월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.두번째 기회로 회귀할 때 무기 링크, 매개체, 나만 보이는 친구 등으로 연결된 바바야가라면 같이 회귀할 수도 있을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기억만이면 괜찮습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 시 바바야가 동반에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../공청석유/facts.html">공청석유</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../영약/facts.html">영약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_822130704" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_822130704</a></div>
+      <div class="meta-line">날짜: 2025년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 두번째 기회로 회귀시 영약 섭취 수는 어떻게 되나요? 정신을 강화했다 칠때 공청석유 초기화 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 정신은 유지될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 시 영약 섭취 수와 정신 강화 효과 유지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../남극이/facts.html">남극이</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../회귀 시점/facts.html">회귀 시점</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_843512991" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_843512991</a></div>
+      <div class="meta-line">날짜: 2026년 01월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 남극이가 운명급을 찍는 바람에 죽고 두 번째 기회로 회귀하는 경우에도 모든 게 회귀 시점으로 완벽히 되돌아가나요? 아니면 남극이가 운명급을 찍어버리면 남극이의 운명급은 되돌릴 수 없게 되는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다시 처음으로 돌아갑니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극이의 회귀 및 운명급 등극 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../사악한 쌍둥이/facts.html">사악한 쌍둥이</a>, <a href="../기억 보존/facts.html">기억 보존</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../갈등 해소/facts.html">갈등 해소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848551742" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848551742</a></div>
+      <div class="meta-line">날짜: 2026년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 두번째 기회를 써서 회귀인데 사악한 쌍둥이 쪽 기억은 보존되지 않게 했을 때,
+
+이전 회차에서 사악한 쌍둥이에게 감화되었다면 사악한 쌍둥이와의 갈등은 없어진다고 봐도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그 경우는 그럴 것 같네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 후 사악한 쌍둥이와의 갈등 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../용언/facts.html">용언</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848551742" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848551742</a></div>
+      <div class="meta-line">날짜: 2026년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 두 번째 기회를 쓰면 회귀하는 바람에 익히기 전이 되어버린 마법일 지라도 머릿 속에 어떤 마법인지 알고 있으니 용언 계통으로 충분히 사용 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 후 익히기 전의 마법을 용언 계통으로 사용 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../성장/facts.html">성장</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../황금기술/facts.html">황금기술</a>, <a href="../회귀/facts.html">회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_855797546" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_855797546</a></div>
+      <div class="meta-line">날짜: 2026년 02월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.해당 빌드로 서술개변으로 괴이 터질 당시로 넘어가서 이데아 황금기술들 먹으면서 성장가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 아니 서술 개변으로 과거 회귀까지 한다고
+그건 원래도 안 되는 거야!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술개변과 과거 회귀에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../초차원 태블릿/facts.html">초차원 태블릿</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../가족/facts.html">가족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695464236" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695464236</a></div>
+      <div class="meta-line">날짜: 2025년 05월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 프롤로그 회귀아니면 못돌아가구나...
+초차원 태블릿 없으면 가족한테 안부인사도 못하겠네...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 그 부분은 알아서 할 수 있다고 봐도 Ok긴 하다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지구 귀환 방법에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../보구/facts.html">보구</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../무한회귀/facts.html">무한회귀</a>, <a href="../벨붕/facts.html">벨붕</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698969143" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698969143</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5 보구 여러개 갈아서 만든 2창조력 보구로 청개구리 이용해서 2번째 기회 얻고, 그걸로 회귀한 이후 같은 짓 반복으로 무한회귀 가능한가요? 벨붕이라 역시 안 되려나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 청개구리에서 애초에 안 나온다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 보구, 청개구리, 회귀, 무한회귀 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../동반회귀/facts.html">동반회귀</a>, <a href="../기억 유지/facts.html">기억 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698969143" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698969143</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6 제가 알기로 루시퍼 회귀에 서술개변을 통한 동반회귀는 무리인데, 그렇다면 기억 유지는 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 회귀에 동반 회귀가 정확히 무엇인 것?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼의 회귀, 서술개변, 동반회귀, 기억 유지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../기억 유지/facts.html">기억 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698969143" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698969143</a></div>
+      <div class="meta-line">날짜: 2025년 05월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6 그럼 서술 개변으로 다른 캐릭 회귀에 기억 안 사라지고 유지 가능하게만 가능할지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 회귀에 동반 회귀가 정확히 무엇인 것?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 루시퍼 회귀와 서술개변에 대한 질문에 이어서, 다른 캐릭터의 회귀에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../비현시/facts.html">비현시</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../전차원의 시간/facts.html">전차원의 시간</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../작가/facts.html">작가</a>, <a href="../기억/facts.html">기억</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_702400822" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_702400822</a></div>
+      <div class="meta-line">날짜: 2025년 05월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 비현시에 따르면, 비현현의 두번째 기회가 전차원의 시간을 돌리는 거랬는데
+
+그러면 로프트같은 운명급 최상위도 작가가 회귀한건 기억 못함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현의 능력과 로프트의 기억에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../소유권/facts.html">소유권</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../능력 유지/facts.html">능력 유지</a>, <a href="../힘 유지/facts.html">힘 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706792999" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706792999</a></div>
+      <div class="meta-line">날짜: 2025년 05월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저번에 질문 드렸던건데, 두번째 기회를 다른 캐릭에게 줘서 회귀시킬 때, 서술개변을 써서 기억만 유지한채 이데아 진입 시점으로 돌아가는 게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 줘도 소유권이 넘어간다면 능력과 힘을 유지한 채 회귀하게 될 거예요.
+다만 소유권을 넘겨주려면 원주인인 쵸붕이가 죽어야 할 뿐.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다. 회귀 및 서술개변과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../10억년 작가/facts.html">10억년 작가</a>, <a href="../넷넷/facts.html">넷넷</a>, <a href="../비현시/facts.html">비현시</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../전지전능/facts.html">전지전능</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../시간 회귀/facts.html">시간 회귀</a>, <a href="../자까/facts.html">자까</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_718923981" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_718923981</a></div>
+      <div class="meta-line">날짜: 2025년 06월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비현시에서 넷넷이가 비현현 두번째 기회 같은 회귀는 전지전능 급이어야 가능하다는 투로 이야기 했는데, 이게 아마 확실친 않아도 10억년 작가는 이데아 한정으로 아냐가 주는 사양의 회귀도 가능했던 것 같은데 혹시 작가의 힘을 다루는 방법과 아냐가 힘을 다루는 방법이 비슷한 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음........어떻게 봐야 하려나. 일단 답부터 말하자면 아니지만, 그렇게 봐도 틀린 건 아니랄까.
+
+다만 10억 년 자까 정도 급이 되는 존재는 어떤 방식으로든 시간에 관여할 수도 있을 거예요. 실제로 넷넷이도 시간 회귀를 할 수 있습니다. 비현시의 세계적 변화 파트를 보면, 실제로 N.E.T가 과거를 개변해서 세계를 바꿔주는 형식이라는 것을 알 수 있죠. 이쪽은 백 투 더 퓨처 마냥 타임 머신 식으로 돌린다는 느낌일듯........자까는 지난 책의 페이지를 되돌린다는 느낌일 테고........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현시의 회귀 능력과 10억년 작가의 힘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../각성/facts.html">각성</a>, <a href="../인/facts.html">인</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../기회/facts.html">기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_761586317" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_761586317</a></div>
+      <div class="meta-line">날짜: 2025년 09월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>주인공을 고르면 초능력 각성이 확정이 아니라고 알고 있습니다. 두번째 기회로 회귀한다면 초능력은 각성한 상태로 회귀하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 그랬나? 따로 기억은 안 난다만....초능력을 선택했다면 각성할 기회가 찾아올 겁니다. 확정이 아니라고 보기보단.......이 기회를 붙잡아서 또 새로운 이야기를 새겨내거나, 또는 인과의 줄다리기에서 떨어져서 사라지는 것 둘 중 하나랄까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공의 초능력 각성 조건 및 회귀 시 초능력 유지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../거래/facts.html">거래</a>, <a href="../불로/facts.html">불로</a>, <a href="../불사/facts.html">불사</a>, <a href="../플람베르크/facts.html">플람베르크</a>, <a href="../작가/facts.html">작가</a>, <a href="../절대적 영생/facts.html">절대적 영생</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../투자/facts.html">투자</a>, <a href="../10억년/facts.html">10억년</a>, <a href="../승락/facts.html">승락</a>, <a href="../초월적 존재/facts.html">초월적 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764320483" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764320483</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 플람베르크한테 두번째 기회와 작가에 대해 알려주고 지금 내게 투자하면 10억년 후 너에게 절대적 영생을 보장해 주겠다 도중에 너가 죽어도 두번째 기회로 다시 회귀해 살려주겠다함 승락하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;진행시켜. 풀투자 간다&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 플람베르크와의 거래 및 투자 제안에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../악인플/facts.html">악인플</a>, <a href="../선인플/facts.html">선인플</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767550161" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767550161</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 악인플 하면 아냐나 에이도스가 조언 줄 수 있는 상황에서 안주는 식으로 외면할 수 있다는데
+
+증오랑 비슷한 급의 악인 빌드에서 두번째 기회를 챙기면, 선인플에서는 영혼이 박살나도 두번째 기회로 회귀가 가능하지만 악인플에서는 아냐가 회귀라는 호의를 베풀지 않고 외면할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 아뇨 그건 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악인 플레이 시 회귀 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../작가/facts.html">작가</a>, <a href="../개입 불가/facts.html">개입 불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767550161" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767550161</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-2. 만약 맞다면, 이데아 내에 작가 외의 운명급이 있다면, 그 운명급은 두번째 기회를 통한 회귀를 인식하고 그 회귀를 막아낼 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7-2. 뭐가 와도 개입 불가할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀를 막을 수 있는 존재에 대한 질문입니다. 앞선 질문(7)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../회귀/facts.html">회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_770721307" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_770721307</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>루시퍼에게 두번째 기회가 주어지면 회귀한 루시퍼는 다시한번 폭주하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨. 이번엔 어쩌면? 조용히 넘어갈 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼의 행동과 관련된 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../회귀코인/facts.html">회귀코인</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../되돌림/facts.html">되돌림</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558209198" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558209198</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>회귀코인은 능력치나 장, 단점, 아이템들도 모두 이데아 진입날로 되돌아오는건가요? 아니면 극복한 정신적 단점들은 사라진 상태인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>극복한 것 제외, 모든 것이 이데아 &#x27;첫날&#x27;로 되돌아옵니다. 다시 빌드 짤 수는 없어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 코인과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../무공/facts.html">무공</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558209198" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558209198</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>회귀 전에 쌓은 스탯이나 아이템들은 사라지더라도 심상은 사라지지 않을테니 무공이 꽤 유리하겠네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다! 마법도 나쁘지 않죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 후 무공의 이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../작가/facts.html">작가</a>, <a href="../전이/facts.html">전이</a>, <a href="../역사/facts.html">역사</a>, <a href="../코인/facts.html">코인</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559188082" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559188082</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 회귀코인을 아일란한테 넘겨주면 아일란이 회귀하고 역사가 바뀐 이후에
+본 역사대로 작가가 코인이 소실된 상태로 이데아에 전이하나요?
+
+아니면 아일란에 회귀한 이데아에 작가는 존재하지 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란 회귀 -&gt; &#x27;전생에 제국제일검이었던 내가 회귀 세상에선 세계 유일한 최고의 검사라고?&#x27; 장편 소설로 1589화 연재. -&gt; 쵸붕이가 원래 순서대로 세계에 들어옴. 다만 이때는 두번째 기회를 아냐가 알려주지 않음. 혼자 꿀잼 전개 예상하는 아냐. -&gt; 아일란이 쵸붕이한테 달려와서 진 히로인이 되는 전개.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 코인을 아일란에게 넘겨주었을 때의 전개에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../시간역행/facts.html">시간역행</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력/facts.html">능력</a>, <a href="../시간 조작/facts.html">시간 조작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564813804" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564813804</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오메가급으로 시간역행&lt;&lt; 가능한가요?
+
+이 외엔 능력이 없다고 가정할때고, 누군가의 시간을 감는다던지 그런게 아니라, 자신만 과거로 날리는 기술이라는 가정이에요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 시간 조작이 아니라 초능력 자체가 &#x27;회귀&#x27;이런 것이여야 할듯........이렇다면 무한도 안 되고 제한도 더럽게 많지만 회귀가 가능은 할 겁니다...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 능력으로 시간 역행이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../회귀 조건/facts.html">회귀 조건</a>, <a href="../시간 이동/facts.html">시간 이동</a>, <a href="../역사 회귀/facts.html">역사 회귀</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../세계관 설정/facts.html">세계관 설정</a>, <a href="../능력 제한/facts.html">능력 제한</a>, <a href="../과거 이동/facts.html">과거 이동</a>, <a href="../미래 이동 불가/facts.html">미래 이동 불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564813804" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564813804</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이게 오메가급 선에서 가능할까요?
+
+1. 회귀의대상은 &#x27;나&#x27;만.
+2. 능력치는 고정되어있음. 상처를입는다고 회귀시 회복x
+3. 횟수제한없이 회귀(본체는 쿨타임돌릴수도 있지마는, 같은시간으로 여러번 이동가능하다는 뜻입니다)
+4. 태어나기 이전의 시간으로 이동가능
+5. 자신이 왔던 미래로 이동불가. 오직 이동은 과거로만 가능</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠................아뇨. 이건 안 될 것 같습니다. 너무 과거라서요............
+
+500년 이전 역사 회귀를 허용해버리면 이데아 역사 라인이 다 흐트려져서......
+다른 누가 황금기 회귀해서 루시퍼 부모님 살리고 괴이 대침공 목 따버릴까 두려워지기도 하고요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 회귀 능력의 구체적인 조건과 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../시공간 조작/facts.html">시공간 조작</a>, <a href="../시간역행/facts.html">시간역행</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../오메가급/facts.html">오메가급</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564813804" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564813804</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아까 어떤글 보다가 생긴 ㅇ의문인데, 초능력중에 시공간 조작계통도 있다고 했잖아요?
+오메가급으로 시간역행&lt;&lt; 가능한가요?
+
+이 외엔 능력이 없다고 가정할때고, 누군가의 시간을 감는다던지 그런게 아니라, 자신만 과거로 날리는 기술이라는 가정이에요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 시간 조작이 아니라 초능력 자체가 &#x27;회귀&#x27;이런 것이여야 할듯........이렇다면 무한도 안 되고 제한도 더럽게 많지만 회귀가 가능은 할 겁니다...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 시공간 조작과 오메가급 시간 역행 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../역사 회귀/facts.html">역사 회귀</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../역사 라인/facts.html">역사 라인</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../시간 이동/facts.html">시간 이동</a>, <a href="../과거 회귀/facts.html">과거 회귀</a>, <a href="../횟수 제한/facts.html">횟수 제한</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564813804" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564813804</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 아까본게 증오가 개쉐끼가 되기전인 500년전으로 가서 교육 신재로 인간만들어주고 싶다~ 하는 그런 글이였는데 이게 운명급인가 아닌가 얘기....
+
+이게 오메가급 선에서 가능할까요?
+
+1. 회귀의대상은 &#x27;나&#x27;만.
+2. 능력치는 고정되어있음. 상처를입는다고 회귀시 회복x
+3. 횟수제한없이 회귀(본체는 쿨타임돌릴수도 있지마는, 같은시간으로 여러번 이동가능하다는 뜻입니다)
+4. 태어나기 이전의 시간으로 이동가능
+5. 자신이 왔던 미래로 이동불가. 오직 이동은 과거로만 가능</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠................아뇨. 이건 안 될 것 같습니다. 너무 과거라서요............
+
+500년 이전 역사 회귀를 허용해버리면 이데아 역사 라인이 다 흐트려져서......
+다른 누가 황금기 회귀해서 루시퍼 부모님 살리고 괴이 대침공 목 따버릴까 두려워지기도 하고요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가급 회귀 능력의 구체적인 조건과 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../환생/facts.html">환생</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566637713" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566637713</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 이데아에 회귀자나 환생자가 있거나 있었을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관에 회귀자나 환생자가 존재하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../필멸자/facts.html">필멸자</a>, <a href="../타고난 제자/facts.html">타고난 제자</a>, <a href="../마력/facts.html">마력</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../한 우물을 고르다/facts.html">한 우물을 고르다</a>, <a href="../회귀 능력/facts.html">회귀 능력</a>, <a href="../수련/facts.html">수련</a>, <a href="../체크 포인트/facts.html">체크 포인트</a>, <a href="../외부의 존재/facts.html">외부의 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=5#c_570983640" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=5#c_570983640</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>당연하죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조금 복잡한 스토리인데........&#x27;가장 밝게 타오르는 불꽃&#x27;이라는 숨겨진 개연성이 있습니다.
+
+필멸자, 타고난 제자, 한 우물을 고르면 선택가능하죠.
+이걸로 회귀 능력 초능력만 고르신 이후, 아주 혹독한 수련을 통해 어떻게든 회귀가 가능할 정도로 능력을 성장시키시고, 과거에 체크 포인트 하나를 정해서 자의로 그곳으로 돌아가는 정도, 라면 무한한 회귀를 성립할 수 있을 겁니다.
+
+다만 이 회귀는 이데아에만 적용됩니다. 외부의 존재들은 영향을 받지 않을 거예요. 또한 이외에 다른 초능력 사용은 불가합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 긍정적인 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../작가/facts.html">작가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../전이/facts.html">전이</a>, <a href="../기억/facts.html">기억</a>, <a href="../나비효과/facts.html">나비효과</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=1#c_567615883" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=1#c_567615883</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>과거로 돌아가는 동전을 다른사람한테 넘기고 죽은 뒤 그사람이 과거로 돌아갔는데 그시점이 작가가 이데아에 전이하기 전이면 나중에 작가가 이데아에 올때 작가는 다시 아냐를 만나나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연하죠. 아냐와 회귀대상만이 이전 세계를 기억할 뿐, 다른 것은 똑같이 흘러갈 겁니다.
+
+물론 인물의 나비효과로 세계가 완전히 바뀔 수도 있지만, 괴이의 근원을 잡는 게 아닌 이상 그럴 일은 없을 거예요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과거 회귀와 관련된 설정 질문입니다. 작가가 이데아에 전이되기 전 회귀한 인물이 과거로 돌아갔을 때, 작가가 이데아에 왔을 때 아냐를 다시 만날 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../기회/facts.html">기회</a>, <a href="../동전/facts.html">동전</a>, <a href="../재화/facts.html">재화</a>, <a href="../기억 소멸/facts.html">기억 소멸</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570467165" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570467165</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추가 질문!
+
+두 번째 기회를 다른 인연 한테 주고 작가가 죽고 회귀 했을 때 그 기억을 모조리 잊고 동전의 존재도 소멸한다고 하던데. 2회차 작가는 동전 픽했을 때 든 재화를 돌려 받고 다른 걸 픽하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐가 두번째 기회를 보여주지 않을 겁니다! 그러니까 창조력 하나는 다른 곳에 쓰게 되겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 후 동전 재화에 대한 질문입니다. 이전 질문에서 언급된 &#x27;두 번째 기회&#x27;와 &#x27;동전&#x27;이 핵심 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../회귀 코인/facts.html">회귀 코인</a>, <a href="../두 번째 기회 코인/facts.html">두 번째 기회 코인</a>, <a href="../소유권/facts.html">소유권</a>, <a href="../자살/facts.html">자살</a>, <a href="../동시 회귀/facts.html">동시 회귀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570686875" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570686875</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 두 번째 기회 코인이 두 개라면 하나를 누군가에게 주고, 자신은 회귀 코인 하나를 가진 채 자살하면 자신도 회귀하고 코인을 준 상대방도 회귀 코인 소유권을 가져서 동시 회귀도 가능한 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 하나라도 주려면 소유권을 완전히 넘겨야 합니다. 소유권을 완전히 넘긴다는 건 죽었다는 뜻이고요.
+하나를 주고, 하나를 가진 채 죽는다면 죽은 사람이 회귀하고 줬던 코인도 다시 손에 들어와 있을 겁니다! 신개념 줬다 뺏기가 아닐까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회 코인과 회귀 코인의 소유권 및 회귀 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../고독/facts.html">고독</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../신개념/facts.html">신개념</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570686875" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570686875</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신개념 줬다 뺏기ㅋㅋㅋㅋㅋ 아쉽네요... 아일란이랑 동시 회귀 같은 거 안되나 했는데
+회귀자는 역시 고독한 법이구나...
+감사합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220915sac/6f532529e9fe777e6088f76e37ad258bb6591177942535f55b7c66433b418acd.png?expires=1777597200&amp;key=u7tjt-pp4FhJHHRGiz5diQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 반응 및 아일란과의 동시 회귀 가능성에 대한 아쉬움을 표현하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../두번째 기회 코인/facts.html">두번째 기회 코인</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../침잠 증오/facts.html">침잠 증오</a>, <a href="../남극/facts.html">남극</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../소유권/facts.html">소유권</a>, <a href="../코인/facts.html">코인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570691179" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570691179</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 기회 코인 승화 아일란과 침잠 증오에게 맡겨주고 남극으로 가면 판정이 어떻게 되나요? 먼저 회귀한 사람만 회귀하고 코인 하나가 증발하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>소유권자가 세 명이 되면 더더욱 복잡해지는데, 일단 물건 구조상 소유권을 가질 수 있는 게 딱 한 명입니다. 다른 애들한테 줘도 소유권자가 죽으면 회귀하면서 다 쇼유권자에게 돌아와요. 그러니 둘 중 소유권을 가진 친구가 회귀하고, 다른 흩어진 코인은 회귀 후에 돌아올 겁니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../침잠 증오/facts.html">침잠 증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../코인/facts.html">코인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570691179" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570691179</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 잠깐만 근데 침잠 증오가 코인을 아일란에게 넘기고, 아일란이 회귀하게 되면 증오는 다시 침잠 이전으로 돌아가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>넹 당연하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 코인 회귀와 관련된 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../회귀/facts.html">회귀</a>, <a href="../2회차/facts.html">2회차</a>, <a href="../침잠 증오/facts.html">침잠 증오</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../백마탑/facts.html">백마탑</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../사건/facts.html">사건</a>, <a href="../에피소드/facts.html">에피소드</a>, <a href="../작가/facts.html">작가</a>, <a href="../세계관 변경/facts.html">세계관 변경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571269939" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571269939</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>침잠 증오가 동전으로 회귀하고 2회차 시점에서 작가가 사건과 에피소드 중 시커먼 탑과 선악 대전을 고른 상황이라면 사건과 에피소드가 어떻게 흘러가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2회차에서 그걸 진행할 일이 벌어지지 않겠죠! 과거로 돌아가서 착하게 살 텐데, 흑마탑이 아니라 백마탑 만들고 선행할듯? 그리고 작가는 이 바뀐 세상에 떨어지게 되고요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 침잠 증오 회귀와 2회차 시점의 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

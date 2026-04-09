@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">자연의 힘  ·  자연력</div>
+<div class="total">총 QnA 수: 53</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576956186" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576956186</a></div>
+      <div class="meta-line">날짜: 2024년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 생명력은 모으는건 대충 어느정도의 난이도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 난이도가 있는 작업은 아니죠! 생명력을 구할 사람만 충분하다면야......근데 자연의 힘이랑 헷갈리고 계신 게 아닌지......?
+12번 질문에서도 생명력이 아니라 자연의 힘이 듭니다만......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생명력 획득 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생명력/facts.html">생명력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576956186" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576956186</a></div>
+      <div class="meta-line">날짜: 2024년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>17. 하이엘프가 내뿜는 생명력으로 정령술을 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자연의 힘과 확실히 헷갈리고 계신 것 같네요. 생명력과 자연의 힘은 다른 에너지입니다!
+하이 엘프의 그 생장력은 애초에 모을 수 있는 종류도 아님!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하이엘프의 생명력과 정령술의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=6#c_578942930" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=6#c_578942930</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 자연의 힘은 모으는데 한계는 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 당연히 있죠. 마력이랑 같은 건데....?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 힘을 모으는 것에 대한 한계 유무를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../식물가/facts.html">식물가</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../마력 공급/facts.html">마력 공급</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580841843" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580841843</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>스탯 EX급 식물이 자신을 늘리면 어떻게 되나요? 줄기를 잘라서 따로 키운다든가 해서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐.....그냥 식물이 늘어나겠죠? 그러나 내구가 그 정도 스펙이라면 따로 마력을 계속 공급하시거나, 세계수 뿌리 같이 자연의 힘이 미쳐날뛰는 곳이 아니면 금방 말라죽을 것 같네요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../사기/facts.html">사기</a>, <a href="../충돌/facts.html">충돌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585666365" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585666365</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 태극지체가 있어도 자연의 힘과 사기가 계속 충돌하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 충돌 자체를 막을 수는 없습니다. 한 몸에 품고 있어도 괜찮을 수는 있어도 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체와 자연의 힘, 사기의 충돌에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../심상세계/facts.html">심상세계</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../농사/facts.html">농사</a>, <a href="../마력 총량/facts.html">마력 총량</a>, <a href="../수련/facts.html">수련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588138908" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588138908</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현실세계의 나는 마력을 상승을 중점으로 수행하고
+심상세계의 나는 그렇게 외부에서 충당한 마력들을 사용한 단련으로 신체스텟을 상승시키고 수련의 부산물로 흘러나오는 잉여마력을 통해 심상세계의 마력총량을 늘려야...
+
+심상세계에서 농사를 지으면 다른 종류의 마력은 몰라도 정령술에 쓸 자연의 힘 정도는 수급 가능하겠죠...? 정령술 설명에도 농사도 자연의 힘 파밍에 도움이 된다던데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되는데, 그것도 결국 마력이 있어야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현실 세계와 심상 세계에서의 마력 활용 및 수급 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../황금사과 나무/facts.html">황금사과 나무</a>, <a href="../영목/facts.html">영목</a>, <a href="../마중물/facts.html">마중물</a>, <a href="../세계수/facts.html">세계수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588723702" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588723702</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자연의 힘이 오랜시간이 지나 분해되서 생성되는 마력은 마중물로 투입된 마력보다 조금 더 많을까요?
+
+황금사과 나무를 30년간 기른다면 황금사과 나무에게서 뿜어져 나오는 자연의 힘은 평범한 식물들보다 훨씬 많울까요? 세계수보다는 크게 뒤떨어진다 해도 영목에 속한다고 들는 것 같은데...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마중물이........뭐지...........?
+
+마중물이란? 마중물은 혼자 힘으로 세상 밖으로 나올 수 없는 지하수를 마중하는 한바가지 정도의 물입니다. 보잘 것 없는 적은 물이지만, 깊은 샘물을 마중하여 세상과 소통하게 하는 위대한 힘을 가지고 있습니다
+
+이렇게 나오는데.......
+
+2. 그럴 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 힘과 마력의 관계에 대한 질문입니다. &#x27;마중물&#x27;이라는 용어에 대한 질문과 확인이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../풍작/facts.html">풍작</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../순환/facts.html">순환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588723702" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588723702</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에서부터 계속 유입시켜서 총량을 늘려야 겠네요...
+
+풍작을 이용해서 자연의 힘을 대지에 주입할 경우 자연의 힘은 식물의 성장을 촉진하거나 영양분으로 변하는데, 이렇게 소모된 자연의 힘은 순환하지 않게되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 다 순환합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 힘의 순환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../정령/facts.html">정령</a>, <a href="../스킬 복사/facts.html">스킬 복사</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-3. 조커로 정령 계약 스킬을 복사하여 정령과 계약을 맺으면 나중에 정령 계약 스킬을 없애도 정령을 부릴수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 대신 자연의 힘이 있어야 하겠지만........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령 계약 스킬 복사 후 스킬 제거 시 정령 소환 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../수련/facts.html">수련</a>, <a href="../명상/facts.html">명상</a>, <a href="../고행/facts.html">고행</a>, <a href="../교류/facts.html">교류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589136550" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589136550</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>++정령술의 자연의 힘은 어떻게 늘리거나 수련하는 느낌일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 어려운 질문이네요...........요건 열어둡시다.
+하지만 저라면 자연의 생명력을 느끼는 등의 명상, 한계까지 능력을 사용하고 자연의 힘을 받아들이기를 반복하는 고행, 자연과 소통하는 교류 등의 수련법을 채택하지 않을지.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 수련 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../기계/facts.html">기계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589654111" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589654111</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술은 안배우고 자연의 힘을 다룰 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 없지 않을까 싶은데..............진짜 딱 다루는 것만 따진다면, 무슨 자연의 힘 순환기, 같은 기계를 만들어도 일단 움직일 수는 있지 않을까........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 외에 자연의 힘을 다루는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../수련/facts.html">수련</a>, <a href="../오러/facts.html">오러</a>, <a href="../내공/facts.html">내공</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생태계/facts.html">생태계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601007507" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601007507</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마력 EX가 외부(이데아)에서 끌어온 자연의 힘을 풍작으로 흩뿌리고, 수련으로 오러, 내공 등등을 유출하는걸로 충분하려나...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초반부엔 문제 X 후반부엔..............내부에 거대한 생태계라도 있어야 하지 않을까......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에너지 공급에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../에테르/facts.html">에테르</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../오러/facts.html">오러</a>, <a href="../내공/facts.html">내공</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604276875" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604276875</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 마법창조로
+에테르가 오러를 대신하는 것처럼
+내공이나 자연의 힘을 대신하는
+마법도 만들수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........되긴 할듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조 시스템 내에서 에너지원 대체 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../에테르/facts.html">에테르</a>, <a href="../마법/facts.html">마법</a>, <a href="../내공/facts.html">내공</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../자원/facts.html">자원</a>, <a href="../변환율/facts.html">변환율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606611189" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606611189</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 마법 창조로 에테르같이 내공이나 자연의 힘을 대체하는 자원을 만드는 마법을 만드면 에테르랑 변환율은 비슷한 수준인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그보다 더 좋을 수는 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조와 자원 변환율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../마나/facts.html">마나</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../컨버전/facts.html">컨버전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606683583" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606683583</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 9서클 혈마법 / 비초월 정령술 빌드로 간다면 마력 비율은 마나:자연의 힘 8:2로 괜찮을까? 정령술은 신체 강화나 재생 쪽으로 투자해서 혈마법과 서로 기능 호환되게 하고 부족할 경우 7서클 혈마법 &#x27;컨버전&#x27;을 쓰는 것도 생각하고 있어</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법/정령술 빌드 마력 비율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../효능/facts.html">효능</a>, <a href="../건강/facts.html">건강</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607766295" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607766295</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 효능은 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자연의 힘이 아주 듬뿍 담긴 것이니......건강에 아주 좋을 수밖에 없습니다.
+정말로 모든 부분의 건강에!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 수액에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../모유/facts.html">모유</a>, <a href="../모성애/facts.html">모성애</a>, <a href="../모유주머니/facts.html">모유주머니</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../어머니의 힘/facts.html">어머니의 힘</a>, <a href="../유전자/facts.html">유전자</a>, <a href="../선천적/facts.html">선천적</a>, <a href="../소크라테스/facts.html">소크라테스</a>, <a href="../오단논법/facts.html">오단논법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608515711" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608515711</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자연의 힘 -&gt; 어머니의 힘 -&gt; 모성애 -&gt; 모유 -&gt; 모유주머니 라는 기적의 5단논법이었는데 안되네 ㄲㅂ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>소크라테스 1초컷 오단논법이라니.........하지만 선천적인 유전자의 차이는 극복할 수 없는 법.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 수액과 모유주머니에 대한 5단논법에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마나/facts.html">마나</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../마력 전환/facts.html">마력 전환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612033935" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612033935</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마나를 40 사용하고 자연의 힘을 그대로 남겨둔 경우 마나 : 자연의 힘이 10 : 50이 되는데 이 때는 자연 회복되는 마력은 1:1비율이 될 때 까지 전부 마나로 바뀌는걸까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 소모 및 회복에 대한 질문입니다. 마나와 자연의 힘의 비율에 대한 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../무빙 메디테이션/facts.html">무빙 메디테이션</a>, <a href="../마나/facts.html">마나</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../마나 회복/facts.html">마나 회복</a>, <a href="../5서클/facts.html">5서클</a>, <a href="../일반 마법/facts.html">일반 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612033935" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612033935</a></div>
+      <div class="meta-line">날짜: 2024년 11월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5서클 일반 마법 &#x27;무빙 메디테이션&#x27;을 사용하고 마나와 자연의 힘이 모두 10일 때, 마나는 1분에 1%씩 회복되는데 자연의 힘은 기존 회복 속도대로 차오를까? 아니면 무빙 메디테이션에 맞춰서 차오를까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 애초에 마나만 되어야 하는 게 맞다.......내가 안 적었나 보군.......이것은 수정 리스트에 기록!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, &#x27;무빙 메디테이션&#x27; 마법 사용 시 마력 회복에 대한 질문입니다. 마력 회복 속도에 대한 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../초월/facts.html">초월</a>, <a href="../마력/facts.html">마력</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../마나/facts.html">마나</a>, <a href="../EX 스탯/facts.html">EX 스탯</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../양산/facts.html">양산</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612503310" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612503310</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.수천년사는 하이엘프들은 세계수코인타고 ex진화야수 엄청 양산했을꺼 같은데 
+이러면 초월30명따리 이데아에서 엘븐하임이 최강인 건가..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그치만 이미 S+++++인 스탯 하나를 딱 EX까지 올려주는 데에만 메테오폴만큼은 아니더라도 그만한 힘이 소모된다는 게 중요한 겁니다 쵸붕......그리고 간과한 것은, 마나는 회복량이 상당히 빠른 자원이라는 거.
+
+그리고 메테오 폴 위력은 미친 수준이지만, 여기에 쓸 수 있는 자원이 고작? EX 스탯 세 개 정도 가진 마수를 만드는 데에 든다는 것. 게다가 여기서 EX+, EX++등 더 높히려면 또 자연의 힘이 든다는 점을 고려하면 문제 없다고 봅니다만 쵸붕.......이게 어떻게 양산인가! 그동안 다른 데에도 자연의 힘 못 쓰고 초월급 정령술사인데 여기에만 몰빵해야 할지 모르는걸..............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하이엘프와 엘븐하임의 EX급 야수 양산 능력에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../대체품/facts.html">대체품</a>, <a href="../죽은 마나/facts.html">죽은 마나</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613581042" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613581042</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 마법창조로 자연의 힘 대체품을 만드는 마법을 만들 경우 태극지체가 있어도 죽은 마나로는 자연의 힘 대체품을 못 만든다고 봐야하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 그렇다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조와 자연의 힘 대체품에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../자연의 힘 대체품 제조 마법/facts.html">자연의 힘 대체품 제조 마법</a>, <a href="../종특/facts.html">종특</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613581042" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613581042</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 그린 드래곤의 종특인 자연의 힘 교환비 2배는 자연의 힘 대체품 제조 마법에도 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........이 또한 그럴 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그린 드래곤 종특과 자연의 힘 대체품 제조 마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../솔라빔/facts.html">솔라빔</a>, <a href="../꽃모양 우산/facts.html">꽃모양 우산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626722202" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626722202</a></div>
+      <div class="meta-line">날짜: 2024년 12월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술로 자연의 힘을 솔라빔으로 바꿔주는 꽃모양 우산같은게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 정확히 그게 뭔지 몰루겠군요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술과 아이템 제작에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../죽음의 정령/facts.html">죽음의 정령</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626993359" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626993359</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 언데드는 태극지체 찍고 정령술로 정령화하는 과정에서 뭔가 불이익이 있을까요?
+
+2. 만약 언데드가 정령화 성공하면 죽음의 정령같은 새로운 정령왕이 되는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 존재 자체가 불이익이잔아...
+애초에 자연의 힘과 맞지 않을 확률이 높으니 뭔가 차질이 생길 수 있습니다.
+
+2. 음......적어도 단순한 방법으로는 아니요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 태극지체 및 정령술 정령화 과정과 그 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../정령화/facts.html">정령화</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../불이익/facts.html">불이익</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626993359" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626993359</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠...그럼 뱀파이어 정령술사 빌드에선
+정령화는 찍지 말아야겠내</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 존재 자체가 불이익이잔아...
+애초에 자연의 힘과 맞지 않을 확률이 높으니 뭔가 차질이 생길 수 있습니다.
+
+2. 음......적어도 단순한 방법으로는 아니요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 뱀파이어 정령술사 빌드에 정령화 스킬을 찍지 않는 것에 대한 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../영혼의 힘/facts.html">영혼의 힘</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629897094" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629897094</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-6초능력,정령술
+하나는 영혼의 힘이고 하나는 자연의 힘이라 상극이 없다고 생각되는데 혹시 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정령술은 모든 이능과 가장 잘 어울리는 포지션이고, 초능력은 애초에 판정 불가능이지만 혼의 힘은 상극이 없다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력과 정령술의 상호 작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../이능/facts.html">이능</a>, <a href="../마나/facts.html">마나</a>, <a href="../오러/facts.html">오러</a>, <a href="../신성/facts.html">신성</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../내공/facts.html">내공</a>, <a href="../파훼/facts.html">파훼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632624483" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632624483</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 혼원일기공을 이용해 다른 이능의 마력(마나,오러,신성,자연의 힘,등)을 내공 혹은 마력으로 돌려 이능을 파훼 시키는 식으로 쓸 수도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단 혼원일기공은 다 마력으로 흡수하는 거지 에너지 바꾸기는 아닙니다.
+어쨌든 당연히 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혼원일기공의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../세계수의 껍질/facts.html">세계수의 껍질</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../나무 원소/facts.html">나무 원소</a>, <a href="../1위계 정령술/facts.html">1위계 정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632781034" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632781034</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령술 재생력을 세계수의 껍질에도 적용할수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 놉. 그건 나무 원소 조종이나 그쪽 분야랍니다. 다만 자연의 힘을 불어넣어준다면 우회적으로 재생 정도는 할 수 있겠죠. 자체 능력이 있으니...... 물론 1위계 정령술마냥 미친 재생력은 무리지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 껍질과 정령술의 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../신성/facts.html">신성</a>, <a href="../오러/facts.html">오러</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../신성령술/facts.html">신성령술</a>, <a href="../홀리오러/facts.html">홀리오러</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633876485" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633876485</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서로 반발되는 것을 한몸에 담을 수 있는 태극지체가 있으면
+
+체내신전이여도 질서가 아니기에 같이 쓸 수 없는 신성과 오러/신성과 자연의 힘을 한 몸에 품고 여러 이능을 쓰거나
+
+신성으로 자연의 힘을 대체해 정령술을 쓰는 신성령술이나, 신성으로 신력 극대화를 쓰는 홀리오러같은
+
+새로운 성법을 창조하는 것에 어느정도 도움을 받을 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아뇨. 체내신전이 구축되어 있다면 다른 이능을 쓸 수 없습니다. 태극지체가 있더라도 그건 놉. 현재로썬!
+
+2. 하지만 다른 건 맞습니다. 당연히 큰 도움이 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체와 체내신전을 활용한 이능 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../이즐티/facts.html">이즐티</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639645782" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639645782</a></div>
+      <div class="meta-line">날짜: 2025년 01월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이즐티한테 줄 자연의 힘이 담긴 물건은 신단수의 나뭇잎같은 것들 얼마나 줘야하나요? 방 하나 가득 채울 만큼?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도는 줘야 한다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이즐티에게 바칠 제물에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../성법/facts.html">성법</a>, <a href="../신성/facts.html">신성</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../능력/facts.html">능력</a>, <a href="../학습/facts.html">학습</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_652617775" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_652617775</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.그럼 정령이나 성법은 쓰진 못하고 학습에 도움 정도는 되는건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨. 할 수 있는 사람이 생겼으니, 할 수 있는 환경과 준비를 제공해주면 할 수 있는 거죠.
+신성이 있다면 성법을 쓸 수 있고, 자연의 힘이 있다면 정령술을 쓸 수 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술, 성법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../회복/facts.html">회복</a>, <a href="../성법/facts.html">성법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신성/facts.html">신성</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../치유/facts.html">치유</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_784674256" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_784674256</a></div>
+      <div class="meta-line">날짜: 2025년 10월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 구울이 회복만큼은 성법이나 정령술에 피해를 받지 않는다고 했는데, 치유와 별개로 신성이나 자연의 힘이 체내에서 이동할 때 피해는 받을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>받는다고 보는 게 옳습니다. 다만 이 경우 쵸붕이가 운용하는 것이라면 크게 불안정하긴 하나 피해는 없을 것입니다. 용도가 치유라면 말이지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울의 신성/자연력 피해 면역에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../서부 대륙/facts.html">서부 대륙</a>, <a href="../미개척지/facts.html">미개척지</a>, <a href="../정령/facts.html">정령</a>, <a href="../호수/facts.html">호수</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생명력/facts.html">생명력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828268833" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828268833</a></div>
+      <div class="meta-line">날짜: 2026년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 서부 대륙 미개척지에 있는 정령들이 모이는 호수 같은 곳은 자연의 힘이 특히나 넘치나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇겠네오. 정확히는 약간 반대긴 합니다. 원래 생명력이 충만한 곳이라 정령이 모인다는 느낌.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서부 대륙의 특정 지역에 정령이 모이는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../무공/facts.html">무공</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../내공/facts.html">내공</a>, <a href="../스탯 분배/facts.html">스탯 분배</a>, <a href="../빌드/facts.html">빌드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670625195" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670625195</a></div>
+      <div class="meta-line">날짜: 2025년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 마력스탯이 증가할 때, 그 마력을 뭐로 늘릴지 임의로 정할 수 있음?
+
+마법 단일 빌드로 전이해서 마나 100%, 전이 이후 정령술이나 무공을 배우고 싶다 하면, 정령술이나 무공 배우면서 미약하게 늘어난 마력을 자연의 힘이나 내공에 분배하고 싶다 하면, 이정도는 자연의힘/내공에 분배해야지 하고 세부적으로 분배하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 상태창마냥 그렇게 되는 건 아닙니다. 그래도 대부분은 의도대로 될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 스탯 증가 시 분배 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령왕/facts.html">정령왕</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_692718324" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_692718324</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2 약속의 증표로 정령왕에게 정령술을 배워보려 하는데... 정령왕 이 친구들 혹시 원소 조작 원톨인가요? 신체강화 신체조작 마수창조 이런 거 쓸줄 아나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그거 안 써도 그거 쓰는 애들 씹어먹을 정도로 쌔긴 합니다.
+일단 모르지만, 자연의 힘을 다루는 것 자체를 배우는 걸로는 이만큼 좋은 선생이 없을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 약속의 증표를 이용한 정령왕에게 정령술을 배우는 것에 대한 질문입니다. 정령왕의 능력에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725816057" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725816057</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 정령술에 붙잡은 상대의 생명력을 흡수하는게 있던데, 이 생명력이 정령술의 마력인 자연의 힘이랑 같은거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 다른 겁니다. 걔네 분류가 서술이 안 되어 있는데, 일단 다른 힘으로 받아들이시면 됩니다. 자세한 건 나중에 적어둘 예정임.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술의 생명력 흡수 메커니즘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../그린 드래곤/facts.html">그린 드래곤</a>, <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../나무 원소/facts.html">나무 원소</a>, <a href="../불꽃 원소/facts.html">불꽃 원소</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726007882" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726007882</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 1. 그린 드래곤이 담당하는 원소는 산천초목(자연의 힘)이라던데
+같은 정령술 원소조작이어도 불꽃 원소보단 나무 원소쪽에 더 높은 제어력을 발휘하나요? 
+아니면 뭔 원소를 조작하든 같은 자연의힘을 다루는거여서 똑같은 수준의 제어력을 발휘하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇게 해석하는 게 맞긴 하답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그린 드래곤의 원소 제어력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../경지/facts.html">경지</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727512414" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727512414</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 정령술 빌드 작가도 그정도 경지 도달 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>세계수만큼의 자연의 힘을 다룰 수 있다면....?
+
+생각해보니 사실상 전자이기도 한 셈이네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수의 영혼치료가 정령술의 극에 달해서 얻은 능력인지에 대한 질문에 이은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../변환/facts.html">변환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743718459" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743718459</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술에, 생명력 &gt; 자연의 힘 변환은 나와있는데 자연의 힘 &gt; 생명력 변환은 언급이 안되어있음
+
+자연의 힘도 생명력으로 변환이 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럼 불가능한 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술에서 생명력과 자연의 힘 변환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../라이프 스톡/facts.html">라이프 스톡</a>, <a href="../초월의 영역/facts.html">초월의 영역</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생명력 전환/facts.html">생명력 전환</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743718459" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743718459</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아 미안하다 쵸작자야
+
+내가 잘못 읽었다
+
+초월의 영역 라이프 스톡에 자연의 힘 &gt; 생명력 전환 옵션이 있었다
+
+정령술 탭만 보다가 착각했다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230216sac2/c1ff1de2d6f1eec28b0fac829750292f878549faf53a136ed7396a04dcc5400f.png?expires=1777597200&amp;key=RfuJ4yvKS6lcaYGw533aJw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자연의 힘과 생명력 전환에 대한 오해에 대한 해명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생명력 흡수/facts.html">생명력 흡수</a>, <a href="../마력 변환/facts.html">마력 변환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_762932718" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_762932718</a></div>
+      <div class="meta-line">날짜: 2025년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정령술 초월하면 생명령 &gt; 자연의 힘/자연의 힘 &gt; 생명력 변환이 자유자재로 되는데
+
+그럼 정령술에 접촉한 상대 생명력 흡수하고 곧바로 자연의 힘으로 변환하는 식으로 마력회복 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭐.......가능하죠. 충분히 가능하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 초월 시 생명령과 자연의 힘의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마력회복/facts.html">마력회복</a>, <a href="../생명력 흡수/facts.html">생명력 흡수</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765101142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765101142</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술에 접촉한 상대 생명력 흡수하고 곧바로 자연의 힘으로 변환하는 식으로 마력회복 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐.......가능하죠. 충분히 가능하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 초월 시 생명령과 자연의 힘 변환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../생명체/facts.html">생명체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561953365" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561953365</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마력을 올리수록 자연의 힘의 생산량도 느나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇겠죠!
+다만 생명체가 부족한 곳이라면 여전히 자연의 힘이 쪼들릴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력과 자연의 힘 생산량 간의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../세계수/facts.html">세계수</a>, <a href="../세계수의 진근/facts.html">세계수의 진근</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../능력/facts.html">능력</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../뿌리/facts.html">뿌리</a>, <a href="../생명력/facts.html">생명력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566421938" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566421938</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 아이템 중에 세계수의 껍질은 세계수의 진근으로 만들어졌다고 하는데 이 세계수의 진근은 세계수에게 중요도가 어느 정도 되는 부분인가요? 심장 같은 거라 현재 세계수에서 뽑아내면 죽을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 중추 신경? 흠.........급소같은 곳이라기 보다는 가장 굵고 오래된 뿌리라고 보셔야 합니다. 강도는 말할 것도 없고 어마어마한 자연의 힘이 깃들어 있는 곳이죠........확실히 중요하긴 할 겁니다. 진근이 다 죽으면 큰 피해를 입을 테니깐요. 
+근데 진근이 없다고 말라죽거나 하지는 않을 겁니다. 나무니까요. 곧 새로운 뿌리가 더더욱 돋아날 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수의 껍질 아이템과 세계수의 진근에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../진화/facts.html">진화</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초월급 마수/facts.html">초월급 마수</a>, <a href="../군대/facts.html">군대</a>, <a href="../영혼의 피/facts.html">영혼의 피</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568018643" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568018643</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 추가로 정령술 진화에 &#x27;초월적인 생명의 군대&#x27;라고 나와있는데, 정말로 자연의 힘과 시간만 충분하면 초월급 마수를 군대 단위로 양성할 수 있나요? 은총이랑 달리 영혼의 피로도 같은 언급도 없고.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 네! 그게 아주 어렵겠지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 진화의 &#x27;초월적인 생명의 군대&#x27; 능력에 대한 질문입니다. 초월급 마수를 군대 단위로 양성할 수 있는지에 대해 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../환수/facts.html">환수</a>, <a href="../환수 탄생/facts.html">환수 탄생</a>, <a href="../영지/facts.html">영지</a>, <a href="../파워스팟/facts.html">파워스팟</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568493252" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568493252</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>환수가 자리잡고 있는 영역에서 새로운 환수가 탄생할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......자연의 힘이 아주 충만한 영지나 비슷한 파워스팟이라면 가능성이 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환수의 탄생 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../재생력/facts.html">재생력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신체조작/facts.html">신체조작</a>, <a href="../자연의 힘/facts.html">자연의 힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=5#c_569042765" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=5#c_569042765</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월에 이른 정령술의 재생은 전신이 아작난 상처도 수초면 재생이 가능하고 큰 범위의 신체조작이 가능하다고 나와있는데 이 때 신체가 만들어지고 재생될때 필요한 물리적인 살점과 혈액등은 정령술의 생명력(마력)으로 만들어지는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠...........일단은 자연의 힘으로 만들어졌다고 봐야 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술의 회복과 신체변형 매커니즘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../풍작/facts.html">풍작</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../5위계/facts.html">5위계</a>, <a href="../자연력/facts.html">자연력</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571874438" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571874438</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정령술 5위계의 풍작은 굳이 안골라도 자연력을 외부로 내뿜는 방법만 알면 사용 가능한 능력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 그런 식으로는 못 할 겁니다! 최소한 따로 익히시든지 해야 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 능력 사용 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마나/facts.html">마나</a>, <a href="../신성력/facts.html">신성력</a>, <a href="../내공/facts.html">내공</a>, <a href="../흑마나/facts.html">흑마나</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../자연력/facts.html">자연력</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575001099" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575001099</a></div>
+      <div class="meta-line">날짜: 2024년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.에테르나 신성마법같은걸보면 오러,마나,신성력같은건 따로인거 같은데
+내공,흑마나,그림자,자연력도 따로임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 당연히 죄다 다른 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 에너지원의 독립성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../드래곤 하트/facts.html">드래곤 하트</a>, <a href="../이식/facts.html">이식</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../에너지/facts.html">에너지</a>, <a href="../마나/facts.html">마나</a>, <a href="../자연력/facts.html">자연력</a>, <a href="../사기/facts.html">사기</a>, <a href="../오러/facts.html">오러</a>, <a href="../내공/facts.html">내공</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629897094" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629897094</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-4. 도려낸 드래곤 하트를 다른(테이밍 한 존재) 대상 등에게 이식하거나 아니면 다른 이능 등을 사용하여 지속적으로 에너지(마력, 마나, 자연력, 사기, 오러, 내공)를 뽑아낼 수 상태로 만들 수 있는가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 건 못 한답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도려낸 드래곤 하트의 이식 및 에너지 추출 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../하이 엘프/facts.html">하이 엘프</a>, <a href="../생명력/facts.html">생명력</a>, <a href="../라이프스톡/facts.html">라이프스톡</a>, <a href="../자연력/facts.html">자연력</a>, <a href="../종특/facts.html">종특</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_812138202" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_812138202</a></div>
+      <div class="meta-line">날짜: 2025년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 하이엘프 종특으로 생긴 생명력을 전부 라이프스톡으로 자연력으로 바꿔 먹음 어느정도 생기나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>많이 생기겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하이엘프 종특과 라이프스톡 변환에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../원소조작/facts.html">원소조작</a>, <a href="../자연력/facts.html">자연력</a>, <a href="../숲/facts.html">숲</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_724951378" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_724951378</a></div>
+      <div class="meta-line">날짜: 2025년 06월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 원소조작+++로 숲을 만들고 소모된 자연력을 숲으로부터 다시 회수하려면 얼마나 걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠........그건 몰루겠군요. 하기에 달린 거겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원소조작 능력으로 자연력을 회수하는 데 걸리는 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../자연력/facts.html">자연력</a>, <a href="../마수/facts.html">마수</a>, <a href="../재능/facts.html">재능</a>, <a href="../드루이드/facts.html">드루이드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769146050" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769146050</a></div>
+      <div class="meta-line">날짜: 2025년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 자연력을 써서 마수에게 재능을 주입하는거는요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그런 건 불가능하다.....그게 됐으면 다 드루이드하지 쵸붕...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 정령술 마수의 성장 속도에 대한 답변 이후, 자연력을 이용한 마수 재능 주입 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

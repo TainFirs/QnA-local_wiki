@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">토벌  ·  토벌대  ·  토벌전</div>
+<div class="total">총 QnA 수: 30</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../전력/facts.html">전력</a>, <a href="../전쟁/facts.html">전쟁</a>, <a href="../성격/facts.html">성격</a>, <a href="../참전/facts.html">참전</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571441034" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571441034</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러고보니 저번에 씨 서펜트 관련 빌드글에서 &#x27;아일란이 혼자 상대하기 버겁다면 도로시랑 협공하는것도 고려할 것이다&#x27; 라고 하셨는데, QnA 2편에서 선악대전 발발시 각 진영별 전력에는 도로시는 포함이 안되어 있던데 이유가 있나요?
+
+아일란이 선악대전 같이 스케일 큰 전장에 도로시를 부를 정도로 친한건 아니다,라던가 도로시가 그런 전쟁에 갈 성격이 아니라던가? 아니면 그냥 도로시가 가야하는 입장은 아니니 참전을 안한것 뿐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>셋 다입니다! 가장 큰 이유는 전쟁 같은 곳에는 도로시가 끼기 싫어하기 때문........그냥 소소한 토벌(씨 서펜트) 정도라면 의뢰를 받아주겠지만 전쟁터는 싫어할 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QnA 2편에서 도로시의 선악대전 참전 여부에 대한 질문입니다. 이전 씨 서펜트 관련 빌드글 내용과 비교하여 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../씨 서펜트/facts.html">씨 서펜트</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571625978" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571625978</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 씨 서펜트가 바다 밖으로 나오면 할 수 있는게 뭐가 있죠? 
+
+???: 없어요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어쩔 수 없군요. 토벌되어야죠 뭐.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 씨 서펜트가 바다 밖으로 나왔을 때의 대처 방안에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../제국/facts.html">제국</a>, <a href="../전력/facts.html">전력</a>, <a href="../인명 피해/facts.html">인명 피해</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571863890" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571863890</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그러니까...페름을 제외한 나머지도 제국이 전력을 다 해야 막을 수 있다는 의미인가요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>인명 피해를 내지 않으려면 단기간이나마 전력을 집중해야 할 겁니다.
+
+인명 피해를 감수한다면.......전력은 필요도 없죠. 느리게나마 다 토벌될 테니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 금역 괴이들을 제국이 막을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../성공 확률/facts.html">성공 확률</a>, <a href="../쵸작자/facts.html">쵸작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572387583" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572387583</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 질문. 주인공의 개입 없이 인과대로 진행 된다면 네크로폴리스 토벌은 몇% 성공 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생각해봤으나
+
+쵸작자는 지능이 딸린다!
+
+몰루 크아악</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스 토벌의 성공 확률에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../남극/facts.html">남극</a>, <a href="../그놈/facts.html">그놈</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../승화 아일란/facts.html">승화 아일란</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력/facts.html">능력</a>, <a href="../수정됨/facts.html">수정됨</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579265596" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579265596</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 남극의 &#x27;그놈&#x27;을 토벌하려면 승화 아일란 포함 최소 몇명의 초월자가 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220808sac/4fdb0f9c7e118eb398ff0136a9f4a3e116bd3fe67d6396661c22cdcab89140c3.mp4?expires=1777597200&amp;key=dlFX2aibDZO78eNwQTt3cw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극의 &#x27;그놈&#x27; 토벌에 필요한 초월자 수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../인식/facts.html">인식</a>, <a href="../사회적 시선/facts.html">사회적 시선</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../종신형/facts.html">종신형</a>, <a href="../네크로멘시/facts.html">네크로멘시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557061197" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557061197</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 흑마법이 익힌거 알면 좋은 시선 못 받는다는데 얼마나 안좋음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 설령 인격이 성자라고 해도 흑마법을 익히고 있다면 인생이 아주 번거로워집니다.
+주기적으로 온갖 검사는 물론, 어딜 갈 때마다 감시가 붙을 거예요.
+물론 이것도 어떻게든 무해함을 증명해야 가능한 겁니다. 특히 네크로멘시 계열은 이런 것도 안 될 정도.....
+보통은 토벌이나 종신형 정도가 아닐까.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법을 익혔을 때 사회적 평판에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../재앙/facts.html">재앙</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../이데아인/facts.html">이데아인</a>, <a href="../파밸/facts.html">파밸</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../암흑기/facts.html">암흑기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602920420" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602920420</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진지하게 최상위 초월자(또는 드래곤 로드) 1명 vs 최상위초월자급을 제외한 나머지 이데아인 전체 하면 어느 쪽이 더 유리할까요? 아무리 생각해봐도 비현현 파밸상 전자가 질 그림이 안 나오는데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자. 얼마나 피해를 입냐는 제치고 봤을 때, 후자쪽의 그 바로 아래의 강자들을 주축으로 사냥하듯 모든 수단과 방법이 동원된다면 애초에 충분히 토벌 가능. 물론 이건 제 2의 암흑기를 불러올 정도로 심각한 재앙이겠지만 말이죠..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자와 이데아인 전체의 전투력 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../기동력/facts.html">기동력</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../인신공양/facts.html">인신공양</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616483590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616483590</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 승화일란이 있다면 영생교도 정상화되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 영생교는 담당 영역이 달라서.......아일란의 기동력이 승화하면서 조금 더 빨라졌다는 것 외엔 별 차이가 없을 겁니다.
+원래도 아일란이 칼 빼들고 토벌하겠다고 했으면 얘네 막을 전력 없었음.......이쪽은 인명을 물처럼 갈면서 싸우고, 시간 벌이하고, 세계 곳곳에서 인신공양을 한다는 느낌이랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화일란이 있을 때 영생교를 정상화(토벌)할 수 있는지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../아우포트/facts.html">아우포트</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../제국/facts.html">제국</a>, <a href="../국력/facts.html">국력</a>, <a href="../찬탈/facts.html">찬탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616483590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616483590</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-2. 아우포트를 찬탈하고, 제국에 더해 아우포토의 국력까지 총동원해 영생교를 갈아버리는데 진력한다면 영생교 토벌에 크게 도움이 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10-2. 아무래도 개인보단 국가로써 움직이는 게 행동의 폭과 효율이 훨~씬 높죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 국가적 역량을 총동원하여 영생교를 토벌하는 효율성에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../제국 암부/facts.html">제국 암부</a>, <a href="../페리/facts.html">페리</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../협력/facts.html">협력</a>, <a href="../정보 수집/facts.html">정보 수집</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../무력/facts.html">무력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616483590" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616483590</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-3. 그러면 제국 암부 페리와 협력해서 영생교 정보를 수집하고, 토벌을 위한 무력은 아일란에게 맡기는식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10-3. 맡기는 식......이 무슨 질문이냐! 그렇게 해도 되냐고 묻는 것인가.........
+알아서 하면 되는 것이다 쵸붕!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리와 협력해 정보를 수집하고 아일란에게 무력을 맡기는 전략의 가능 여부에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../영생교/facts.html">영생교</a>, <a href="../제국/facts.html">제국</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../교리/facts.html">교리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616891787" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616891787</a></div>
+      <div class="meta-line">날짜: 2024년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영생교도들은, 자기들 교리가 들킨다면 제국과 아일란에게 토벌당할거라는걸 인식하고 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영생교도들이 자신들의 교리가 발각될 경우의 상황을 인지하고 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../연예인/facts.html">연예인</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../나르시즘/facts.html">나르시즘</a>, <a href="../교단/facts.html">교단</a>, <a href="../사이비/facts.html">사이비</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../팬클럽/facts.html">팬클럽</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629871095" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629871095</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 나르시즘의 일부로써 자신을 신으로 칭하고 교단을 새우는 매력S 연애인이면 그냥 이상한 사람/컨셉 취급하지 다른 교단에서 토벌 안 올까요? 사실상 팬클럽 느낌으로 운영해서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 팬클럽이라면 그렇지 않고, 사이비라고 해도 진짜 사회에 해악을 끼치는 게 아니면 토벌 같은 건 못 옵니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>나르시시즘 연예인의 교단 설립 및 토벌 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../네크로 라이프/facts.html">네크로 라이프</a>, <a href="../정신/facts.html">정신</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../갈아끼우기/facts.html">갈아끼우기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632608343" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632608343</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1네크로 라이프 스크롤을 통해 2-1과 같이 꽃무덤을 토벌할 수 있나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 더 안 되는 것. 몸을 갈아끼우는 거랑 관계 없이 정신이 터져나가기 때문.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로 라이프 스크롤과 꽃무덤 토벌 연관성에 대한 질문입니다. 앞선 질문에서 네크로 라이프 스크롤 제작 가능 여부를 묻고, 그에 대한 답변을 바탕으로 추가 질문을 하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../영생교/facts.html">영생교</a>, <a href="../비밀 조직/facts.html">비밀 조직</a>, <a href="../정보 은폐/facts.html">정보 은폐</a>, <a href="../검색/facts.html">검색</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../간부 목록/facts.html">간부 목록</a>, <a href="../소탕/facts.html">소탕</a>, <a href="../비밀 유지/facts.html">비밀 유지</a>, <a href="../은폐된 정보/facts.html">은폐된 정보</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803372352" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803372352</a></div>
+      <div class="meta-line">날짜: 2025년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 설정집으로 비밀은 검색 못한댔는데, 이건 즉 검색이 안되면 그 비밀을 유지하는 사람이 아직 남아있다는 뜻
+
+그러면 만약 영생교 토벌할 때, 영생교 간부 목록을 검색해서 결과가 나오면 비밀 유지할 사람이 사라졌다는 뜻이니 토벌 완료, 검색이 막히면 아직 밝혀지지 않은 간부가 있다는거니 수색을 계속한다 식으로, 비밀 조직을 완전히 소탕했는지 아니면 숨었을 뿐 소탕이 끝난건 아닌지 파악하는 식으로, 검색이 막히는것 자체를 아직 비밀이 존재한다는걸 알아내는 용도로 활용이 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐입니다. 은폐된 정보는 은폐한 사람이 죽어도 은폐된 상태일 테니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집 검색 결과와 비밀 유지의 관계, 그리고 비밀 조직 토벌에 대한 활용 방안에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../로프트/facts.html">로프트</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../섹스 배틀/facts.html">섹스 배틀</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../작가/facts.html">작가</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814384506" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814384506</a></div>
+      <div class="meta-line">날짜: 2025년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 할건 아니고 단순히 궁금해서 그런데 로프트한테 괴이랑 섹스 배틀로 토벌할 수 있게 해달라고 빌면 작가가 마음에 들면 이루어 줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 그건 불가능함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트에게 특이한 방식으로 괴이를 토벌할 수 있게 해달라고 요청하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../알데바란/facts.html">알데바란</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674219455" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674219455</a></div>
+      <div class="meta-line">날짜: 2025년 03월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 알데바란 토벌에 아일란도 참가 했나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠. 이것은 넘기도록 하지.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 알데바란 토벌 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 의회/facts.html">드래곤 의회</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../재료/facts.html">재료</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_682301251" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_682301251</a></div>
+      <div class="meta-line">날짜: 2025년 04월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 그런 추방당한 악룡은 토벌해서 재료로 써도 드래곤 의회에서 뭐라 안함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정식으로 협조 요청하면 자격보고 서포트해줄 수도 있워요.....이쪽에서도 골칫덩어리인지라....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 추방된 악룡을 토벌하여 재료로 사용할 경우 드래곤 의회의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../공간 이동 능력/facts.html">공간 이동 능력</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728210969" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728210969</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 네크로폴리스는 증오만 따면 스스로 무너짐?
+
+아니면 증오mk2가 계승?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>스스로 무너지긴 할 겁니다. 공간 이동 능력을 잃을 테니 토벌당할 확률이 높죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 멸망 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../악룡/facts.html">악룡</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../드래곤/facts.html">드래곤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_732719716" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_732719716</a></div>
+      <div class="meta-line">날짜: 2025년 07월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공식적으로 토벌이 인정되는 악룡은 몇명 정도인가요?.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>셋, 아니 넷 정도랄까.......증오 포함입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 토벌 대상 악룡의 수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../지하조직/facts.html">지하조직</a>, <a href="../주요 국가/facts.html">주요 국가</a>, <a href="../공간 이동진/facts.html">공간 이동진</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558384942" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558384942</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 흑마탑이나 네크로폴리스는 지하조직 같은 건가요, 아니면 주요 국가 영역 밖에 본거지가 따로 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네크로폴리스는 도시입니다. 다만 흑마탑주가 대규모 공간 이동진을 깔아놔서, 주기적으로 위치가 바뀜....그래서 토벌 당하지 않고 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑과 네크로폴리스의 위치 및 성격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../준초월자/facts.html">준초월자</a>, <a href="../남극/facts.html">남극</a>, <a href="../전력/facts.html">전력</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558556566" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558556566</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 만약 강화된 모든 초월자와 수 많은 준초월자들이 남극을 토벌하고자 한다면 남극을 이길 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 정말 모든 초월자가 덤빈다면야........안 될 것도 없죠. &#x27;모든 초월자&#x27;가 전력을 온존한 체로요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../성국 하멜른/facts.html">성국 하멜른</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../침공/facts.html">침공</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559059639" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559059639</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 설정글에서 성국 하멜른이 괴이와 언데드 토벌에 앞장선다고 되어있는데, 언데드 토벌은 네크로폴리스의 침공을 말하는 건가요, 아니면 따로 언데드가 출몰하는 지역같은게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네크로폴리스입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이와 언데드 토벌에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../카메라/facts.html">카메라</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563666381" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563666381</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 토벌하면 그 뒤로는 기록된 카메라봐도 상관없는거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 꽃무덤 저격 빌드에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../블루 드래곤/facts.html">블루 드래곤</a>, <a href="../화이트 드래곤/facts.html">화이트 드래곤</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../토벌/facts.html">토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=3#c_564206285" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=3#c_564206285</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지난번 큐옌에이 4  집단린치에서 아일란이 블루 드래곤을 죽였다는데
+
+쵸아내에서  아일란이 화이트 드래곤을 얼려 죽였다는데
+
+아일란은 그럼 드래곤을 두번 죽인건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>에. 아뇨. 블루 드래곤입니다. 다른 걸 보고 오해하신 것 같네요! 아마 다른 분도 착각하신 걸겁니다.
+
+아일란은 과거에 악룡인 블루 &#x27;한 마리&#x27;를 토벌한 적이 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 죽인 드래곤의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../켄/facts.html">켄</a>, <a href="../켄의 딸/facts.html">켄의 딸</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../토벌/facts.html">토벌</a>, <a href="../생존 여부/facts.html">생존 여부</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=1#c_566689398" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=1#c_566689398</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>켄의 딸을 죽인 괴이는 토벌되었나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>글쎄요? 딸이 살아있는지 죽었는지도 모르지 않습니까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 켄의 딸의 생존 여부와 관련된 괴이 토벌 여부를 묻는 질문입니다. 앞선 질문에서 켄의 딸의 나이에 대해 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정정당당/facts.html">정정당당</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../공간 이동/facts.html">공간 이동</a>, <a href="../토벌대/facts.html">토벌대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571590942" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571590942</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 네크로폴리스가 난공불락인 이유가 공간 이동 때문이라면 토벌대와 함께 빠르게 접근하여 정정당당을 사용하는 건 유효한 전법일까요? 아니면 정정당당만으로는 네크로폴리스의 공간 이동을 억제하기 어려울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 유효합니다! 다만 그렇게 광범위한 사용에는 일부 허점이 생길 가능성이 있으니 유의해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 방어 메커니즘과 토벌대의 전술에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../토벌대/facts.html">토벌대</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../성법/facts.html">성법</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../승산/facts.html">승산</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579265596" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579265596</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그 토벌대에 메타트론같은 성법 특화 초월자가 있으면 승산이 어느정도인지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220808sac/4fdb0f9c7e118eb398ff0136a9f4a3e116bd3fe67d6396661c22cdcab89140c3.mp4?expires=1777597200&amp;key=dlFX2aibDZO78eNwQTt3cw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극의 &#x27;그놈&#x27; 토벌대에 성법 특화 초월자가 있을 경우의 승산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../사건/facts.html">사건</a>, <a href="../퀘스트/facts.html">퀘스트</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../토벌대/facts.html">토벌대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사건들이 언제 발생할지 정도는 아냐가 알려주나요? 아니면 발생 날짜에 맞춰서 쵸붕이가 직접 찾아가야하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 알아서 찾아옵니다. 물론 퀘스트 느낌으로 뭔가를 해야 하는 사건은 별개.
+아무것도 안 한다고 흑마탑이 붕괴되지는 않겠죠? 다만 토벌대에 낄 기회는 생길 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 사건의 발생 알림 및 진행 방식에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../승화 아일란/facts.html">승화 아일란</a>, <a href="../남극 쐐기/facts.html">남극 쐐기</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../토벌전/facts.html">토벌전</a>, <a href="../시간 벌기/facts.html">시간 벌기</a>, <a href="../도망/facts.html">도망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579033940" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579033940</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뎃? 승화 아일란은 남극 쐐기 상대로 시간벌기도 가능한데 거기에 최상위 초월자가 붙어도 승산이 아예 없는 수준이면 그냥 희망이 없는 수준인데 ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다 방법이 있으니 걱정 마세요! 아직 풀릴 얘기는 아니지만요!
+
+그리고 토벌전 기준.....도망치거나 시간 끌기만 따진다면 당연히 더 잘 가능</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 쵸붕이가 남극 쐐기와 싸울 경우의 승산에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../페름/facts.html">페름</a>, <a href="../토벌전/facts.html">토벌전</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../정보 오류/facts.html">정보 오류</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610267949" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610267949</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페름 토벌전은 어느정도 시간으로 끝날까요? 최상위 초월자가 세명 달라붙어서 사흘 동안 패면 잡을 수 있다고 했는데, 그렇다면 의외로 빨리 끝날까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 님아.......전 그렇게 말한 적 없읍니다.......초월자 세 명이 필요하다고 했지 그게 최상위 초월자라고 한 적은 없어.........대략 저중 한 명이 최상위 초월자면 승산이 충분히 생기는 정도이니, 그 라인업이면 1시간 내로 페름 모가지가 따일 것. 제대로 된 정보를 알고 와라 휴먼............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름 토벌전 소요 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

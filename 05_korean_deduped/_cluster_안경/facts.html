@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">안경  ·  선글라스</div>
+<div class="total">총 QnA 수: 14</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580261304" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580261304</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.단점 안경에서 렌즈부분이 없는것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아 알 없는 안경이요? 문제 없죠 당연히!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안경 아이템의 외형 변경 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../약화/facts.html">약화</a>, <a href="../안대/facts.html">안대</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588756334" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588756334</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 안경단점 안경말고 안대쓰는걸로로대체되나요?
+안되면 약화박아버려야지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화 사용하시면 오케이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안경 대신 안대를 사용하는 것에 대한 질문과, 안대가 불가능할 경우 약화 사용 가능성에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../카드아이템/facts.html">카드아이템</a>, <a href="../와이어/facts.html">와이어</a>, <a href="../사슬/facts.html">사슬</a>, <a href="../파괴/facts.html">파괴</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a>, <a href="../상성/facts.html">상성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556334246" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556334246</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅇ. 그리고 기왕 추가 한다면...
+아이템 쪽에 카드아이템이라던가, 와이어나 사슬, 안경 취향 찍어 안걍 쓸거라면 찍어볼법한 파괴 인되는 간지용 안걍도 나쁘진 않짆나 싶기도 함.
+마지막에 이건 그냥 소감인데, 몇몇 장점 단점 특히 상적의 경우 내가 당하는 건지 그렇게 시키는걸 즐기는 건지 서술이 애매한게 몇개 있다 생각해서 그거만 명확하게 해주면 더 좋을거같아요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>확실히 그건 참신하긴 하네요.....
+
+요것도 고려해봄!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아이템 추가 제안과 성적 단점 서술의 명확성 개선 요청에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../약화/facts.html">약화</a>, <a href="../신체적 단점/facts.html">신체적 단점</a>, <a href="../코디/facts.html">코디</a>, <a href="../조절/facts.html">조절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611214191" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611214191</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신체적 단점 안경에 약화 하나 붙이면 안경을 좋아하긴 하지만 중요한 상황이나 코디가 안어울릴 때는 안경 안쓰는 정도로 조절 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>중요한 상황은 몰라도 코디가 안 어울린다는 안 됩니다. 애초에 안경이랑 맞는 코디만 찾게 되겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 솔직한 얼굴의 단점을 우회하는 방법에 대한 대화 중입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../약화/facts.html">약화</a>, <a href="../선글라스/facts.html">선글라스</a>, <a href="../도황/facts.html">도황</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616447649" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616447649</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그 안경 단점으로 선글라스를 착용하려면 해당 단점에 약화를 박아야 한다고 들었는데, 만약 도황 선글라스마냥 일반 안경 이상으로 기괴한 물건이면 약화 없이 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 된다! 약화는 필수.
+
+근데 황도 진짜 씹달달하네</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안경과 선글라스 착용에 대한 질문입니다. 특정 안경의 단점과 약화 적용 여부에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../실눈 캐릭터/facts.html">실눈 캐릭터</a>, <a href="../약점/facts.html">약점</a>, <a href="../습관/facts.html">습관</a>, <a href="../단점 극복/facts.html">단점 극복</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_619601738" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_619601738</a></div>
+      <div class="meta-line">날짜: 2024년 11월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 안경/실눈캐 등 어떻게 극복해야 할 지 감이 잘 안 오는 단점은 어떻게 극복하려고 노력해야 할까요? 매일 안경을 사고 싶은 유혹에 저항하거나 눈을 조금이라도 크게 뜨려는 연습을 해야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안경/실눈캐 단점 극복 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../약화/facts.html">약화</a>, <a href="../외형 설정/facts.html">외형 설정</a>, <a href="../대머리/facts.html">대머리</a>, <a href="../흉악한 외모/facts.html">흉악한 외모</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621021134" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621021134</a></div>
+      <div class="meta-line">날짜: 2024년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대머리, 안경(약화1로 바이저), 흉악한 외모
+정도면 적절할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 뭐 피부나 그런 건 외형 설정에 다 있으니........굳이 질문할 필요 없이 쵸붕이가 되겠다 싶은 걸로 생각하면 되는 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤 외형 구현에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../단점/facts.html">단점</a>, <a href="../강제/facts.html">강제</a>, <a href="../불편함/facts.html">불편함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_679139632" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_679139632</a></div>
+      <div class="meta-line">날짜: 2025년 04월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>갑자기 궁금해진 건데 안경류 단점은 남이 강제로 안경/선글 벗겨버리면 어케됨? 그거 다시 쓸 때까지 무지하게 불편함을 느끼게 되는 식인감</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안경류 아이템의 단점에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../인물/facts.html">인물</a>, <a href="../외형/facts.html">외형</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726281383" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726281383</a></div>
+      <div class="meta-line">날짜: 2025년 06월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>총탑주는 인상이나 생김새가 어떻게 되나요? 안경 쓰고 가벼워 보이는 학자 타입인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241203sac/44973689e0a4f2ebbdec96dd8b24c3acdf23474aafbec67f8ba0950bc0e2bb5c.png?expires=1777597200&amp;key=DMEiICi98iTxOuGmca0H0g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 외모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../약화/facts.html">약화</a>, <a href="../힘/facts.html">힘</a>, <a href="../모노클/facts.html">모노클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758277191" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758277191</a></div>
+      <div class="meta-line">날짜: 2025년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>안경 단점으로 모노클은 괜찮나요? 아니라면 1약화 박으면 모노클은 괜찮나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약화 쓰면 됩니다. 그게 한쪽 안경이었나? 약화 없이는 좀 그렇죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안경의 단점과 약화 효과를 이용한 해결책에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../안경/facts.html">안경</a>, <a href="../약화/facts.html">약화</a>, <a href="../단안경/facts.html">단안경</a>, <a href="../선글라스/facts.html">선글라스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=1#c_567702218" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=1#c_567702218</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 신체적 단점에서 안경을 고르면 안경을 좋아하게 되어서 끼고 다니게 되잖슴까?
+그렇다면 단안경이나 썬글라스도 안경 단점을 골랐을때  안경으로써 인식되나요?
+아니면 약화 박아야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....단안경이나 선글라스를 원하신다면 약화를 박는 게 맞습니다. 왜냐면 &#x27;안경&#x27;을 좋아하게 된다고 너무 명확하게 명시되어 있어서.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신체적 단점에서 &#x27;안경&#x27;을 선택했을 때의 효과에 대한 질문입니다. 단안경이나 선글라스가 &#x27;안경&#x27;으로 인식될지, 아니면 약화를 박아야 하는지에 대한 문의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../외모/facts.html">외모</a>, <a href="../묘사/facts.html">묘사</a>, <a href="../선글라스/facts.html">선글라스</a>, <a href="../샷건/facts.html">샷건</a>, <a href="../셔츠/facts.html">셔츠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585252691" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585252691</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페리 외모의 간단한 특징적 묘사가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사진을 보시면 더 정확할 겁니다!
+
+하지만 특징을 몇개 꼽아드리자면.......대부분의 경우 입고 있는 가슴 포켓이 있는 하얀 셔츠. 샷건 들면 여기서 선글라스를 꺼내씁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리의 외모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../간G/facts.html">간G</a>, <a href="../간G폭풍/facts.html">간G폭풍</a>, <a href="../능력/facts.html">능력</a>, <a href="../행동/facts.html">행동</a>, <a href="../간지/facts.html">간지</a>, <a href="../개그/facts.html">개그</a>, <a href="../선글라스/facts.html">선글라스</a>, <a href="../밥/facts.html">밥</a>, <a href="../식사/facts.html">식사</a>, <a href="../터미네이터/facts.html">터미네이터</a>, <a href="../주윤발/facts.html">주윤발</a>, <a href="../킬빌/facts.html">킬빌</a>, <a href="../우마 서먼/facts.html">우마 서먼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586888810" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586888810</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>간G폭풍은 전혀 예외 없이 모든 행동이 최고의 간지를 자랑한다고 되어 있는데, 이 장점이 있을때 허접이나 부스스 단점으로 허접하거나 못생겨보이는 행동을 해도 이 경우엔 예외적으로 깨는 것처럼 보일까요?
+
+그리고 간G폭풍이 있다면 배고파서 배를 움켜 쥐어도, 밥 한끼 사달라고 해도, 수 많은 양의 식사를 먹어치워도 멋있게 보이는 건가요? 시점에따라선 개그물이 될지도...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 약간 깨겠네요 그런 순간에서는!
+
+2. 이제 이렇게 보이는 겁니다.
+평범하게 선글라스를 산다 -&gt; 터미네이터 아놀드 슈왈제네거가 거리를 활보한다.
+밥을 구걸한다 -&gt; 조직 간의 항쟁에서 쫓겨난 주윤발이 의지를 다지며 재기를 위해 체력을 회복한다.
+촌스러운 노란색 쫄쫄이 운동복을 입는다 -&gt; 킬빌1 마지막 일본 주점 싸움씬의 우마 서먼</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 간G폭풍 능력의 간지 효과와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../결혼/facts.html">결혼</a>, <a href="../쇼핑/facts.html">쇼핑</a>, <a href="../선글라스/facts.html">선글라스</a>, <a href="../모자/facts.html">모자</a>, <a href="../인식/facts.html">인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601046173" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601046173</a></div>
+      <div class="meta-line">날짜: 2024년 10월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 다행히 살쪘다고 곡해하지 않나 보군요. 그런데 결혼 이후시 어디 백화점이나 그런데 쇼핑 갈때 아일란은 당당하게 얼굴 까고 가나요. 아니면 가볍게라도 선글라스를 쓰고 모자를 쓰나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어차피 다 알아볼 거라고 그냥 다닐듯.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 결혼 후 쇼핑에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

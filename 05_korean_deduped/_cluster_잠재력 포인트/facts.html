@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">잠재력 포인트  ·  잠재포인트  ·  잠재 포인트</div>
+<div class="total">총 QnA 수: 29</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../개인차/facts.html">개인차</a>, <a href="../강함/facts.html">강함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572158909" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572158909</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>평균적으로 승화하면 얼마나 더 강해지나요?
+
+잠재력 포인트로 환산한다면 몇 포인트 정도로?
+
+아니면 평균이 없을 정도로 개인차가 심하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>개인차가 심합니다! 그렇지만 확실한 진보이긴 해요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화 후 강해지는 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../이능/facts.html">이능</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../종족/facts.html">종족</a>, <a href="../최상위권 초월자/facts.html">최상위권 초월자</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../계산 오류/facts.html">계산 오류</a>, <a href="../업데이트 예정/facts.html">업데이트 예정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572413990" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572413990</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 인물들의 잠재력 포인트는 이능이나 개연성뿐만 아니라 종족 등에 쓰인 창의력도 포함되는 수치인건가요?
+만약 아니라면 증오와 아일린 같은 최상의권 초월자들의 전투력은 종족에 쓰인 비용을 제외한 그 1800~1900 포인트의 창의력이 전부 전투 능력쪽에 몰린 결과인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>스탯 + 전투 관련 능력 + 이능 정도입니다! 종족은.......일단 포함 안 하고 만들기는 했습니다만, 쵸붕이는 포함시키는 게 맞을 겁니다. 사실 저거 계산에 문제가 많아서.....조만간 바뀔 예정이에요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../종족/facts.html">종족</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../장점/facts.html">장점</a>, <a href="../이능/facts.html">이능</a>, <a href="../재능/facts.html">재능</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../환생/facts.html">환생</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572413990" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572413990</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마지막으로 직접 빌드를 짰을때의 잠재력 포인트 계산은 ex를 제외한 스탯+종족+개연성(신체적/육체척 장점, 히든 장점)+이능+초월+재능+아이템에 쓰인 창의력으로 보면 되는건가요?
+환생 탭의 장점들도 포함해 계산해야 하는지도 궁금해요!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그 중에서 대략 전투에 쓰일만한 선택지를 그냥 다 더하시면 됩니다! 단순히 다 더하면 계산이 부풀려져요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 질문입니다. 앞선 대화를 이어받는 접속어로 시작합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../계산/facts.html">계산</a>, <a href="../전투 관련 장점/facts.html">전투 관련 장점</a>, <a href="../이능/facts.html">이능</a>, <a href="../전투용 도구/facts.html">전투용 도구</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../재능/facts.html">재능</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_573010133" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_573010133</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 잠재력 포인트 계산이 &#x27;전투 관련 장점 + 이능 + 전투용 도구 + 스탯 + 재능 + 창조력으로 변환한 창의력&#x27;이 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 재능과 창조력은 계산하지 않습니다!물론 전투재능은 더하시고........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../제국군/facts.html">제국군</a>, <a href="../숭배/facts.html">숭배</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578567963" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578567963</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>젠장!!! 아일란은 스탯 EX도 잔뜩 달고 있으면서 어떻게 잠재력 포인트가 저렇게 높은 거야!
+괜히 제국군 기본 시리즈가 다 아일란이 만든 게 아닌 건가!!!! 그저 숭배합니다, 빛일란.....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대 일 란
+
+그저 승 화제만드리면알아서다잡아줘요 제일검님......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../전투/facts.html">전투</a>, <a href="../비전투/facts.html">비전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580462728" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580462728</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오는 비전투 분야에도 잠재력 포인트가 분산되어 있는 것 같은데, 그게 대략 몇p 정도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잠재력p 자체가 전투 계열만 따지는 건데, 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오 능력의 잠재력 포인트 분산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../승화 아일란/facts.html">승화 아일란</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583145003" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583145003</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화 아일란은 잠재력 포인트가 얼마나 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 2100?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화 아일란의 잠재력 포인트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../경지/facts.html">경지</a>, <a href="../포인트를 소모하는/facts.html">포인트를 소모하는</a>, <a href="../서클/facts.html">서클</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../현경/facts.html">현경</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583265580" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583265580</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서클이나 오러 마스터, 현경 등의 포인트를 소모하는 경지들은 잠재력 포인트에 포함이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>포함됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../스펙/facts.html">스펙</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556645864" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556645864</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현존하는 20명의 초월자들 중 중위권이나 중상위권 정도의 초월자는 어느 정도 스펙인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 중위권이라면 잠재력 포인트 1400~1500일 테고, 중상이라면 1500~1600정도가 아닐까 싶네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자들의 잠재력 포인트 스펙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../심상/facts.html">심상</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602929776" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602929776</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 공식이 뭘알아 효율이 안 좋아도 양으로 누르면 되지 내 15심중 심상 득도 3심중 심상 2심상 빌드는 아직 건제해다! 어차피 최종 전투력 가늠은 잠재력 포인트로 해야해서 별 문제 없다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221031sac/4dcc19ef2cde56a5d9c9f799a0dd7d3609418377149358a685c22f1eb1c98c20.png?expires=1777597200&amp;key=sioQN4c_EbdCXkIeifZAuA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심도 효율에 대한 불만과 양으로 극복 가능하다는 주장입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../종족/facts.html">종족</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../할인/facts.html">할인</a>, <a href="../계산/facts.html">계산</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../포인트/facts.html">포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604771155" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604771155</a></div>
+      <div class="meta-line">날짜: 2024년 10월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 잠재력 포인트 계산할때 종족에 쓴 포인트는 합산하지 않고 종족으로 얻은 포인트 이득(스탯이나 이능 습득) 본 만큼 잠재력 포인트에 더하면 될까? 할인 받은 것을 비할인 창의력만큼 계산하는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 맞습니다. 할인된 거 빼고 원가로 계산하셔야 함......그게 할인률이 정해져 있으니 본인이 보유한 창의력 양에 1.N배 곱해버리시면 됨.....드래곤이라면 절반, 대부분의 종족은 20%~25% 정도입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../지능-B/facts.html">지능-B</a>, <a href="../지능-A/facts.html">지능-A</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../매력/facts.html">매력</a>, <a href="../매력-B/facts.html">매력-B</a>, <a href="../매력-A/facts.html">매력-A</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_605476136" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_605476136</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지능과 매력 스탯은 전투에 직접적인 상관이 없나요? 잠재력 포인트 계산 해보는데 헷갈려서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>매력은 당연히 상관이 없다고 봐야죠......
+그치만 지능은 개인의 판단에 맡기겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지능과 매력 스탯이 전투에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../이능/facts.html">이능</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../무력/facts.html">무력</a>, <a href="../오러/facts.html">오러</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러 숙련/facts.html">오러 숙련</a>, <a href="../EX/facts.html">EX</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607097530" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607097530</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 한 이능 파트의 대부분을 선택하고 초월기도 2-3개 선택, 주요 스텟을 EX+++ 이상으로 만들면 잠재력 포인트는 1500 이하로도 가능한데 실질적인 무력은 상위-최상위 초월자 일까요?
+
+오러로 따지면 천무지체 + 창조력 검술 1개, 무기술, 오러 숙련 선택지 거의 전부, 스텟 감각 제외 EX 이상 이런식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월기를 세 개나 고른다고............? 선택지가 하나인데 어떻게.........
+근데 아닙니다. 그 부분은 차후 정정될 예정. 이제 더 명확해질 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능 파트 선택, 초월기 선택, 스텟 투자에 따른 잠재력 포인트 및 무력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../할인/facts.html">할인</a>, <a href="../원가/facts.html">원가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607899928" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607899928</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/cyoa/113818914 이 방법으로 잠재력 포인트 계산시에 뱀파이어는 4서클 이하의 혈마법이 전액 할인이 되는데 그럼 원래 가격도 계산에 포함하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원가로 봐라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산 시 뱀파이어 혈마법 할인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../승상/facts.html">승상</a>, <a href="../미래예측/facts.html">미래예측</a>, <a href="../사지/facts.html">사지</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623828555" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623828555</a></div>
+      <div class="meta-line">날짜: 2024년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이정도는 잠재력 포인트 1500으로도 충분한데 어째서?
+아! 승상께서 미래예측만 할거니 불필요한 사지를 없애도 된다고 하시는구나! 그 뜻 따르겠습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20240719sac/732a1ca5424cdcfc58658a5f0ef94ccb08d2ae4528c076ff8650af8954cacb4a.png?expires=1777597200&amp;key=-287-ZueXfklHD3SRL-7bQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*가 잠재력 포인트와 승상의 조언을 언급하며 미래 예측에 필요한 능력에 대한 결론을 내린 것에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../잠재력P/facts.html">잠재력P</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629378512" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629378512</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 잠재력 포인트 1차이는 일반인 사이에서나 최상위 초월자 사이에서나 동일하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게, 단순히 상수로 비교하면 이상해집니다.
+일단 잠재력P가 좀 변할 예정이니 확답은 어렵습니다만, 일단 동일하지 않은 게 확실합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../합체/facts.html">합체</a>, <a href="../가능성/facts.html">가능성</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_815567701" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_815567701</a></div>
+      <div class="meta-line">날짜: 2025년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.제약느낌으로 제 쌍둥이가 서로 완전히 다른 사상을 가지고 있는 느낌으로 빌드를 짯는데 서로가 서로를 이해하고 종장쯤 부분에서 완전히 합체해서 저 너머의 가능성을 조합해서 자신이 가진 잠재력 포인트내에서 자신의 다른 가능성 빌드를 불러오는 느낌은 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 아니 잠깐 진짜 쌍둥이가 아닌 것 가튼데. 일단 알아야 하는 게, 쌍둥이라고 해도 쵸붕이를 둘로 나눈 거라 서로 한 몸인 거시야. 이걸 유의하도록.....어쨌든 그건 상관 없습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쌍둥이 빌드의 설정과 합체에 대한 질문입니다. &#x27;쵸붕이&#x27;라는 용어가 사용되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../경지/facts.html">경지</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773904911" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773904911</a></div>
+      <div class="meta-line">날짜: 2025년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아일란이 오러로 최상위, 무공으로 상위랬는데
+
+최상위가 1800부터, 상위가 1700부터인데
+
+뭔가, 경지에 비해 잠재력 포인트가 1900으로 너무 낮은것 같은...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 저번에 말했듯이 그냥 잠재력p 자체가 설계를 잘못한 거라 그냥 느낌만 보시면 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 잠재력 포인트가 경지에 비해 낮은 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../장점/facts.html">장점</a>, <a href="../능력/facts.html">능력</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../인연/facts.html">인연</a>, <a href="../인연탭/facts.html">인연탭</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557444264" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557444264</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>스텟이나 장점이나 능력 찍는데 들인 창의력=잠재력이라 생각해도 되는 걸까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어......스탯은 잠재력이 아니라 즉시 주어지는 힘. 장점에서 얻는 것도 잠재력이 적힌 게 아니라면 즉시 주어지는 힘입니다.
+
+아니면 인연탭의 잠재력 포인트를 얘기하시는 건가요? 그렇다면 그렇게 보는 것이 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창의력과 잠재력의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../인연/facts.html">인연</a>, <a href="../인연탭/facts.html">인연탭</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557444264" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557444264</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인연탭의 잠재력 포인트 얘기였습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 &#x27;인연탭의 잠재력 포인트&#x27;에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../등급/facts.html">등급</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_558015213" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_558015213</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사들의 등급이나 등급별 잠재력 포인트에 대한 가이드가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아쉽게도 없습니다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사들의 등급 및 잠재력 포인트에 대한 정보 요청입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../창조력/facts.html">창조력</a>, <a href="../인연/facts.html">인연</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558304871" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558304871</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인연탭의 잠재력 포인트를 기준으로 창조력은 몇 포인트 정도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......최상위권 초월자라면 창조력이 10개 정도가 아닐까요.
+스탯도 기술도 많으니깐요.
+
+초월자가 아니라면 아마 0개일 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연 탭의 잠재력 포인트와 창조력 수치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../하급 초월자/facts.html">하급 초월자</a>, <a href="../중급 초월자/facts.html">중급 초월자</a>, <a href="../상급 초월자/facts.html">상급 초월자</a>, <a href="../최상급 초월자/facts.html">최상급 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560317903" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560317903</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오같은 최상급 초월자 제외하고
+
+하급 중급 상급 초월자는 기준이 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잠재력 포인트로 대략 분류하자면, 대략 이 정도입니다!
+
+하위=1100~1250
+중하위=1250~1400
+중위=1400~1550
+중상위=1550~1700
+상위=1700~1800
+최상위=1800이상</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../인연/facts.html">인연</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=5#c_561444020" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=5#c_561444020</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 인연 캐릭터의 잠재력 포인트는 어떻게 책정되나요? 창의력과는 포인트 수치가 조금 다른 것 같아서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 머릿속으로 구상한 인물의 능력 수준을 CYOA 내부에서 같은 수준으로 얻는 것에 필요한 창의력 총량입니다!
+
+사실 원래 쵸붕이 기준으로 잠재력p를 측정했는데, 기본 포인트가 상당히 변해서......
+나중에 각잡고 잠재력p를 한 번 갈아엎을 거예요!
+현재 잠재력p는 약간 낮게 표시되어 있어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연 캐릭터의 잠재력 포인트 책정 방식에 대한 질문입니다. 앞선 대화에서 잠재력p와 창의력의 관계에 대한 언급이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../정령왕/facts.html">정령왕</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a>, <a href="../스펙/facts.html">스펙</a>, <a href="../원소 제어력/facts.html">원소 제어력</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564408026" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564408026</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.정령왕의 스펙을 잠재력 포인트로 치환하면 얼마정도 나올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 1500p 정도입니다. 물론 원소 제어력에 한해서는 그냥 이데아 최강일 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕의 스펙을 잠재력 포인트로 환산했을 때의 수치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../초월 턱걸이/facts.html">초월 턱걸이</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570305669" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570305669</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 턱걸이 통과 캐릭터를 잠재력 포인트로 환산하면 어느 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>턱걸이라면 1000p를 아슬아슬하게 넘기는 정도가 아닐까 싶네요......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../잠재포인트/facts.html">잠재포인트</a>, <a href="../상위 초월자/facts.html">상위 초월자</a>, <a href="../신도/facts.html">신도</a>, <a href="../120억/facts.html">120억</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584253499" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584253499</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>120억명을 신도로 만들면, 원래 빌드에 상위 초월자 만큼의 잠재포인트가 추가되는 느낌인가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>120억 명이면 상위 초월자 정도? 인 것 같습니다......그 자체 힘만으로 그 정도이니, 실제로는 훨씬 더 강하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 질문으로, 신도 수 증가에 따른 잠재 포인트 증가량에 대한 구체적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../잠재포인트/facts.html">잠재포인트</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../상위초월자/facts.html">상위초월자</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../듀얼 초월/facts.html">듀얼 초월</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 특성/facts.html">마법 특성</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../제작형 언데드/facts.html">제작형 언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625350327" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625350327</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 증오와 아일란의 잠재포인트차이는 무려 90p로, 상위초월자와 최상위 초월자만큼의 격차가 존재하는데, 둘은 호각을 겨루지 않습니까?
+
+이는 아일란이 무공+오러 듀얼 초월이라서 포인트만큼의 힘을 못낸다고 봐야할까요? 아니면 증오의 잠재포인트가 마법특성상, 뻥튀기되는 점수를 토막쳐서 정상화시켰기에 낮게 나온결과일뿐, 점수대비 굉장히 강한것이라 보는게 옳을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 마법의 특성이죠. 준비하는 만큼 전력이 늘어나는 겁니다. 스크롤이나 제작형 언데드 등이 이에 해당........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 아일란의 잠재포인트 차이와 전투력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수 소환/facts.html">마수 소환</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../정령 계약/facts.html">정령 계약</a>, <a href="../테이밍/facts.html">테이밍</a>, <a href="../잠재 포인트/facts.html">잠재 포인트</a>, <a href="../소환술사/facts.html">소환술사</a>, <a href="../잠재포/facts.html">잠재포</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_829593736" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_829593736</a></div>
+      <div class="meta-line">날짜: 2026년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 문득 생각난 건데 네크로멘시, 인보케이션 마수 소환, 정령술 정령 계약+테이밍 계열만 찍어서 본인이 직접 싸우는 능력이 없다면
+얘는 창의력은 최상위 이상으로 썼어도 초반에는 준초월 최상위에게도 따잇당할 것 같다는 거시에요.
+
+잠재 포인트는 2.0에서 개편 예정이라 알고 있긴 한데 소환술사 계열은 사실 상 잠재포를 따지기 어렵지 않나 싶네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 당연한 부분이군아.......
+
+잠재포는 때문에 꽤나 대략적인 수치랍니다. 느낌만 전달하는 쪽이 알맞지 않나 싶군아.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 빌드의 초반 전투 능력과 잠재 포인트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

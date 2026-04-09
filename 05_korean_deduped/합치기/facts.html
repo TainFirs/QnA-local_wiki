@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>합치기</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>합치기</h1>
+
+<div class="total">총 QnA 수: 7</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../펄메넨트 인첸트/facts.html">펄메넨트 인첸트</a>, <a href="../인보리 스킨/facts.html">인보리 스킨</a>, <a href="../무기 링크/facts.html">무기 링크</a>, <a href="../합치기/facts.html">합치기</a>, <a href="../사출/facts.html">사출</a>, <a href="../재부착/facts.html">재부착</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587402506" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587402506</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>펄메넨트 인첸트로 인보리 스킨을 통해 무기와 본인을 합치려 하는데, 만약 무기가 합쳐진 부위에서 무기가 사출되면 무기를 다시 붙일 수 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 글쎄요. 인보리 스킨은 펄메넨트 인첸트로 중첩할 수 없죠. 인보리 스킨 자체가 완전히 사라져야 다시 붙일 수 있을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보리 스킨과 펄메넨트 인첸트의 중첩 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../펄메넨트 인첸트/facts.html">펄메넨트 인첸트</a>, <a href="../리콜/facts.html">리콜</a>, <a href="../사출된 무기/facts.html">사출된 무기</a>, <a href="../부위/facts.html">부위</a>, <a href="../합치기/facts.html">합치기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587402506" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587402506</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 융합으로 펄메넨트 인첸트와 리콜을 합쳐서 사출된 무기나 부위가, 다시 합쳐지게 만들어도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 네. 날아갔다가 다시 돌아오는 것 정도야 뭐.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 펄메넨트 인첸트와 리콜을 융합하여 사출된 무기를 되돌릴 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../양의심공/facts.html">양의심공</a>, <a href="../마공/facts.html">마공</a>, <a href="../깨닮음-얽힘/facts.html">깨닮음-얽힘</a>, <a href="../심상/facts.html">심상</a>, <a href="../합치기/facts.html">합치기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588378406" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588378406</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 만약 마공이고 깨닮음-얽힘으로 하나의 대상에서 얻은 2개의 심상이 반대되는 경우 양의심공으로 합칠 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마공과 심상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../인보리 스킨/facts.html">인보리 스킨</a>, <a href="../인첸트 매직/facts.html">인첸트 매직</a>, <a href="../도구/facts.html">도구</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../합치기/facts.html">합치기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602313055" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602313055</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 인첸트 매직이 3번 되어있는 도구 2개를 인보리 스킨으로 언데드와 합치면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 그냥 몸에 그 물건이 붙는 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인첸트 매직과 인보리 스킨을 이용한 아이템 합치기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../기술/facts.html">기술</a>, <a href="../창조/facts.html">창조</a>, <a href="../합치기/facts.html">합치기</a>, <a href="../완성도/facts.html">완성도</a>, <a href="../구매/facts.html">구매</a>, <a href="../마법/facts.html">마법</a>, <a href="../학문/facts.html">학문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_786953261" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_786953261</a></div>
+      <div class="meta-line">날짜: 2025년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러에서 창조+로 구매한 기술들을 합칠 수 있나요?
+또한 가능하다면 이미 구매하였으므로 그냥 처음부터 만드는 것보다 완성도가 올라가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어렵죠. 그건 수학과 물리학을 합친 새로운 학문을 만드는 느낌입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러에서 창조+로 구매한 기술들을 합치는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../노동의 깨달음/facts.html">노동의 깨달음</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../심상/facts.html">심상</a>, <a href="../합치기/facts.html">합치기</a>, <a href="../사용 가능 여부/facts.html">사용 가능 여부</a>, <a href="../개별 사용/facts.html">개별 사용</a>, <a href="../농부의 깨달음/facts.html">농부의 깨달음</a>, <a href="../땅의 깨달음/facts.html">땅의 깨달음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802129873" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802129873</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 심상을 합쳐서 하나의 테마로 만들면, 그 개별 심상으로는 사용 불가능?
+
+예를 들어 땅의 깨달음과 노동의 깨달음을 합해서 농부의 깨달음으로 만들었다 치고
+
+땅의 깨달음과 노동의 깨달음을 상황에 따라 개별로 쓰는건 불가능?
+
+깨달음을 합쳐서 하나의 심상으로 만들었을 때, 그 각각의 깨달음은 사용이 불가능하고 농부의 깨달음만 사용 가능한가 싶어서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 애초에 그게 한 번 쓰면 사라지는 것도 아니고 그렇게 보는 것 자체가 틀렸구나! 깨달음은 말이지, 말 그대로 하나의 번뜩임, 철학이기 때문에 그럴 일이 없잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심상을 합쳐 새로운 심상을 만들었을 때, 기존 심상의 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../저작권/facts.html">저작권</a>, <a href="../원작자 권리/facts.html">원작자 권리</a>, <a href="../뒤틀림/facts.html">뒤틀림</a>, <a href="../에고 각성/facts.html">에고 각성</a>, <a href="../합치기/facts.html">합치기</a>, <a href="../비공식/facts.html">비공식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_742620587" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_742620587</a></div>
+      <div class="meta-line">날짜: 2025년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>침잠이랑 승화를 각각 뒤틀림이랑 에고 각성으로 합쳐버리면 좋겠다는 생각을 했어서....
+만일 이대로 갔다간 저작권 침해라고 난리날까봐 물어보는 거라...
+정말 안된다고 했으니 눈물을 머금고 밀어버릴게... ㅠㅠㅠㅠ
+좀 아까우면 비공식이라고 박아두고 하던지 할게...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정확히 따지자면 저작권이라 표현할 수는 없는 거지만, 원작자의 권리라고는 할 수 있는 것이지 그건.......뭐 비슷하긴 하지만!
+
+아쉽게도 아냐아냐인 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 답변에 대한 후속 질문이며, 능력 이름 변경에 대한 저작권 침해 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

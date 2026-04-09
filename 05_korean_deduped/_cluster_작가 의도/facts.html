@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">작가 의도  ·  제작자 의도  ·  작가의 의도</div>
+<div class="total">총 QnA 수: 11</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../스탯 증가/facts.html">스탯 증가</a>, <a href="../능력 디자인/facts.html">능력 디자인</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../플레이 자유도/facts.html">플레이 자유도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571504250" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571504250</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 이런 초능력도 초작자님이 싫어하시는 단순 스탯 증가 초능력에 포함되는지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨! 확실히 연상이 되니까 상관 없습니다! 제가 선호하지 않는 것은 초능력이 어떻게 발현할지도 정하지 않고 그냥 스탯 열 단계 증가! 라고 보는 것입니다! 이렇게 하면 별로 안 멋있거든요.....뭐, 플레이는 개인의 자유지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 역장 외골격 초능력이 단순 스탯 증가 초능력에 해당하는지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../□□ ■■■/facts.html">□□ ■■■</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../캐릭터 등장/facts.html">캐릭터 등장</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../설정 관련/facts.html">설정 관련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578785132" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578785132</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. □□ ■■■가 정말 나쁜 놈이면 왜 초월마법에서 아냐가 소개해준거임? 아니면 자기가 작가에게 흥미있어서 멋대로 선택지에 튀어나온건가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아냐의 의도로 소개된 친구가 아닙니다. 그래서 텍스트에서도 놀라는 것.......멋대로 나온 건 아니고, 다른 누가 슥 밀어넣어뒀다라고 보셔야 할 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: □□ ■■■의 성격과 아냐가 그를 초월마법에서 소개한 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../설득/facts.html">설득</a>, <a href="../캐릭터 설계/facts.html">캐릭터 설계</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../허구/facts.html">허구</a>, <a href="../현실/facts.html">현실</a>, <a href="../인격/facts.html">인격</a>, <a href="../단점 설계/facts.html">단점 설계</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../메타/facts.html">메타</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../원작자/facts.html">원작자</a>, <a href="../단점/facts.html">단점</a>, <a href="../피로/facts.html">피로</a>, <a href="../장문 댓글/facts.html">장문 댓글</a>, <a href="../논박/facts.html">논박</a>, <a href="../컨디션/facts.html">컨디션</a>, <a href="../업데이트 일정/facts.html">업데이트 일정</a>, <a href="../연재/facts.html">연재</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../인간 관계/facts.html">인간 관계</a>, <a href="../이해/facts.html">이해</a>, <a href="../배신/facts.html">배신</a>, <a href="../모순/facts.html">모순</a>, <a href="../상호작용/facts.html">상호작용</a>, <a href="../독립된 인격/facts.html">독립된 인격</a>, <a href="../이계/facts.html">이계</a>, <a href="../현타/facts.html">현타</a>, <a href="../완벽한 사랑/facts.html">완벽한 사랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774648132" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774648132</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사람은 타인을 기본적으로 &#x27;완전히&#x27; 이해하진 못해요.
+그렇기에 &#x27;우리 □□가 그럴리가 없다&#x27;, &#x27;우리 ㅇㅇ는 착한 아이다&#x27; 같은 말을 하고, 배신이 일어나기도 하고…
+수많은 일들이 일어나는 거죠.
+
+왜냐하믄 완전히 이해하지 못하니까.
+
+그러나 가상의 캐릭터는 다르죠.
+
+&#x27;원하는 성질&#x27; 만을 그냥 모아둘 수도 있고, 아무렇지 않게 모순되는 성질을 모아둘수도 있죠.
+
+&#x27;3000년 산 처녀빗치 미소녀&#x27; 라던지 모순되는 성질이라 하더라도 그냥 구현이 가능합니다.
+그리고 알지 못했던, 기대를 배신하는 특질이 나올 경우, 드리프트 같은 이유로 비난을 받는 것으로 보아, 현실의 사람들과 같이 &#x27;예상하지 못한 특질&#x27; 을 지닐 가능성이 적습니다. 없다봐도 무방하겠지요.
+
+그렇기에 &#x27;완벽한 사랑&#x27; 이라 명명했다고 생각합니다.
+
+사랑은 상호작용이에요.
+서로를 변화시키는 과정이지요.
+허구를 향한 사랑은 그것이 안되기에 슬픈 사랑이 되죠.
+
+그렇다면, 내가 사랑하는 성질만을 모두 보유(인격자체를 설계)하고, 모든 성질을 통제가능하나 독립된 인격이고, 상호작용이 가능하며 서로를 변화시킬 수 있다면.
+
+허구의 캐릭터를 그대로 가져온 것과 어떻게 다를까요?
+
+안 된다는 주장은 알겠는데, 어떤 점에서 안되는 것인지 모르겠습니다.
+
+미묘한 불일치는 정신을 혼동시키거나 맹신을 증폭시키는, 혹은 집념계통으로 뭉갤수도 있으며, 넷넷이가 완벽하게 인격을 설계해준다면… 못할 이유가 없지 않나? 싶은 것.
+
+오히려 이계로 가서 만난다면 상상 속과 다를 가능성이 존재하기에, 오히려 현타 개오질거 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐가 되었든 그게 당신이 사랑하는 그 존재는 아닙니다. 본인이 될 수 없습니다. 말 그대로 본인이 아니니깐. 가져온 것과 다르지 않다는 게 문제입니다. 가져와선 안 되는 것이기 때문.
+
+그리고 무엇보다 쵸붕아. 그냥 단점 설계가 그런 거라고! 전제가 그거라니까 단점을 바꿀 수는 없잖아...
+
+
+
+
+본인을 논박하려고 하지 말고 그냥 단점 설계가 그런 거라니깐......그냥 제가 만들 때 그렇게 만들었다는 겁니다. 그냥 그런 거구나 해달라니까 또 장문 댓글이 왔구나....솔직히 정말로 피곤해지는구나....분명 지금은 컨디션이 안 좋으니까 대략 그렇구나하고 넘어가줬으면 하고 말했다만......
+
+쵸붕이는 예전부터 왜 자꾸 본인을 설득하려는 거임.....거의 항상 복잡한 내용이 담긴 장문 대댓글이나, 기억이 잘 안 나는 예전 QnA 내용까지 나오곤 하는데, QnA는 논박장이 아니란 말임....쵸붕이랑 대화하면 말의 허점을 하나하나 방어하고, 설명하고, 반박해야 해서 너무 피곤하다는 거임.....
+
+그리고 온갖 관점이나 수단을 다 동원해서 단점을 우회하려고 하는 것도 솔직히 원작자 입장에선 얄밉게 보일 때가 있습니다. 요런 식으론 우회 못 한다, 라고 하면 그걸 존중해줬으면 좋겠는데, 여러가지 수단을 계속 들어오면서 이건 어떨까요, 이래서 안 될 것 같습니다 하면, 그럼 이건 어떨까나, 아뇨 이러이러한 이유로 인해서, 제가 봤을 땐 그건 좀 다른데요 그러면 되어야 하는 게 아닐까요?, 하고 반복되는 이 과정이 슬슬 힘들단 말이다.....이전에 똑같은 질문이 있었고, 게다가 쵸붕이가 하는 다른 질문들도 꼭 안 된다고 하면 왜 안 되는지, 이유를 말하면 그에 관한 의문과 반박이 들어옵니다.
+
+물론 당연히 왜 그런지 물을 수 있죠...있는데, 안 된다고 말하면 매번 이유 질문이 들어오고, 쵸붕이만의 이러면 될 수 있지 않냐? 라는 질문이 들어오고, 그로 인해 엄청난 장문 설명을 대부분 붙어야 하고, 이 마저도 나중에 또 질문이 들어올 때가 있고......이게 그래도 조금 어느 정도까지여야지 너무 과하잖아.....QnA가 힘들고 피곤하단 말입니다. 이건 심각한 문제라고.....
+
+누구 말이 옳고 그르고, 되고 안 되고를 떠나서 이게 힘들단 말이다.....뭐 제 상태가 멀쩡했으면 적어도 다섯 번 이상은 더 답변하고 그때부터 이런 말을 했을 텐데.....그게 제 QnA 철학이니깐....근데 지금은 그럴 컨디션이 안 되고, 그래서 그렇군아 하고 생각해달라고 했다만.......
+
+
+어.....쓰고 보니까 또 더럽게 길군....미안합니다 쵸부이. 어쨌든 본인이 쓴 대댓글이 더 장문이 되어버렸구만........요즘 이런 성토 글 쓸 게 많은데, 이런 건 제가 예전부터 쌓아뒀던 생각이 요즘 성토식으로 자꾸 나오는 것 같군요......늘 그랬듯이 딱히 화내는 거나 뭐라 하는 건 아닙니다....그저 원작자의 의견을 좀 존중해줬으면 하는구나..........옳고 그름을 떠나 QnA에서 논박을 하고 싶지는 않다는 것입니다......예전처럼 음해나, 재밌는 질문들, 비현실적 현실 세계관에 관한 알면 재밌는 얘기를 하고 싶지, 특정 단점을 우회할 수 있는 방법에 관한 구체적인 토론은.......하고 싶지 않달까요.......예전에야 정신력이 되니까, 그리고 QnA에서 질문 제한을 할 순 없다고 생각해서 그냥 묵묵히 답변했는데......이젠 정신력도 안 되고, 또 QnA의 본질이 이게 맞나 싶은 생각이 갈수록.......뭐 결국 제가 피곤해서 그런 거긴 합니다. 그치만 제 현생의 힘듦을 쵸붕이에게 푸는 건 아니니 그런 쪽으로 생각하진 말아주세요. 그저 이런 식의 질문은 이제 끊고 싶어서 그런 것이다............사실 예전부터 많이 피곤하고, 재밌지 않은 형태라고 생각했었거든........
+
+어쨌든 이제 구체적인 논박은 여기서 끊어주시길 바랍니다......언제나 고맙고 감사한 쵸붕이지만, 앞으로도 이런 과한 장문 논박은 소화하기 어려울 것 같네요......결국 오늘도 제가 못 끊어버렸는데, 이런 거 할 때마다 단비 같은 휴식 시간이 한두 시간씩 그냥 날라가버렸다는 거임.......뭐 제가 글을 잘못 쓴 탓이긴 하겠죠. 더 능력 있는 쵸작자였다면 더 깔끔하게 답해서 의문도 없었을 거고, 게다가 QnA도 지금보다 훨씬 빠르게 답했으니 스트레스도 없었겠지.......뭐 그렇다는 것이다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가상 캐릭터 구현의 가능성과 &#x27;닿을 수 없는 애정&#x27; 단점의 설계 의도에 대해 원작자와 질문자가 논쟁하는 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../비현현/facts.html">비현현</a>, <a href="../BGM/facts.html">BGM</a>, <a href="../음악/facts.html">음악</a>, <a href="../분위기/facts.html">분위기</a>, <a href="../몰입/facts.html">몰입</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../독자 상상/facts.html">독자 상상</a>, <a href="../Sereno/facts.html">Sereno</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../CYOA Plus/facts.html">CYOA Plus</a>, <a href="../음악 기능/facts.html">음악 기능</a>, <a href="../게임 디자인/facts.html">게임 디자인</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_676794724" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_676794724</a></div>
+      <div class="meta-line">날짜: 2025년 03월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 최근 CYOA Plus에 음악 기능이 추가된 만큼,
+비현현을 플레이하면서 듣기 좋거나 비현현을 제작하시면서 들었을 어울리는 음악이 있을까요?
+딱히 없다면 답변 안 해주셔도 괜찮습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....이건 말할 게 좀 많죠. 약간 깊게 돌아가야 하는데.....우선 제가 최근 제작한 작품들은 다 BGM을 넣어뒀단 말이죠.
+비현실적 계약이나 IN CYOA 등등. 비현실적 지옥은 급하게 만드느라고 시간이 없어서 그랬지 원래 넣어보려고 했었고.....
+
+비현실적 현실에만 BGM을 안 넣은 이유가 있는데, 일단 만들던 당시의 이유는, BGM 기능이 좀 늦게 나왔습니다. 쵸아가 상당수 완성된 중간에 BGM을 넣기엔 좀 애매했고, 제가 그때는 좀 미숙했거든요. 쵸작 뉴비였어서...
+
+그리고 언제든 업데이트할 수 있지만, 지금까지도 안 넣어둔 이유도 따로 있습니다. 
+그게 제일 어울려서 그래요.
+
+음악과 노래는 청자의 감정을 이끌어내는 아~주 훌륭한 장치입니다. 당장 애니메이션/영화 등의 소리를 동반하는 영상 매체만 봐도 청각적 경험의 영향이 엄청나게 크죠. 저도 글에 관심이 많은 사람으로써 청각적 장치에 대한 욕심은 진짜 많은데.....아쉽게도 가장 관심이 많았던 웹소설 등에선 독자 간의 독서 속도, 장치의 한계로 인해 청각적 장치를 못 썼죠. 하지만 쵸아에는 가능하다!
+
+간단한 노래를 하나 넣는 것만으로 쵸아의 분위기를 제작자의 의도대로 깔끔하게 다듬고, 설정하는 게 가능하죠. 이거 굉장히 엄청난 겁니다. 이때까지 텍스트 작품에 대한 독자의 인상은 독자 스스로에게 더 많은 게 달려 있었다고 한다면, BGM 기능 하나만으로 작품의 분위기 형성과 여러가지 연출 및 인상의 비중이 제작자에게 넘어오는 겁니다. 쉽게 얘기해서 퀼리티 상승.
+
+그치만 이게 단점도 있어요. 우선 완벽하게 상황에 맞게 BGM을 설정하는 것이 불가능합니다. 현실적 한계죠.
+비현현만 봐도 각 파트마다, 각 선택지마다, 각 빌드마다 분위기가 각각 다른데, BGM을 설정하면 독자가 느끼는 쵸아의 분위기와 파트/선택지 사이에서 괴리가 발생하죠. 굉장히 진지하고 무서운 부분인데 밝은 BGM이 나오면 기괴하잖아요? 그런 겁니다. 몰입에 방해가 될 수도 있다는 거죠.
+
+게다가 이걸로 쵸아의 인상이 일원화된다는 것도 단점이 될 수 있어요.....밝은 BGM이 깔리면 당연히 분위기가 해당 BGM에 맞게 밝게, 활발하게 바뀌잖아요. 이게 고정되듯이 느껴지고. 이게 기본적으로는 장점인데.....
+
+비현현은 작가의 이야기잖습니까. 작품의 분위기를 이끌어가고, 펜대를 잡는 사람은 작가인 쵸붕이란 말이죠. 그러니 전 이런 부분에선 쵸아가 최대한 열려 있기를 바랐답니다. 적어도 무의식적으로는 그렇지 않게 느껴지면 안 되거든요. 한 명 한 명의 쵸붕이에 따라 어울리는 노래는 모두 다를 텐데, 제가 BGM을 넣으면 이 부분이 모두 사라지는 것 아니겠습니까. 너무 아깝죠.
+BGM이 없다면 분위기와 인상을 결정하는 비중이 다시 쵸붕이에게 넘어가니, 어찌보면 작가라는 포지션에 딱 맞는 겁니다.
+
+정적은 그 자체로 감정을 이끌어내는 BGM이 될 수는 없지만, 대신 독자가 상상할 수 있는 여백을 남겨줍니다. 
+이번 경우는 이것이 작가가 상상할 수 있는 여백이 되죠. 제 생각에는 이게 비현실적 현실에 딱 맞아요. 
+그래서 BGM을 안 넣었습니다. 작가가 상상하는 것이 곧 BGM이 되게 말이죠.
+
+그러니까.....정적이라는 최적의 음악이 이미 깔려 있는 셈입니다. 즉, 쵸붕이는 이미 충분히 어떤 음악이 적절한지 알고 있을 것이다...그야 쵸붕이 생각에 가장 맞는 음악일 테니깐.
+
+
+뭐 그런 겁니다. 의도가 이렇다는 거죠. 나름 깊게 생각해본 부분이라 말이 좀 길어졌군요.....아주 좋은 질문이었어요.
+
+하지만 위에서 말한 걸 반대로 하자면, 쵸붕이가 원하는 BGM을 듣는 것도 좋은 방법이라는 말이 된답니다. 상상에 제약을 주지 않으려고 했을 뿐, 이미 상상이 명확하다면 그걸 구체화해야 하겠죠. 
+
+개인적으로는 Sereno라는 유튜버의 노래를 좋아한답니다. 지금 이 QnA의 최상단에 올려둔 음악의 작곡자죠. 장르와 분위기도 다양하니, 해당 유튜버의 노래 중에 본인의 생각과 빌드에 알맞는 노래를 찾아보는 것도 쵸아를 즐기는 훌륭한 한 갈래일 것 같기도 하네요. 그러니 쵸붕이가 원하시는 대로 생각하는 것이 좋을 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 CYOA Plus의 음악 기능 추가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../사역마/facts.html">사역마</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../조종/facts.html">조종</a>, <a href="../다중제어/facts.html">다중제어</a>, <a href="../미시조작/facts.html">미시조작</a>, <a href="../거시조작/facts.html">거시조작</a>, <a href="../정밀도/facts.html">정밀도</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../커스터마이징/facts.html">커스터마이징</a>, <a href="../작가 의도/facts.html">작가 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709950830" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709950830</a></div>
+      <div class="meta-line">날짜: 2025년 05월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 이런 사역마 조작 초능력은 어차피 7체 조종이 끝이고 작가의 생각 = 조종인 만큼, 다중제어 조작력이나 미시/거시조작같은 정밀도 상승 선택지는 사실상 의미 없음?
+
+아님, 이거 안찍으면 생각과 실제 움직임에 괴리가 생기거나, 생각 그대로 움직임 구현하는게 좀 더 힘들어짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아마 그렇지 않을까 싶은데......뭐 있으면 그런 쪽으로는 더 좋겠지만.
+초능력의 이런 부분은 그냥 커스텀하는 사용자 마음대로인 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사역마 조작 초능력의 다중 제어 및 정밀도 상승 선택지의 효용성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../소통/facts.html">소통</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../설정/facts.html">설정</a>, <a href="../인식 차이/facts.html">인식 차이</a>, <a href="../개미/facts.html">개미</a>, <a href="../제작자 의도/facts.html">제작자 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600768838" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600768838</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐가 &#x27;사람이 개미 문화를 이해해서 멀쩡하게 소통하고, 개미들이 보는 야동을 보고 쇼크를 받고 있는 상황&#x27;이라고 하셨는데, 순전히 제작자분의 의도만 고려했을 때 아냐의 설정은 
+1.&#x27;어린 아이를 보는 어른의 시선&#x27;처럼 어느 정도 소통을 방해하는 인식 수준의 차이가 있다
+2.서로를 이해하는데 전혀 문제가 없는, 완전히 동등한 눈높이에 맞춰서 소통한다
+중에 어느 쪽에 가까울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2번입니다. 현재 현재 관련 글에도 댓글을 달았습니다만, 아냐가 자상한 나머지 걱정을 많이 해줘서 1번처럼 보일 수 있는 것.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 개미와의 소통 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../흑탑/facts.html">흑탑</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../공간마법/facts.html">공간마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../파괴할 수 없는 물건/facts.html">파괴할 수 없는 물건</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../제작자 의도/facts.html">제작자 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607310622" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607310622</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 굳이 사자의서 같은거 말고도
+흑탑주가 한땀한땀 언데드써서 벽돌쌓고 수틀리면 공간마법으로 ㅌㅌ하는 
+이 난공불락의 요새기둥하나를 9서클 한방에 박살낼수있으면 이?득 아닐까?
+와! 흑마탑 미션 날먹!(생존보장 못함)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것은 파괴할 방법이 없는 물건을 없앨 때 쓰는 마법이랍니다.
+여기서 제작자가 의도한 파괴할 방법이 없는 물건, 이 뭔지는 쵸붕이에게 달린 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑 미션과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../자까/facts.html">자까</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../매력 EX/facts.html">매력 EX</a>, <a href="../멀티버스/facts.html">멀티버스</a>, <a href="../제작자 의도/facts.html">제작자 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668614277" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668614277</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 수많은 멀티버스를 관측했지만 세계수에게 NSFW를 당하지 않은 화이트 루츠 자까가 있는 세계와 로프트에게 NSFW를 당하지 않은 매력 EX 자까가 있는 세계가 없던데 이게 어떻게 된 일이죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제작자의 의도입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 캐릭터(화이트 루츠 자까, 매력 EX 자까)가 특정 대상(세계수, 로프트)으로부터 특정 행위를 당하지 않는 세계가 없는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘-S/facts.html">힘-S</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../S랭크/facts.html">S랭크</a>, <a href="../음타/facts.html">음타</a>, <a href="../감도/facts.html">감도</a>, <a href="../EX/facts.html">EX</a>, <a href="../조교/facts.html">조교</a>, <a href="../성애/facts.html">성애</a>, <a href="../음란/facts.html">음란</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../제작자 의도/facts.html">제작자 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557439035" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557439035</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 음타 없이 올 S랭크로만 하고, 조교 가능해지는 선택지 고르면 성애도, 음란도 S로 유지시키고 감도만 EX 되는건 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......감도는 초월급이라 그런 식으로는 힘들 것 같은데요......
+
+제작자의 의도 밖이지만, 안 될 건 없습니다! 시간은 좀 걸리겠지만요.
+
+........근데 EX급을 굳이 찍으시는 이유가......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력치 조합(음타 없이 S랭크, 조교 선택지)으로 감도만 EX를 찍는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../계약/facts.html">계약</a>, <a href="../에피소드/facts.html">에피소드</a>, <a href="../대형 에피소드/facts.html">대형 에피소드</a>, <a href="../스토리 삭제/facts.html">스토리 삭제</a>, <a href="../조건 만족/facts.html">조건 만족</a>, <a href="../제작자 의도/facts.html">제작자 의도</a>, <a href="../수정/facts.html">수정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557739917" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557739917</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐의 계약으로 에피소드 고를 때 대형 에피소드를 터지게 하는 게 아니라 스토리에서 삭제해도 조건은 만족한 걸로 쳐줌? 아니면 아냐와의 계약을 했으면 무조건 포인트 받고 대형 에피소드가 하나는 터지게 골라야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어....문제 해결이 기준이니까, 아냐의 성향상은 전자가 맞습니다만......제작자의 의도는 후자였죠........
+
+이건 수정해야겠네요. 둘 다 가능하게 텍스트를 바꾸겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐와의 계약과 관련된 에피소드 선택 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../NSFW/facts.html">NSFW</a>, <a href="../음란도/facts.html">음란도</a>, <a href="../성애도/facts.html">성애도</a>, <a href="../정신적 조작/facts.html">정신적 조작</a>, <a href="../리미트/facts.html">리미트</a>, <a href="../파워 밸런스/facts.html">파워 밸런스</a>, <a href="../작가의 의도/facts.html">작가의 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650658839" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650658839</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8-2. 이거 쓰면 갑자기 음란/성애도가 확 오르는데, 그럼 상대는 작가가 자기한테 뭔가 정신적인 조작?을 했다는걸 알아챔? 아님 그냥 작가가 꼴려서 그런게 되는거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 정신적 조작 판정이 아니라 리미트를 풀어주는 느낌이니, 후자가 맞다! NSFW는 원래 본작의 파워 밸런스를 일부 무시하는 경향이 크지......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매혹적인 존재 사용 후 음란/성애도 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

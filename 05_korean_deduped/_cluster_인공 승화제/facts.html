@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">인공 승화제  ·  인공승화제</div>
+<div class="total">총 QnA 수: 41</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../역사상 가장 강한 존재/facts.html">역사상 가장 강한 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572157381" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572157381</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 인공 승화제를 먹어서 승화한 아일란은
+
+괴이를 제외하고 이데아 역사상 가장 강한 존재인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>역사상은 아닐 겁니다. 아마 역사상 가장 강한 존재를 꼽으라고 한다면 후보에 거론될 정도는 되겠지만요. 사상 1위가 누군지는 정하기 힘든 문제라.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제를 먹은 아일란의 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../마촉슈트/facts.html">마촉슈트</a>, <a href="../마촉 강화/facts.html">마촉 강화</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX 스탯/facts.html">EX 스탯</a>, <a href="../육체능력/facts.html">육체능력</a>, <a href="../성장 가능성/facts.html">성장 가능성</a>, <a href="../촉수순애/facts.html">촉수순애</a>, <a href="../임신/facts.html">임신</a>, <a href="../출산/facts.html">출산</a>, <a href="../세계정복/facts.html">세계정복</a>, <a href="../체질/facts.html">체질</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572967094" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572967094</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 마촉슈트 아이템 동화 찍으면 인공 승화제 먹이는게 가능할까요? 일단 마촉 수납 모방 제외 마촉장점 다 찍고 단점 대부분 다 찍어서 자아는 풀로 있는데요,, 이정도면 &#x27;인물&#x27;은 아니지만 승화 가능성 있는 생명체라고 볼수 있지 않을까요??
+만약에 된다면 마촉강화에서 스텟 몇개가 EX로 상승되면 좋겠는데 몇개까지 된다고 봐야될까요?
+일단 육체능력은 마촉에 맡기는 식으로 빌드를 짜는데, 구조상 S급이 한계인데 장점들에 있는 성장 가능성이 주인에게 맞춰져있어서 고점을 못 찍어서 좀 아쉬운거 같습니다.. 제 행복한 촉수순애임신출산세계정복라이프를 위해서 도와주세요ㅠㅠ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아하..........사실 승화는 체질의 일종이라, 마촉 슈트한테 있다고 보기는 어렵죠.........
+
+흠. 그러면 이건 어떤가요? 정신적 장점에서 승화를 고르시고, 이걸 마촉한테 주시면 됩니다.
+이러고 승화제를 준다면 승화할 수 있겠죠! 다만......아일란한테 주는 거에 비해 낭비이긴 한데 어쨌든 되긴 할 겁니다.
+
+힘 내구가 딱 EX까지 가고 모든 스탯에 성장력이 꽤나 붙을 것 같네요! 이러면 고점 문제도 없겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마촉 슈트 아이템을 이용한 승화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../저주 주문서/facts.html">저주 주문서</a>, <a href="../인보케이션/facts.html">인보케이션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574125929" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574125929</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 8. 인공 승화제 먹고 승화한 아일란은 어떤 반응을 보이고 얼마나 고마워 하며 얼마나 보답해줄까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 크루아 크루아흐.
+9-1. 저주 주문서입니다! 인보케이션에 자세히 나와있으니 참조!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제 섭취 후 아일란의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../마력/facts.html">마력</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578601940" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578601940</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서술개변으로 대상에게 승화 가능성을 부여할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠...........이건 또 신기한 운용이군요. 인공 승화제와 호환이 되지 않는다는 가정 하에 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 서술개변을 통한 승화 가능성 부여에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../승화/facts.html">승화</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../두번째기회/facts.html">두번째기회</a>, <a href="../작가 설정/facts.html">작가 설정</a>, <a href="../슬로우 라이프/facts.html">슬로우 라이프</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../초월급/facts.html">초월급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578601940" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578601940</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각해보니 작가의 힘이 인공 승화제랑 호환되지 않는다는 설정이....
+
+인공승화제+두번째기회+서술개변(승화 가능성 부여) 조합으로 승화 루시퍼를 황금기로 투척해서 해피-이데아를 만든다는 계획이!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것 때문에 막힌 것!
+
+이걸 허용하면 서술 개변 + 승화제로 온갖 초월자들을 다 강화할 수 있게 되버려서......원래 슬로우 라이프 버튼 의도와 달라지기 때문에 불가능.....
+
+근데 루시퍼는 승화하면 운명급의 존재가 될 것 같네요....이미 초월급 완전 끝자락이라....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제, 두 번째 기회, 서술개변 조합으로 루시퍼를 강화하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../공청석유/facts.html">공청석유</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../소화/facts.html">소화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579712673" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579712673</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.아일란에게 공청석유 먹이고 인공 승화제 먹이면 공청석유가 바로 소화될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........그건 아닐 겁니다. 별개로 보죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 공청석유와 인공 승화제를 함께 먹였을 때의 소화 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../완전 각성/facts.html">완전 각성</a>, <a href="../체력/facts.html">체력</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../작가/facts.html">작가</a>, <a href="../능력/facts.html">능력</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../이능력/facts.html">이능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_580074020" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_580074020</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공 승화제를 작가가 사용하면 작가 능력이 승화해서 감당 못하고 영혼이 터져버린다고 되어 있는데, 이 승화제를 10억년 존버 후 운명급 최상위가 된 완전 각성 작가가 사용해도 마찬가지 결과가 나오나요? 아니면 그때 사용하면 더 엄청난 작가가 될 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠............그때라면 오케이! 다만 작가 개인 권능은 늘지 않고 그냥 이능력이 강해질 것 같네요.......
+
+2. 아뇨! 체력이 EX라도 식사량은 그대로입니다! 다만 대식가를 저만큼 찍고 몇달 굶어도 멀쩡하게 안 죽을 겁니다.
+물론 배고픔은 그대로 느끼니 주의!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../두억시니 금쇄봉/facts.html">두억시니 금쇄봉</a>, <a href="../청개구리 가차쇼/facts.html">청개구리 가차쇼</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../운명급 존재/facts.html">운명급 존재</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581865413" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581865413</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 두억시니 금쇄봉 가치가 어느 정도인가요? 인공 승화제 청개구리 가차쇼로 얻을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 창조력 8? 운명급 존재의 주류 무기인데, 그건 어렵죠........</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../전략/facts.html">전략</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586008629" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586008629</a></div>
+      <div class="meta-line">날짜: 2024년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 선악대전은 직접 참전해서 싸우지 않더라도 그냥 인공 승화제 먹이거나 후방에서 전략 짜주는 걸로 승리로 이끌어도 되는거죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전에서 직접 참전하지 않고 승리할 수 있는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616396829" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616396829</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 인공 승화제 먹은 아일란과 루시퍼 중에 누가 더 강한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 좋은 싸움이 됩니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../잠재력/facts.html">잠재력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-3. 침잠 극복, 추락만을 위한 비상, 캐릭터 메이킹, 인공 승화제면 비상 가능성은 열려있으니 승화제 먹으면 승화 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-3. 그런 거 없어도 작가가 아니고, 잠재력만 있으면 승화제를 먹을 수는 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 조건과 인공 승화제를 통해 승화 상태에 도달할 수 있는지에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../보구/facts.html">보구</a>, <a href="../신장/facts.html">신장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629024197" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629024197</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>창조력 2~3급 보구를 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그런 가능성은 열려 있는데, 인공 승화제보다 조금 떨어지는 물건이니.........그게 가능하려면 진짜 신장이 되어야 할듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 창조력 등급 보구 제작 가능성에 대한 질문입니다. 앞선 질문에서 창조력 2~3급 보구의 존재 여부가 논의되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../힘/facts.html">힘</a>, <a href="../흰도/facts.html">흰도</a>, <a href="../증오시치/facts.html">증오시치</a>, <a href="../미래의 가능성/facts.html">미래의 가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660797059" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660797059</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 앞선 상황에 이어서
+
+인공 승화제를 꺼낸후
+
+너는 승화할수있는 가능성이 있고
+
+이건 인공적으로 승화시켜주는 약물이다
+
+
+지금 마신다면 바로 승화할것이나
+
+스스로 노력해서 승화했을때보다는 고점이 낮을것이라고
+
+알려주면
+
+
+흰도는 어떻게 행동함?
+
+당장 남을 도울 힘?
+
+미래의 더 큰 가능성?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>잠시 고민하겠으나, 지금 당장 증오시치를 줘팰 수 있다는 점을 떠올리자마자 원샷할 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흰도마뱀에게 인공 승화제를 제시하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../주인공 버프!/facts.html">주인공 버프!</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../밤하늘의 끝자락/facts.html">밤하늘의 끝자락</a>, <a href="../자아의 거울 파편/facts.html">자아의 거울 파편</a>, <a href="../록황/facts.html">록황</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../계약/facts.html">계약</a>, <a href="../기억/facts.html">기억</a>, <a href="../보구/facts.html">보구</a>, <a href="../14서클 외계악신/facts.html">14서클 외계악신</a>, <a href="../잠재력/facts.html">잠재력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809959948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809959948</a></div>
+      <div class="meta-line">날짜: 2025년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 록황이 승화일란과 비슷하거나 약간 아래라고 봤는데 그럼 잠재력 2100이상 쵸붕이와의 계약에서 쵸붕이의 기억을 못보는거 아닌가요? 이럴 경우 기억 안보여주면 계약 안한다고 가버리나요? 그리고 록황에게 14서클 외계악신이 만든 주인공 버프, 두번째 기회, 인공 승화제, 밤하늘의 끝자락, 자아의 거울 파편 같은 보구를 보여주면 어떤 반응을 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제가 알기론 그 부분은 언급한 적이 없읍니다. 음해를 듣고 온 것 같군아.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 록황과 쵸붕이의 계약, 그리고 록황에게 보구를 보여줄 경우의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../시간과 정신의 방/facts.html">시간과 정신의 방</a>, <a href="../보구/facts.html">보구</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../로프트/facts.html">로프트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_820066987" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_820066987</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 외부 시간이 완전히 멈추는 시간과 정신의 방 을 드나들 수 있는, 사용자에게 귀속되는 열쇠는 창의력(창조력)으로 환산하면 어느정도 값어치?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 뭐 사실 이렇게 환산하는 게 느낌만 전달하는 거라 분석하면 이상해지긴 합니다만.........적어도 10은 넘죠. 여기서 10은 창조력 10개만 있으면! 이 아니라, 다른 보구와 인공 승화제 사이의 격차가 다섯 제곱 있는 정도입니다. 그건 &#x27;고작&#x27; 초월자가 만들 물건은 절대 아닙니다. 로프트쯤 되는 존재에게나 가서 부탁해야 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력의 창의력 환산 값어치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화 잠재력/facts.html">승화 잠재력</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821779787" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821779787</a></div>
+      <div class="meta-line">날짜: 2025년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 승화 잠재력을 주는 물건이 있다면 창조력 몇개?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 흠터레스팅이네오. 인공 승화제랑....별 차이 없을 것 가튼데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화 잠재력 부여 아이템과 창조력의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_822936553" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_822936553</a></div>
+      <div class="meta-line">날짜: 2025년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란은 인공 승화제를 주면 좋아할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아일란에게 굉장히 엄청난 물건이라 위의 예시도 대가로 받을 순...있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 인공 승화제를 주는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../아카식/facts.html">아카식</a>, <a href="../무술 시리즈/facts.html">무술 시리즈</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668778411" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668778411</a></div>
+      <div class="meta-line">날짜: 2025년 03월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 간단한 증거... 예를 들어 어떤?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 간편한 예시를 들자면, 아카식의 무술 시리즈를 좀 보여주기만 해도........
+아니면 인공 승화제라든지. 딱 봐도 아냐만 할 수 있을 법한 것들이 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기록자에게 제시할 수 있는 간단한 증거의 예시에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화일란/facts.html">승화일란</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../경지/facts.html">경지</a>, <a href="../불가능/facts.html">불가능</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_717888694" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_717888694</a></div>
+      <div class="meta-line">날짜: 2025년 06월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 승화일란(인공 승화제 딸깍 X)은 운명급 가능은 한가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 매번 나오는 질문인데, 해당 경지는 불가능을 뚫어야 하는 단계입니다.
+그러니까 답변상, 그건 불가능합니다. 하지만 모든 건 어떤 이야기를 써내려갈지에 달린 문제겠죠?
+불가능을 가능으로 격하시켜보도록......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화일란을 통해 운명급 경지에 도달할 수 있는지에 대한 질문입니다. 이전에도 같은 질문이 있었던 것으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../쌍둥이/facts.html">쌍둥이</a>, <a href="../캐릭터 메이킹/facts.html">캐릭터 메이킹</a>, <a href="../작가 권능/facts.html">작가 권능</a>, <a href="../진짜 쌍둥이/facts.html">진짜 쌍둥이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_734043418" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_734043418</a></div>
+      <div class="meta-line">날짜: 2025년 07월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-3. 캐릭터 메이킹으로 만들어진 존재가 작가의 권능이 없다면 인공 승화제를 먹어도 문제가 없다는 뜻? 쌍둥이나 &#x27;진짜&#x27; 쌍둥이 역시 한쪽은 작가의 권능이 이어지지 않는다면 마찬가지인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-3. 네 문제 없습니다. 위의 경우는 안 되겠지만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹 존재와 인공 승화제, 쌍둥이의 권능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../악연/facts.html">악연</a>, <a href="../인과 관계/facts.html">인과 관계</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_738927127" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_738927127</a></div>
+      <div class="meta-line">날짜: 2025년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란에게 세계를 더 살기 좋은곳으로 만들어줄거라 믿는다, 하면서 인공 승화제를 &#x27;그냥&#x27; 주면 악연도 해결할 수 있을까요? 
+(악연을 선택함으로서 인과적으로 생긴 안좋은 인상을 제외하고는 달리 아일란의 심기를 안좋게 할만한 일은 아무것도 안한 상태)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전제가 틀렸긴 합니다. 악연이 된 순간부터 아일란에게 굉장히 안 좋은 인상을 줄 일이 일어나는 게 전제입니다. 그러니 틀린 접근이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 인공 승화제를 주는 행위가 악연 해결에 도움이 되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../자아의 거울 파편/facts.html">자아의 거울 파편</a>, <a href="../주인공 버프!/facts.html">주인공 버프!</a>, <a href="../밤하늘의 끝자락/facts.html">밤하늘의 끝자락</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../소재/facts.html">소재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_750652800" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_750652800</a></div>
+      <div class="meta-line">날짜: 2025년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 모든 아이템 중에 소재가 가장 좋은게 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 소재가 가장 좋은 것? 음......인공 승화제나, 자아의 거울 파편, 주인공 버프 등등 정도? 밤하늘의 끝자락도 포함이라고 봐도 되고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최고의 아이템 소재에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../자까/facts.html">자까</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../아황/facts.html">아황</a>, <a href="../평화로운 세상 모드/facts.html">평화로운 세상 모드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759831028" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759831028</a></div>
+      <div class="meta-line">날짜: 2025년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공 승화제 클릭 시 나오는 지문 혹시 아일란임?
+약간 승화제 주면서 잘못하면 영혼이 펑하고 터진다는 경고 받고 먹을 때 할 법한 대사같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐인 거시야. 그건 자까임.......주라고 만든 대상은 아황이 맞습니다. 그거 용도가 평화로운 세상 모드거든.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제에 대한 질문과 답변입니다. 아일란에게 승화제를 주었을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../권능/facts.html">권능</a>, <a href="../작가/facts.html">작가</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../능력 상충/facts.html">능력 상충</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760160349" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760160349</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이걸 네가 어떻게 쓸지 벌써부터 무섭네.........
+
+이건 내가 방금 만든 &#x27;인공 승화제&#x27;야.
+
+말 그대로 인공적으로 승화할 수 있는 물건이지.
+
+승화 잠재력이 있고, 그 이상을 감당할 수 있는 인물이
+이 승화제를 먹는다면 즉시 승화하여 저 너머로 나아갈 거야.
+
+다만 이건 네 권능이랑 상충되어서 너는 사용할 수 없어.
+작가의 능력이 승화하면서 감당하지 못 하게 되고,
+영혼이 펑! 터져버릴 테니 생각도 하지마.
+
+그렇다면 이걸 어디에 쓰라고 만든 거냐고?
+
+다른 사람한테 주라는 뜻이지.
+너만큼, 어쩌면 너보다 더 강할 수도 있는 다른 사람에게.
+
+난 이게 어울리는 &#x27;누구&#x27;를 알겠는걸?
+아마 그 아이에게 준다면, 이데아를 보다 안전하게 만들어 줄 거야.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그러니까 왜 상충되는지 나와 있다는 뜻이었는데.......약간 헷갈릴만 하군. 다시 보니까 쵸붕이가 처음에 했던 말도 맞네요. 인공 승화제는 인공이라 다른 것도 승화시켜버린다고 봐도 되겠습니다. 그러니까 자까는 못 쓰는 거죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제의 원리에 대한 질문입니다. 앞선 질문에서 승화제 원리에 대한 언급이 있었기 때문에 맥락이 필요합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../청개구리/facts.html">청개구리</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773497310" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773497310</a></div>
+      <div class="meta-line">날짜: 2025년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아이템중 인공 승화제가 창조력3, 두번째 기회가 창조력2. 청개구리에게 두번째 기회 먹이면 어떤것이 나올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>열려 있습니다. 사실 뭐 규정하기 어렵달까나......예를 들어오면 판단을 해주겠따...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제와 두 번째 기회 아이템의 창조력 수치를 언급하며, 청개구리에게 두 번째 기회를 사용했을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../잔혹동화급 괴이/facts.html">잔혹동화급 괴이</a>, <a href="../괴이 토벌/facts.html">괴이 토벌</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569977042" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569977042</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공 승화제를 먹고 승화한 아일란은 혼자 잔혹동화급 괴이 토벌이 가능할까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아일란이라면 가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제를 먹은 아일란의 잔혹동화급 괴이 토벌 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../무회검/facts.html">무회검</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../바바야가/facts.html">바바야가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570073206" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570073206</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 인공 승화제 먹인 아일란에게 무회검과 바바야가를 쥐어주면 어떻게 되나요? 그냥 혼자 다 썰어서 해피엔딩 이야기 끝! 이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>혼자 다 썰 정도는 아닌데, 세계가 개판날 일은 절대 없지 않나 싶네요......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제를 먹인 아일란에게 강력한 아이템을 주었을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../창조력1아이템/facts.html">창조력1아이템</a>, <a href="../창조력 2 이상 아이템/facts.html">창조력 2 이상 아이템</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570723958" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570723958</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불칸 창조력1아이템은 여러번 구입해도 인공 승화제 같은 창조력 2 이상 아이템에 적용 안되는거 맞죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 창조력 아이템의 중복 구매 및 상위 아이템 적용 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../연금술/facts.html">연금술</a>, <a href="../신재급/facts.html">신재급</a>, <a href="../인공침잠재/facts.html">인공침잠재</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../제조/facts.html">제조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571659744" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571659744</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 신재급 연금술 재능이면 인공침잠재나 인공승화제를 제조하는게 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어림도 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 연금술 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574202740" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574202740</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공승화제 값이 이해가 되네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 초능력 승화 관련 질문에 대한 답변 이후, 인공승화제 가격에 대한 이해를 표현하는 질문에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../힘/facts.html">힘</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583233826" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583233826</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11.인공승화제를 청개구리한테 먹이면 어떤게나올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.........창조력 3이니까 뭔지 몰라도 어마어마한 물건이 나올 것 같네요..........다른 쵸붕이가 이 질문을 했는데, 그때는 농담으로 아냐의 겉옷? 이라고 했거든요? 그러니까 갑자기 다들 인공 승화제로 아냐의 속옷을 바꾸겠다고 하던데..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공승화제를 청개구리에게 먹였을 때의 결과에 대한 질문입니다. 이전 질문에 대한 언급이 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../천연 승화/facts.html">천연 승화</a>, <a href="../작가/facts.html">작가</a>, <a href="../능력/facts.html">능력</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../사산/facts.html">사산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584391851" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584391851</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 인공승화제를 마시면 작가로서의 능력이 승화되서 감당못하고 영혼이 폭발사산 한다는데 천연 승화의 경우도 마찬가지인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 아니죠. 그러면 장점이 아님.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제와 천연 승화의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../승화/facts.html">승화</a>, <a href="../영매/facts.html">영매</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../바바야가/facts.html">바바야가</a>, <a href="../정신 침식/facts.html">정신 침식</a>, <a href="../기계 다루기/facts.html">기계 다루기</a>, <a href="../검술/facts.html">검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584894376" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584894376</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 불칸 종족 특성 중에 영매로 확인할 수 있는 사용법은 어느 정도 수준인가요? 인공승화제랑 바바야가같은 경우를 예로 들면 승화 잠재력이 있는 존재에게 먹이면 승화시킬 수 있다던가 정신 침식이 있다거나 하는 기믹이나 기능적인 부분도 알 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그보다는 기계를 만질 때 본능적으로 다루는 법을 알게 되고, 이거 당기고 저거 당기고......
+또 검을 잡으면 이렇게 써야 할 것 같은데? 라는 느낌입니다. 인공 승화제는 도구보다는 소모품이라......바바 야가는 만지는 순간 기능을 알 수는 있는데, 정신 침식은 애매합니다. 아마 눈치채기 어려울 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 종족 특성 및 아이템 사용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../함정/facts.html">함정</a>, <a href="../폭사/facts.html">폭사</a>, <a href="../위험 물질/facts.html">위험 물질</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584894376" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584894376</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 청개구리로 인공승화제 가챠 돌리다가 창조력(3) 수준의 폭탄 혹은 그에 준하는 위험 물질이나 손에 닿기만 해도 정신을 아작내는 무기 같은 함정 카드가 나와서 폭사하는 경우도 존재할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.......아마도 아닐 겁니다. 근데 창조력 3짜리 아이템은 저도 뭔지 몰루?서 그냥 안 하시는 게 마즘......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리 가챠를 통한 아이템 획득의 위험성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../승화/facts.html">승화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../일상물/facts.html">일상물</a>, <a href="../전투 빌드/facts.html">전투 빌드</a>, <a href="../아군 전력/facts.html">아군 전력</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624377974" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624377974</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 캐릭터 메이킹으로 승화 잠재력 있는 캐릭터가 인공승화제 먹는다 치면 얻는 능력이 창의력 120값은 충분히 할까요? 사는 값도 꽤 부담인데 후천적으로 못 얻는 능력이나 찍어줄까 싶기도 하고...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 반쯤은 아일란 전용 선택지인데, 그냥 다른 쵸아에서 쉽게 볼 수 있는 슬로우 라이프 버튼이라 보시면 됩니다.
+
+이데아가 너무 위험해서 일상물이 안 된다는 말이 많이 들어와서........
+그걸 아일란한테 먹인다면, 초-검사로 각성해서 위험한 걸 다 썰어줄 겁니다.
+
+모든 난제 해결 버튼까진 아니고, 세상이 더 살기 좋고, 안전하고, 편안하고, 덜 위험해지는 것이죠.
+쵸붕이가 일상물을 즐기기엔 충분할 정도로!
+
+아니면 전투 빌드라도 아일란과 우군이 된다고 칠 시, 아군 전력이 되게 강해지는 거라 이것도 나쁘진 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 승화 능력과 관련된 질문입니다. 창의력 120의 가치와 아일란에게 인공승화제를 먹일 경우의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../제2인격/facts.html">제2인격</a>, <a href="../승화/facts.html">승화</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653631247" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653631247</a></div>
+      <div class="meta-line">날짜: 2025년 02월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.제2인격 찍으면 그림자에 장점줄수있다고했는데
+그림자에 승화장점 줘버리고 인공승화제 먹이면어떻게됨?
+어떻게든 작가가 먹긴한거라 터지나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 그건 승화된다고 봐도 됩니다. 흠. 근데 그림자에 장점을 줘도 된다는 질문은 기억이 안 나는데...............
+일단 혹시나 싶어서 말하자면 그 반대는 안 됩니다. 그림자에게 단점은 불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제2인격과 그림자 승화, 인공 승화제 사용에 대한 복합적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../자까아/facts.html">자까아</a>, <a href="../정신병/facts.html">정신병</a>, <a href="../잠재포/facts.html">잠재포</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758277191" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758277191</a></div>
+      <div class="meta-line">날짜: 2025년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자까아가 캐릭터 메이킹으로 정신병 잠재포 6,000 빌드 인공승화제로 승화시켜서 이데아 깨먹으면 아냐한테 에이도스2 취급받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 그게 뭐야........에이도스랑은 좀 다르겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 빌드와 특정 캐릭터(아냐)의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../자력승화/facts.html">자력승화</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../작가/facts.html">작가</a>, <a href="../권능/facts.html">권능</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760160349" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760160349</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아, 자력승화는 작가가 고른 이능만 승화시키지만, 인공승화제는 작가의 권능까지 승화시켜서?
+
+오호...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>알겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제와 자력 승화의 차이점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../가격/facts.html">가격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569985682" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569985682</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2 어째서 두번째 기회와 인공승화제는 창조력이 드는거죠? ㅠㅠ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 그야....원래 더 비싼 거니깐......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회와 인공승화제가 창조력을 요구하는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../개구리/facts.html">개구리</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570451612" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570451612</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공승화제를 개구리한테 먹이면 나오는 물건들로 어느정도 급인지 예시를 들어주실 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........인공 침잠제.......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공승화제와 개구리를 이용한 결과물에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../미래/facts.html">미래</a>, <a href="../10억년/facts.html">10억년</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570769798" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570769798</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 10억년 후에 인공승화제를 먹으면 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>별 일 없지 않을까요? 이미 승화제 정도로 성장할 수준이 아닌 것 같은데.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 10억년 후 인공승화제 섭취 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

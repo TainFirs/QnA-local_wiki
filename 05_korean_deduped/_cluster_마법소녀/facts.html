@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">마법소녀  ·  매지컬 마법소녀  ·  마법소녀물</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../변신/facts.html">변신</a>, <a href="../전투/facts.html">전투</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../에너지 회복/facts.html">에너지 회복</a>, <a href="../고증/facts.html">고증</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556700730" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556700730</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어음? 그거 전투중에 마력 떨어지면 변신 풀리는거 마법소녀 고증인가열? 
+
+근데 상대는 뭐 마력 EX라 계속 회복하는데 나는 마력이 EX라도 변신중에는 마력 회복이 안되니까 마력 EX 특유의 무한 마력을 못쓰는.. 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 의도는 마력 회복을 위해서 중간에 쉬어줘야 한다는 뜻인데, 그렇게 될 것 같기는 하네요.....
+그러면 &#x27;전투 중이 아니라면 에너지와 마력이 회복되지 않아&#x27;로 약간 바꾸겠습니다.
+이러면 쉴 땐 쉬고, 변신만하면 문제가 없을 테니......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 변신 중 마력 회복 불가에 대한 질문과, 그 의도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../능력/facts.html">능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../변신/facts.html">변신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628817957" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628817957</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법소녀 고르면 비현현에서 고른 능력이 쓰기 어려워진다고 했는데 변신 안 한 상태에서 새로 익힌 능력이나 선택한걸 다시 익히면 어떻게되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어. 마법 소녀를 고르면 능력 쓰기가 어려워진다고? 그런 말이......있었나? 몰루겠다! 딱히 이능 사용에 지장을 주는 건 없었을 텐데.....변신 안 하면 이능을 못 쓰는 것 말고는..........이걸 말하는 거라면 새로 익혀도 변신 안 하면 못 쓰게 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀 선택 시 능력 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../변신/facts.html">변신</a>, <a href="../복장 디자인/facts.html">복장 디자인</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../성별 변환/facts.html">성별 변환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628817957" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628817957</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 변신하는 복장은 어떤 디자인인가요? 남자가 변신해도 여전히 마법소녀복인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 이것은 자유. 다만 마법 소녀의 옷이여야 함......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀 변신 복장에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../이능/facts.html">이능</a>, <a href="../변신/facts.html">변신</a>, <a href="../힘숨찐/facts.html">힘숨찐</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_628817957" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_628817957</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 마법소녀로 초월자인거 감추고 이중생활로 힘숨찐 아카데미 생활은 폐기로군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어. 마법 소녀를 고르면 능력 쓰기가 어려워진다고? 그런 말이......있었나? 몰루겠다! 딱히 이능 사용에 지장을 주는 건 없었을 텐데.....변신 안 하면 이능을 못 쓰는 것 말고는..........이걸 말하는 거라면 새로 익혀도 변신 안 하면 못 쓰게 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀로 초월자라는 사실을 숨기고 이중생활을 하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../변신/facts.html">변신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633959576" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633959576</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법소녀로 변신하는 초능력을 만든다면
+어떤게 주계열 일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 상당히 해괴해서 감이 안 잡힌달까.........어떤 마법 소녀인지가 중요항 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀 초능력의 주계열에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../제약/facts.html">제약</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../변신/facts.html">변신</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../단점/facts.html">단점</a>, <a href="../공짜 단점/facts.html">공짜 단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633959576" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633959576</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 마법소녀 변신 초능력을 선택하고 제약으로 변신해야지
+초능력 쓸수있다 고른 다음에 마법소녀 단점 고르면
+사실상 공짜단점 일까요? 제약은 어느정도 강할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그러면 공짜 맞죠. 상당한 제약입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀 변신 초능력과 제약 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../마법소녀 계약/facts.html">마법소녀 계약</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../초능 조율/facts.html">초능 조율</a>, <a href="../부가능력/facts.html">부가능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633959576" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633959576</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 다른 사람에게 마법소녀 계약을 통해 마법소녀 변신 초능력을
+나눠줘서 본체가 약해지는 만큼 타인을 마법소녀로 만들어주는
+부가능력이 가능할까요? 가능하다면 무슨 계열일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 가능하고, 초능 조율입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀 계약을 통한 초능력 분배 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../호신강기/facts.html">호신강기</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../변신/facts.html">변신</a>, <a href="../패시브 능력/facts.html">패시브 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_682903567" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_682903567</a></div>
+      <div class="meta-line">날짜: 2025년 04월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법소녀 변신 안한 상태에선 호신강기 같은 패시브 능력도 꺼지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 맞워요~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀의 능력 발동 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../약화/facts.html">약화</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../변신/facts.html">변신</a>, <a href="../진입 조건/facts.html">진입 조건</a>, <a href="../업데이트 질문/facts.html">업데이트 질문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_689861063" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_689861063</a></div>
+      <div class="meta-line">날짜: 2025년 04월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 2 페이즈에 약화를 먹이고 2 페이즈에 진입하는 조건을 완화해도 되나요? 꼭 필요할 때는 2 페이즈 진입에서 필요하다고 생각할 때 10초 동안 변신하면 2 페이즈 진입으로 바꾸는 식으로 물론 2 페이즈는 단점이 아니긴 하지만... 마법소녀 2차 변신으로 쓰면 개맛있을 것 같은데!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 장점엔 못 한다 쵸붕! 그냥 최종 페이즈까지 찍고 2 페이즈까진 마음껏 변신하면 되지 않을까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*가 2 페이즈에 대한 질문을 한 것에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../단점/facts.html">단점</a>, <a href="../장점/facts.html">장점</a>, <a href="../마법소녀/facts.html">마법소녀</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564799456" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564799456</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거이거 아냐가 눈물콧물 쏟아질빌드가 만즐어졌네요
+
+
+아 단점은 그대로고 장점은 마법소녀에 봉인되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐 캐릭터 빌드에 대한 질문과, 단점과 장점이 마법소녀 시스템에 어떻게 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a>, <a href="../봉인/facts.html">봉인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564799456" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564799456</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 단점은 그대로고 장점은 마법소녀에 봉인되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 아니다. 장점은 유지될 텐데?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변을 수정하며, 장점이 마법소녀 시스템에 봉인되는지 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../현현/facts.html">현현</a>, <a href="../마법소녀/facts.html">마법소녀</a>, <a href="../본체/facts.html">본체</a>, <a href="../특성/facts.html">특성</a>, <a href="../발동/facts.html">발동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571123507" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571123507</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2 답변은 본체로 현현한 뒤 마법소녀로 변신해도 본체상태로만 발동되는 특성이 문제없이 발휘된다는거군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2 답변은 본체로 현현한 뒤 마법소녀로 변신해도 본체상태로만 발동되는 특성이 문제없이 발휘된다는거군요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 질문자의 확인입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../매지컬 마법소녀/facts.html">매지컬 마법소녀</a>, <a href="../마법봉/facts.html">마법봉</a>, <a href="../계약/facts.html">계약</a>, <a href="../자아 있는 마법봉/facts.html">자아 있는 마법봉</a>, <a href="../둔기/facts.html">둔기</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_677603183" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_677603183</a></div>
+      <div class="meta-line">날짜: 2025년 03월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 매지컬 마법소녀 개연성으로 계약하는 자아 있는 마법봉을 휘둘러 패는 둔기로 활용하면 화내나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 성격에 달린 걸지도.....어쩌면 때리는 도구로 쓰이는 걸 좋아하는 기괴한 봉이랑 계약할 수도 있는 거고...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법소녀와 마법봉 계약에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../페이즈/facts.html">페이즈</a>, <a href="../매지컬 마법소녀/facts.html">매지컬 마법소녀</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728754666" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728754666</a></div>
+      <div class="meta-line">날짜: 2025년 07월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-4. 페이즈 장점과 매지컬 마법소녀는 시너지가 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-4. 음......그럴만 하죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페이즈 장점과 매지컬 마법소녀의 시너지 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../마법사/facts.html">마법사</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../마법소녀물/facts.html">마법소녀물</a>, <a href="../괴이/facts.html">괴이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563467936" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563467936</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월도 없는 8서클 허약한 스탯의 마법사니 마법소녀물 1~2화 정도의 나약한 괴이가 습격하겠내요~</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네, 대략 그 정도 괴이가 습격할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

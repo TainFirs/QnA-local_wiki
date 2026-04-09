@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>멀티태스킹</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>멀티태스킹</h1>
+
+<div class="total">총 QnA 수: 19</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../신력/facts.html">신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572950069" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572950069</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.민첩 EX에 멀티태스킹 장점이 있다면 상극, 오러 하트라도 신력 극대화를 다른 신체 강화 이능과 같이 사용 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 정신을 많이 잡아먹어서 쉽진 않겠지만 가능! 대신 그만큼 정신 소모량이 심하니 다른 기술에 쓸 심력이 적다는 것만 유의해주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 EX와 멀티태스킹의 장점을 활용한 신력 극대화 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../상극/facts.html">상극</a>, <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../신체 강화 이능/facts.html">신체 강화 이능</a>, <a href="../사고력/facts.html">사고력</a>, <a href="../집중도/facts.html">집중도</a>, <a href="../이능 조합/facts.html">이능 조합</a>, <a href="../오러/facts.html">오러</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573522103" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573522103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이전에 &#x27;민첩 EX에 멀티태스킹 장점이 있다면 상극, 오러 하트라도 신력 극대화를 다른 신체 강화 이능과 같이 사용 가능할까요 ?&#x27;라는 질문에 &#x27;정신을 많이 잡아먹어서 쉽진 않겠지만 가능! 대신 그만큼 정신 소모량이 심하니 다른 기술에 쓸 심력이 적다는 것만 유의해주세요!&#x27;라고 답변 해 주셨었는데 그럼 상극, 오러 하트를 빼면 오러 + 다른 이능 + 다른 이능 해서 3개까지도 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오러 하트는 출력에 영향을 주는 거고 마법이 아닌 다른 이능이니 뭐....큰 차이는 없지 않을까 싶네요!
+
+그 정신보다는 민첩의 사고력쪽입니다. 정신 사납다 할 때 그 정신이요! 이게 난이도가 상당한 게, 다른 이능하고 같이 쓸 때 사고력을 엄청 잡아 먹어서 집중도를 유의미하게 감소시킬 수도 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 EX, 멀티태스킹, 오러 하트 등의 이능 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../오러 하트/facts.html">오러 하트</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../강화/facts.html">강화</a>, <a href="../이능/facts.html">이능</a>, <a href="../마법/facts.html">마법</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../출력/facts.html">출력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573522103" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573522103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.오러 하트에도 다른 이능을 사용하기 힘들어진다고 적혀 있던데 마법만 아니면 별 상관이 없을 정도인건가요 ? 
+
+2.그럼 상극, 오러 하트 있어도 민첩 EX, 멀티태스킹, 무아지경이면 오러 포함해서 3단 강화하면서도 충분히 집중하면서 싸울 수 있을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 출력이 떨어지는 거지 사용 자체까지 힘들게 하는 건 마법 정도! 다른 이능은 사용은 괜찮아도 출력은 떨어지는 그런 느낌이죠!
+
+2. 흠. 글쎄요............강화치 네 개만 더 붙이면 문제 없을 듯?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 하트와 다른 이능의 조합, 그리고 강화치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../복수/facts.html">복수</a>, <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../피/facts.html">피</a>, <a href="../신체/facts.html">신체</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../물 원소 조작/facts.html">물 원소 조작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604295795" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604295795</a></div>
+      <div class="meta-line">날짜: 2024년 10월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 엘더 뱀파이어는 자신 소유의 피가 신체나 다름 없는데 혹시 충분한 피와 민첩, 멀티태스킹이 있다면 신체를 아예 하나 더 만들어서 복수의 신체를 운용할 수 있을까? 물론 하나의 정신으로 두개의 몸을 조종해야 할테니 굉장히 비효율적인 일이겠지만 여러개의 신체 단말을 만들어만 두고 100배 질량을 수용가능한 피탱크로 사용한다거나, 죽음의 위기에 처할 가능성이 높은 장소에 정보 습득용으로 단말을 보낸다거나 하는 식의 제한된 조건에서는 유용한 운용이 가능할 것 같아서 사용하고싶어</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>피를 자신의 몸처럼 사용할 수 있다, 지. 피 = 완벽한 네 몸은 아니긴 합니다.....이걸 명시해둬야 하겠군요. 리스트에 메모를.........뭐, 어쨌든. 그건 어려울 겁니다. 정확히는 자신과 똑같은 핏덩어리를 만드는 건 그렇다고 치고, 이걸 몸이랑 똑같이 쓴다는 것 자체는 불가능할 것. 이건 물 원소 조작으로 물에 신체 구조에 들어가는 재료들을 섞어서 사람을 만드는 거랑 똑같음........그냥 도플갱어 쓰는 게 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더 뱀파이어의 신체 복제 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../캐스팅/facts.html">캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607853603" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607853603</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>또 하나의 나와 멀티태스킹 고르면 한번에 캐스팅할 수 있는 마법이 2배가 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 캐스팅은 하나. 결국 사람이 하나이기 때문이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;또 하나의 나&#x27;와 멀티태스킹 능력을 함께 사용할 때 마법 캐스팅 횟수가 증가하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../무아지경/facts.html">무아지경</a>, <a href="../신력/facts.html">신력</a>, <a href="../육체강화/facts.html">육체강화</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../임시 시스템/facts.html">임시 시스템</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_618980905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_618980905</a></div>
+      <div class="meta-line">날짜: 2024년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신력 극대화와 타 육체강화 이능을 같이 쓰려면 멀티태스킹에 무아지경에 민첩 Ex++++ 정도는 되야한다 했었는데
+
+이 민첩 Ex++++가 신력극대화+타 육체강화 이능으로 강화된거 기준인가요, 아니면 강화되기 전에 기본이 Ex++++여야 한다는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 일단 상상에 맡기죠.
+왜냐면 이 부분은 이제 사라질 것이기 때문. 임시로 만들어진 부분이었는데,
+이보다 더 좋은 아이디어가 생각나서 그게 적용될 겁니다.
+그러니 강화되도 OK라고 하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신력 극대화와 타 육체강화 이능의 요구 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../다중캐스팅/facts.html">다중캐스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=1#c_631718600" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=1#c_631718600</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>멀티태스킹 없어도 다중캐스팅은 가능한것같은데
+
+멀티태스킹 찍으면 어떤거에 도움되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 더 쉽게 할 수 있는 거죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다중 캐스팅과 멀티태스킹 스킬에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../이능/facts.html">이능</a>, <a href="../전투/facts.html">전투</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632629762" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632629762</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 몸에 쌓이는 마력을 이능 에너지로 변환하는걸 전투에서 싸우면서 동시에 할 수 있나요?
+유의미한 정신의 분배가 필요해 멀티태스킹 장점이나 민첩이 높지 않다면 힘들다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 못 할 겁니다. 적어도 휴식 시간 정도는 있어야 할 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투 중 마력 변환 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../동시 사용/facts.html">동시 사용</a>, <a href="../심상/facts.html">심상</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776291001" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776291001</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 이런 동시 사용 가능한 무공은, 동시 사용 가능하더라도 두 종류의 심상을 동시에 사용하는게 머리아프다던가, 왼손 동그라미 오른손 세모 그리는 것처럼 멀티태스킹 능력이 필요하다던가 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론이죠. 매우 어려운 일입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문(1)에 대한 후속 질문으로, 무공 동시 사용의 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../양의심공/facts.html">양의심공</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../무공/facts.html">무공</a>, <a href="../조화심결/facts.html">조화심결</a>, <a href="../타이능/facts.html">타이능</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../뇌용량/facts.html">뇌용량</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../심상/facts.html">심상</a>, <a href="../역량/facts.html">역량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_826035119" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_826035119</a></div>
+      <div class="meta-line">날짜: 2025년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 멀티태스킹, 양의심공이 있으면 조화심결로 펼치는 타이능과 다른 무공을 동시에 펼칠 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 고건 너무 과함......그건 뭐랄까. 쵸붕이의 뇌용량은 100인데 한 번에 1000 쓰겠다는 거임........사실 무공 하나만 써도 그걸 극성으로 펼치는 것만으로 충분하다는 거임........역량이나 집중력, 한 번에 펼칠 수 있는 심상의 한계도 그렇고. 그건 무리무리. 민첩이 EX+30이 넘으면 몰루일까.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 멀티태스킹, 양의심공, 조화심결을 이용한 이능과 무공 동시 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마법진/facts.html">마법진</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../무영창/facts.html">무영창</a>, <a href="../마도의 의지/facts.html">마도의 의지</a>, <a href="../마력/facts.html">마력</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../극/facts.html">극</a>, <a href="../다중캐스팅+/facts.html">다중캐스팅+</a>, <a href="../캐스팅속도상승++/facts.html">캐스팅속도상승++</a>, <a href="../추가영창/facts.html">추가영창</a>, <a href="../즉발 시전/facts.html">즉발 시전</a>, <a href="../영창/facts.html">영창</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_861238668" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_861238668</a></div>
+      <div class="meta-line">날짜: 2026년 03월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무뭐뭐뭣 마법진이 마법시전할때 쥥쥥 나오는게 아니라, 그려두고 쏘는 것이란 맗인가...?
+
+만약 그렇다면
+마검사 빌드에서 전력 전투중에 멀티태스킹 장점과 높은 민첩을 보유했다 가정할때(기본 Ex+10 이상)
+
+칼질하면서 매직미사일로 바닥에 마법진 그려서 대형마법 즉발이 가능할까요
+무영창 극, 다중캐스팅+, 캐스팅속도상승++, 마도의 의지 다 있다고 가정할때…
+
+그리고 의지와 동시 발동 가능하게 캐스팅 속도 상승++, 마도의 의지에, 무영창-극 까지 있다면, 추가영창은 시간소모없이 즉발로 원하는 위력으로 사용 가능할까요?
+
+같은 수준의 마법도 무영창으로 시전할 수 있어.
+추가 영창을 배운다면 사실상 모든 마법을
+영창을 더해서 강화할 수도 있겠네.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아예 그 자리에 마법진이 깔린다는 건 아닙니다만, 등 뒤에 전개된다는 고런 느낌이구나. 
+그러니 굳이 그렇게 할 필요는 없을 것 같군아. 마법은 캐스팅 없이 즉발할 수도 없고....
+1-1. 그리고 당연히 추가 영창을 사실상 영창 없이 쓰는 건 안 된다는 거시야.....그건 오래 말을 유지할수록 세지는 그런 겁니다잇. 뭐가 되었든 영창을 하고, 오래 주문을 읊을수록 강해지는 것</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법진의 작동 방식과 마검사 빌드에서의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../신/facts.html">신</a>, <a href="../진짜 신/facts.html">진짜 신</a>, <a href="../능력/facts.html">능력</a>, <a href="../난이도/facts.html">난이도</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_678233212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_678233212</a></div>
+      <div class="meta-line">날짜: 2025년 03월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>즉 현인신에서 설명하는 &#x27;진짜 신&#x27;의 고점은 결국 현인신이 있으나 없으나 도달하는 난이도는 다를 바가 없는 건가...충격적인 빨간약이군</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지금 멀티태스킹이 안 되서 반대로 봤다 쵸붕...!
+
+반대다! 그냥 신이 되는 건 현인신 집고 신이 되는 것에 비해 전혀 메리트가 없다는 뜻이었음...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 *censoredUsername*의 오해와 수정된 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../황금기 기술력/facts.html">황금기 기술력</a>, <a href="../마력노심/facts.html">마력노심</a>, <a href="../회로/facts.html">회로</a>, <a href="../기계골렘/facts.html">기계골렘</a>, <a href="../마력출력/facts.html">마력출력</a>, <a href="../이능출력/facts.html">이능출력</a>, <a href="../대리연산/facts.html">대리연산</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../이능발동속도/facts.html">이능발동속도</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_702400822" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_702400822</a></div>
+      <div class="meta-line">날짜: 2025년 05월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 황금기 기술력이면 이런거 만들 수 있음?
+
+여러개의 마력노심과, 수만개의 회로를 가져 탑승자의 마력출력과 이능출력을 폭발적으로 증가시키고, 대리연산을 통해 뛰어난 멀티태스킹과 이능발동속도까지 증가시키는, 창조력급 기계골렘</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 아니 그럴 수도 있죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금기 기술력으로 기계골렘 제작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../사역마/facts.html">사역마</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 극의/facts.html">오러 극의</a>, <a href="../정신적 장점/facts.html">정신적 장점</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711842460" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711842460</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 초능력으로 7체의 사역마를 소환하고, 그 사역마들이 각자 다른 무기술을 쓰면서 오러 극의까지 각각 다른걸 쓰게 하면서 본체인 작가까지 무기술과 오러 조작하면서도 100%의 전투력을 발휘하려면
+
+정신적 장점 멀티태스킹 있는거 기준으로 민첩이 Ex에 몇개가 붙어야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 챙길 수 있는 한 최대한.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 7체의 사역마를 동시에 운용하기 위한 민첩 스탯 요구치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../정신/facts.html">정신</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../역량/facts.html">역량</a>, <a href="../자연친화력/facts.html">자연친화력</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720884371" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720884371</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>현재 구현되어있는 정령술 선택지 전부 찍고, 민첩 정신 Ex에 멀티태스킹까지 찍은거 기준, 이거로도 역량은 좀 부족함?
+
+역량을 키운다는건 정령술 연마해서 자연친화력을 더더욱 늘리는거?
+
+아니면 민첩스탯 올리기?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정령술 실력을 늘리도록!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 역량 강화 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../염동력/facts.html">염동력</a>, <a href="../능력/facts.html">능력</a>, <a href="../마법/facts.html">마법</a>, <a href="../성법/facts.html">성법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../무공/facts.html">무공</a>, <a href="../출력/facts.html">출력</a>, <a href="../범용성/facts.html">범용성</a>, <a href="../유틸/facts.html">유틸</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../안정성/facts.html">안정성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725540155" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725540155</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 염동력이 페널티까지 져야할 강력한 능력이었다니
+
+출력은 오러에게
+범용성은 마법에게
+유틸은 성법에게
+멀티태스킹은 정령술에게
+안정성은 무공에게 밀리는 범-부 가 아니었단말인가???</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 염동력 되게 강한 능력이라고?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 염동력의 능력치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../그림자 분신술/facts.html">그림자 분신술</a>, <a href="../제2인격/facts.html">제2인격</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../분신/facts.html">분신</a>, <a href="../인격/facts.html">인격</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744664501" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744664501</a></div>
+      <div class="meta-line">날짜: 2025년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.그림자 분신술이 분신을 여러 개 돌릴 때 부담이 큰 이유가 본체가 일일히 멀티태스킹하며 분신들을 직접 조종해야 하기 때문인가요 ? 맞다면 나만 보이는 친구나 상상 속의 수호천사의 인격, 제2인격이 대신 조종해서 부담을 없앨 수 있을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 맞습니다. 제 2인격은 올바른 접근입니다만, 나만 보이는 친구나 상상 속의 수호천사는 이중인격처럼 빈 자아 서버로 쓸만한 게 아닙니다. 머리 속에 말 걸어주는 친구라 보는 게 맞다구.....특별한 수단이 없으면 딱 거기까지죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 분신술의 부담과 제2인격의 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../정신/facts.html">정신</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a>, <a href="../마법사용능력/facts.html">마법사용능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557500310" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557500310</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>정신적 장점인 멀티태스킹에 &#x27;몇가지 마법을 동시 시전하거나&#x27; 하는 대목이 있는데 마법사용능력에 다중 캐스팅이 더 비싼 가격으로 따로 있더라고요
+이 두개 다 있어야 다중 캐스팅이 가능한 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>멀티태스킹만 있다고 되는 게 아닙니다. 멀티 태스킹은 여러 행동을 동시에 하는 것에 &#x27;도움&#x27;을 주고,
+다중 캐스팅은 여러 마법을 동시에 사용하게 해주죠.
+
+멀티 태스킹이 있다면 다중 캐스팅을 더 잘 할 수는 있겠지만, 다중 캐스팅이 없다면 멀티 태스킹만으로는 여러 마법 동시 사용이 힘들 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 사용 능력과 멀티태스킹의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../이능의 마법/facts.html">이능의 마법</a>, <a href="../마법 사용 능력/facts.html">마법 사용 능력</a>, <a href="../재능/facts.html">재능</a>, <a href="../단련/facts.html">단련</a>, <a href="../노력/facts.html">노력</a>, <a href="../타고나는 것/facts.html">타고나는 것</a>, <a href="../멀티태스킹/facts.html">멀티태스킹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_558933938" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_558933938</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.이능의 마법 파트의 &#x27;마법 사용 능력&#x27; 중에 재능이 부족해도 단련할 수 있는 것들이 있나요, 아니면 싹 다 멀티태스킹처럼 타고나는 재능인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 반반이라고 할 수 있겠습니다. 천재 얘기가 나오는 건 타고나는 것, 아닌 것은 대부분 노력으로 향상이 가능한 것들이에요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 마법 파트의 &#x27;마법 사용 능력&#x27;에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

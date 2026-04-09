@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">게임  ·  게임 플레이</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../미소녀/facts.html">미소녀</a>, <a href="../씹덕/facts.html">씹덕</a>, <a href="../게임/facts.html">게임</a>, <a href="../인기/facts.html">인기</a>, <a href="../소녀전선/facts.html">소녀전선</a>, <a href="../장르/facts.html">장르</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573275739" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573275739</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 미소녀씹덕겜도 있다면 그게 유명한가요? 아니면 그냥 소녀전선 이전의 개씹하꼬 그먼씹 장르마냥 인기가 거의 없다시피 한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 다 있다는 말은 각 분야마다 유명하고 메이저한 게임이 하나씩 있다는 뜻입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아의 미소녀 씹덕 게임 인지도, 엔터테인먼트 성별 치중, 대륙별 차이, 초월자 관련 검열에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../게임/facts.html">게임</a>, <a href="../오류/facts.html">오류</a>, <a href="../로딩/facts.html">로딩</a>, <a href="../기술 문제/facts.html">기술 문제</a>, <a href="../버그/facts.html">버그</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585476191" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585476191</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하얀 화면에 검은 글씨로 로딩 텍스트 뜨는 채로 계속 안열림</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흐음................캐시 삭제까지 했는데 그런다고요? 어라 그럴 리가 없는데............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>*censoredUsername*가 캐시 삭제 후에도 링크가 열리지 않는다고 말했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../유튜브/facts.html">유튜브</a>, <a href="../SNS/facts.html">SNS</a>, <a href="../컨셉/facts.html">컨셉</a>, <a href="../중2병/facts.html">중2병</a>, <a href="../어그로/facts.html">어그로</a>, <a href="../코스프레/facts.html">코스프레</a>, <a href="../닉네임/facts.html">닉네임</a>, <a href="../게임/facts.html">게임</a>, <a href="../구독자/facts.html">구독자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608653866" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608653866</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력 EX인 초월자가 자뻑이나 컨셉, 중2병 같은 컨텐츠 올리는 유튜브나 SNS 하면 어그로는 잘 끌릴까요? 멋있긴 한데 실용성은 없어보이는 옷 입고 폼 잡는 코스프레 사진이나 허세 가득한 닉네임으로 게임하다 안되면 짜증내는 영상이라던가 그런것만 올려도 구독자 백만은 찍을까요, 아님 저 얼굴 가지고도 좀 깬다..라는 반응도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자가 앉아서 햄버거 먹는 영상만 올려도 구독자 100만은 EASY CUT일 것.......
+매력이 EX다? 소통을 평타 수준으로만 한다? 컨셉이 있다? 게임을 한다? 와 이건 20억 유튜버다</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../역사/facts.html">역사</a>, <a href="../게임/facts.html">게임</a>, <a href="../소설/facts.html">소설</a>, <a href="../패러디/facts.html">패러디</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633381504" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633381504</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 역사를 다루는 작품 중에 아일란이 주인공인 게임이나 소설 같은게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 충분히 있을 수 있는데, 우회적으로 등장하는 식일 겁니다.
+진짜 본명이나 본모습이 안 나오는 패러디 느낌.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란이 주인공인 작품의 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../환상마법/facts.html">환상마법</a>, <a href="../가상현실/facts.html">가상현실</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633382964" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633382964</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 이데아에는 환상마법을 이용한 가상현실 게임 같은 것도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그 정도의 환각은 흔치 않으니......일단 없다고 보셔도 됩니다.
+하지만 응용 정도야 흔히 되고 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 기술 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../김까를/facts.html">김까를</a>, <a href="../게임/facts.html">게임</a>, <a href="../장르/facts.html">장르</a>, <a href="../마크/facts.html">마크</a>, <a href="../배드워즈/facts.html">배드워즈</a>, <a href="../미연시/facts.html">미연시</a>, <a href="../추리 게임/facts.html">추리 게임</a>, <a href="../공포 게임/facts.html">공포 게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_784951183" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_784951183</a></div>
+      <div class="meta-line">날짜: 2025년 10월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 김까를은 게임 좋아하는 것 같은데 가장 좋아하는 장르의 게임은 머읊... 그리고 가장 잘하는/허접인 장르는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제일 잘하는 건 마크입니다. 마크를 진짜 개잘할 겁니다. 배드워즈 깡패일 것......제일 허접인 장르는 미연시라든지, 추리 게임 같은 심리적인 부분이겠네요. 좋아하는 건 다 좋아하고, 기분따라 지 하고 싶은 걸 합니다. 공포 게임은 좀 꺼릴 수 있슴.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 김까를의 게임 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../능이버섯 달팽이/facts.html">능이버섯 달팽이</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../TRPG/facts.html">TRPG</a>, <a href="../게임/facts.html">게임</a>, <a href="../관계/facts.html">관계</a>, <a href="../친밀도/facts.html">친밀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713916015" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713916015</a></div>
+      <div class="meta-line">날짜: 2025년 06월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 능이버섯 달팽이는 쵸아만 받나요? 소설이나 만화나 영화 같은 다른 컨텐츠들은 안받나요? 얘한테 같이 trpg나 게임 같은거 하자고 하면 어떻게 반응하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쵸아만 받아요. 그게 쵸아니깐.............친해지면 TRPG 정도는 해줄지도.........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 능이버섯 달팽이가 받아들이는 콘텐츠에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../힘/facts.html">힘</a>, <a href="../대결/facts.html">대결</a>, <a href="../게임신재/facts.html">게임신재</a>, <a href="../비초월 게이머/facts.html">비초월 게이머</a>, <a href="../Ex 게이머/facts.html">Ex 게이머</a>, <a href="../능력/facts.html">능력</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744116971" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744116971</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>게임신재 비초월 게이머 vs 그냥 민첩 Ex 게이머
+
+어느쪽이 우세함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>몰루일 정도로 뭐가 이겨도 이상하지 않을 듯.......게임도 장르가 다양하니까 반응 속도 필요 없는 게임 많고........하지만 뭐가 되었는 대상혁이 이길 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 특정 게이머와 민첩 Ex 능력자의 격투 게임 대결에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../게임/facts.html">게임</a>, <a href="../마음/facts.html">마음</a>, <a href="../호불호/facts.html">호불호</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_754987726" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_754987726</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>추천 안하는 이유를 알 수 있을지?
+
+너무 번거롭나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그냥 게임 같아서 영 마음에 와닿지 않는구나......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리를 이용한 아이템 획득 방법에 대한 이전 대화에서, *censoredUsername*이 추천하지 않는 이유를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../장르/facts.html">장르</a>, <a href="../음악/facts.html">음악</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285620</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 장르 지정으로 음악이나 게임의 장르도 지정할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어떤 장르인 거실까 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장르 지정 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../장르/facts.html">장르</a>, <a href="../음악/facts.html">음악</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414866" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414866</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q. 장르 지정으로 음악이나 게임의 장르도 지정할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>A. 어떤 장르인 거실까 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장르 지정 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../불사대마왕/facts.html">불사대마왕</a>, <a href="../체스/facts.html">체스</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_564051835" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_564051835</a></div>
+      <div class="meta-line">날짜: 2024년 08월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>불사대마왕 미션에서 온라인 체스도 게임으로 쳐주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 체스 자체를 게임으로 쳐줄 수 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불사대마왕 미션의 게임 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../arca/facts.html">arca</a>, <a href="../CYOA/facts.html">CYOA</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566126519" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566126519</a></div>
+      <div class="meta-line">날짜: 2024년 08월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>https://arca.live/b/cyoa/113346289 요런거 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>https://arca.live/b/cyoa/113346289/566136287#c_566136287</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername* 사용자가 특정 링크의 CYOA 게시물에 대한 질문을 하고, *censoredUsername* 사용자가 해당 링크를 다시 제시하며 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../쵸아/facts.html">쵸아</a>, <a href="../게임 플레이/facts.html">게임 플레이</a>, <a href="../어려움/facts.html">어려움</a>, <a href="../제작자/facts.html">제작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558485453" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558485453</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그래도 안되네요... 전 이 쵸아를 못하는 운명인가봐요. 그래도 만드시느라 수고하셨습니당</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>걱정 마십시오. 최후의 수단이 있답니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐시 새로 고침으로도 문제가 해결되지 않아, 다른 해결책을 기대하는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../숨겨진 개연성/facts.html">숨겨진 개연성</a>, <a href="../히든 요소/facts.html">히든 요소</a>, <a href="../뉴비/facts.html">뉴비</a>, <a href="../검색/facts.html">검색</a>, <a href="../재미/facts.html">재미</a>, <a href="../게임 플레이/facts.html">게임 플레이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570282904" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570282904</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>근데 본편에 있던 숨겨진 개연성 링크가 안보이는데
+삭제된 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>삭제는 아니고, 뺐습니다. 따로 검색으로 찾으시면 그대로 있어요!
+있으면 누르게 되서, 히든의 재미가 사라지더라구요. 필요 없는 분은 그냥 하고, 아닌 분들은 알아서 찾으시라고 그냥 뺐죠! 너무 알고 하면 재미없어서.....특히 뉴비들은 더더욱요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 숨겨진 개연성 링크의 삭제 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

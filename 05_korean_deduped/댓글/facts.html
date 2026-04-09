@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>댓글</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>댓글</h1>
+
+<div class="total">총 QnA 수: 11</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../피드백/facts.html">피드백</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../수면/facts.html">수면</a>, <a href="../시간/facts.html">시간</a>, <a href="../댓글/facts.html">댓글</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573273558" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573273558</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아냐에게 나 아공갼에서 100년만 자고 올테니 지나면 깨워달라고하면 해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 피드백이나 댓글 정도가 있다면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아공갼에서 100년 잠자는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../콘텐츠/facts.html">콘텐츠</a>, <a href="../재미/facts.html">재미</a>, <a href="../초보/facts.html">초보</a>, <a href="../자격/facts.html">자격</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../찍힘/facts.html">찍힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589583387" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589583387</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 증오 집에 불지르기 같은 콘텐츠 하면 재밌게 보나요? 아님 초워자격이 있어서 증오 무서워...여기 댓글 달다 증오한테 찍히는거 아냐? 히익!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 그건 댓글이 좀 극단적으로 줄 겁니다. 상대가 상대인지라.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 집에 불을 지르는 콘텐츠에 대한 반응 예측 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../메타/facts.html">메타</a>, <a href="../연재/facts.html">연재</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557340582" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557340582</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>벌써 댓글 600개 ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221026sac2/903a775397f2c28fd2be9291785f94cdf214c3cbe81138b1c07a7d5c2cbcd1d7.jpg?expires=1777597200&amp;key=0lsj_fFBnHhpj4Yq8dxfbQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에메넬 님이 댓글 수가 600개라는 것을 언급했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../슬라이딩112/facts.html">슬라이딩112</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610492755" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610492755</a></div>
+      <div class="meta-line">날짜: 2024년 11월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>슬라이딩112의 댓글에 대한 응답</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241028sac/82e6b7f4c1ee1364305e84a78e2dd4b72f40859c8836486d730a033ec55252f4.png?expires=1777597200&amp;key=yUJppFJutd8817zg8VgSLQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*의 댓글에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../홍진호/facts.html">홍진호</a>, <a href="../세르게이/facts.html">세르게이</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../Q&amp;A/facts.html">Q&amp;A</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625979532" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625979532</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 댓글이 2천개를 넘었으니 22번째 qna가 필요하다고 생각해요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 야 세르게이! 작은 고추의 매운맛을 보여주마! 폭풍저그, 홍진호가 간다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: QnA 게시판 운영에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../별점/facts.html">별점</a>, <a href="../온당한 결말을 향하여/facts.html">온당한 결말을 향하여</a>, <a href="../사건/facts.html">사건</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../사건 에피소드/facts.html">사건 에피소드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630325057" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630325057</a></div>
+      <div class="meta-line">날짜: 2024년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 온당한 결말을 향하여 미션도 사건의 하나로 포함인가요? 별점이나 댓글이 작은 사건 하나가 끝날 때마다 아냐가 그 이야기에 대해 평점과 코멘트를 남기는건데, 이 작은 사건의 기준이 뭔가요? 사건 에피소드 탭만이라면 그 횟수가 너무 적은데
+
+온당한 결말을 향하여로 구해줄 사람을 찾아가고, 돕고, 구원해줘서, 도와주는 과정 자체를 사건 하나로 쳐서 이 과정의 이야기에도 댓글과 별점을 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그게 웬만큼 큰 일이 아니면 힘들 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;온당한 결말을 향하여&#x27; 미션의 사건 분류 기준에 대한 질문입니다. 아냐의 평가 시스템과 관련된 질문을 포함합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../댓글/facts.html">댓글</a>, <a href="../글자수/facts.html">글자수</a>, <a href="../본편/facts.html">본편</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638986682" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638986682</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11.  심심해서 세어본 결과
+
+여기까지 qna 총 댓글수 34341개
+
+
+댓글당 수십-수백까지 왔다갔다하는 분량을 감안하면
+
+글자수가 본편을 넘어선거같음
+
+ㅊㅊ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 사실 저번에 한 번 계산했는데, 그때는 댓글이 24000개였고, 대략 댓글 글자수가 300만자였기에 이미 한참 넘었다......좋았쓰? 좋았쓰!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: CYOA 게임 내 초월자, 아냐, 에이도스, 네버랜드, 페리, 아일란, 흑도 등 다양한 캐릭터와 시스템에 대한 질문-답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../피드백/facts.html">피드백</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../구애/facts.html">구애</a>, <a href="../애정 표현/facts.html">애정 표현</a>, <a href="../반응 없음/facts.html">반응 없음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774652444" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774652444</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사랑한다고!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 널 만나기 위해 일생보단 길고 10억년보단 짧을 시간을 투자해주마!!!!!! 물론 댓글창, 별점, 피드백으로 꾸준히 구애할거야!!!! 그걸 위해서 부탁파기금도 받지 않았으니까!!!!!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 그냥 대답 안 한 건데,,,</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스를 키우는 방법과 아냐에게 고백하는 방법에 대한 *censoredUsername*의 계획에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../알람/facts.html">알람</a>, <a href="../아카/facts.html">아카</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../쵸작가/facts.html">쵸작가</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../뉴비/facts.html">뉴비</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723129354" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723129354</a></div>
+      <div class="meta-line">날짜: 2025년 06월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그치만 3천개의 질문들을 직접 넘겨가면서 내 질문을 찾기란 요원한 일인걸... 방법이 있는데 나만 모르고 있었다면 미안하지만은...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 아카 뉴비구나?
+
+일단 쵸붕이가 쓴 댓글은 그냥 바로 여기 위에 있고.....일단 댓글 시간순으로 써지는 것이라........
+
+그리고 쵸붕이가 쓴 댓에 쵸작자가 대댓글을 달면 뜨는 알람을 누르면 애초에 쵸붕이가 쓴 댓글로 바로 올 수 있는 걸? 본인 댓글에 있는 답글 버튼 누르면 답글 쓸 수 있다는 거시야</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카라이브 사이트 사용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../흑마법사/facts.html">흑마법사</a>, <a href="../능력/facts.html">능력</a>, <a href="../효과/facts.html">효과</a>, <a href="../싸이코/facts.html">싸이코</a>, <a href="../인생 신념/facts.html">인생 신념</a>, <a href="../댓글/facts.html">댓글</a>, <a href="../해탈/facts.html">해탈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743614916" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743614916</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>킹능성있슴? 없을 것 같기도 한데 앎튼... 앎튼 몬가 떠올라서 궁금해진거시야
+그거랑 별개로 댓글 수 왤케 마늠
+수고한다는거시에오</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>킹능성 있습니다. 왜냐면 그곳에서 태어났기 때문에 일단 흑마법사가 된 사람도 있고, 그 정도 능력이라면 웬만한 사람의 인생 신념을 바꿀 수도 있는 거라.........다만 당연히 보통 환경에서 쓰는 것보단 효과가 떨어지겠네요. 순수 싸이코 무친놈들도 많을 테니 이런 애들한텐 안 먹힐 테고.......비교적 효과는 떨어지나, 킹능성은 있다 정도랄까......
+
+그리고 댓글수에 관한 건 해탈했다....!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 상담소통유머신재와 관련 정신적 장점을 이용해 흑마탑의 흑마법사들을 전향시킬 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../소통/facts.html">소통</a>, <a href="../댓글/facts.html">댓글</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=1#c_567581588" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=1#c_567581588</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니 7 쓴지 얼마 안 됐던 거 같은데ㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>댓글이.........많아!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 게시물에 대한 *censoredUsername*의 댓글에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

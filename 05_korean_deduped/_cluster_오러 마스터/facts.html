@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">오러 마스터  ·  오러마스터  ·  원거리 오러  ·  오러 그랜드 마스터</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../경지/facts.html">경지</a>, <a href="../포인트를 소모하는/facts.html">포인트를 소모하는</a>, <a href="../서클/facts.html">서클</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../현경/facts.html">현경</a>, <a href="../잠재력 포인트/facts.html">잠재력 포인트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583265580" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583265580</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서클이나 오러 마스터, 현경 등의 포인트를 소모하는 경지들은 잠재력 포인트에 포함이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>포함됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 포인트 계산에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585297091" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585297091</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 오러 어빌리티는 오러 마스터가 되면 자신에게 최적인 어빌리티가 자동적으로 생기는 방식인가요? 아니면 자신이 원하는 효과를 지정하면 생기는 방식인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일반적으로 전자입니다! 걸어왔던 길에 걸맞은 능력이 생기죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 어빌리티 획득 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../오러 소드/facts.html">오러 소드</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 능력자/facts.html">오러 능력자</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../오러 익스퍼트/facts.html">오러 익스퍼트</a>, <a href="../능력 레벨/facts.html">능력 레벨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586353426" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586353426</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러 소드를 익힌 시점에서 제대로 된 오러 능력자 취급을 받는다고 하는데, 이건 오러 익스퍼트 수준인가요, 오러 마스터 수준인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 마스터 이하죠! 마스터부터는 이견의 여지 없는 초강자입니다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../초월 다운로딩/facts.html">초월 다운로딩</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../오러 초월자/facts.html">오러 초월자</a>, <a href="../어빌리티/facts.html">어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610120579" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610120579</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 사용자가 오러 마스터일때 초월 다운로딩으로 오러 초월자를 불러오면 어빌리티도 다운로딩되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.........그럴 수도 있습니다. 다만 격에 준하는 오러 능력이 이미 몸에 갖춰져 있어야 함.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 마스터가 초월 다운로딩으로 오러 초월자를 불러올 때 어빌리티 다운로드 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../재앙/facts.html">재앙</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../무투/facts.html">무투</a>, <a href="../페름/facts.html">페름</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_663134508" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_663134508</a></div>
+      <div class="meta-line">날짜: 2025년 03월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러 마스터급 무투실력을 가진 페름이면 얼마나 대재앙인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음........해당 에피소드의 창조력이 2였을 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 마스터급 무투실력을 가진 페름의 위협 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../그랜드/facts.html">그랜드</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669018157" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669018157</a></div>
+      <div class="meta-line">날짜: 2025년 03월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러 마스터가 쓰는 신력 극대화와, 그랜드가 쓰는 신력 극대화는 어떤 차이가 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건.......당연히 능력 차이가 있는 것이다?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 마스터와 그랜드의 신력 극대화 방식의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../수련법/facts.html">수련법</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../성기사/facts.html">성기사</a>, <a href="../무공/facts.html">무공</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_679208173" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_679208173</a></div>
+      <div class="meta-line">날짜: 2025년 04월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 마력도 쓰다보면 증가함? 마법은 서클을 갈고닦아 마력을 올리고, 무공은 운기조식하면서 마력을 늘린다 쳐도, 오러 마스터나 성기사는 특별한 수련법이 상상이 안가는데
+
+마력은 특별한 수련법 외에도 계속 쓰다보면 스탯이 오름?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오른다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../마법 실력/facts.html">마법 실력</a>, <a href="../체급/facts.html">체급</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전공 분야/facts.html">전공 분야</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686937253" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686937253</a></div>
+      <div class="meta-line">날짜: 2025년 04월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>ㅇㅎ 전에 오러 마스터 안 고르면 그만큼의 역량을 못 얻는다고 했던 것 같은데 내가 아마 오러 경지랑 헷갈렸던 듯 감사함!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 체급이랑 마법 실력 때문이긴 합니다. 그냥 본판이 초월자니까 전공 분야 아니라도 다 패고다니는 느낌</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 경지에 대한 이해를 명확히 하기 위한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../아치 메이지/facts.html">아치 메이지</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../미호크/facts.html">미호크</a>, <a href="../조로/facts.html">조로</a>, <a href="../능력 비교/facts.html">능력 비교</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563842921" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563842921</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아치 메이지 바로 밑이나 오러 마스터 급?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>조로를 보는 미호크의 기분이 아닐까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 2페이즈, 최종 페이즈, 완전 각성, 폭주까지 찍은 상태로 생사결에 가까운 비무를 중상위권 초월자들과 하게 될 시 반응에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../해결사 등급/facts.html">해결사 등급</a>, <a href="../괴이 등급/facts.html">괴이 등급</a>, <a href="../초월자(0급)/facts.html">초월자(0급)</a>, <a href="../오러 마스터/facts.html">오러 마스터</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제자/facts.html">제자</a>, <a href="../잔혹동화급/facts.html">잔혹동화급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564472648" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564472648</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흑.. 괴이 등급 오피셜로 나올 때까지 그냥 해결사 등급으로 비교해야 겠다… 그럼 잔혹동화급은 초월자(0급) 만 잡을 수 있나요? 오러 마스터 정도면 1~2등급 해결사가 될까요? 아일란은 따로 거둔 제자가 있을까요? 없다면 제자 받는 기준은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그 이하는 격이 달라서 아주 아주 힘들죠.
+
+2. 네!
+
+3. 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 괴이 등급에 대한 질문에 대한 답변으로, 잔혹동화급 괴이와 초월자, 오러 마스터의 해결사 등급, 아일란의 제자 유무 및 기준에 대한 질문을 포함합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../마력/facts.html">마력</a>, <a href="../상어수인/facts.html">상어수인</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../8서클 물마법사/facts.html">8서클 물마법사</a>, <a href="../바다/facts.html">바다</a>, <a href="../능력 비교/facts.html">능력 비교</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615184980" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615184980</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 상어수인+오러마스터랑 인간+8서클 물마법사 둘중에 바다에서 더 강한건 어느쪽일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 오러의 마스터 계급은 실력에 따라 7서클~8서클 사이이기 때문에..........
+비교군이 애매해서 답변하기가 어려운 것이다! 실력 싸움이 되는 게 아닐까...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 캐릭터의 바다에서의 전투력 비교 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../물리마법/facts.html">물리마법</a>, <a href="../부여마법/facts.html">부여마법</a>, <a href="../공간절단/facts.html">공간절단</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../오러블레이드/facts.html">오러블레이드</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../실력/facts.html">실력</a>, <a href="../장단점/facts.html">장단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649742025" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649742025</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 물리마법으로 공간절단하거나 부여마법으로 공간절단을 부여한
+검하고 오러마스터의 오러블레이드가 서로 붙으면 누가이길까요?
+마법사랑 전사의 실력은 비등하다는 전제하에 말이지요
+오러 안쓰고 물리마법으로 싸우는 마검사 생각하고 있어서
+장단점이 뭔지 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 음.........단순히 그렇게만 붙으면 보통 공간 절단의 출력이 더 강할 수밖에 없죠. 다만 이건 일반적인 관점이라 아닌 경우도 많을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 물리마법 공간절단과 오러블레이드의 대결에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../8서클/facts.html">8서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838733335" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838733335</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 8서클 ㅈㅅ마렵지 않아? 어떻게 오러마스터따위로 강하다고 생각하고 살아가는거지? 정령술2위계면 ㅂㅅ이잖아?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 무친놈,,,</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 8서클의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../그랜드/facts.html">그랜드</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../성기사/facts.html">성기사</a>, <a href="../무의 극의/facts.html">무의 극의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670214142" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670214142</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 오러마스터나 성기사여도 무기술 실력만큼은 그랜드와 비슷하거나 더 뛰어날 수도 있음? 아니면 그랜드의 무기술은 넘사벽?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 비비죠. 이것도 무의 극의인데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술의 경지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../극점/facts.html">극점</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../초월능력/facts.html">초월능력</a>, <a href="../증강 어빌리티/facts.html">증강 어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=4#c_560777635" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=4#c_560777635</a></div>
+      <div class="meta-line">날짜: 2024년 07월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러마스터 초월능력중에 극점 있잖아요 이거 있는거랑 없는거랑 얼마나 차이 나나요? 간단하게 증강 어빌리티로 가정했을때 효과가 몇배차이 나는지 궁금해요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>극점은 효과 차이라기 보다는 뭔가 능력 하나를 더 달거나 있는 걸 확장시켜주는 느낌입니다.
+
+증강이라면 타인에게도 적용시킬 수 있다든지, 이런 식이 되겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러마스터 초월능력 &#x27;극점&#x27;의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../육체개조/facts.html">육체개조</a>, <a href="../손가락총/facts.html">손가락총</a>, <a href="../초월강화/facts.html">초월강화</a>, <a href="../보구/facts.html">보구</a>, <a href="../총/facts.html">총</a>, <a href="../원거리 오러/facts.html">원거리 오러</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600222723" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600222723</a></div>
+      <div class="meta-line">날짜: 2024년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 육체개조의 손가락총을 초월강화 하면
+보구급 총이 나올까요? 이거랑 원거리 오러를
+결합하면 시너지가 좋을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능성을 열어두지! 그치만 애초에 사격술에는 총이 필요하니, 시너지 문제가 아니라 없으면 안 되는 것이다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 육체개조 손가락총의 초월강화 가능성과 원거리 오러와의 시너지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../초월강화/facts.html">초월강화</a>, <a href="../손가락총/facts.html">손가락총</a>, <a href="../레일건/facts.html">레일건</a>, <a href="../고정포대/facts.html">고정포대</a>, <a href="../원거리 오러/facts.html">원거리 오러</a>, <a href="../그랜드 마스터/facts.html">그랜드 마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600222723" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600222723</a></div>
+      <div class="meta-line">날짜: 2024년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 거기에 초월강화 까지하면 어떤 결과가
+나올까용? 
+대략 손가락총(초월강화)+전용무기 레일건+고정포대(초월강화)+원거리 오러 그랜드 마스터</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것은 상상에 맡기도록 하지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 손가락총, 레일건, 고정포대, 원거리 오러를 모두 초월강화했을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../작별할 시간/facts.html">작별할 시간</a>, <a href="../휴거/facts.html">휴거</a>, <a href="../원거리 오러/facts.html">원거리 오러</a>, <a href="../오러침식/facts.html">오러침식</a>, <a href="../둔기술/facts.html">둔기술</a>, <a href="../오러 기술/facts.html">오러 기술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779837864" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779837864</a></div>
+      <div class="meta-line">날짜: 2025년 10월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 원거리 오러의 오러침식이 없다면 둔기술의 작별할 시간의 휴거 &lt;&lt; 사용 가능한가용?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 원거리 오러 기술로 쓸 수 있냐는 것이면 불가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원거리 오러 기술 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../페름/facts.html">페름</a>, <a href="../오러 그랜드 마스터/facts.html">오러 그랜드 마스터</a>, <a href="../재생/facts.html">재생</a>, <a href="../능력/facts.html">능력</a>, <a href="../강함/facts.html">강함</a>, <a href="../몰루/facts.html">몰루</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578899125" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578899125</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.페름 VS 페름의 신체능력(재생 제외), 오러 그랜드 마스터 (당연히 지성 있음) 둘 중에 누가 더 강할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 몰루! vs 질문은 아주 까다롭죠........그러나 페름을 이길 수 있다는 건, 승화 아일란보다 약간 약하거나 동급이여야 하는 건데, 그게 된다면야......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름과 오러 그랜드 마스터의 전투력 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../진천명/facts.html">진천명</a>, <a href="../무초식인 혼원일기공/facts.html">무초식인 혼원일기공</a>, <a href="../흑룡멸천신공/facts.html">흑룡멸천신공</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../오러 그랜드 마스터/facts.html">오러 그랜드 마스터</a>, <a href="../무인/facts.html">무인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772755657" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772755657</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. (현버전 기준)무초식인 혼원일기공과 직선적인 흑룡멸천신공을 주로쓰는 진천명의 순수 무기술 실력은 어느정도인가요?
+한 마스터 턱걸이? 아니면 진천명은 심득에 집중해서 무기술쪽은  뒤떨어지는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 무인이긴 하니 대충 잡아도 웬만한 숙련자 수준은 되겠죠. 하지만 동급의 진짜 오러 그랜드 마스터들이 보기엔 아무 기술도 없는 잔재주 수준이라 별 의미는 없습니다. 이능의 분야란 그런 것이지....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진천명의 무기술 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

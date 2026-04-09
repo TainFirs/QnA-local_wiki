@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">숨기기  ·  숨김  ·  숨기  ·  감추기  ·  감추다  ·  숨겨주기  ·  숨겨짐  ·  은닉</div>
+<div class="total">총 QnA 수: 34</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../나니아/facts.html">나니아</a>, <a href="../가리기/facts.html">가리기</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575583558" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575583558</a></div>
+      <div class="meta-line">날짜: 2024년 08월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저번 답변을 참고하면 빛 마법을 이용해 가리는게 가능하다고 합니다, 당장 나니아부터가 그런 방식으로 숨기고 있다네요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저번 답변을 참고하면 빛 마법을 이용해 가리는게 가능하다고 합니다, 당장 나니아부터가 그런 방식으로 숨기고 있다네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천사 종족의 헤일로 숨기기 방법에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../감지/facts.html">감지</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../이능/facts.html">이능</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583522744" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583522744</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 정령술 사용하면 그 이능 사용에 특유의 기운? 같은게 있어 감지하기 쉽나요? 혹시 정령술 사용을 숨길라면 어떻게 해야 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 현재로써 딱히 그런 방법은 없는 것 같네요........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 사용 시 발생하는 기운의 감지 여부와 은폐 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../사악의 체취/facts.html">사악의 체취</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../힘/facts.html">힘</a>, <a href="../기척/facts.html">기척</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../장점/facts.html">장점</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557080998" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557080998</a></div>
+      <div class="meta-line">날짜: 2024년 07월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사악의 체취는 장점이나 아이템 등으로 숨기는건 가능하나요? 힘을 숨긴 미션을 위해 이중신분 등을 해서 다른 신분에서만 나오게 한다던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......일단 숨기는 방법을 고려하지는 않았지만, 기척이랑 비슷한 개념이라
+기척을 완벽히 숨길 수 있다면 감추는 게 가능할 겁니다. 아이템이나 장점도 되구요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사악의 체취를 숨기는 방법에 대한 질문입니다. 이중 신분 설정을 통한 활용 가능성도 문의했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../잠재력 변환/facts.html">잠재력 변환</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../입학/facts.html">입학</a>, <a href="../학과/facts.html">학과</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=11#c_615820907" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=11#c_615820907</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 만약 A ~ EX급을 스탯들을 모조리 잠재력 변환을 한다면, 가지고 있는 이능은 괴물인거에 비해 하드웨어는 형편없는 상태로 전이될텐데, 이때 사람들은 이 사람을 강하다고 판단할까요 약하다고 판단할까요? 이 상태로 아카데미아에 입학한다면 &quot; 얘는 현경이 왜 여기에 있어? &quot; 이런식으로 눈치를 챌까요?, 본인의 이능과는 다른 학과로 입학한다면 어느정도 숨기는게 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 아주 직관적이고 당연한 결의 질문이죠! 가진 이능의 힘을 숨기는 데에 성공하면 약하다고 볼 테고,
+숨기지 않거나 드러낸다면 강하다고 판단하는 것입니다!
+다만 초월자가 작정하고 힘을 숨긴다면 같은 초월자가 아니면 눈치채지 못 할 가능성이 아주 높습니다!
+마법사가 아니라면 마력까지 갈무리하기는 무리겠지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능의 잠재력 변환 후 강함에 대한 판단과 아카데미아 입학 시 눈치채는 정도, 학과 선택에 따른 숨김 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../고양이/facts.html">고양이</a>, <a href="../특이한 종족/facts.html">특이한 종족</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_616002667" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_616002667</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. ㅈ냥이 같은 단점이 무엇인가.............?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 그게 없어도 하도 특이하고 수가 적은 종족이라, 숨기는 게 그다지 어렵지 않을 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 고양이 수인 설정과 관련된 질문입니다. &#x27;성격: 고양이같음&#x27; 설정 시 단점 선택에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../인간형/facts.html">인간형</a>, <a href="../비늘색/facts.html">비늘색</a>, <a href="../로드/facts.html">로드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616525983" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616525983</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.드래곤들은 서로 알아볼수 있다고 하셨는데 숨기는것도 가능한가요
+2.세라프나 드래곤인걸 숨기지는 못해도 인간형으로만 다니거나 모종의 방법으로 비늘색을 일시적으로 바꾼다는 식으로 정확하게 무슨종인지 까지는 모르게 할수있나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 숨기는 건 오히려 더더욱 어려울 겁니다!
+
+2. 흠......가능은 한데, 솔직히 이것도 드래곤인 것처럼 티가 많이 납니다. 드래곤인 걸 숨기는 것보단 쉽지만요.
+
++) 위의 두 가지는 절대적이지 않습니다. 그냥 상당히 어렵다는 뜻이지 하기에 따라 가능하다! 그러니 오해하지 마라 쵸붕!
+다만 상대가 로드라면 그건 못 숨김......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤과 세라프의 정체를 숨기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../사회/facts.html">사회</a>, <a href="../소문/facts.html">소문</a>, <a href="../교장/facts.html">교장</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617212961" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617212961</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아카데미에서 초월자인걸 숨기기 힘들까요? 만약 숨기지 않는다면 사회에 소문이 얼마나 퍼질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>작정하고 숨기려면 할 수는 있을 수 있습니다. 사실 평범한? 초인들은 오히려 속이기 쉬워요.
+위험한 건 동급의 초월자들이죠. 특히 교장 센세.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자로서의 정체 숨김에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../숨기기/facts.html">숨기기</a>, <a href="../소지/facts.html">소지</a>, <a href="../의도/facts.html">의도</a>, <a href="../고의성/facts.html">고의성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634892800" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634892800</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그냥 본인이 가지고 다니는건데 따지고보면 숨긴건 아니지 않나
+
++) https://arca.live/b/cyoa/117707576/592377679?#c_592377679 얘에 의하면 훨씬 의도적, 고의적으로 확실히 숨겨야 되는데 그냥 가지고 다니는건 해당한다고 보기 힘들듯</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 그냥 본인이 가지고 다니는건데 따지고보면 숨긴건 아니지 않나
+
++) https://arca.live/b/cyoa/117707576/592377679?#c_592377679 얘에 의하면 훨씬 의도적, 고의적으로 확실히 숨겨야 되는데 그냥 가지고 다니는건 해당한다고 보기 힘들듯</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 일기장이 숨겨진 것인지에 대한 *censoredUsername*의 의견.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../행운/facts.html">행운</a>, <a href="../불운/facts.html">불운</a>, <a href="../악연/facts.html">악연</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../개연성/facts.html">개연성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_660530249" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_660530249</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>다른 떡밥인데, 증오랑 악연 찍어도 장점 이중신분에 개연성 공기+킹반인 찍고 지능 S 스탯 가질 경우, (행운도 불운도 없다는 가정 하에) 증오가 찾기 어렵겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도로 철저히 숨긴다면야........확실히 어렵죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오와 악연을 숨기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../밤하늘의 끝자락/facts.html">밤하늘의 끝자락</a>, <a href="../마력/facts.html">마력</a>, <a href="../히치하이커 가이드/facts.html">히치하이커 가이드</a>, <a href="../히든 피스/facts.html">히든 피스</a>, <a href="../검은 상아 레플리카/facts.html">검은 상아 레플리카</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_832877422" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_832877422</a></div>
+      <div class="meta-line">날짜: 2026년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 히치하이커 뭐시기인가 하는 그 관광서?에 적힌 히든 피스? 중에 검은 상아 레플리카의 정체를 증오에게 들키지 않도록 해줄 만한 물건도 있을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제가 그냥 하나의 답을 드리자면, 밤하늘의 끝자락을 운용하는 걸로 숨길 수 있답니다. 물론 다른 강력한 수단들도 가능은 합니다. 히든 피스야 열린 부분이니, 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히치하이커 관광서에 적힌 히든 피스 중 검은 상아 레플리카의 정체를 숨길 수 있는 물건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../스캔마법/facts.html">스캔마법</a>, <a href="../설정 변경/facts.html">설정 변경</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../타겟팅/facts.html">타겟팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696673466" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696673466</a></div>
+      <div class="meta-line">날짜: 2025년 05월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>예전에 증오가 빛마법 상대하면 당하는척하다 타나토포비아 갈길거랬는데
+
+빛마법으로 모습도, 기척도 숨기면 스캔마법으로 위치 파악해도 그 스캔값만으로는 타나토포비아 타겟팅 불가능하댔는데
+
+이건 설정변경? 아니면 시전자는 안숨고있을때의 대처법 말한거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그랬던가. 그랬다면 후자인 것이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법과 타나토포비아 관련 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../감지/facts.html">감지</a>, <a href="../만만함/facts.html">만만함</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../격/facts.html">격</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_707422773" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_707422773</a></div>
+      <div class="meta-line">날짜: 2025년 05월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 초월자는 상대의 힘뿐 아니라 격 그 자체를 느끼고 알아볼 수 있댔는데
+
+그럼 신체적 단점 만만함도 그냥 겉보기에 좀 만만해보이는 분위기가 생기는거라, 초월자는 작가의 격을 감지하고 강하다고 느낄 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>반대로 숨기려면 숨길 수 있는 것이기도 하니, 그게 있다면 더 잘 숨길 수 있겠죠?
+만만함에 속지 않는 상대에겐 통하지 않겠지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자의 격 감지 능력과 신체적 단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../현경/facts.html">현경</a>, <a href="../무인/facts.html">무인</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../경지/facts.html">경지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744541212" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744541212</a></div>
+      <div class="meta-line">날짜: 2025년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무공빌드 전부베기의 시간이다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠걱정그정둔가.......상황 따라 잘 숨기려면 할 수 있을 거예요. 현경쯤 되는 무인이라면 똑같은 무공도 다르게 펼칠 수 있는 법이니......물론 동등한 경지의 무인을 속일 수는 없겠습니다만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 무공을 섞어 사용하는 빌드를 짤 때, 정체가 탄로 날까 걱정하는 상황에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../사악의 기운/facts.html">사악의 기운</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../숨기기/facts.html">숨기기</a>, <a href="../은신 플레이/facts.html">은신 플레이</a>, <a href="../종족/facts.html">종족</a>, <a href="../장점/facts.html">장점</a>, <a href="../단점/facts.html">단점</a>, <a href="../이능/facts.html">이능</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../노력/facts.html">노력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_752193141" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_752193141</a></div>
+      <div class="meta-line">날짜: 2025년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 언데드의 기본 사악의 기운 정도는 장점들이나 이능, 아이템 등 본인 노력으로 숨길 수 있을까요? 심하게 불가능하면 종족이 언데드인 것만으로 은신 플레이에 꽤 제약이 생긴다던가...
+4-1. 그리고 단점으로 고른 사악의 기운이라면 더 숨기기가 힘들거나 장점으로 가려지지 않는다거나 하는 부분이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 가능합니다. 일시적이고, 아슬아슬하긴 해도 완전히 숨기는 게 가능할 수 있죠.
+4-1. 더 어려워질 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 사악한 기운을 숨기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../신체변형/facts.html">신체변형</a>, <a href="../흉터/facts.html">흉터</a>, <a href="../피부/facts.html">피부</a>, <a href="../색 변화/facts.html">색 변화</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_755032063" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_755032063</a></div>
+      <div class="meta-line">날짜: 2025년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 정령술 신체변형이 피부의 색만 바꾸는것도 되는것같은데
+
+그럼 지워지지 않는 흉터의 흉터부분의 색을 다른 피부색이랑 똑같이 변형시켜서 안보이게 숨기기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 적당히 나무나 바위 정도가 되는 거지 그게 되겠니......</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../지네/facts.html">지네</a>, <a href="../수인/facts.html">수인</a>, <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../꼬리/facts.html">꼬리</a>, <a href="../외형/facts.html">외형</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568028233" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568028233</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>살아남은 지네 수인들은 꼬리를 숨길 수 있나요? 꼬리가 보이면 바로 지네 수인인 거 들킬 거 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 옷 안에 말아넣는 느낌.........딱히 숨기는 폴리모프 능력 같은 건 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 지네 수인의 생존 및 정체 숨김에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../블랙 슈트/facts.html">블랙 슈트</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../사악의 기척/facts.html">사악의 기척</a>, <a href="../능력/facts.html">능력</a>, <a href="../숨기기/facts.html">숨기기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571200531" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571200531</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 그림자 비술의 블랙 슈트로 사악의 기척 단점도 가릴 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아예 기척이고 모습이고 다 숨기면 가능은 할듯? 다만 이 상태로 일상 생활을 할 수는 없겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술의 블랙 슈트로 사악의 기척 단점을 가릴 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력시/facts.html">마력시</a>, <a href="../감지/facts.html">감지</a>, <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../마법/facts.html">마법</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585634028" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585634028</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 예를 들면 레스트릭션이 걸려있는 언데드와 그렇지 않은 언데드를 구분하는 등 누군가에게 특정 마법이 걸려 있단 것을 감지할 수 있는 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>특별히 숨겨져 있지 않다면 마나가 느껴질 겁니다.
+
+장점의 마력시가 있다면 숨긴 것도 대부분 간파할 수 있겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 대상에게 걸린 마법이나 레스트릭션을 감지하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../바스테드/facts.html">바스테드</a>, <a href="../고양이/facts.html">고양이</a>, <a href="../수인/facts.html">수인</a>, <a href="../이중신분/facts.html">이중신분</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_616002667" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_616002667</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 킹반인, 이중신분 있으면 바스테스인거 숨기고 고양이 수인인척 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>애초에 그게 없어도 하도 특이하고 수가 적은 종족이라, 숨기는 게 그다지 어렵지 않을 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 킹반인, 이중신분 설정에 대한 질문입니다. 바스테스인 것을 숨기고 고양이 수인인 척 하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../음문/facts.html">음문</a>, <a href="../영구각인/facts.html">영구각인</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666122309" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666122309</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영구각인된 음문은 숨길 수 있음? 아니면 못숨김?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 딱히 그렇게 치환할 생각은 없어서 몰루.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영구각인된 음문을 숨기는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../전생자/facts.html">전생자</a>, <a href="../품질보증서/facts.html">품질보증서</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_812864635" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_812864635</a></div>
+      <div class="meta-line">날짜: 2025년 12월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그건 다행이네...
+난 또 프롤로그에서 전생자 검사할때 품질보증서 마냥
+&#x27;동네사람드을! 이녀석 라이칸 이래요!!&#x27;
+하고 걸러지는 건 아닌가 했는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 괜찮읍니다. 숨긴다면 말이지....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라이칸이 프롤로그에서 걸러지지 않을지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../수배/facts.html">수배</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../숨김/facts.html">숨김</a>, <a href="../정체/facts.html">정체</a>, <a href="../정보 누수/facts.html">정보 누수</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814273606" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814273606</a></div>
+      <div class="meta-line">날짜: 2025년 12월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.오보가 정정되는게 의미없어지지 않냐는 관점에서 여쭤본 겁니다
+기껏 열심히 숨기고 살았는데 오보로 까발려지거나 아예 신규 수배 대상이 되면 많이 억울할 것 같군아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 관점에서라면야.....흠터레스팅. 그럴 수도 있죠.
+
+애초에 언데드임을 잘 숨겨야 하지 않나 싶군아...적어도 외형만으로 들통날 정도면, 오보가 아니더라도 다른 곳에서 들킬 확률이</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오보로 신분이 드러나는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../격/facts.html">격</a>, <a href="../페리/facts.html">페리</a>, <a href="../능력/facts.html">능력</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730971080" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730971080</a></div>
+      <div class="meta-line">날짜: 2025년 07월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자끼리는 서로의 격 그 자체를 감지하기 때문에 특별한 수단이 없으면 초월자라는 사실을 숨길 수 없다고 했는데
+
+페리는 그 특별한 수단이 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있습니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리가 초월자라는 사실을 숨길 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../천사/facts.html">천사</a>, <a href="../마력/facts.html">마력</a>, <a href="../헤일로/facts.html">헤일로</a>, <a href="../신성/facts.html">신성</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_737412122" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_737412122</a></div>
+      <div class="meta-line">날짜: 2025년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 천사의 헤일로는 숨기고 다닐수도 있나요?
+ㄴ 숨긴 성태에선 마력-&gt;신성 변환기능이 막히나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 수단이 없다면 불가능합니다. 사람이 팔다리를 마음대로 넣고 뺄 수 없는 것처럼......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천사의 헤일로를 숨기는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../서술 삭제/facts.html">서술 삭제</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../전이자 관리청/facts.html">전이자 관리청</a>, <a href="../종족/facts.html">종족</a>, <a href="../숨김/facts.html">숨김</a>, <a href="../제로나/facts.html">제로나</a>, <a href="../혼혈종/facts.html">혼혈종</a>, <a href="../고위종/facts.html">고위종</a>, <a href="../일반종/facts.html">일반종</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756346416" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756346416</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 전이자 관리청에서 종족을 완전히 숨기고 싶다면 어떤 장점들이 필요할까요? 만약 힘들다면, 혼혈종이나 고위종이 일반종으로 보일 정도만 되어도 괜찮습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......일단 안 숨겨도 모르는 종족들이 있습니다. 제로나 쇼거스나 등등. 아예 숨기고 싶다면.......흠. 뭐 정말 간단하게는 서술 삭제를 써서 기록만 지워버린다면야...........지금 와서 보니 이것도 될 것 같은데</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종족을 숨기는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../언데드/facts.html">언데드</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../1급/facts.html">1급</a>, <a href="../0급/facts.html">0급</a>, <a href="../신상 조사/facts.html">신상 조사</a>, <a href="../능력/facts.html">능력</a>, <a href="../숨김/facts.html">숨김</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=1#c_559059639" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=1#c_559059639</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 언데드라는 걸 속이고 해결사가 된다면, 몸을 잘 사렸다는 가정 하에 몇 급 정도까지 안 들키고 올라갈 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 실력만 된다면 1급까지는 될 수 있을지도요.......하지만 0급은 신상조사가 확실한지라 정말 완벽하게 숨기는 게 아니라면 0급 승급에서 들킬 확률이 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드가 해결사로 활동할 수 있는 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../듀라한/facts.html">듀라한</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../종족/facts.html">종족</a>, <a href="../신뢰/facts.html">신뢰</a>, <a href="../숨김/facts.html">숨김</a>, <a href="../공개/facts.html">공개</a>, <a href="../관대/facts.html">관대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560340433" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560340433</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 언데드라는 걸 숨기고 해결사가 되었다가 걸리면 어떻게 되나요? 본인이 원하지 않으면 일단 종족은 묻어주나요, 아니면 의무적으로 공개하나요? 신뢰를 어느정도 쌓았다는 가정 하에서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 누구에게 걸린지가 중요하죠. 해결사 동료 몇몇이라면 친분과 신뢰에 따라 덮어줄 수도 있죠!
+실제로 언데드 해결사가 존재하기 때문에 의외로 관대하답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드 해결사의 신분 노출 시 처벌에 대한 질문입니다. 신뢰 관계가 어느 정도 형성된 상황을 가정합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../괴이/facts.html">괴이</a>, <a href="../감지 능력/facts.html">감지 능력</a>, <a href="../과학 기술/facts.html">과학 기술</a>, <a href="../숨기/facts.html">숨기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_814384506" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_814384506</a></div>
+      <div class="meta-line">날짜: 2025년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 과학 기술 반포해도 잘 숨어있음 괴이들한테 안 들킬 수도 있을까요? 아니면 뭔가 비상식적인 감지 능력이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 웬만하면 못 숨을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과학 기술을 숨기고 괴이에게 발각되지 않을 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../존재감 없음/facts.html">존재감 없음</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../공기/facts.html">공기</a>, <a href="../침묵/facts.html">침묵</a>, <a href="../무공/facts.html">무공</a>, <a href="../숨기/facts.html">숨기</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../기척숨기기/facts.html">기척숨기기</a>, <a href="../시그마급/facts.html">시그마급</a>, <a href="../완전히 숨는 것/facts.html">완전히 숨는 것</a>, <a href="../득도 심득/facts.html">득도 심득</a>, <a href="../초능강화/facts.html">초능강화</a>, <a href="../10중첩/facts.html">10중첩</a>, <a href="../1중첩/facts.html">1중첩</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562855319" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562855319</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14. 9번에서 공기+ 기척숨기기 침묵 존재감 없음+ 완전히 숨는게 목적인 무공 득도 심득 10중첩+ 초능강화 1중첩 시그마급 숨는 초능력 패시브 면 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14. 꽤나 오래 숨을 수 있겠네요......하지만 언젠가 그들이 당신을 찾아낼 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 은신 능력과 무공을 중첩했을 때 괴이로부터 완전히 숨을 수 있는지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../사악의 체취/facts.html">사악의 체취</a>, <a href="../감추기/facts.html">감추기</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636660592" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636660592</a></div>
+      <div class="meta-line">날짜: 2025년 01월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16.사악의 체취는 감출수있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>감출 능력이 있다면 그럴 수 있으나...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사악의 체취를 감출 수 있는지에 대한 질문</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../능력/facts.html">능력</a>, <a href="../싸움/facts.html">싸움</a>, <a href="../감추다/facts.html">감추다</a>, <a href="../뜨다/facts.html">뜨다</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636807178" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636807178</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>평소에는 감고 있다가
+싸울때만 뜨는건 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 제시된 &#x27;눈을 뜰 수 있는 조건&#x27;에 대한 구체적인 질문입니다. 평소에는 눈을 감고 있다가 전투 시에만 뜨는 설정이 가능한지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../오보/facts.html">오보</a>, <a href="../유하연/facts.html">유하연</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../추격전/facts.html">추격전</a>, <a href="../숨겨주기/facts.html">숨겨주기</a>, <a href="../돕기/facts.html">돕기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=1#c_581020737" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=1#c_581020737</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사건에서 오보의 경우 하룻동안 해결사들과 추격전을 해야하는데 만약 작가가 유하연과 친하게 지내는 상태라면 유하연은 어떻게 나오나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>숨겨주거나 도와주려고 하겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사건 발생 시 유하연과의 관계에 따른 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../스탯/facts.html">스탯</a>, <a href="../능력/facts.html">능력</a>, <a href="../봉인/facts.html">봉인</a>, <a href="../숨겨짐/facts.html">숨겨짐</a>, <a href="../알아차림/facts.html">알아차림</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=4#c_568838083" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=4#c_568838083</a></div>
+      <div class="meta-line">날짜: 2024년 08월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 2페이즈로 봉인해 둔 스탯이나 능력은 사용 전까지 타인이 알아챌 방법이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 숨겨지긴 하지만, 알아채는 게 불가능하지는 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2페이즈로 봉인된 스탯이나 능력을 타인이 알아챌 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../응시/facts.html">응시</a>, <a href="../침식성 정신/facts.html">침식성 정신</a>, <a href="../공기/facts.html">공기</a>, <a href="../집착/facts.html">집착</a>, <a href="../광기/facts.html">광기</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../감시/facts.html">감시</a>, <a href="../정신적 피해/facts.html">정신적 피해</a>, <a href="../정신력 효율/facts.html">정신력 효율</a>, <a href="../또 다른 나/facts.html">또 다른 나</a>, <a href="../대상 지정_ 악인/facts.html">대상 지정: 악인</a>, <a href="../정신EX+10/facts.html">정신EX+10</a>, <a href="../서정-집착/facts.html">서정-집착</a>, <a href="../암부/facts.html">암부</a>, <a href="../제국/facts.html">제국</a>, <a href="../노이로제/facts.html">노이로제</a>, <a href="../마법/facts.html">마법</a>, <a href="../초능력 감시/facts.html">초능력 감시</a>, <a href="../역추적/facts.html">역추적</a>, <a href="../은닉/facts.html">은닉</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622890940" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622890940</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 오메가 초능력 감시 원거리에서 감시함 부가 초능 감시를 역추적 하는것과 막기 불가(은닉) 부가 초능 지켜 보는 대상은 정신적 피해를 받으며 서서히 약화됨으로 포커싱 정신력 효율, 응시, 또 다른 나, 대상 지정: 악인, 제약 대상에게 누군가 보고 있다는 사실 자체를 숨기진 않는다, 침식성 정신, 공기(하위 선택지 포함), 정신EX+10, 집착, 광기, 서정-집착으로 출력 10%로 암부에 가입해 제국에 지원을 받아 24시간 365일 증오를 감시해서 어디서 보는진 모르겠지만 24시간 느껴지는 시선에 노이로제 걸리게 하고 싶은데 가능할까요? 아님 마법에 막힐까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 감시 초능력이 정확히 어떤 건지 조금 더 직관적으로 정리해보십시오 휴먼..........넘모 난해하잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 &#x27;감시&#x27;의 세부 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">탈모  ·  머리숱</div>
+<div class="total">총 QnA 수: 24</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../슬라임/facts.html">슬라임</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../윤기나는 머릿결/facts.html">윤기나는 머릿결</a>, <a href="../탈모/facts.html">탈모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=3#c_572000316" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=3#c_572000316</a></div>
+      <div class="meta-line">날짜: 2024년 08월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>슬라임&amp;쇼거스에게 장점 - 윤기나는 머릿결과 단점 - 탈모가 의미가 있나요? 장점은 몰라도 단점 고르면 머리카락처럼 보이는 부위는 형성할 수 없다던가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>의미 있습니다! 다 그대로 적용될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슬라임과 쇼거스 캐릭터의 외형 관련 질문입니다. 장점과 단점 선택이 캐릭터 외형에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../탈모치료제/facts.html">탈모치료제</a>, <a href="../황금기/facts.html">황금기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572522067" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572522067</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>황금기에도 탈모치료제는 개발이 안되었을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 건 없다 애송이......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 황금기 시대의 탈모 치료제 개발 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../치유의 광휘/facts.html">치유의 광휘</a>, <a href="../성법/facts.html">성법</a>, <a href="../기적/facts.html">기적</a>, <a href="../그림자의 덮어쓰기/facts.html">그림자의 덮어쓰기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572522067" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572522067</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 성법의 기적만이 탈모 치료가 가능한가요?
+치유의 광휘 정도면 상관 없나?
+그림자의 덮어쓰기로도 가능한가요? (단점 탈모 x)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기적 정도라면 시도해볼만 하겠군요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다양한 초능력을 이용한 탈모 치료 가능성에 대한 질문입니다. 앞선 질문에 이어지는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../치유의 광휘/facts.html">치유의 광휘</a>, <a href="../인/facts.html">인</a>, <a href="../치유/facts.html">치유</a>, <a href="../대머리/facts.html">대머리</a>, <a href="../자연적인 탈모/facts.html">자연적인 탈모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572522067" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572522067</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단점도 치유하는 인과를 넘어서 작용하는 치유의 광휘로도 치료가 불가능하다니..!
+
+오히려 단점으로 인한 탈모보다 자연적인 탈모가 막을 방법이 없다는 것인가!! 이 얼마나 슬픈일인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대머리는 사람이 아니라서 괜찮답니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 치유의 광휘로도 탈모 치료가 불가능하다는 것에 대한 *censoredUsername*의 절망적인 반응에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../탈피/facts.html">탈피</a>, <a href="../극복/facts.html">극복</a>, <a href="../머리이식/facts.html">머리이식</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578197373" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578197373</a></div>
+      <div class="meta-line">날짜: 2024년 09월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 탈피있는 원형탈모&lt;&lt; 머리이식으로 극복 가능할까요?
+아니면 개연성에 해당하는 단점이라 심는족족 빠지는 식일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>불가능......그러나 탈피로 인한 단점 극복의 과정이 될 수는 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원형탈모와 머리 이식의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../유전/facts.html">유전</a>, <a href="../자식/facts.html">자식</a>, <a href="../외모/facts.html">외모</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582410102" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582410102</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 대머리에 탈모 개연성 및 외모 박으면, 자식들의 탈모 유전 발현은 몇 퍼센테이지까지 상승하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아마 80%?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가가 대머리에 탈모 개연성 및 외모 박으면, 자식들의 탈모 유전 발현은 몇 퍼센테이지까지 상승하나요?</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../악마/facts.html">악마</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../저주/facts.html">저주</a>, <a href="../신의 축복/facts.html">신의 축복</a>, <a href="../구음절맥증/facts.html">구음절맥증</a>, <a href="../부관참시/facts.html">부관참시</a>, <a href="../붕성포효포/facts.html">붕성포효포</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582410102" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582410102</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아에 탈모 치료제는 없습니까</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>탈모는 구음절맥증을 부관참시한 뒤 붕성포효포로 가루내어 박살낼 수준의 악마의 저주죠.........
+
+신의 축복으로도 해결할 수 없다고 합니다...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에 탈모 치료제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../약화/facts.html">약화</a>, <a href="../극복/facts.html">극복</a>, <a href="../질병/facts.html">질병</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582410102" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582410102</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그런데 탈모의 경우 약화로 완화 시키거나 극복 찍으면 어느정도 우회가 가능한가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이런. 극복이나 약화를 박을 수 없다네요!! 사람의 질병이 아니라서!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 탈모 극복 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../인간/facts.html">인간</a>, <a href="../소림사/facts.html">소림사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582410102" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582410102</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이런! 소림사 중들도 스스로 민 거라서, 진짜 탈모는 사람이 아니라고!!!!?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이런! 소림사 중들도 스스로 민 거라서, 진짜 탈모는 사람이 아니라고!!!!?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 탈모가 사람의 질병이 아니라는 점을 강조하는 *censoredUsername*의 발언에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../손자/facts.html">손자</a>, <a href="../손녀/facts.html">손녀</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582410102" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582410102</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>손자-손녀들이 탈모인 모습을 보여주고 싶군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/94/94bede9de688bfd8792283eb75d6a39f1d563132f60a59c652782d52073c2bcd.mp4?expires=1777597200&amp;key=ReNaNcb28gJZyUnptGFLEw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파르도 남작의 상황에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../수인/facts.html">수인</a>, <a href="../탈모/facts.html">탈모</a>, <a href="../체모 조절/facts.html">체모 조절</a>, <a href="../변이/facts.html">변이</a>, <a href="../백숙수인/facts.html">백숙수인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583364023" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583364023</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>탈모 상태에서 수인같이 털이 있는 생물로 변이하면 어떻게 될까?
+설마 털 다 빠진 백숙수인이 된다거나..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 걱정 마세요. 머리 부분만 빠집니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 탈모와 수인 변이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../인간/facts.html">인간</a>, <a href="../약화/facts.html">약화</a>, <a href="../극복/facts.html">극복</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586547827" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586547827</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>유일하게 탈모만이 약화및 극복이 불가능하다는 것이군요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연하죠! 탈모인은 사람이 아니니까!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 탈모가 유일하게 극복 불가능한 단점인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../탈모/facts.html">탈모</a>, <a href="../힘-EX/facts.html">힘-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586569649" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586569649</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운EX에 탈모를 극복하고싶어 하면 어케됨?
+
+탈모는 행운EX로도안되나오?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하! 있을 수 없는 일이라 일어날 수 없다네요!!!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운EX 능력으로 탈모 극복 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../마력/facts.html">마력</a>, <a href="../치유술/facts.html">치유술</a>, <a href="../선천적 장애/facts.html">선천적 장애</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607042876" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607042876</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 치유술은 선천적인 장애(탈모 제외)도 치료할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.........아마도? 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 치유술 능력의 효과 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../제압/facts.html">제압</a>, <a href="../수액/facts.html">수액</a>, <a href="../지구력 증진/facts.html">지구력 증진</a>, <a href="../집중력 상승/facts.html">집중력 상승</a>, <a href="../체력 상승/facts.html">체력 상승</a>, <a href="../정력증진/facts.html">정력증진</a>, <a href="../언데드 닌자/facts.html">언데드 닌자</a>, <a href="../스프레이/facts.html">스프레이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=6#c_607766295" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=6#c_607766295</a></div>
+      <div class="meta-line">날짜: 2024년 11월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 ???:수액을 하루에 이만큼만 먹으면 지구력 증진! 집중력 상승! 체력 상승! 정력증진! ......(탈모제외)
+???:이런, 산책을 하던중 갑자기 언데드 닌자가 나타나 사람들을 죽이고 있다구요? 그럴땐 수액을 사용해보세요! 단순히 스프레이로 뿌리는것 만으로 충분히 제압될겁니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어 근데 다 맞는 말이잔아...!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수 수액의 효능에 대한 과장된 광고와 그에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../폴리모프/facts.html">폴리모프</a>, <a href="../탈모/facts.html">탈모</a>, <a href="../인간/facts.html">인간</a>, <a href="../장신구/facts.html">장신구</a>, <a href="../대머리/facts.html">대머리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609491878" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609491878</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 폴리모프 장신구는 대머리+탈모도 극복되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 안 된다! 대머리는 사람이 아니기 때문이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 폴리모프 장신구의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../페널티/facts.html">페널티</a>, <a href="../탈모/facts.html">탈모</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_642388446" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_642388446</a></div>
+      <div class="meta-line">날짜: 2025년 01월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 초능력 페널티로 탈모 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>드립성 페널티를 실전에 가져올 수는 없어요 쵸붕이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 페널티의 실현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../성법/facts.html">성법</a>, <a href="../기적/facts.html">기적</a>, <a href="../키/facts.html">키</a>, <a href="../치료/facts.html">치료</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_669927349" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_669927349</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법 빛이 함께하는 기적으로 탈모를 치료하거나 키를 키울 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>탈모는 불가능하다. 이것은 만고불변.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 빛이 함께하는 기적의 효능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../크슈아/facts.html">크슈아</a>, <a href="../탈모빔/facts.html">탈모빔</a>, <a href="../반응/facts.html">반응</a>, <a href="../쌍욕/facts.html">쌍욕</a>, <a href="../당혹/facts.html">당혹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715695236" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715695236</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 크슈아가 탈모빔 맞고 대머리가 되면
+
+어떤 반응이 가장 먼저 나옴?
+
+당혹? 쌍욕?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 당혹스러운 쌍욕</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크슈아가 탈모빔을 맞았을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../숨겨진 요소/facts.html">숨겨진 요소</a>, <a href="../대머리/facts.html">대머리</a>, <a href="../위로금/facts.html">위로금</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557500613" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557500613</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>숨겨진 요소 다 한번씩 보는중인데 대머리+탈모인 위로금이 안뜨는거 같은데 확인좀.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수정 완료!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 숨겨진 요소 확인 및 특정 위로금 미획득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../사위/facts.html">사위</a>, <a href="../동정/facts.html">동정</a>, <a href="../약/facts.html">약</a>, <a href="../콩/facts.html">콩</a>, <a href="../머리카락/facts.html">머리카락</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568298394" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568298394</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사위가 탈모인걸 알면 동정해주나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인도 요즘 머리카락이 많이 빠지고 있다고 생각해서.......
+
+약 같은 걸 쥐어줄 것 같습니다. 콩이나 이런 거 주고 막......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사위의 외모에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a>, <a href="../대머리/facts.html">대머리</a>, <a href="../모근 사멸/facts.html">모근 사멸</a>, <a href="../사위/facts.html">사위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568298394" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568298394</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사위가 그냥 탈모를 넘어서 완전 대머리에 모근 사멸 상태라면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오우...........그건 측은하게 보겠네요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사위의 탈모 정도가 심해질 경우에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../탈모/facts.html">탈모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568298394" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568298394</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시 답은 탈모인이다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아마도 그렇겠죠.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../외형/facts.html">외형</a>, <a href="../대머리/facts.html">대머리</a>, <a href="../비호감/facts.html">비호감</a>, <a href="../작가/facts.html">작가</a>, <a href="../구국의 결단/facts.html">구국의 결단</a>, <a href="../머리숱/facts.html">머리숱</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_574693075" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_574693075</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>부족한 포인트를 수급하기 위해 구국의 결단으로 머리숱을 포기했는데 아냐 반응이 너무 두렵습니다. 대머리 작가는 비호감인가요? 외형 안 따지는 걸로 알고 있기는 한데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 신경쓰지 않습니다! 본인에게 문제 없으면 없는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터의 외형 변화에 대한 아냐의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">인챈트  ·  인첸트</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../회전/facts.html">회전</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../외부조작/facts.html">외부조작</a>, <a href="../스캔/facts.html">스캔</a>, <a href="../초능조율/facts.html">초능조율</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../자기증강/facts.html">자기증강</a>, <a href="../공간왜곡/facts.html">공간왜곡</a>, <a href="../현실왜곡/facts.html">현실왜곡</a>, <a href="../오메가/facts.html">오메가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571662372" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571662372</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력 검수를 부탁한다 쵸작자!!!
+
+
+오메가 - 만류 선택 
+
+1. 주 초능력 - 회전(외부조작) 
+범위 내의 물체를 임의의 축에 대해서 회전시킴
+
+부가 초능력
+2. 스캔(초능조율)
+범위 내의 회전시킨 물체로 &#x27;시야&#x27;를 옮길 수 있음
+
+3. 인챈트(자기증강)
+자신의 몸에 회전력을 휘감거나, 자신의 몸에 가해지는 회전력을 임의로 조작할 수 있음
+
+4. 공간왜곡(현실왜곡)
+공간 자체를 회전시켜 내부에 왜곡된 공간 주머니를 만들어 자신,타인의 몸이나 물체를 집너넣을 수 있음. 회전이 유지되는 동안 공간 또한 유지되고 자유로운 출입이 가능
+
+어때? 뭔가 설정에 어긋나는게 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠...........우선 초능력 자체는 아주 좋습니다! 딱 제가 생각한 느낌......다만 공간 왜곡이 약간 걸리네요. 이런 왜곡은 뭐랄까....외부 조작에 가까운 느낌이라......뭐, 문제 없을 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오메가 - 만류 선택 초능력 세트의 검수에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../인보리 스킨/facts.html">인보리 스킨</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../펄메넨트 인챈트/facts.html">펄메넨트 인챈트</a>, <a href="../마력 소모/facts.html">마력 소모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587048136" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587048136</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 펄메넨트 인첸트로 인보리 스킨을 고정하면 마력이 소모되지 않나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 펄메넨트 인첸트를 사용한 인보리 스킨의 마력 소모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../인챈트/facts.html">인챈트</a>, <a href="../퍼머넌트 인챈트/facts.html">퍼머넌트 인챈트</a>, <a href="../해제/facts.html">해제</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587402506" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587402506</a></div>
+      <div class="meta-line">날짜: 2024년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>본인이 건 펄메넨트 인첸트를 해제할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../스크롤/facts.html">스크롤</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=1#c_588018365" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=1#c_588018365</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>헉 혹시 그럼 증오도 네크로폴리스에 스크롤처럼 쓰려고 인챈트된 아이템 잔뜩 가지고 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 아닙니다. 그냥 스크롤은 많지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로폴리스의 아이템 보유 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../권총/facts.html">권총</a>, <a href="../위력/facts.html">위력</a>, <a href="../로얄티/facts.html">로얄티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557237262" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557237262</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.인챈트걸린 권총이면 ㅇㅈ할수밖에없네..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위력이 강해짐! 그리고 아냐가 개인적으로 손댄 것이 엄청난 로얄티입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 권총의 인챈트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력 소모 감소/facts.html">마력 소모 감소</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../공간절단/facts.html">공간절단</a>, <a href="../검/facts.html">검</a>, <a href="../케스팅/facts.html">케스팅</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649742025" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649742025</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음? 마력소모감소? 혹시 검에 공간절단 인챈트하면 마력만 지속적으로 넣어주면
+유지가 되나요? 아님 따로 케스팅이 필요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠...........위력을 낮추는 대신 마력 소모를 줄이는 건가요. 그건 글쎄요.......흠..........네 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공간절단 인챈트와 지속적인 마력 공급 필요성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../케라우노스/facts.html">케라우노스</a>, <a href="../다인슬레이프/facts.html">다인슬레이프</a>, <a href="../내구/facts.html">내구</a>, <a href="../마력/facts.html">마력</a>, <a href="../검/facts.html">검</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../공간절단/facts.html">공간절단</a>, <a href="../융화/facts.html">융화</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../물리공격/facts.html">물리공격</a>, <a href="../공간간섭/facts.html">공간간섭</a>, <a href="../불가능/facts.html">불가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_658590454" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_658590454</a></div>
+      <div class="meta-line">날짜: 2025년 02월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 검에 공간절단 인챈트하거나, 케라우노스+다인슬레이프 융화로 마력장에 안막히는 물리공격과 내구를 무시하는 공간간섭을 합쳐서 마력장과 내구 양쪽 다 관통하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 검에 공간절단을 인첸트하는 건 가능하지만, 후자는 완전 불가능. 불이랑 물을 합쳐서 절대 영도를 만드는 것만큼이나 불가능하다 쵸붕.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 검에 인챈트를 하거나 아이템을 융화하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../케라우노스/facts.html">케라우노스</a>, <a href="../마력/facts.html">마력</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../융화/facts.html">융화</a>, <a href="../다중캐스팅/facts.html">다중캐스팅</a>, <a href="../슬롯/facts.html">슬롯</a>, <a href="../지속형/facts.html">지속형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=3#c_659918907" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=3#c_659918907</a></div>
+      <div class="meta-line">날짜: 2025년 02월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인챈트는 유지되는 동안 다중캐스팅 슬롯 하나를 계속 쓰고있는 판정이랬는데, 융화는 판정이 어케됨? 자신과 케라우노스 융화해서 번개화 하면, 슬롯 하나를 케라우노스에 계속 쓰고있는거로 판정됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>지속형이라면 계속 사용하고 있는 것이고, 아니라면 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인챈트와 융화의 다중캐스팅 슬롯 사용 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../언브레이커블/facts.html">언브레이커블</a>, <a href="../강기/facts.html">강기</a>, <a href="../마력장/facts.html">마력장</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../검강/facts.html">검강</a>, <a href="../성법의 빛/facts.html">성법의 빛</a>, <a href="../무기/facts.html">무기</a>, <a href="../내구도/facts.html">내구도</a>, <a href="../마력 적용 범위/facts.html">마력 적용 범위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666237753" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666237753</a></div>
+      <div class="meta-line">날짜: 2025년 03월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 들고있는 무기까지는 마력장 적용이라고 들었는데, 언브레이커블이나 인챈트로 무기의 내구도를 강화하는거나, 오러 검강이나 무공 강기처럼 무기를 두르는 에너지는 마력장 적용이라 성법의 빛으로 못지움? 아니면 무기까지만 마력장 적용이라 검강이나 강기는 지워짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭣. 그랬다고. 아닐걸? 맞다면 답변 오류. 피부 기준이라 검을 들고 있다고 했을 때, 손에 닿아있는 일부는 몰라도, 검날이나 검끝이 마력장에 적용될 수는 없다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력장 적용 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../지네/facts.html">지네</a>, <a href="../힘법사/facts.html">힘법사</a>, <a href="../드래곤 브레스/facts.html">드래곤 브레스</a>, <a href="../마법 부여/facts.html">마법 부여</a>, <a href="../이능/facts.html">이능</a>, <a href="../독/facts.html">독</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../뱀 수인/facts.html">뱀 수인</a>, <a href="../수배/facts.html">수배</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../메모라이즈/facts.html">메모라이즈</a>, <a href="../물리 마법사/facts.html">물리 마법사</a>, <a href="../마법 부여 조건/facts.html">마법 부여 조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842302816" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842302816</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. QnA에서 힘법사로 드래곤 브레스에 마법 입히기가 가능하다는 것을 봤는데 다른 종족들도 아무 신체적 특징에 이능을 담을 수 있을까요?
+예시: 독에 데모니악을 입힌 담은 지네나 뱀 수인(수배된다)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 되긴 됩니다. 뭐 저것도 되긴 하는데, 매개체가 몸이 되는 것뿐 마법을 독으로 가공해서 보관했다가 여기저기 타서 쓰고 그런 건 인챈트에 메모라이즈라 다른 문제가 되기는 하구나. 이런 운용은 단순히 물리 마법사뿐만 아니라 원래도 독에 마법을 부여할 수 있어야하겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 브레스에 마법을 입히는 것과 유사하게 다른 종족의 신체적 특징에 이능을 담을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../무형검/facts.html">무형검</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러검술/facts.html">오러검술</a>, <a href="../심상/facts.html">심상</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../무공 개발/facts.html">무공 개발</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_858725884" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_858725884</a></div>
+      <div class="meta-line">날짜: 2026년 02월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐라고 모든 오러검술에 심상을 인챈트해서 무공효과를 더하는 무형검 기반 신규무공 개발이 가능하다고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20251228sac/e260f3bad8b51961f807eca576d3dea02984bfdaa3da075d37a299212e367538.mp4?expires=1777597200&amp;key=QtCY8BtC0aFVySVUiB2MfA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 제작에 대한 이전 대화에 이어서, *censoredUsername*의 추가적인 가능성에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../데이드림/facts.html">데이드림</a>, <a href="../크읏/facts.html">크읏</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../환상마검/facts.html">환상마검</a>, <a href="../마검/facts.html">마검</a>, <a href="../졸려짐/facts.html">졸려짐</a>, <a href="../마법/facts.html">마법</a>, <a href="../검/facts.html">검</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862502703" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862502703</a></div>
+      <div class="meta-line">날짜: 2026년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 크읏 칼에 데이드림 인챈트해서 베이면 졸려지는 기묘한 환상마검사의 꿈이
+하긴 이건 되면 엄청 강할 거 같으니...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>고건 되지 쵸붕이. 마법을 인첸트로 부여해서 검으로 몸을 찌르는 것이니....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데이드림 인챈트된 칼로 베이는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../중첩/facts.html">중첩</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_679711983" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_679711983</a></div>
+      <div class="meta-line">날짜: 2025년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 마법 사용 능력 중에 마법을 여러번 중첩해서 강화된 한번을 시전하는게 있는데
+
+그럼 이런 강화된 마법을 인챈트해서 강력하게 인챈트하기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 강화된 마법을 인챈트하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../인간/facts.html">인간</a>, <a href="../중력마법/facts.html">중력마법</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../강화마법/facts.html">강화마법</a>, <a href="../공격 강화/facts.html">공격 강화</a>, <a href="../중첩 시전/facts.html">중첩 시전</a>, <a href="../질량 증가/facts.html">질량 증가</a>, <a href="../비행 속도/facts.html">비행 속도</a>, <a href="../초토화/facts.html">초토화</a>, <a href="../육체 인챈트/facts.html">육체 인챈트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_679711983" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_679711983</a></div>
+      <div class="meta-line">날짜: 2025년 04월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 일반마법 탭 중력마법을 자신의 육체에 인챈트해서 내려찍는 공격을 강화시킬 수 있음?
+
+헤빌리 중첩시전으로 무게를 수천 kg까지 높이고, 그래비티 코핀이었나? 그거 중첩시전 인챈트로 질량을 다시 몇십배로 늘린 다음, 강화마법 힘에 풀로 시전해서 강화된 힘의 비행속도까지 더해서, 인간 메테오가 되어 땅에 떨어진 것만으로 반경 수 km를 초토화시켜버리기 해보고싶음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 되죠. 무기에 쓴다든지. 대신 그 경우는 자신한테도 충격이 갈 수 있으니 주의를</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 중력 마법을 인챈트하여 공격을 강화하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../문신/facts.html">문신</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../각인/facts.html">각인</a>, <a href="../겜바바/facts.html">겜바바</a>, <a href="../소모성/facts.html">소모성</a>, <a href="../진/facts.html">진</a>, <a href="../흉터/facts.html">흉터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557902814" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557902814</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>소모성이 아니라, 말 그대로 살을 파내서 흉터로 진을 새기는 것도 그런가요? 제가 생각하는 문신은 일종의 인챈트 같은거라서.
+겜바바 소설에 나오는 각인 같은거 말이에요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그거라면....대신 소모성이라 어떤 방식으로든 계속 다시 새겨줘야 할 텐데.....안 될 건 없죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 살을 파내어 흉터로 새기는 문신, 즉 각인에 대한 질문입니다. 앞선 질문에서 마법 문신이 불가능하다는 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../캔슬/facts.html">캔슬</a>, <a href="../인첸트/facts.html">인첸트</a>, <a href="../마법/facts.html">마법</a>, <a href="../화염계 마법/facts.html">화염계 마법</a>, <a href="../상성/facts.html">상성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=3#c_557220419" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=3#c_557220419</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>스펠 브레이크랑 캔슬이요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 같이 쓰면 효율이 좋습니다!
+
+화염계 마법의 인첸트로 무기에 바르시면 상성이 최고겠죠.......
+딱히 융화되지는 않겠지만, 서로 방해하지도 않을 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스펠 브레이크와 캔슬의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../파멸자의 사슬낫/facts.html">파멸자의 사슬낫</a>, <a href="../인첸트/facts.html">인첸트</a>, <a href="../라이프 드레인/facts.html">라이프 드레인</a>, <a href="../피버 드레인/facts.html">피버 드레인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609115325" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609115325</a></div>
+      <div class="meta-line">날짜: 2024년 11월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 파멸자의 사슬낫에 라이프 드레인이나, 피버 드레인을 인첸트하면 어울릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 당연한 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 파멸자의 사슬낫에 특정 인첸팅을 하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../인첸트/facts.html">인첸트</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../연금술/facts.html">연금술</a>, <a href="../마도공학/facts.html">마도공학</a>, <a href="../템셋팅/facts.html">템셋팅</a>, <a href="../마법/facts.html">마법</a>, <a href="../고서클 마법/facts.html">고서클 마법</a>, <a href="../작가 설정/facts.html">작가 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634816732" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634816732</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 연금술이나 마도공학 신재면
+본체는 약해도 몸에 템 둘둘 둘러서
+싸울수 있을까요?
+
+본체 서클은 낮아도
+고서클 마법을 이론상 완벽하게
+알고 있어서 그걸 탬에 인첸트 한다음
+싸우는 방식</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 시간이 충분했다면 가능할 겁니다.
+
+2. 아 그런 건.....흠. 글쎄요. 일단 이해할 수 있을지 의문입니다. 왜냐면 고서클 마법사가 아니면 이해는 커녕 암기도 어려울 테니........킹치만 작가라면 가능하죠. 창의력으로 선택하면 그만이기 때문! 그러니까 가능할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 연금술 또는 마도공학 신재의 전투 방식에 대한 질문입니다. 본체는 약하지만 장비를 활용하여 싸울 수 있는지, 그리고 낮은 서클의 마법사가 고서클 마법을 장비에 인첸트하여 사용할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../패스파인더/facts.html">패스파인더</a>, <a href="../인첸트/facts.html">인첸트</a>, <a href="../검술창조/facts.html">검술창조</a>, <a href="../마법/facts.html">마법</a>, <a href="../오러/facts.html">오러</a>, <a href="../공간절단/facts.html">공간절단</a>, <a href="../마법 검술/facts.html">마법 검술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650611411" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650611411</a></div>
+      <div class="meta-line">날짜: 2025년 02월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>패스파인더의 무명일섬 말인데
+오러말고 공간절단을 검에 
+인첸트 하는식으로
+마법을 사용하는 검술로 재현하는것도 가능할까요?
+
+검술창조+ 선택하면 이런 마법으로 사용하는 검술도 만들수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......네. 그건 나쁘지 않은 접근법입니다. 다만 그건 검술을 상당 부분 새로 만들어야 할 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 패스파인더 시스템의 무명일섬 구현 방식에 대한 질문입니다. 오러가 아닌 다른 방식으로 마법 효과를 검술에 부여하는 것에 대한 가능성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../불가해/facts.html">불가해</a>, <a href="../인첸트/facts.html">인첸트</a>, <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../자기 강화/facts.html">자기 강화</a>, <a href="../타인 강화/facts.html">타인 강화</a>, <a href="../힘의 축적/facts.html">힘의 축적</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../열화/facts.html">열화</a>, <a href="../저장/facts.html">저장</a>, <a href="../능력 연결/facts.html">능력 연결</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../능력 스톡/facts.html">능력 스톡</a>, <a href="../이능력/facts.html">이능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 자기 신체능력 강화 + 타인 강화(보조) + 힘의 축적(보조)를 융합으로 합치고 불가해로는 열화를 선택해 특정한 매개체에 자신의 초능력을 집중시켜서 그 매개체를 사용시 정령술의 연결과 같이 자신과 연결된 생명체에 한해서 미리 저장해둔 능력으로 강화시키는게 기능할까요? 단, 강화 스톡 생성시에는 일반적으로 동일한 시간 자기 강화를 전력으로 쓸때보다 정신력이 더 많이 들어간다는 조건으로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>씁. 일단 타인에게 부여 가능한 순간부터 자기 강화가 아니라 신체 강화가 됩니다. 좀 다른데, 이 경우는 그냥 자기 강화보단 약하죠. 그리고 보자........근데 이름이 웨 열화인 거시야? 그 경우는 인첸트나 저장이 아닌가 싶은데 딱히 열등하게 만드는 게 아니지 않나...........뭐 요자 전자의 이능력과 연계인데, 됩니다. 대신 이 경우는 그냥 단일로써의 능력이 그냥 본인 강화와 비교해서 상당히 크게 약해질 수밖에 없는 거임.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 융합 및 매개체를 통한 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../인첸트/facts.html">인첸트</a>, <a href="../파산궁/facts.html">파산궁</a>, <a href="../바람/facts.html">바람</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_759618123" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_759618123</a></div>
+      <div class="meta-line">날짜: 2025년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1.1번의 인첸트 조합과 파산궁은 시너지가 어떨까요 ? 바람 덕에 더욱 빠르게 가속하며 바람을 흡수 ? 아니면 그냥 모든 바람이 흡수되서 디렉션 체인지는 있으나마나 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 시너지가 좋지 않을까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 1번 질문에 대한 후속 질문으로, 특정 인첸트 조합과 아이템의 시너지 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../인첸트/facts.html">인첸트</a>, <a href="../힘/facts.html">힘</a>, <a href="../독/facts.html">독</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563826438" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563826438</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>얿? 
+
+너의 독은 혈관에서 만들어져, 피를 타고 흘러가.
+
+라고 되어있으니까는 혈마법 자체는 기존과 동일한데 독속성 인첸트가 되어있는 느낌이라고 생각했는뎁?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그러니까 저걸로 초월자 뚜따 하고 1짱 먹는 그런 거요.....독을 강화할 방법이 없으니깐요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변으로, 독마법의 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

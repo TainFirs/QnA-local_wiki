@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">얼음 마법  ·  얼음마법  ·  빙계 마법  ·  냉기 마법  ·  빙결 마법  ·  빙결마법</div>
+<div class="total">총 QnA 수: 15</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../바람 마법/facts.html">바람 마법</a>, <a href="../수류 마법/facts.html">수류 마법</a>, <a href="../번개 마법/facts.html">번개 마법</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../마법 특화/facts.html">마법 특화</a>, <a href="../능력 강화/facts.html">능력 강화</a>, <a href="../한 우물 파기/facts.html">한 우물 파기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584045286" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584045286</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법의 경우에 바람 계열을 고르면 바람, 공간, 번개 마법을 쓸 수 있고, 수류 마법을 고르면 물, 얼음 마법을 쓸 수 있는데,
+범위를 더 좁게 잡아서 번개 마법만 쓰거나 얼음 마법만 쓰고 한 우물의 강화 버프를 더 받는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 오 그럼요. 그러면 다양성이 약해서 그렇지........안 될 이유는 전혀 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 계열 선택과 한 우물 버프 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../드래곤 스킨/facts.html">드래곤 스킨</a>, <a href="../마력/facts.html">마력</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../라그라노크/facts.html">라그라노크</a>, <a href="../지옥불/facts.html">지옥불</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../면역/facts.html">면역</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../전투/facts.html">전투</a>, <a href="../속성/facts.html">속성</a>, <a href="../질문/facts.html">질문</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630031244" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630031244</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 8서클 불마법 면역 드래곤 스킨쓰는 상대한테 안꺼지는 9서클 라그라노크 지옥불 붙여놓고 
+얼법으로 드래곤 스킨 깨버리면 상대 불타죽음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럼요. 다만 상대도 피할 건덕지는 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 8서클 불마법 면역 드래곤 스킨과 9서클 라그라노크 지옥불, 얼음 마법의 상호작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../재능/facts.html">재능</a>, <a href="../물 마법/facts.html">물 마법</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../계열/facts.html">계열</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_699096996" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_699096996</a></div>
+      <div class="meta-line">날짜: 2025년 05월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법을 골라 생기는 재능은 그 분야 전채(물 마법이면 물 마법)인가요. 아님 그 계열(물 마법 중 얼음 마법이면 얼음 마법 계열만)인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 마침 이미 답을 했군!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 재능의 범위에 대한 질문의 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../화이트/facts.html">화이트</a>, <a href="../레드/facts.html">레드</a>, <a href="../화룡파천비공/facts.html">화룡파천비공</a>, <a href="../마법/facts.html">마법</a>, <a href="../화염 마법/facts.html">화염 마법</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../마법 할인/facts.html">마법 할인</a>, <a href="../마법 시전 능력/facts.html">마법 시전 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_736953990" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_736953990</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 레드드블은 화룡파천비공 할인이 없는데 의도된건가요? 맞다면 이건 화룡파천비공의 문제인가요 아님 화이트가 무공 쪽으로 뭔가 있는건가요? 아님 빙천마수라공의 특수점? 아님 단순 아일란 관련으로 히든 느낌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 의도 맞습니다. 왜냐면 레드는 화염 마법 전체 할인인데, 화이트는 물, 그 중에서도 얼음만 할인이었어서 다른 부분에서 보너스를 준 거거든......이후 마법 시전 능력 버프가 생기면서 좀 더 할인폭이 많아져서 그렇게 보이는 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화룡파천비공 할인에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../페일 콜드/facts.html">페일 콜드</a>, <a href="../화이트 드래곤/facts.html">화이트 드래곤</a>, <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_559953918" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_559953918</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>[페일 콜드]라는 얼음 마법이 화이트 드래곤 블러드를 선택했는데 포인트를 절감 시켜주지 않습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....확인해보겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페일 콜드 마법과 화이트 드래곤 블러드 선택 시 포인트 절감 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../얼음 마법/facts.html">얼음 마법</a>, <a href="../일반 마법/facts.html">일반 마법</a>, <a href="../아일란 오러/facts.html">아일란 오러</a>, <a href="../냉기 속성/facts.html">냉기 속성</a>, <a href="../마법 할인/facts.html">마법 할인</a>, <a href="../TMI/facts.html">TMI</a>, <a href="../빙계 마법/facts.html">빙계 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563786090" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563786090</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐... 사실 얼음 마법에서 포인트 할인 하나하나 다 빼고 일반마법에 하나하나 다 넣어줘야 해서 많이 번거로운 작업인 건 알지만...
+아일란 오러가 냉기 속성인게 묘하게 따로 놀게 되기도 하지만...
+그래도 고려는 해 주셨으면 해요오...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 고려는 하는 중입니다.....다만 현재 TMI 주제가 대략 50개 이상 들어왔는데 이걸 하면서 할 수 있을지가 의문이라..........그리고 일단 빙계 마법은 유지하고, 일반 마법을 25% 정도만 할인하는 식이 맞는 것 같습니다......
+
+뭐 어쨌든 하는 건 괜찮은 것 같습니다! 보다 디테일하게 고려해볼게요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 일반 마법 특화 변경 작업의 번거로움과 아일란 오러의 속성 문제에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../혈마법/facts.html">혈마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../얼음마법/facts.html">얼음마법</a>, <a href="../번개마법/facts.html">번개마법</a>, <a href="../땅마법/facts.html">땅마법</a>, <a href="../마법 위력/facts.html">마법 위력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632525543" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632525543</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 혈마법으로 시전한 불, 얼음, 번개, 땅마법은 그 자체로 위력이 강해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 핫하 아니다. 근데 그렇게 될 것 같군.....그쪽 계열 마법이 메리트가 없어서.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법으로 시전한 마법의 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../태극지체/facts.html">태극지체</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../얼음마법/facts.html">얼음마법</a>, <a href="../극양버프/facts.html">극양버프</a>, <a href="../극음버프/facts.html">극음버프</a>, <a href="../마법버프/facts.html">마법버프</a>, <a href="../버프 중첩/facts.html">버프 중첩</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_632525543" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_632525543</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 태극지체 작가가 신성마법으로 시전한 혈마법으로 불/얼음마법을 쓰면
+
+신성마법 극양버프, 혈마법 극음버프, 혈마법으로 시전한 마법버프, 극양-불/극음-얼음 버프까지 겹겹으로 중첩되서 위력이 무지막지하게 강해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 그게 무지막지하게 강해질 정도가 아니다 쵸붕.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 태극지체 작가가 신성마법과 혈마법을 조합하여 불/얼음마법을 시전했을 때의 위력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../조화심결/facts.html">조화심결</a>, <a href="../화룡파천비공/facts.html">화룡파천비공</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../빙천수라마공/facts.html">빙천수라마공</a>, <a href="../얼음마법/facts.html">얼음마법</a>, <a href="../유사백도/facts.html">유사백도</a>, <a href="../마라파천공/facts.html">마라파천공</a>, <a href="../흑룡멸천신공/facts.html">흑룡멸천신공</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632676876" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632676876</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조화심결 있으면 화룡파천비공 + 불마법으로 화력이 하늘을 뚫어버린 불마법이나, 빙천수라마공 + 얼음마법으로 마력이나 초능력까지 얼려버리는 유사백도라던가, 마라파천공+마법으로 물리법칙이 어긋난 마법이라던가
+
+흑룡멸천신공을 섞어서 파괴력이 강화된 마법을 쓸 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 셈이죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../증오/facts.html">증오</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../얼음마법/facts.html">얼음마법</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이데아-192764/facts.html">이데아-192764</a>, <a href="../제국제일검/facts.html">제국제일검</a>, <a href="../관계 설정/facts.html">관계 설정</a>, <a href="../반응/facts.html">반응</a>, <a href="../캐릭터 상호작용/facts.html">캐릭터 상호작용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559236604" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559236604</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 수상할 정도로 흑마법 얼음마법에 능통한 초월자 드래곤블러드가 증오를 만나서
+&quot;난 사실 이데아-192764 세계의 님이 그쪽의 제국제일검이랑 떡쳐서 태어났다&quot;고 말하면 반응이 어떨까요? 어떤 수단으로도 이 말의 거짓을 입증할 수 없다는 가정하에
+재미있어할까요 아니면 역겨워할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 진실을 입증할 수도 없을 테니, 일단 믿지를 않겠지만.
+
+&#x27;씨발 그래? 그쪽 세계의 나는 병신 머저리 새끼인가 보지? 그럼 내가 아니잖아! 그럼 알 바냐?!&#x27; 
+
+라면서 바로 죽이려고 할듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤블러드가 증오에게 파격적인 주장을 했을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../빙계 마법/facts.html">빙계 마법</a>, <a href="../마법 재능/facts.html">마법 재능</a>, <a href="../원소 마법/facts.html">원소 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_817293261" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_817293261</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 화이트 루츠는 마법 중에서도 빙계 마법에 특히 강하다든가는 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 원래 빙계에만 강한데, 마법의 재능이 궤를 넘어서 적성이 없는 다른 원소도 빙계 수준으로 올라간 겁니다. 그러니 빙계 마법에 특히 강한데, 다른 마법도 그만큼 강해졌다 봐야 한답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화이트 루츠의 마법 저항력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../승화 용언/facts.html">승화 용언</a>, <a href="../마법/facts.html">마법</a>, <a href="../8서클 마법/facts.html">8서클 마법</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../빙계 마법/facts.html">빙계 마법</a>, <a href="../마법 사용 조건/facts.html">마법 사용 조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563792838" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563792838</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>승화 용언을 가지고 있으면 배운 적 없는 마법이라도 8서클 마법까진 사용할 수 있는 건가요? 아니면 아일란은 따로 8서클 빙계 마법을 배워서 용언으로라도 쓸 수 있는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 알고만 있다면 즉시 사용 가능합니다.
+
+사실 정확히 따지면 마법보다 효율적으로 현상을 그냥 강제하는 것.....
+형태만 마법인 셈이니 마법을 몰라도 할 수 있는 거죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화 용언의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../부정/facts.html">부정</a>, <a href="../아일란식 오러 압축/facts.html">아일란식 오러 압축</a>, <a href="../눈폭풍 베기/facts.html">눈폭풍 베기</a>, <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../비나/facts.html">비나</a>, <a href="../마법 간섭/facts.html">마법 간섭</a>, <a href="../무형의 간섭/facts.html">무형의 간섭</a>, <a href="../냉기 마법/facts.html">냉기 마법</a>, <a href="../열기 마법/facts.html">열기 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_821627199" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_821627199</a></div>
+      <div class="meta-line">날짜: 2025년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그러면 부정 + 아일란식 오러 압축 + 눈폭풍 베기 + 비나 +스펠 브레이크까지 더하면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단 개념에 간섭하는 것엔 정말 강력하거나 특출난 능력 몇 개 빼곤 별 도움이 안 됩니다. 그리고 쵸붕이가 말한 무형의 것에 관한 간섭이 약간 포인트가 다른듯하군.........말 그대로 형체 없는 것, 냉기/열기 마법, 벤시 등을 얘기하는 거라면 스펠 브레이크, 부정, 비나 등등 다 효과를 발휘하겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 특정 능력 조합의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../울티마 계열/facts.html">울티마 계열</a>, <a href="../빙결 마법/facts.html">빙결 마법</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_823383975" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_823383975</a></div>
+      <div class="meta-line">날짜: 2025년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 그럼 그 빙결계열 초월 마법은 울티마 계열 마법인가요? 울티마 계열 빙결마법 되게 좋아하는데 2.0에서는 나와줬으면...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......아이디어를 떠올려보마.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 마법의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../성장/facts.html">성장</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../빙결마법/facts.html">빙결마법</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../회복/facts.html">회복</a>, <a href="../수면/facts.html">수면</a>, <a href="../유아퇴행/facts.html">유아퇴행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656838055" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656838055</a></div>
+      <div class="meta-line">날짜: 2025년 02월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-3 만약 화이트 루츠가 미리 걸어둔 빙결마법이 없었다면 세계수는 죽거나, 큰 피해를 입어 회복과 치료를 위한 매우 긴 수면기를 가지거나, 아니면 아예 어려저셔 유아퇴행을 하고 다시 처음부터 성장을 해야됐나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-3. 아뇨 아예 타서 죽었을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 화이트 루츠의 빙결 마법이 없었다면 세계수가 어떻게 되었을지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

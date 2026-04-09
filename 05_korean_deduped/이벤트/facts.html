@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>이벤트</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>이벤트</h1>
+
+<div class="total">총 QnA 수: 12</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../열린 가능성/facts.html">열린 가능성</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../확정되지 않은 미래/facts.html">확정되지 않은 미래</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../CYOA 시스템/facts.html">CYOA 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573273558" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573273558</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무엇이 열려있단거지!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 일이 일어날지 안 일어날지 열려 있다는 것이죠! 제가 단정지으면 이벤트가 한정되서 확답하면 안 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변 &#x27;열려 있습니다!&#x27;에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../세계일주/facts.html">세계일주</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../당첨/facts.html">당첨</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582564105" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582564105</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 행운A랭 정도면 세계일주 사건 안골라도 세계일주 이벤트에 응보하면 당첨될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. A라면 기대해볼만 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 A랭크로 세계일주 이벤트 당첨 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../자비/facts.html">자비</a>, <a href="../용서/facts.html">용서</a>, <a href="../선물/facts.html">선물</a>, <a href="../주술/facts.html">주술</a>, <a href="../궁극급/facts.html">궁극급</a>, <a href="../관계 진전/facts.html">관계 진전</a>, <a href="../이해득실/facts.html">이해득실</a>, <a href="../순애/facts.html">순애</a>, <a href="../걱정/facts.html">걱정</a>, <a href="../이벤트/facts.html">이벤트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582990626" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582990626</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페리와 상당히 관계가 진전된 상태에서 자비와 무관한 용서를 선물하면 어떤식으로 반응하나요?
+궁극급의 주술이 새겨져있다고 설명까지 한다면 말이죠</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>우선 이걸 왜 줬으며, 원하는 게 있는지부터 물을 겁니다. 이해득실을 따지는 깊은 습관이 있을 테니깐요. 이렇게 큰 선물이라면 이해득실부터 묻겠죠. 원하는 게 있다고 하면 깊게 생각한 뒤, 어느 정도 다 들어줄 겁니다.
+
+그런데 만일 그런 건 없고, 그냥 걱정되서 줬다고 한다면.........이건 바로 순애각이네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페리와의 관계 진전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../거래/facts.html">거래</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../아이돌 그룹/facts.html">아이돌 그룹</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../무력/facts.html">무력</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../동기 부여/facts.html">동기 부여</a>, <a href="../흥미 유발/facts.html">흥미 유발</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606305104" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606305104</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 그럼 최상위 초월자가 되어 메타트론(천공섬 수호)+그 드래곤 로드(?)+아일란(증오 잡기)+프나라(세계수 수호)로 이뤄진 아이돌 그룹을 이벤트 성으로 만들라면 무력에 관한 전폭적 도움 약속으로 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오............그건 드림팀인데.................일단 각자 그렇게 행동할만한 동기를 지급해야 하긴 합니다.
+일단 프나라는 세계수를 설득하면 군말 없이 해줄 겁니다. 세계수가 어머 좋네. 해봐! 하면 즉시 연습생.
+
+메타트론은.............흠. 거래라고 생각하고 이득이 되겠다 싶으면 해줄 것. 아이돌 활동에 거부감은 없을 겁니다. 아마?
+
+로드로드는........얘는 흥미를 유발해야 해요! 재밌어 보이게!
+
+아일란이 제일 어렵긴 한데, 증오 족치기가 조건이라면 가능할듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최상위 초월자들로 구성된 아이돌 그룹 결성 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../이벤트/facts.html">이벤트</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631543566" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631543566</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>힘내요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도로 거창한 건 아니다! 이벤트는 내년에 준비해보는 걸로........? 다음 기회라면 그때가 될 테니........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 격려입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../페리/facts.html">페리</a>, <a href="../프루에늄/facts.html">프루에늄</a>, <a href="../티아매트/facts.html">티아매트</a>, <a href="../아리스/facts.html">아리스</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../야한 이벤트/facts.html">야한 이벤트</a>, <a href="../승부복/facts.html">승부복</a>, <a href="../마이크로 비키니/facts.html">마이크로 비키니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709677207" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709677207</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란/페리/프루에늄/티아매트/아리스는, 작가의 생일같은 특별한 날 뭔가 야한 이벤트를 한다면
+
+각각 어떤 이벤트를 해줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이 또한 현재 시점에선 상상하기 나름이 아닐까 싶음..................
+
+일단 저어는 승부복을 입는 게 떠오르네오. 일단 티아메트는 마이크로 비키니가 어울릴 것 같군아......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW SSS 찍은 작가와 연인이 되고, 자기 연인이 엄청나게 야한걸 좋아하는 변태라는걸 알고있을 때, 각 캐릭터가 어떤 이벤트를 해줄지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../오러부문/facts.html">오러부문</a>, <a href="../임시조교/facts.html">임시조교</a>, <a href="../대련/facts.html">대련</a>, <a href="../이벤트/facts.html">이벤트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720773968" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720773968</a></div>
+      <div class="meta-line">날짜: 2025년 06월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 오러부문 임시조교와 대련이벤트 같은것도 있을수있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 있을 수도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 부문 임시 조교와의 대련 이벤트 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../성장가속/facts.html">성장가속</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727526334" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727526334</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아, 성장가속은 경험치 버프고, 행운은 이벤트 연속발생?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 더 직관적인 이해가 맞겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 스탯과 성장 가속 능력의 차이점을 경험치 버프와 이벤트 연속 발생으로 비유하여 이해를 구하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../NSFW/facts.html">NSFW</a>, <a href="../NTR/facts.html">NTR</a>, <a href="../장르지정/facts.html">장르지정</a>, <a href="../러브코미디/facts.html">러브코미디</a>, <a href="../유부녀/facts.html">유부녀</a>, <a href="../유부남/facts.html">유부남</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../작가/facts.html">작가</a>, <a href="../뺏는 행위/facts.html">뺏는 행위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=26#c_761231412" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=26#c_761231412</a></div>
+      <div class="meta-line">날짜: 2025년 09월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. NSFW NTR방지는, 작가가 &#x27;뺏는&#x27; 거에도 적용됨?
+
+단점 럭키스케베나, 장르지정 하렘물로 인한 러브코미디 이벤트가, 유부녀/유부남한테는 적용되지 않는 식으로
+
+작가가 본의아니게 뺏는 이벤트도 막아줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원치 않는다면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NTR 방지 기능이 &#x27;뺏는&#x27; 행위에도 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../인연/facts.html">인연</a>, <a href="../싱클레어/facts.html">싱클레어</a>, <a href="../루루/facts.html">루루</a>, <a href="../환생/facts.html">환생</a>, <a href="../과거/facts.html">과거</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../세계관 설정/facts.html">세계관 설정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557995564" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557995564</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1 인연 파트 인연은 꼭 미래시점이어야 하나요? 환생을 해서 싱클레어의 어릴 적 소꿉친구가 된다던가 루루의 고향 지대의 생존자라거나...15살 이전에 이벤트가 있게 할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 됩니다! 다만 싱클레어의 친구는 불가능할 겁니다. 몇 안 되는 친구들이 다 죽었거든요. 아, 죽은 줄 알았으나 살아 있었다는 설정은 되겠네요! 미식!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연 파트의 설정 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../이벤트/facts.html">이벤트</a>, <a href="../반대항전/facts.html">반대항전</a>, <a href="../아카데미 최강자전/facts.html">아카데미 최강자전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563261697" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563261697</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>반대항전이나 아카데미 최강자전 같은 이벤트가 있는지 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아카데미 내 이벤트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../이데아/facts.html">이데아</a>, <a href="../제국 수도/facts.html">제국 수도</a>, <a href="../마법/facts.html">마법</a>, <a href="../오러/facts.html">오러</a>, <a href="../싸움/facts.html">싸움</a>, <a href="../취객/facts.html">취객</a>, <a href="../이벤트/facts.html">이벤트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569525364" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569525364</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아의 환경상 싸움이나 이런것의 인식이 꽤나 넓다고 알고 있는데 제국 수도에서 술먹을 취객 둘이 마법이나 오러 등을 사용하며 싸우는 모습은 자주 목격되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>의외로 자주 있는 이벤트일 수도 있어요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 제국 수도에서 마법 사용에 대한 인식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

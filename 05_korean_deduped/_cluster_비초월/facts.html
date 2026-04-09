@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">비초월  ·  비초월자  ·  비초월급</div>
+<div class="total">총 QnA 수: 34</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../성장/facts.html">성장</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../벽/facts.html">벽</a>, <a href="../일반인/facts.html">일반인</a>, <a href="../준초월/facts.html">준초월</a>, <a href="../하위 초월자/facts.html">하위 초월자</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582208479" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582208479</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 비초월 언데드를 아무리 성장시켜도 초월은 못 한다고 하셨는데,  초월의 벽만 안 건들면 일반인-&gt;준초월이나 하위 초월자-&gt;최상위 초월자는 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가불가는 맞습니다. 그걸 어떻게 할 거냐? 는 다른 문제지만 말이죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드의 성장 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../이능/facts.html">이능</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../능력/facts.html">능력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../주문/facts.html">주문</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582208479" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582208479</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 다른 이능 하나도 안 찍고 네크로맨시만 선택하면 초월자여도 1대1로는 비초월한테 따잇당하는 거 맞나요? 언데드 없이 쓸 수 있는 주문은 하나도 없길래.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 그렇죠..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로맨시 능력만 선택했을 때의 전투 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../자연의 힘/facts.html">자연의 힘</a>, <a href="../마나/facts.html">마나</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../컨버전/facts.html">컨버전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606683583" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606683583</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 9서클 혈마법 / 비초월 정령술 빌드로 간다면 마력 비율은 마나:자연의 힘 8:2로 괜찮을까? 정령술은 신체 강화나 재생 쪽으로 투자해서 혈마법과 서로 기능 호환되게 하고 부족할 경우 7서클 혈마법 &#x27;컨버전&#x27;을 쓰는 것도 생각하고 있어</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법/정령술 빌드 마력 비율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../각성/facts.html">각성</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../흑탑주/facts.html">흑탑주</a>, <a href="../부탑주/facts.html">부탑주</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../아틀란티스/facts.html">아틀란티스</a>, <a href="../남극방어전/facts.html">남극방어전</a>, <a href="../역경/facts.html">역경</a>, <a href="../운명/facts.html">운명</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608720994" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608720994</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월에서 한단계 낮은 비초월 주인공은 억까수준도 비초월 수준이겠죠?
+흑탑주랑 1:1맞다이까고 쵸붕이vs세상 찍고 일곱금역 총출동하는 운명급의 길 대신에
+부탑주랑 1:1전투하고 쵸붕이vs아틀란티스 찍고 남극방어전에서 개고생하다 초월각성함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 부탑주는 아님.....어쨌든 본인에게 맞는 역경이 올 테니 일단은 그렇다고 보시면 될듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공의 성장 단계와 그에 따른 억까 수준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../초월 초입/facts.html">초월 초입</a>, <a href="../초월 평균/facts.html">초월 평균</a>, <a href="../초월 막간/facts.html">초월 막간</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../랭크/facts.html">랭크</a>, <a href="../시스템/facts.html">시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609453215" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609453215</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 초월 초입-초월 평균-초월 막간-운명급-비초월 일때의 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위의 말 대로 아무 의미가 없는 가정인 것이다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가가 증오 목을 따고 자리를 계승했을 때의 반응에 대한 추가 질문입니다. 초월 초입, 초월 평균, 초월 막간, 운명급, 비초월 단계별 반응을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월 초입/facts.html">초월 초입</a>, <a href="../초월 평균/facts.html">초월 평균</a>, <a href="../초월 막간/facts.html">초월 막간</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../능력 레벨/facts.html">능력 레벨</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../증오급/facts.html">증오급</a>, <a href="../반응/facts.html">반응</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../전투/facts.html">전투</a>, <a href="../즉사/facts.html">즉사</a>, <a href="../증발/facts.html">증발</a>, <a href="../테러 조직/facts.html">테러 조직</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609886982" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609886982</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 초입-초월 평균-초월 막간-운명급-비초월 일때의 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뇌피셜이지지만 초월평균은 아래는 즉.시.척.살
+초월막간이면 증오급이니깐 평소대로 치고박고
+운명급이면..꿇어야지 뭐..반항하면 초월자고뭐고 즉시 증발인데..
+비초월따리가 보스되면 흑마탑도 이제 망했구나하고 흑탑 세력들 자기살길 찾아서 완전히 쪼개져서
+그냥 이름만 흑마탑인 삼류 테러조직이 되지않을까?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가가 증오 목을 따고 그 자리를 계승했을 때의 반응에 대한 질문에 대한 답변입니다. 초월, 운명, 비초월 등급별 반응을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../체급/facts.html">체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636049177" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636049177</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비초월은 스탯이 S+5.999...에서 막히지 않나요? 깡체급이 그렇게 큰 영향을 주는 이유가 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>맞네????? 왜 이걸 생각하지 못하고 있었지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스의 스탯과 깡체급의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../베히모스/facts.html">베히모스</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../EX/facts.html">EX</a>, <a href="../텍스트 수정/facts.html">텍스트 수정</a>, <a href="../긴급 픽스/facts.html">긴급 픽스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636049177" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636049177</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비초월은 스탯이 S+5.999...에서 막히지 않나요? 깡체급이 그렇게 큰 영향을 주는 이유가 궁금합니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이건 긴급 픽스하겠읍니다.............
+
+이제 베히모스는 힘을 한정으로 EX의 벽을 넘을 수 있다. 텍스트 수정 리스트에 포함시켜둠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스의 스탯과 깡체급의 관계에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../시간 정지/facts.html">시간 정지</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../서클/facts.html">서클</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../이데아/facts.html">이데아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638919391" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638919391</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이 시간 정지라는게 9서클인가 8서클인가요? 시간동결은 이데아 전체를 멈추는거니 8서클?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 사실 시간 정지라는 것 자체가 초월과 비초월의 영역 사이에 겹쳐 있는 거라고 볼 수 있는데,
+적어도 이 상황을 가정한다면 8서클 출력으로는 의미 없음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지가 9서클인가 8서클인가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../융합/facts.html">융합</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_642388446" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_642388446</a></div>
+      <div class="meta-line">날짜: 2025년 01월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 쵸붕이와 마찬가지로 초능력자들 중에 융합같이 다재다능한 능력은 비초월 초능력자에게는 없을까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있을 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력자 능력의 다양성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../공모전/facts.html">공모전</a>, <a href="../인연/facts.html">인연</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../아황/facts.html">아황</a>, <a href="../인연 등급/facts.html">인연 등급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806240581" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806240581</a></div>
+      <div class="meta-line">날짜: 2025년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-2. 공모전 인연들 중에 초월자들도 꽤 존재하던데 초월자들은 다른 비초월 인연들이 비해 많이 비쌀까요? 1아일란급 정도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란보단 저렴할 겁니다. 아황은 0티어 인연이기 때문에......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공모전 인연 초월자들의 가격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../킹반인/facts.html">킹반인</a>, <a href="../자까아/facts.html">자까아</a>, <a href="../힘순찐/facts.html">힘순찐</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../백탑주/facts.html">백탑주</a>, <a href="../무력행사/facts.html">무력행사</a>, <a href="../좌우롤링/facts.html">좌우롤링</a>, <a href="../공간 마법/facts.html">공간 마법</a>, <a href="../진상/facts.html">진상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_825280252" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_825280252</a></div>
+      <div class="meta-line">날짜: 2025년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 자까아가 킹반인 힘순찐 빌드라서 비초월따리 백탑주는 자까아의 스펙을 모르고있는 상태에서 
+자까아가 무력행사 없이 그냥 누워서 좌우롤링만 하면 백탑주는 어떻게 반응하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 누군지 모르면 그냥 진상 1. 공간 마법으로 길거리로 보내주는 서비스</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자까아의 스펙을 모르는 백탑주가 자까아의 행동에 어떻게 반응할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../베히모스/facts.html">베히모스</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../EX스탯/facts.html">EX스탯</a>, <a href="../비초월/facts.html">비초월</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_863080132" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_863080132</a></div>
+      <div class="meta-line">날짜: 2026년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 요르문간드의 신화의 존재 특성으로 비초월 상태에서 EX스탯을 가질 수 있을까요? 베히모스는 되는 것 같던데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 고건 안 되는 걸로 하는 게 맞긴 함...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드와 베히모스의 EX 스탯 보유 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../공청석유/facts.html">공청석유</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../EX/facts.html">EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../초언럭키 남극/facts.html">초언럭키 남극</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_696230087" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_696230087</a></div>
+      <div class="meta-line">날짜: 2025년 05월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-3. 이데아로 발을 내딛는 순간 쵸아 내에서 EX를 찍지 않은 스탯은 비초월 EX를 찍을 수 없다고 했는데 공청석유처럼 효과를 발휘하기까지 시간이 걸리는 경우에는 어떻게 되나요? 선택은 쵸아에서 했으니까 EX 달성? 아니면 이데아에 오고 나서 강화치가 붙으므로 초언럭키 남극이?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5-3. 아니 달성 안 된다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 진입 전후의 EX 스탯 획득 시점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../성장/facts.html">성장</a>, <a href="../영약/facts.html">영약</a>, <a href="../벽/facts.html">벽</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../소화/facts.html">소화</a>, <a href="../기운/facts.html">기운</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715792744" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715792744</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위 질문에서 1799&gt;1800 1 차이로 급이 나뉘는 것도 벽을 뚫어야 한다던데
+
+그 벽을 이 영약으로 충당해서 뛰어넘는게 가능함?
+
+아니면 비초월에서는 아무리 영약을 먹어도 S+++++.999999...에서 멈추는 것처럼, 벽이 막힌 상태에서 영약으로 벽을 넘으려 하면 제대로 소화하지 못하고 영약의 기운을 낭비하게 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다만 영약으로도 막힌 부분을 뚫을 수 있어요. 당연한 거시다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 1799에서 1800으로 넘어가는 벽을 영약으로 뚫을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../합동필살기/facts.html">합동필살기</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../8서클/facts.html">8서클</a>, <a href="../탑주/facts.html">탑주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=6#c_566583047" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=6#c_566583047</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 메테오폴은 대략2명밖에 못쓰는 전설이라 그렇다쳐도
+비초월 8서클따리 그냥탑주들이 모여서 합동필살기쓰는건 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마법 특성상 그런 건 당연히 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메테오폴과 합동 필살기에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../EX스텟/facts.html">EX스텟</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스토리/facts.html">스토리</a>, <a href="../공모전 캐릭터/facts.html">공모전 캐릭터</a>, <a href="../격/facts.html">격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=5#c_567537180" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=5#c_567537180</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아주 가끔씩, 강한데도 격이 낮거나, 격이 높은데도 약한 존재들이 있기는 한데....
+특성상 그게 너는 아닐 테니 신경 안 써도 될 거야!&quot; 이런 언급이 있는데 초월자가 아니여도 EX스텟이 있을 수 있나요? 공모전 캐릭터 생각해보는데 비초월 중에서도 최강급이면 하나정도 EX가 있을 수 있는지 문의드립니다. 완전 사기캐는 아니고 전체 스팩은 초월자에 밀려도 한부분만 특출날 수 있는지요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......격은 스탯이랑 관련 없습니다. 그냥 존재의 크기를 말하는 것........
+
+다만 초월자가 아닌데 EX급 스탯을 가진다라? 설정상 불가능합니다만........
+이를 뒷받침할 충분한 스토리가 있다면 상관 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자와 비초월자의 스탯, 특히 EX급 스탯 보유 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../이능/facts.html">이능</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../비초월/facts.html">비초월</a>, <a href="../이능 레벨/facts.html">이능 레벨</a>, <a href="../격 상승/facts.html">격 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571009854" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571009854</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이해했습니다!
+
+운명급 도달 후에 새로 익힌 이능에는 강제로 격이 오르는게 해당 없는지 궁금합니다
+
+도달 후에 익힌건 그냥 비초월자와 똑같이 비초월  -&gt; 초월 -&gt; 운명으로 가야되는건지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로는 그런데, 위에서 말했듯이 거의 주류 이능인데도 초월급이 아니라면 건너뛸 수 있습니다! 물론 이건 &#x27;주류&#x27; 한정!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운명급 도달 후 새로 익힌 이능의 격 상승 규칙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../강함/facts.html">강함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573651937" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573651937</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 드래곤 로드 말고도 초월자만큼 강한 비초월자가 더 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 이건 드래곤 로드가 예외인 부분이라.........네버랜드가 하위 초월자와 비견될 정도로 강하긴 합니다!
+그러나 아직은? 일단 없다는 것! 아직은?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 로드의 강함에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../성노예화/facts.html">성노예화</a>, <a href="../미션/facts.html">미션</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../미션 성공/facts.html">미션 성공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575048249" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575048249</a></div>
+      <div class="meta-line">날짜: 2024년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자 성노예화 미션은
+1. 비초월자를 성노예로 만든다.
+2. 그 비초월자가 초월자가 될 수 있게 해서 초월자로 만든다.
+
+이 경우도 미션 성공으로 간주하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다. 근데 그게 더 어려울듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 성노예화 미션의 성공 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../블리치/facts.html">블리치</a>, <a href="../화천광골/facts.html">화천광골</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../강제력/facts.html">강제력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606006769" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606006769</a></div>
+      <div class="meta-line">날짜: 2024년 10월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오메가급 초능력으로 블리치 화천광골처럼 규칙을 강제하는 능력을 만들면 초월자, 비초월자 기준으로 어느정도의 강제력을 가질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 뭔지 몰루.............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../EX 스탯/facts.html">EX 스탯</a>, <a href="../바다/facts.html">바다</a>, <a href="../심해/facts.html">심해</a>, <a href="../지상종족/facts.html">지상종족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616901751" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616901751</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 만약 하급초월자가 지상종족이고 심해 밑바닥에서 싸운다해도 그냥 심해어 고기 되는 데스카..?
+하위초월자인데도 바다가르기 당하나..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자와 비초월자의 간극이 그 정도인 것.
+
+EX 스탯의 여부만 봐도 아실 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 하급초월자가 심해에서 싸울 경우의 생존 가능성에 대한 질문입니다. 앞선 질문에서 8서클 준초월자가 하급초월자에게 패배할 것이라는 답변을 이어받았습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../EX 스탯/facts.html">EX 스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616901751" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616901751</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>심해수압이면 핵폭팔도 견딜줄 알았는데.. 나약하군..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자와 비초월자의 간극이 그 정도인 것.
+
+EX 스탯의 여부만 봐도 아실 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 심해 수압에 대한 기대와 실제 초월자의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../결투/facts.html">결투</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../아일란 미사일/facts.html">아일란 미사일</a>, <a href="../깽판/facts.html">깽판</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631837784" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631837784</a></div>
+      <div class="meta-line">날짜: 2024년 12월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 기준을 알수없지만 아무튼 선넘었다면서
+
+닥치는대로 결투걸어 초월자와 비초월자를 줘패는 미친놈이 나타나면
+
+즉시 아일란미사일 발사함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기준을 알 수 없다면 일단 깽판치는 게 아닐까.......적어도 관심 가지기엔 확실한 일인 것 같은데.
+근데 아일란이 알아서 가지, 누가 아일란을 보낼 수 있는 건 아니랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: *censoredUsername*이 초월자와 비초월자를 줘패는 미친놈이 나타났을 때 아일란 미사일 발사 여부를 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../힘/facts.html">힘</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../깡체급/facts.html">깡체급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_636049177" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_636049177</a></div>
+      <div class="meta-line">날짜: 2025년 01월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>암흑기에 깽판친 베히모스가 비초월자인데 중상위급 초월자급 강함을 지닌걸로 아는데 그림자비술 활용 + 베히모스의 깡체급으로 가능해진건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다고 보시면 될 것 같습니다! 후자가 좀 커요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 베히모스의 강함에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../환상마법/facts.html">환상마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113674" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113674</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 아니라면 다른 초월자 중에 9서클 빛마법 쓰는 친구가 있나요, 아니면 비초월자 중에서도 9서클 빛마법사랑 비빌 만한 환상마법 전문가가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....원래는 없다고 했는데, 이제는 노코멘트가 맞겠군요. 다만 그게 비초월자는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 9서클 사용자의 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../능력/facts.html">능력</a>, <a href="../단계/facts.html">단계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_826215628" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_826215628</a></div>
+      <div class="meta-line">날짜: 2025년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 네버랜드가 싸워서 큰 변수 없이는 이길 라인은 어디까지 인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자 단계라면 무조건 변수는 있으니, 비초월자 라인이라고 볼 수 있겠네오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드가 이길 수 있는 상대의 단계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../아이오나/facts.html">아이오나</a>, <a href="../인연/facts.html">인연</a>, <a href="../너프/facts.html">너프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_854745892" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_854745892</a></div>
+      <div class="meta-line">날짜: 2026년 02월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 반대로 원래는 초월자였는데 비초월자으로 조정된 인연들은 존재하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 없을 겁니다. 아이오나가 초월자 인연 중에서 너프를 꽤 받을 예정이긴 한데, 없을듯</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자에서 비초월자로 조정된 인연의 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../베히모스/facts.html">베히모스</a>, <a href="../최강/facts.html">최강</a>, <a href="../네버랜드 할머니/facts.html">네버랜드 할머니</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../스펙/facts.html">스펙</a>, <a href="../현대/facts.html">현대</a>, <a href="../금발 메스가키/facts.html">금발 메스가키</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670528880" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670528880</a></div>
+      <div class="meta-line">날짜: 2025년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>우리 네버랜드 할머니는 사상 최강의 비초월자라는 타이틀을 달만 할까요? 아니면 베히모스처럼 비초월자인데 초월급 스펙인 애가 또 여럿 있었나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상식적으로는 맞는데, 상식 밖의 존재가 또 없는 건 아니라서.....현대를 기준으로 금발 메스가키를 제외하면 최강이 맞긴 할 겁니다....아직은?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드 할머니의 최강 비초월자 타이틀에 대한 질문입니다. 다른 비초월자들의 스펙과 비교하여 질문했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../0급 해결사/facts.html">0급 해결사</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../해결사/facts.html">해결사</a>, <a href="../비초월자/facts.html">비초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=12#c_718255819" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=12#c_718255819</a></div>
+      <div class="meta-line">날짜: 2025년 06월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 흑탑쪽에도 초월자 한명 추가 참전하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>0급 해결사가 다 초월자는 아닙니다. 거의 끝자락에 있는 수준이지만 비초월자도 있워요
+일단 흑마탑에서도 연이 있는 강자를 데려오긴 할 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑의 초월자 참전 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../마법/facts.html">마법</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=20#c_737279859" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=20#c_737279859</a></div>
+      <div class="meta-line">날짜: 2025년 07월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2. 또 남들은 어떤 눈으로 바라볼까요? 솔직히 진짜 비상식적인 존재로 보일 것 같은데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 초월자니까 비초월자들은 뭐가 있긴 하겠지, 정도로 생각할 거예요. 같은 마법 계열 초월자라면 야발 저게 가능해???? 이게 뭐야???? 같은 반응일 테고...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 2-1 질문에 대한 답변 이후, 다른 초월자들의 반응에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../치유력/facts.html">치유력</a>, <a href="../비초월자/facts.html">비초월자</a>, <a href="../페이즈/facts.html">페이즈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_758759790" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_758759790</a></div>
+      <div class="meta-line">날짜: 2025년 08월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>씁 초월해도 4분의 1 이하로 떨어지는 출력은 감당못하나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 선택지만 따지면 그게 맞는데, 실제로 비초월자와 초월자의 치유력을 비교하면 사실상 비교 불가가 맞습니다. 다만 페이즈로 초월하는 경우는 원본도 그냥 초월자라 그렇게 되는 거랄까.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 후 치유력 감소에 대한 질문입니다. 이전 답변에 대한 후속 질문이며, 구체적인 수치(4분의 1)가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../비초월급/facts.html">비초월급</a>, <a href="../격/facts.html">격</a>, <a href="../능력/facts.html">능력</a>, <a href="../스펙/facts.html">스펙</a>, <a href="../월드 빌딩/facts.html">월드 빌딩</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_801539348" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_801539348</a></div>
+      <div class="meta-line">날짜: 2025년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 초월급이 비초월급을 일반적으로 압도하는 이유는 순수하게 초월을 넘으면 그만큼 강해지기 때문인가요 아님 초월급이 되면 비초월은 할 수 없는 능력이 생기기 때문인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 맥락이 같읍니다. 격이 다르기 때문이죠. 스스로 날개를 피워낸 생물과 없는 생물의 차이와 본질적으로 같습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급과 비초월급의 격차에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마수소환/facts.html">마수소환</a>, <a href="../소환/facts.html">소환</a>, <a href="../성공률/facts.html">성공률</a>, <a href="../비초월급/facts.html">비초월급</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802634529" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802634529</a></div>
+      <div class="meta-line">날짜: 2025년 11월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 인보케이션 마수소환은, 하급~최상급까지는 비초월급이니까 딱히 이성같은거 없는 짐승? 얘네들은 그냥 소환진 그리고 마법 시전하면 100% 소환 가능함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐아냐입니다. 만, 성공률은 엄청 높긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 마수소환의 성공률 및 마수들의 지성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

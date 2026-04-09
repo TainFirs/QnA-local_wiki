@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">마법 시스템  ·  마법체계  ·  마법 체계</div>
+<div class="total">총 QnA 수: 25</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../승화 용언/facts.html">승화 용언</a>, <a href="../8서클 마법/facts.html">8서클 마법</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../마나 소모/facts.html">마나 소모</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=5#c_580869806" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=5#c_580869806</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 승화 용언으로 근처를 맴돌게 만든 8서클 마법은 얼마나 오래 지속 되나요?
+
+그리고 승화 용언 횟수 전소모를 통해 발동하는 9서클 마법은 말그대로 발동만 즉시 시켜주는 거고 마력 소모는 있는 건가요? 아니면 8서클 마법처럼 마력 소모 또한 없는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 나름 신경 쓴다면 대략 몇십 분 정도가 아닐까 싶네요!
+
+2. 마나 소모는 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화 용언 마법의 지속 시간과 마나 소모에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../수학적 표현/facts.html">수학적 표현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_581902383" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_581902383</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마법의 캐스팅이 정확하게 뭘까...? 영창이야 주문을 외우는 행위에 가까워 보이는데 캐스팅은 감이 안 오네...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마나를 움직이는 법. 이라고 할까요. 머릿속에 마나라는 하나의 연기가 있다고 생각해봅시다.
+이 연기는 작은 입자로 이루어져 있습니다. 자세히 본다면 각자의 입자가 별자리처럼 이어져 있고, 입자 하나를 건드리면 특수한 현상이 생기며 연기가 불이 되고, 물이 되거나 빛이 될 수도 있고, 한 입자를 건드리면 다른 입자와 공명해서 또 연기가 변하죠.
+
+이 연기가 마나. 입자를 건드리는 과정이 바로 캐스팅인 겁니다. 캐스팅을 성공적으로 한다면 연기가 변하며 마법이 되는 거죠. 
+보통 수학적인 수식으로 표현되며, &#x27;올바른&#x27; 방법으로 마나를 조작하면 현상이 생기는 것. 즉, 제대로 된 마법이 발동되는 겁니다.
+
+마법을 새로 만들기 어려운 이유가 이런 구조라 캐스팅 만들기가 더럽게 어렵기 때문이고요.....
+
+실제로는 조금 더 직관적이긴 한데, 설명하자면 일단 이런 느낌.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시스템의 캐스팅에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../현실 고정 앵커/facts.html">현실 고정 앵커</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../행운/facts.html">행운</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../창작/facts.html">창작</a>, <a href="../참고 작품/facts.html">참고 작품</a>, <a href="../역전재판/facts.html">역전재판</a>, <a href="../SCP 재단/facts.html">SCP 재단</a>, <a href="../종족/facts.html">종족</a>, <a href="../판타지 소설/facts.html">판타지 소설</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../흑바다/facts.html">흑바다</a>, <a href="../장단점/facts.html">장단점</a>, <a href="../미션/facts.html">미션</a>, <a href="../이능/facts.html">이능</a>, <a href="../책 먹는 마법사/facts.html">책 먹는 마법사</a>, <a href="../천재 흑마법사/facts.html">천재 흑마법사</a>, <a href="../오러/facts.html">오러</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../파워 밸런스/facts.html">파워 밸런스</a>, <a href="../신성/facts.html">신성</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../패러디/facts.html">패러디</a>, <a href="../스토리/facts.html">스토리</a>, <a href="../인연/facts.html">인연</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../근원 세계/facts.html">근원 세계</a>, <a href="../쵸챈/facts.html">쵸챈</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582029002" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582029002</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>비현현 만들면서 어느 정도는 다른 데서 따온 거고 어느 정도 비중이 순수 창작임? 많이 참고한 작품이 있다면 어떤 것들?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 말씀하신 것들 중에서 역전재판은 몰루! 역전 재판에서 아는 것은 [이의있음]뿐.......현실 고정 앵커는 대충 전생의 아이템이 생각나서 넣어본 것입니다. SCP 재단의 &#x27;현실 고정 닻&#x27;을 보고 구체화했고요!
+
+제작 과정만 보자면 이런 느낌.
+
+외형 파트는 거의 순수 창작입니다. 그러나 뭐 이건 창작할 구성이 없는 부분이라 티나지는 않고...........
+
+종족은 참조가 크다고 할 수 있겠네요. 제가 아는 판타지 소설 중에서 멋있거나 마음에 들었던 종족의 이미지를 따와서, 창작했거든요. 그러나 고위 종족은 거의 제 아이디어고, 혼혈종은 특히 오리지널. 그러니까 종족은 평소에 접했던 판타지 종족들에서 제가 재밌게 느낀 부분들을 일부 가져왔다고 할 수 있겠네요.
+
+스탯은.....시스템 자체는 익숙할 텐데, 이쪽도 거의 순수 창작입니다. 특히 민첩 부분이 다른 쵸아와 나눠지는 부분이죠. 대부분은 민첩을 속도로 하거든요.....히든 스탯도 그러하고.......아, 행운은 아마 흑바다에 많은 영향을 받은 것 같습니다. 흑바다에도 스탯 행운이 나오거든요.
+
+장단점/미션은 75% 창작, 25% 강한 참조. 사실 말이 강한 참조지 다른 쵸아 보고 오! 이거 재밌네! 하는 장단점을 세계관에 맞게 다듬고 고친 뒤 넣은 돚거질..........그래도 개발 방향성 때문에 대부분은 백지 보고 머리 짜내서 만들었습니다. 개당 100다 보니........몇개는 도저히 못 채우겠더라구요..........이럴 때는 좀 돚거질을 함...........
+
+이능 파트부터 제대로 된 참조들이 나옵니다. 우선 마법에 가장 큰 영향을 준 건 웹 소설 중 하나인 &#x27;책 먹는 마법사&#x27;와 &#x27;천재 흑마법사&#x27;. 특히 책 먹는 마법사는 제가 가장 재밌게 읽은 소설인지라 이능 구성에 꽤나 많은 영향을 받았습니다. 오러의 오러 어빌리티와 마법 시스템의 대부분은 여기서 유래되었죠. 흑마법은 &#x27;천재 흑마법사&#x27;와 공통 영향을 받았고! 초월자 또한 그러하고, 대부분의 파워 밸런스가 ~~서클 정도. 라고 나오는 것도 이때문입니다! 세계관 파밸의 근간이 마법을 잣대로 세워둬서........그러나 마법 구성은 영향을 받았지만, 나오는 마법 주문의 대부분은 순수 창작입니다...........소설에 마법이 저렇게 많이 나오지는 않더라구요. 만들다가 머리 터지는 줄.........
+
+오러는 어빌리티 제외 느낌은 책 먹는 마법사에 영향을 받았지만 무술 파트는 제 아이디어. 무공에 영향을 준 것은 판타지 무협 웹소설 &#x27;SSS급 죽어야 사는 헌터&#x27;입니다. 정공과 마공의 차이, 마음가짐 같은 것에 영향을 받았달까.........그러나 이거 제외하고 깨달음 시스템은 마찬가지로 순수 창작.
+
+신성은 사실 딱 정할 수가 없는 게, 종족이랑 비슷하게 제 순수 아이디어와 여러 매체에서 드러난 성법의 모습이 섞인 결과물입니다! 어디서 어디까지 제가 순수 창작한 건지 측정이 어려우니......대략 의식과 무의식의 콜라보라고 치죠. 그러나 제가 직접 창작한 부분은 허신의 존재에 대한 설정과, 신성 자체의 질서 효과.
+
+정령술은 마법과 비슷하게 천재 흑마법사의 영향을 받았으나, 느낌을 제외하고는 순수 창작.
+초능력은 흑바다에서 가장 큰 영감을 받았습니다. 아예 열어두는 능력이 진짜 참신하더라구요.
+사실 구조 자체도 참조를 할 뻔 했으나.......캔슬. 원래는 마법 학교의 마법 시스템을 참조해보려 했으나, 현재가 더 효율적이고 깔끔하다고 생각. 현재의 구조가 되었습니다.
+
+어쨌든 이능은 이능마다 매커니즘을 다 다르게 한다고 고생 좀 해서, 상당히 여러 모티프와 창작이 섞여 있습니다.
+
+아이템은..........그냥 머리속에 있는 걸 다 꺼낸다는 느낌으로 했기에 무의식적으로 여러 곳에서 모티프 따온 게 많을 겁니다!
+애초에 패러디 아이템도 진짜 많고요. 대사 보면 패러디 천지......
+
+스토리와 인연은 100% 자작. 머리 좀 아팠습니다. 영향을 받았다고는 할 수 있으나, 참조한 적은 없습니다. 이건 제가 혼자 해내고 싶었달까........물론 공모전 한 번 맛보니까 너무 좋다!
+
+마지막으로 NSFW는.......말씀하신 것처럼 근원 세계의 영향을 많이 받은 부분이죠......감도/성애도/음란도 스테이터스 시스템이 주 테마라고 할 수 있으려나.......................사실 이걸 만들겠다고 생전 팔자에도 없는 야겜도 한 번 찍어 먹어봤는데................여기서 많은 영감을 받았읍니다................쵸끼야아아아아아아악!!!!
+
+
+
+일단은 이런데, 사실 창작의 기반은 제가 한 번 본 것들이잖아요. 그래서 참조하지 않는 것도 왕창 들어 있을 겁니다.
+순수 창작이라 한 것도 그 과정에서 다른 걸 보지 않았다는 거지. 다른 걸 보고 자란 제 머리로 한 것은 많으니........
+그러니까 통틀어보자면 제가 말한 것보다 참조나 모티프는 훨씬 많을 것 같네요.
+
+아, 본문에는 없지만 당연히 가장 많이 참조된 것은 쵸챈의 쵸아 전반적으로 모두.
+
+제작 전에 추천수 100 이상의 쵸아와 개인적인 명작을 한 번 씩은 다 해보고 만들었거든요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘의 광시곡/facts.html">힘의 광시곡</a>, <a href="../강의 주명곡/facts.html">강의 주명곡</a>, <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../마법 중첩/facts.html">마법 중첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../용언/facts.html">용언</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=1#c_602940567" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=1#c_602940567</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.힘의 광시곡을 여러번 시전해서 여러 스탯을 올리는게 가능할까요? 마법 중첩에 한계는 없다는데 힘의 광시곡을 미친듯이 중첩하면 얼마나 스탯을 올릴 수 있을까요? 예시)힘의 광시곡을 여러 번 사용해서 힘+1, 민첩+1 등 여러 스탯 올리기
+2.그리고 용언 마법으로 기존에는 불가능했던 마법을 함께 사용할 수 있을까요? 예시)힘의 광시곡+용언 강의 주명곡 같이
+3.마법 융합으로 함께 사용하지 못하는 마법을 융합하여 사용 가능할까요? 예시)강의 주명곡+유의 주명곡
+4.마지막으로 강화의 곡조는 힘의 광시곡에 언급된 함께 사용 못하는 반주, 간주, 주명곡과 이름이 다른데 힘의 주명곡과 함께 사용 가능할까요? 왜 힘의 광시곡만 다른 마법들과 달리 곡조 대신에 간주가 사용 불가능 조건으로 적혀있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아. 제가 중첩 불가를 안 적어뒀나 봅니다. 당연히 같은 마법은 중첩할 수 없습니다.
+여기서 말한 한계는 없다는 EX 이상이라도 상승한다는 거.
+
+2. 놉!
+
+3. 놉!
+
+4. 아 네 됩니다. 근데 힘의 광시곡에 간주가 사용 불가라고 적힌 건 무슨 질문인지 몰루겠음.......지금 나도 헷갈려서 뇌가 좀 멈춘 것 같은데.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 중첩, 용언 마법 조합, 마법 융합, 강화의 곡조에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../피버 드레인/facts.html">피버 드레인</a>, <a href="../제물/facts.html">제물</a>, <a href="../혈주술/facts.html">혈주술</a>, <a href="../데드 매직/facts.html">데드 매직</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603806347" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603806347</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2. &#x27;흑마법의 원리가 일부 적용된 마법&#x27;인 피버 드레인, 제물, 혈주술과 흑마법을 합치고 데드 매직을 시전한다면 가능성이 높아질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>막 합친다고 뭐가 되는 게 아닙니다! 애초에 그거 합치기도 어려운 형식이고.........마법을 합친다는 건, 칵테일 만들기가 아니라 두 가지 기계를 하나로 이어붙이는 것과 같답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 융합의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../바위 마법/facts.html">바위 마법</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624015138" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624015138</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 바위 마법 - 결계술은 마법이 아니다 = 신성 마법으로는 결계술 시전이 불가능한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바위 마법과 신성 마법의 결계술 시전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../멀티플 캐스팅/facts.html">멀티플 캐스팅</a>, <a href="../무영창-극/facts.html">무영창-극</a>, <a href="../마법 중첩/facts.html">마법 중첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../다중 캐스팅/facts.html">다중 캐스팅</a>, <a href="../킹도의 의지/facts.html">킹도의 의지</a>, <a href="../아스트랄벤/facts.html">아스트랄벤</a>, <a href="../고위 마법/facts.html">고위 마법</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../시전 속도/facts.html">시전 속도</a>, <a href="../마법 유지/facts.html">마법 유지</a>, <a href="../성법/facts.html">성법</a>, <a href="../이능 방해/facts.html">이능 방해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624775857" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624775857</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자 그러면 이제 킹도의 의지(마법 중첩을 난사해도 시전 속도가 그대로고, 몇번이고 다중 캐스팅을 시전하는 것도 쉽겠지)를 이용해 멀티플캐스팅x무영창-극을 하면 시동어 읊지 않고 무지성중첩이 가능할듯 한데 이경우는 어떤가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 그걸 생각하신 거라면 뭔가 오해가 있는 건데............. 말씀하신 아스트랄벤은 말이죠, 한 사람이 걸고 유지하는 게 아니라 특정 장소에 마법진의 형태로 유지해두고 있는 것입니다. 그러니까 혼자서 감당할 수 있는 양이 아니라는 거죠. 사람이 할 일이 아님.........그냥 감옥 시설 같은 겁니다. 그것도 어마어마한 고급의........ 쇠창살이 죄수를 가둬야 하는데, 누군가 한 사람이 감옥의 죄수들 모두를 맨손으로 붙잡고 감방에서 못 나가게 하겠다! 같은 거라, 현실성이 없습니다. 유지는 커녕 애초에 그 정도의 과다한 중첩은 감당 못 할 겁니다. 이게 됐으면 성법보다 마법이 이능 방해에서 최강이었을 것. 멀티플 캐스팅의 전체 내용은 이러합니다. [멀티플 캐스팅 설명 텍스트] 어쨌든 보시다시피 고위 마법의 경우 열 번도 쉽지 않답니다. 즉, 안 된다는 뜻.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 킹도의 의지와 멀티플 캐스팅을 이용한 지속형 마법의 무지성 중첩 가능성</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../마도/facts.html">마도</a>, <a href="../마법융화/facts.html">마법융화</a>, <a href="../서클 이전/facts.html">서클 이전</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627136616" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627136616</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 근원마법은 서클 이전, 마력 그 자체를 쓰는 마법이랬는데, 그러면 신성으로 마법을 쓰는 신성마법으로 근원마법을 쓰는건 힘든가요?
+
+아니면 마도의 의지나 마법융화처럼 가능하다?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 못 하죠 그건.
+
+2. 현재로썬 아닙니다. 같은 수준.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 근원마법과 신성마법의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../드래곤 스킨/facts.html">드래곤 스킨</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../8서클 마법사/facts.html">8서클 마법사</a>, <a href="../내성/facts.html">내성</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../마법 속성/facts.html">마법 속성</a>, <a href="../마법 대결/facts.html">마법 대결</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_628055463" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_628055463</a></div>
+      <div class="meta-line">날짜: 2024년 12월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 드래곤 스킨은 불마법에 절대내성이라는데
+
+그럼 불마법만 익힌 9서클 마법사는 드래곤 스킨 쓴 8서클 마법사를 절대 못이기나요?
+
+드래곤 스킨은 신성마법으로 시전한 불마법도 완벽하게 막나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>드래곤 스킨을 썼으면 물이나 얼음 마법으로 강타해서 터트려버려야 합니다. 다른 쪽에는 약해서 못 쓰는 계열이라도 위력만 충분하면 부술 수 있습니다. 신성 마법의 경우에는 내성과 별개로 서서히 마법을 분해시킬 수 있을 테고.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 스킨의 내성 및 마법 상성, 그리고 신성 마법의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법/facts.html">마법</a>, <a href="../성물/facts.html">성물</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../이능 계통/facts.html">이능 계통</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../성법 아이템/facts.html">성법 아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631458708" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631458708</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 혈마법이 주로 피를 매개로 마법을 사용하는 마법 계통인 것처럼 마법 창조를 통해서 성물을 매개로 사용할 수 있는 마법을 만들어 내는 것도 가능한가요?
+
+예를 들면 두 마법을 한 세트로 만들고, 특정한 마법을 성물에 담아 두었다가 성물을 매개로 또 다른 특정 마법을 발동하면 성물에 담긴 마법과 추가로 시전한 마법이 서로 합쳐지며 발동하는 형태라던가.
+성물이나 성법 아이템을 매개체나 소모품으로 사용해 훨씬 강력한 마법을 사용하는 형태라던가.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마법인데 성물이 나온다라.....이 둘은 별로 어울리지 않습니다만.......
+어쨌든 이것만 봐서는 안 되는 게 맞다 쵸붕. 하지만 그림자 비술을 만들듯이 새로운 이능 계통 비슷한 걸 만든다면 모를 일이겠죠.........
+
+2. 가능성이야 열려 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성물을 매개로 하는 마법 창조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../조화심결/facts.html">조화심결</a>, <a href="../화룡파천비공/facts.html">화룡파천비공</a>, <a href="../불마법/facts.html">불마법</a>, <a href="../빙천수라마공/facts.html">빙천수라마공</a>, <a href="../얼음마법/facts.html">얼음마법</a>, <a href="../유사백도/facts.html">유사백도</a>, <a href="../마라파천공/facts.html">마라파천공</a>, <a href="../흑룡멸천신공/facts.html">흑룡멸천신공</a>, <a href="../마법 조합/facts.html">마법 조합</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632676876" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632676876</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>조화심결 있으면 화룡파천비공 + 불마법으로 화력이 하늘을 뚫어버린 불마법이나, 빙천수라마공 + 얼음마법으로 마력이나 초능력까지 얼려버리는 유사백도라던가, 마라파천공+마법으로 물리법칙이 어긋난 마법이라던가
+
+흑룡멸천신공을 섞어서 파괴력이 강화된 마법을 쓸 수 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 셈이죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../홍해/facts.html">홍해</a>, <a href="../승화용언/facts.html">승화용언</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../용언/facts.html">용언</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../재료/facts.html">재료</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639113674" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639113674</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>증오는 승화용언으로 하루 1번 9서클 마법을 쓸 수 있으니 홍해도 쓸 수 있을 텐데, 실제로 아일란이랑 싸울 때도 홍해 쓴 적 있나요? 민간인 2000명만 잡아다가 걸레처럼 쥐어짜면 1초 분량은 나올 거 같은데 1초 동안 초강화되면 꽤 유용한 변수로 쓰일 거 같아서요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....사실 혈마법처럼 직접적인 재료가 필수적으로 필요한 건 용언을 못 쓰는 게 맞습니다. 이건 명시를 해둬야 하겠군요. 정확히는 이제라도 바꿔야 할듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 승화용언 사용 가능 여부와 홍해 사용에 대한 질문입니다. 용언 사용에 필요한 재료에 대한 내용도 포함됩니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../서클/facts.html">서클</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../현실 수학/facts.html">현실 수학</a>, <a href="../구조/facts.html">구조</a>, <a href="../형태/facts.html">형태</a>, <a href="../상태/facts.html">상태</a>, <a href="../마법 구현/facts.html">마법 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649741113" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649741113</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 설정을 보면 마법서 중요한건 3가지 캐스팅 영창 서클인데 영창이야 주문 외우는거고 서클도 타입문 마술각인 비슷한거러 이해가 되는데 캐스팅은 어떤것입니까 쵸아내 예시를 보긴 했는데 구체적으로 어떻게  해야 캐스팅이 되서 마법이 써지는 건가요 
+
+일단 전 캐스팅이 현실 수학이라 머리속에서 구구단(캐스팅) 외우면서 입으로 영창외워서 쓴다 뭐 이정도로 추측했는데 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>0. 오히려 재밌게 해줘서 내가 고맙다 쵸붕!
+
+1. 수학으로 비유를 하자면 그게 맞습니다.
+설정을 좋아하는 쵸붕이를 위해 조금 더 사실적이고 구체적으로 설명을 드리겠습니다.
+
+마법은 구름 만들기라고 볼 수 있습니다. 구름 하나가 있다고 보죠. 이게 바로 마법입니다.
+이 구름을 구성하는 수분 입자들이 마나고요. 이 마나의 구조와 형태, 상태를 조작하는 것으로 구름이 변하며, 그러니까 마법이 각기 다른 현상을 구현하게 됩니다. 그러니까 마나를 조작해서 현상을 구현하는 것을 마법이라고 할 수 있죠.
+
+이때 구름의 입자인 마나는 뇌의 뉴런처럼 서로 얽혀 있습니다. 입자 하나를 건드리면 옆의 입자도 영향을 받고, 특정 성질을 부여하면 이에 따라 다른 입자도 형태와 상태가 변하죠. 이게 마법의 난이도가 높은 이유입니다. 
+
+그러니까 최고위 마법의 캐스팅은 이 구름의 입자를 하나하나 다 고려하며 거대한 한 가지의 현상을 구현하는 싸움이라고 할 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 캐스팅에 대한 질문입니다. 질문자가 마법 설정에 대한 이해를 바탕으로 캐스팅의 작동 방식에 대해 구체적으로 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../무영창/facts.html">무영창</a>, <a href="../언령/facts.html">언령</a>, <a href="../마법/facts.html">마법</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../마법 숙달/facts.html">마법 숙달</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../마력스탯/facts.html">마력스탯</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../마법 발동 속도/facts.html">마법 발동 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657942695" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657942695</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 9서클 마법사가 새로운 마법 익히는 과정 예상이 이게 맞을까요?
+
+1. 캐스팅 수식과 영창 암기. 이 상태로도 바로 사용은 가능하지만, 아직 시전 속도가 조금 느림
+
+2. 마법 반복숙달하면서 캐스팅 속도, 영창 속도 단축시키기. 무영창과 언령이 있다면 영창 속도 단축시키기는 스킵 가능.
+
+3. 발동 속도를 주력마법급으로 단축시키는 과정에서 마법에 익숙해져 마법의 위력도 오름. 기존에 주력으로 쓰던 마법과 같은 위력이 나올 정도면 그 마법 마스터했다고 봐도 무방.
+
+4. 이 과정에서 서클 자체가 견고해지고 단련되서 전체적인 마법의 위력과 마력스탯 상승이 이뤄짐.
+
+이 과정이 맞을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오 맞워요. 물론 약간 달라질 수는 있겠으나, 정석적으로 표현하자면 여기가 맞겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사가 새로운 마법을 익히는 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../수인/facts.html">수인</a>, <a href="../제약/facts.html">제약</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../주술회전/facts.html">주술회전</a>, <a href="../영역전개/facts.html">영역전개</a>, <a href="../필중/facts.html">필중</a>, <a href="../운명급 개념/facts.html">운명급 개념</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809959948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809959948</a></div>
+      <div class="meta-line">날짜: 2025년 11월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 최상급 결계술을 기반으로 9서클 마법을 만들면 주술회전 영역전개처럼 영역 내부의 적에게 시전자의 마법을 필중하게 하는 마법을 만들 수 있나요? 필중은 운명급 개념이니까 주술회전처럼 수인 맺은 상태에서만 유지되고 결계 외부 공격에 약하고 방어, 패링 같은 대처가 가능하고 영창 필수로 해도 9서클로는 안되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>자주 나오는 질문인데, 가능은 합니다. 대신 그만큼 제약이 걸릴 수밖에 없다는 걸 알아두세오.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 결계술과 마법 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../헬리오스/facts.html">헬리오스</a>, <a href="../마법 융합/facts.html">마법 융합</a>, <a href="../매직 리라이트/facts.html">매직 리라이트</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../핵폭발/facts.html">핵폭발</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../초월기/facts.html">초월기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816531947" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816531947</a></div>
+      <div class="meta-line">날짜: 2025년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 초월 마법 헬리오스를 응용해서 핵폭발을 일으키는건 매직 리라이트나 마법 융합으로 익스플로전 시키는건 안되고 아예 핵폭발을 시키는 마법을 따로 만들어야 헬리오스를 폭발시킬 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그걸 응용해서 핵 폭발? 어떤 원리인지는 자세히 모르지만, 보통 마법으로 건드릴 부분은 절대 아니죠. 적절하게 조합된 초월기 정도는 되어야 하지 않을지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 헬리오스를 이용한 핵폭발 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../물마법/facts.html">물마법</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../빙결계열/facts.html">빙결계열</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_823383975" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_823383975</a></div>
+      <div class="meta-line">날짜: 2025년 12월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 물마법 초월 마법에서 빙결계열 초월 마법은 없는데 그냥 쵸아 내 선택지에서만 없고 이데아에는 존재하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>있다고 봐도 되긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 마법의 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../마법/facts.html">마법</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../신체 붕괴/facts.html">신체 붕괴</a>, <a href="../공명 현상/facts.html">공명 현상</a>, <a href="../내구 무시/facts.html">내구 무시</a>, <a href="../신체 진동수/facts.html">신체 진동수</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_835039080" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_835039080</a></div>
+      <div class="meta-line">날짜: 2026년 01월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 민첩 높은 마법사면 분자 단위의 조정도 가능하다는데 그러면 상대의 신체 진동수에 맞춘 파동을 발사해 공명 현상으로 내구 무시하고 신체를 붕괴시키는 마법도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음 그랬다고? 염동력 관련으로 그런 얘기를 한 적은 있다만 마법에서 말한 적은 없을 텐데...</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../부정/facts.html">부정</a>, <a href="../원소마법/facts.html">원소마법</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../내상/facts.html">내상</a>, <a href="../자힐/facts.html">자힐</a>, <a href="../마법 위력/facts.html">마법 위력</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_685176259" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_685176259</a></div>
+      <div class="meta-line">날짜: 2025년 04월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12-2. 그럼 원소마법 초월마법에 부정 써서 내상 감수하고 위력 줄인 다음 자힐하기가 가능? 이렇게 쓰면 초월마법 대미지보다 내상이 더 커서 본말전도가 되지 않을까 싶은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되죠.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../인/facts.html">인</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마법/facts.html">마법</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../힘의 교환/facts.html">힘의 교환</a>, <a href="../계약/facts.html">계약</a>, <a href="../조종/facts.html">조종</a>, <a href="../운명/facts.html">운명</a>, <a href="../마법 시스템/facts.html">마법 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760556356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760556356</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 인보케이션 마법 그중 쵸아에 없는 것들 중 이데아 내에 위 같은거. 힘의 교환, 계약으로 인과를 비트는, 계약 내용에 따라 계약한 대상을 조종하는 그런 계열의 마법이 존재하나요? 아님 순전히 운명급 영역?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이미 쵸아 내에고 그쪽의 마법이 있죠. 그러니 밖에도 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 마법 중 쵸아에 없는 마법의 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../홍석/facts.html">홍석</a>, <a href="../도플갱어/facts.html">도플갱어</a>, <a href="../루나 스티그마/facts.html">루나 스티그마</a>, <a href="../불사신/facts.html">불사신</a>, <a href="../드라큘라/facts.html">드라큘라</a>, <a href="../약점/facts.html">약점</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../혈석의 관/facts.html">혈석의 관</a>, <a href="../부활 마법/facts.html">부활 마법</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../피 소비/facts.html">피 소비</a>, <a href="../마나 소비/facts.html">마나 소비</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../마법 효과/facts.html">마법 효과</a>, <a href="../마법 준비물/facts.html">마법 준비물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766637492" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766637492</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 마법창조로 이런 마법 되나요?
+
+1-1. 이름: 혈족의 관.
+서클: 9서클.
+계열: 혈마법.
+하위 마법: 홍석, 도플갱어, 루나 스티그마, 불사신, 드라큘라.
+준비: 최소 피 1000000L
+효과: 홍석으로 이루어진 혈석의 관을 생성. 사용자가 사망시 관에서 부활한다.
+-약점
+: 부활 시 한동안 약화된다.(피를 소비해 회복 가속 가능)
+: 사용자의 격에 따라 제작에 드는 피와 마나가 상승한다.
+: 영혼이 통째로 소멸당하면 발동하지 않는다.
+: 관은 한번에 하나만 존재할 수 있다.
+: 만드는데 오래 걸린다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그냥 되는 걸로 하지.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조를 통한 혈족의 관 마법 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../주술/facts.html">주술</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../서클마법/facts.html">서클마법</a>, <a href="../땅 마법/facts.html">땅 마법</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570601922" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570601922</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결계술을 포함한 주술은 서클마법인가요? 아니면 편의상 땅 마법에 포함시킨 것?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주술과 서클마법, 땅 마법의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../신성마법/facts.html">신성마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법체계/facts.html">마법체계</a>, <a href="../성물/facts.html">성물</a>, <a href="../마법 매개체/facts.html">마법 매개체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631458708" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631458708</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 신성마법 이야기였어요. 저번에 신성마법은 성물에 담을 수 있다는 답변을 본적이 있어서...
+하여간 그림자 비술도 만들 수 있으니 이런 계통의 마법체계도 만들려면 만들수 있겠지...! 3억년 정도 만지작거리면...!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그래도 안 되는 것이 맞는 것이다 쵸붕! 신성 마법도 사실 성물과 잘 맞지는 않기 때문이지........
+그냥 마법 매개체에 담는 것이 더 좋을 것 같군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성마법과 성물의 관계에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../하얀 그림자/facts.html">하얀 그림자</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법체계/facts.html">마법체계</a>, <a href="../중력 마법/facts.html">중력 마법</a>, <a href="../신성 마도/facts.html">신성 마도</a>, <a href="../기적 마도/facts.html">기적 마도</a>, <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../학문/facts.html">학문</a>, <a href="../캐스팅 수식/facts.html">캐스팅 수식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686961016" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686961016</a></div>
+      <div class="meta-line">날짜: 2025년 04월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 새로운 마법체계, 예를 들어 중력을 집중적으로 다루는 마법들을 만들어서 중력마법이라 불리는 체계를 만들어보겠다던가, 신성으로만 쓸 수 있는 신성마도/기적마도를 만들어보겠다던가, 그림자 비술과 하얀그림자를 마법으로 구현해보겠다던가, 이런걸 해보려면
+
+우선 만들고자 하는 마법체계의 기반이 되는 학문을 먼저 창시하고 그 학문을 기반으로 캐스팅 수식을 만들어야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 학문까진 안 가도 되요. 그런 마법을 만들 수 있으면 그게 이미 학문의 영역에 다다른 것이니깐...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 새로운 마법 체계 창조에 필요한 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../근원마법/facts.html">근원마법</a>, <a href="../일반마법/facts.html">일반마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../마법 체계/facts.html">마법 체계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686961016" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686961016</a></div>
+      <div class="meta-line">날짜: 2025년 04월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8. 마법의 시작? 왠지 근원마법이 떠오르는 설명인데
+
+서클이 없는 마법이었던 근원마법에서 서클 체계가 생기고 처음 만들어진게 일반마법?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 그렇다고 봐야죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 일반 마법과 근원 마법의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

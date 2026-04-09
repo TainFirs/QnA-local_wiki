@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">호감  ·  호감작</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../악마/facts.html">악마</a>, <a href="../천사/facts.html">천사</a>, <a href="../용사/facts.html">용사</a>, <a href="../관계/facts.html">관계</a>, <a href="../감정/facts.html">감정</a>, <a href="../호감/facts.html">호감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574120794" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574120794</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 되살아난 루시퍼는 용사에게 악감정이 있을까요? 용사의 무술이나 창은 좀 싫어하려나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 루시퍼는 용사를 미워하지 않습니다. 오히려 한편으로는 고마움을 느낄 정도죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../성장/facts.html">성장</a>, <a href="../신단수/facts.html">신단수</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../신단수-세계수/facts.html">신단수-세계수</a>, <a href="../신단수-프나라/facts.html">신단수-프나라</a>, <a href="../자아/facts.html">자아</a>, <a href="../호감/facts.html">호감</a>, <a href="../인간 관계/facts.html">인간 관계</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_581907982" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_581907982</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 신단수가 이데아에 있고 그 사실을 세계수랑 프나라가 알고 있으면 신단수-세계수, 신단수-프나라는 서로를 어떻게 보나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 어린 신단수라면 단순히 호감을 품는 정도. 이때는 자아가 옅어서 강아지 정도로 보셔야 합니다. 프나라도 마찬가지겠죠.
+꽤나 성장해서 제대로 된 자아가 형성된 신단수라면 세게수에게 큰 호감을 품을 겁니다! 아마 언니 정도로 여기지 않을지......
+프나라는.............조금 무서워 하지 않을까 싶네요.
+
+세계수는 처음부터 인자한 시선으로 볼 테고, 프나라는 세계수에게 맞춰서 생각할 겁니다.
+세계수가 좋으면 좋다, 안 좋으면 안 좋다. 그런 느낌.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신단수의 존재와 세계수, 프나라의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../화이트 루츠/facts.html">화이트 루츠</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../호감/facts.html">호감</a>, <a href="../경계심/facts.html">경계심</a>, <a href="../친해지기/facts.html">친해지기</a>, <a href="../정실 무브/facts.html">정실 무브</a>, <a href="../엘븐하임/facts.html">엘븐하임</a>, <a href="../보모/facts.html">보모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_600260931" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_600260931</a></div>
+      <div class="meta-line">날짜: 2024년 10월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인간인 작가가 세계수에게 호감을 얻으려면 무엇을 하는 것이 좋을까요…
+마냥 그 호감이 화이트 루츠 수준까지 가려면…?
+친해지면 세계수 단말이 엘븐하임 올 때마다 반겨주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단 경계심을 풀어야 합니다. 그리고 인간 관계에 정도는 없는 법.....어떻게든 잘 치대면 친해질 수 있을지도......
+물론 화이트 루츠 수준까지 되려면, 눈의 수호자마냥 세계수 기준 정실 무브를 계속 보여주는 것으로.........
+
+2. 세계수가 싫어할 성격은 아닌데, 경계는 합니다. 친해지면 이만한 보모도 없지만요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수에게 호감을 얻는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../호감/facts.html">호감</a>, <a href="../인연/facts.html">인연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_602987479" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_602987479</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 증오보자마자 재수없다고 면상에 강철말뚝 처박으면
+
+아일란에게 무슨취급을 받음?(인연기준)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. &quot;호감........!&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란에게 강철 말뚝을 박았을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../유혹/facts.html">유혹</a>, <a href="../호감/facts.html">호감</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_608592412" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_608592412</a></div>
+      <div class="meta-line">날짜: 2024년 11월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>8) 그래서 호감이 있는 상대를 유혹할 때는?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>8. 일단 뭐든 해보지 않을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아리스의 유혹 방식에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../맹신/facts.html">맹신</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../선함/facts.html">선함</a>, <a href="../부끄러움/facts.html">부끄러움</a>, <a href="../호감/facts.html">호감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611626495" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611626495</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>맹신에 약화 하나 박고 대상을 아냐로 지정, 아냐의 선함과 자기를 항상 지켜보며 응원하고 있다는걸 한치의 의심도 없이 믿는다, 라고 하면 아냐는 부끄러워하면서도 좋아할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 그건 그럴 수도 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;맹신&#x27; 특성을 이용해 &#x27;아냐&#x27;에 대한 절대적 믿음을 가졌을 때 아냐의 반응에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../세계를 걷는 자/facts.html">세계를 걷는 자</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../인연/facts.html">인연</a>, <a href="../호감/facts.html">호감</a>, <a href="../캐릭터 관계/facts.html">캐릭터 관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621427988" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621427988</a></div>
+      <div class="meta-line">날짜: 2024년 12월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 세ㄱ계수가 가지고 있는 인연은 프나라 하나인가요. 아니면 아일란도 괜찮게 보고 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아일란에 대해선 호감을 가지고 있답니다. 처음에는 경계했는데, 500년 동안 듣고 보다 보니 얘는 찐이구나 싶었을 겁니다.
+&#x27;아! 그냥 짱세고 착한 철인이잔아!&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세계수의 인연 대상에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../민물장어/facts.html">민물장어</a>, <a href="../불괴의마음/facts.html">불괴의마음</a>, <a href="../강철멘탈/facts.html">강철멘탈</a>, <a href="../성실/facts.html">성실</a>, <a href="../호감/facts.html">호감</a>, <a href="../인간관계/facts.html">인간관계</a>, <a href="../능력/facts.html">능력</a>, <a href="../마음가짐/facts.html">마음가짐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=2#c_631763528" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=2#c_631763528</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>민물장어/불괴의마음/강철멘탈 조합으로 하루를 1년처럼 노력하는 작가는 증오같은 싸패만 아니면 누구든 호감을 사겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 성실한 사람을 싫어하기는 쉽지 않죠. 그게 호감을 사는 거랑은 결이 많이 다르지만........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민물장어/불괴의마음/강철멘탈 조합으로 하루를 1년처럼 노력하는 작가에 대한 호감도 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../뽀뽀/facts.html">뽀뽀</a>, <a href="../애정 표현/facts.html">애정 표현</a>, <a href="../호감/facts.html">호감</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=10#c_650760172" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=10#c_650760172</a></div>
+      <div class="meta-line">날짜: 2025년 02월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>설명 왤케 잘해 이해가 쏙쏙 되잖아!
+
+일루와잇! 뽀뽀쪽</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230702sac/6479c9995900a6c9c242e898d1746c668adbe0fc1a2650c08f9113d1db5ba501.mp4?expires=1777597200&amp;key=iX8boQZNedavJbBnhtcXQg</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 답변에 대한 칭찬과 애정 표현입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../미친놈/facts.html">미친놈</a>, <a href="../애정/facts.html">애정</a>, <a href="../호감/facts.html">호감</a>, <a href="../납득/facts.html">납득</a>, <a href="../대상 인식/facts.html">대상 인식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661723602" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661723602</a></div>
+      <div class="meta-line">날짜: 2025년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그래도 싫어하거나 하진 않... 겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사람에 대한 미친놈이구나~하는 납득과 호감은 별개죠.
+문제는 반대로 아무리 애정하는 대상이라고 해도 끝없이 미친놈으로 인식되지 말란 법이 없다는 것이다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 작가의 행동에 대한 로드와 메타트론의 반응에 대한 대화 중, 작가의 호기심에 대한 반응을 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../관계/facts.html">관계</a>, <a href="../생일/facts.html">생일</a>, <a href="../부담/facts.html">부담</a>, <a href="../호감/facts.html">호감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=5#c_661831363" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=5#c_661831363</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 생일 챙겨주려 하면 부담스러워 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 조금은 그럴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 생일 선물을 주는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../인연/facts.html">인연</a>, <a href="../악연/facts.html">악연</a>, <a href="../감정/facts.html">감정</a>, <a href="../실리/facts.html">실리</a>, <a href="../멘헤라/facts.html">멘헤라</a>, <a href="../얀데레/facts.html">얀데레</a>, <a href="../호감/facts.html">호감</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813047236" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813047236</a></div>
+      <div class="meta-line">날짜: 2025년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 인연에서 악연을 선택한 경우 이 &#x27;악연&#x27;은 감정적인 측면일까요, 실리적인 측면일까요? 예를들면 멘헤라나 얀데레처럼 기저에 있는 감정은 호감이지만 삶을 벼랑 끝으로 밀어붙이는 관계는 악연으로 판정할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기본값은 감정적인 쪽입니다. 후자는 아마 어렵지 않을까 싶네오....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인연-악연 선택의 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../하렘물/facts.html">하렘물</a>, <a href="../개연성 보정/facts.html">개연성 보정</a>, <a href="../Falling In The LOVE/facts.html">Falling In The LOVE</a>, <a href="../페리나 아일란/facts.html">페리나 아일란</a>, <a href="../호감/facts.html">호감</a>, <a href="../시선/facts.html">시선</a>, <a href="../인연/facts.html">인연</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_688471998" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_688471998</a></div>
+      <div class="meta-line">날짜: 2025년 04월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력 Ex가 &#x27;이쁘다&#x27;로 끝나는건 싸울 때고, 친한 사이거나 할 때는 아냐처럼 멍하니 바라볼 수도 있댔는데
+
+그럼 얼굴 항상 가리고 다니다가 가면 벗고 얼굴 보이면, 인연/장르지정 하렘물/개연성 보정/Falling in the love로 좋아한다까지는 아니여도 호감 정도는 있다 기준으로
+
+페리나 아일란도 잠깐 할 말 잃고 멍하니 바라볼 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쌉가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 Ex의 반응과 페리나 아일란도의 반응에 대한 질문입니다. 얼굴을 가리고 있다가 벗었을 때의 반응에 대한 가정을 전제로 합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../집착/facts.html">집착</a>, <a href="../광기/facts.html">광기</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../호감/facts.html">호감</a>, <a href="../관계/facts.html">관계</a>, <a href="../감정/facts.html">감정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_698506086" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_698506086</a></div>
+      <div class="meta-line">날짜: 2025년 05월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 사랑해x4는 호감을 느끼지마자 그 호감을 증폭해서 광기에 가까운 사랑으로 만듬?
+
+아니면 사랑이 깊어질 수록 집착이 심해지는 식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자에 가깝죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 설정 &#x27;사랑해x4&#x27; 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../환수/facts.html">환수</a>, <a href="../엘프/facts.html">엘프</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../루루/facts.html">루루</a>, <a href="../존경심/facts.html">존경심</a>, <a href="../친밀감/facts.html">친밀감</a>, <a href="../호감/facts.html">호감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721116475" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721116475</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 환수나 엘프가 초월급 정령술사를 봤을 때의 반응은 어때? (루루 기준으로도 봐도 상관없음.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 일단 알 수 없는 존경심이나 친밀감이 크게 느껴지긴 할 겁니다. 숨기지 않는다면 이 부분이 꽤나 커서 본능적인 단위에서 호감을 살 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월급 정령술사에 대한 환수/엘프의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../감정/facts.html">감정</a>, <a href="../호감/facts.html">호감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557477147" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557477147</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 증오가 침참되면 아일란을 어떻게 생각할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아일란을 좋아하게 될 겁니다! 이성적인 건 아니고요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 침잠된 증오가 아일란을 어떻게 생각할지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../네버랜드/facts.html">네버랜드</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../초월드래곤/facts.html">초월드래곤</a>, <a href="../엘더뱀파이어/facts.html">엘더뱀파이어</a>, <a href="../영입 제안/facts.html">영입 제안</a>, <a href="../파워 밸런스/facts.html">파워 밸런스</a>, <a href="../호감/facts.html">호감</a>, <a href="../제작자/facts.html">제작자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558711449" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558711449</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.네버랜드는 인연찍으면 쵸붕이가 초월드래곤이건 엘더뱀파이어건뭐건 영입제안하고보는데
+양심이 없는거임 아니면 일단 질러보는거임?
+파격적인 제안ㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 네버랜드는 강합니다. 지금도 하위 초월자는 이기고, 진짜 초월자가 된다면 중상위까진 쉽게 가죠.
+양심이 없다기보단 호감의 표시겠죠. 애초에 제작자가 플레이어의 파워 밸런스를 고려하고 반응을 정할 수도 없고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네버랜드 스킬의 영입 제안에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../관대함/facts.html">관대함</a>, <a href="../평판/facts.html">평판</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../호감작/facts.html">호감작</a>, <a href="../문란한 성생활/facts.html">문란한 성생활</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_702242712" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_702242712</a></div>
+      <div class="meta-line">날짜: 2025년 05월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-3. 그럼 관대함의 효과는, 문란한 성생활로 인한 평판작 디버프, 호감작 디버프같은걸 없애주는 장점이라 생각하면 됨?
+
+착하고 이쁜데 문란해서 좀 그렇다에서 문란해서 좀 그렇다를 제거해주는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그건 당연히 YES.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 관대함의 효과에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

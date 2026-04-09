@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>경험치</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>경험치</h1>
+
+<div class="total">총 QnA 수: 23</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../성장/facts.html">성장</a>, <a href="../영성 가속/facts.html">영성 가속</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../경지/facts.html">경지</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../레벨업/facts.html">레벨업</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578413193" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578413193</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3번은 이전 영성 가속 초능력 질문에 &#x27;말한 것처럼 백배.....실력이 낮다면 거의 천배까지 될지도요.
+
+다만 높은 경지로 갈수록 비례하여 둔화되기 시작할 겁니다.
+초월자가 되는 건 경험 잠재력 문제가 아니니까 초월 자체에는 도움이 안 될 테고요.&#x27;라고 하셨는데 위에 답변에 100~1000배라고 설명 하셨는데 경험치 문제라면 경지가 올라가도 둔화되지 않고 타인에 비해 100~1000배 가속인건 똑같지 않나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 이게 약간 느낌이 다른데.....제가 설명을 복잡하게 했나 보네요.
+
+위에 건 무시하시고 다시 설명할게요.
+
+초등학생이 공부를 한다고 칩시다. 1+1 배우면 2+2도 배울 수 있죠. 쉽게 말해 다음 단계, 윗 단계의 경지가 아주 가깝고 빠르다는 겁니다. 하지만 대학교, 더 나아가 완전 탑 클래스 교수 수준으로 간다면? 요 경계가 매우 멉니다. 1+1처럼 간단한 경험치보다는 개인의 성장이 있어야 한다고 하나......아, 이게 설명이 어렵네.
+
+쨌든 결과적으로는 경지가 올라갈수록 효과가 낮아집니다만, 생각해보니 이건 수능 문학이 아니군요. 이해하기 더 쉽게 말하죠. 초월급의 초능력으로는, 초월급에 가까워질수록 효과가 낮아질 겁니다! 이렇게 보면 편하겠네요. 어른이 애들 들어올려주면 쉽지만, 어른이 어른을 들어올려주는 건 어려운 것과 같죠. 이때 들어주는 어른이 초능력/ 들어올려지는 사람이 아이입니다. 이 아이가 점점 더 커져서 어른이 되면 들기 힘들어지는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영성 가속과 종족 특성 극대화의 성장 둔화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../군인/facts.html">군인</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579099923" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579099923</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 이건 비쩍 마른 아이가 성인 군인 10명을 때려잡을수 있게 해주는 신재에 감탄해야 할지 그걸 또 경험치로 거의 상쇄하는 최상위권 초월자들에게 감탄해야 하는건지... ㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220823sac/0e75fa8e966792cccc07dd61ba2a0bdb778f67ac09d370f15bad15d1f997ac88.jpg?expires=1777597200&amp;key=tpg94KmwFbZ85EkoI-JFFw</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../교육/facts.html">교육</a>, <a href="../훈련/facts.html">훈련</a>, <a href="../FM/facts.html">FM</a>, <a href="../헬조교/facts.html">헬조교</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../지식/facts.html">지식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579503821" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579503821</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란은 교육방식이 어떤가요?
+자상한가요? 아니면 fm식으로 혹독하게 몰아붙이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>FM씩 헬조교인데 경험치랑 본인 지식으로 어떻게 굴려야 안 죽고 잘 훈련되는지 알고 있는 도주 불가 지옥 교관 스타일.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 교육 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=5#c_585558712" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=5#c_585558712</a></div>
+      <div class="meta-line">날짜: 2024년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흠...즉 경험치가 중요하다고
+지능 높으면 도움이 될까요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 그건 딱히! 노련함이 중요한 느낌이 있어서 지능은 뭐 별로......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 경험치와 지능이 &#x27;그럴 능력&#x27;에 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../운룡대팔식/facts.html">운룡대팔식</a>, <a href="../흑마탑주/facts.html">흑마탑주</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../현경/facts.html">현경</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556475690" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556475690</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 운룡대팔식을 극한으로 익히면 흑마탑주나 아일란에게 도망갈수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 극한으로 활용한다면 한 번에 아홉번 뒤집을 텐데, 이게 현경 끄트머리 수준입니다.
+도망치는 것만 가정한다면 어렵지 않을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운룡대팔식을 극한으로 익혔을 때 흑마탑주나 아일란에게 도망갈 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../성장성/facts.html">성장성</a>, <a href="../초월/facts.html">초월</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../노력/facts.html">노력</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=2#c_556624216" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=2#c_556624216</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 주인공 선택시 능력치를 잠재력으로 치환하는데, 잠재력의 정확한 효과가 무엇인지. 그리고 초월 파트의 성장성과는 어떤 차이가 있는지.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 성장성은 경험치 보너스, 잠재력은 노력과 경험이 쌓였을 때 큰 변수 없이 도달할 수 있다는 것을 의미합니다. 전자는 보너스만 줘서 얼마나 성장할지가 한계에 막히지만, 잠재력은 노력과 경험만 된다면 크게 어렵지 않게 도달됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공 선택 시 능력치 치환에 따른 잠재력과 성장성의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../전투 재능/facts.html">전투 재능</a>, <a href="../오러/facts.html">오러</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../전투 경험/facts.html">전투 경험</a>, <a href="../근접 무기전/facts.html">근접 무기전</a>, <a href="../선택지/facts.html">선택지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624266253" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624266253</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자 정도 수준에선 전투 신재가 엄청 유의미하진 않다는 답변이 많았는데, 오러 초월자가 전투 신재 뿐 아니라 전투 재능 자체를 안 찍으면 그래도 전투에 있어서 미숙한 부분이 많이 드러날까요?
+임기응변이라든지 본인보다 약한 상대여도 전투 경험 탓에 쉽게 압도는 못한다든지 느낌으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전투 신재는 있으면 당연히 좋다! 하지만 없어도 OK일 수도 있는 느낌입니다. 
+특히 서로 어느 정도 &#x27;완성된 상태&#x27;인 초월자 레벨에서는 그렇죠.
+
+하지만 쵸붕이의 경우 애초에 초월자를 창의력으로 찍은 셈이니, 당분간은 전투 시 경험의 유무 차이가 클 겁니다!
+이 부분을 채우는 게 바로 전투 신재가 될 수도 있겠죠.
+
+그러니 원래 미숙할 텐데, 이게 있으면 그렇지 않게 될 수도 있다, 정도라고 보시면 되겠습니다.
+
+또한 근접 무기전을 펼치는 오러의 경우, 다른 이능에 비해 경험에 따른 대처 실력 차가 큰 것도 사실이죠!
+때문에 오러의 경우 선택지의 효용이 더 높아지는 셈입니다.
+
+
+물론 이건 필수가 아니니 창의력 조율을 잘 하셔서 챙기시면 됩니다!
+게다가 빌드에 따라 전투 경험이 의미 없는 것도 있을 수 있으니........케바케가 아닐까.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 레벨에서의 전투 신재의 효용성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../조커/facts.html">조커</a>, <a href="../마법/facts.html">마법</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../체화/facts.html">체화</a>, <a href="../이해/facts.html">이해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 수식을 봐도 일단 머릿속에 있어야 조커로 쓸 수 있을까 싶어서 말했던건데... 일단 가능하다는? 대신 완전히 이해한게 아니라 체화한 마법보다는 위력이 약함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 조커로 마법의 경험치와 숙련도를 올리는 건 좋은 생각입니다만,
+마법은 학문이라 어차피 이해하고 있지 않다면 의미가 없을 겁니다.
+대신 이미 쓸 수만 있는 마법을 이렇게 숙련한다면 굉장히 빠르게 능숙해질 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 조커를 이용해 마법 수식을 복제하여 사용할 때의 위력과 체화 과정에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../역량/facts.html">역량</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../이능/facts.html">이능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629191282" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629191282</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저기서 말하는 역량이 순수 이능의 경지인가요?
+아니면 경험치까지 포함한 종합 전투력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>온갖 수단을 다 포함한 결과적인 시각이니 후자에 가깝습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 아일란의 강함에 대한 논의에서 &#x27;역량&#x27;의 정의에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../상태창/facts.html">상태창</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../자기강화 초능력/facts.html">자기강화 초능력</a>, <a href="../사이버펑크/facts.html">사이버펑크</a>, <a href="../육체개조/facts.html">육체개조</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../영구강화/facts.html">영구강화</a>, <a href="../육체강화/facts.html">육체강화</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../능력 구매/facts.html">능력 구매</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_630667132" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_630667132</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오토마톤이랑 자기강화 초능력이랑 상태창 조합해서
+자기 자신을 사이버펑크 게임케릭터처럼취급해서
+오토마톤의 육체개조 기능을 수련이나 전투로 얻은
+경험치를 투자해서 영구강화 하거나 
+아냐가 보여준 육체강화 기능을
+이데아에서 구입하는 능력이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초능력이니까 가능</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오토마톤, 자기강화 초능력, 상태창을 이용한 육체 개조 및 능력 구매 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../별점/facts.html">별점</a>, <a href="../상태창/facts.html">상태창</a>, <a href="../재능/facts.html">재능</a>, <a href="../필력/facts.html">필력</a>, <a href="../퀘스트/facts.html">퀘스트</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../보상/facts.html">보상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638856995" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638856995</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>재능과 필력의 별점, 상태창-퀘스트는 주로 어떤 보상을 받게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>재능과 필력의 별점, 상태창-퀘스트는 주로 경험치와 아이템을 보상으로 받게 됩니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../제 3의 눈/facts.html">제 3의 눈</a>, <a href="../커넥션/facts.html">커넥션</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../무인/facts.html">무인</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../근접전 소양/facts.html">근접전 소양</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../전투 방식/facts.html">전투 방식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_647077559" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_647077559</a></div>
+      <div class="meta-line">날짜: 2025년 01월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15. 빛마법 제 3의 눈에, 무인이랑 연결하면 엄청난 경험을 할 수 있을거랬는데, 그러면 아일란이랑 친해지고, 커넥션으로 연결하면 근접전 소양 키우는데 도움 받을 수 있음? 현재 필요한 스타일의 전투방식을 시연해달라 부탁한다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 가능하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법 제 3의 눈과 아일란과의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러하트/facts.html">오러하트</a>, <a href="../능력 진화/facts.html">능력 진화</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../습득/facts.html">습득</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_775722014" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_775722014</a></div>
+      <div class="meta-line">날짜: 2025년 09월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4.2. 오러를 배울시 오러하트나 신력 극대화같은 기술도 계속 진화하고 경험을 쌓는다면 습득할수있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......질문이 잘 이해가지 않는구나.......경험을 쌓고 진화했으면 이미 익힌 거 아님.......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 기술 습득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../증오의 잠재력/facts.html">증오의 잠재력</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../이능/facts.html">이능</a>, <a href="../잠재p/facts.html">잠재p</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782467370" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782467370</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아일란과 증오의 잠재력은, 전투신재급 경험치까지 포함해서 책정? 아니면 스탯과 이능만 책정?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 잠재p는 그냥 적당히 느낌만 느끼고 넘기세요 쵸붕.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란과 증오의 잠재력 책정 기준에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../전투 신재/facts.html">전투 신재</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../전투 센스/facts.html">전투 센스</a>, <a href="../재능/facts.html">재능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782574048" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782574048</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전투 신재는 재능이니까, 기본적으로는 증오, 아일란의 500년 경험치와 동급이라도, 경험이 쌓인다면 전투센스가 더욱 발전해서 증오, 아일란보다 싸움에 능숙해질 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거야 안 될 이유가 없지</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투 신재의 성장 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../의념 실체화/facts.html">의념 실체화</a>, <a href="../오러/facts.html">오러</a>, <a href="../능력 성장/facts.html">능력 성장</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../평타 강화/facts.html">평타 강화</a>, <a href="../기술 강화/facts.html">기술 강화</a>, <a href="../서브웨폰/facts.html">서브웨폰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713815639" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713815639</a></div>
+      <div class="meta-line">날짜: 2025년 06월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러니까, 의념 실체화라는건 오러를 활용하는 방식이 하나 더 늘어난다는거지?
+
+어떻게 쓰냐에 따라 평타강화, 기술강화, 서브웨폰 등등으로 다양하게 활용이 가능하고
+
+살아가면서 겪는 경험으로 새로운 의념이 돋아나 사용 가능하게 되는 성장형 능력이기도 한
+
+내가 이해한게 정확함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭔가 쵸작자보다 더 창의적으로 받아들인 것 같으니 좋았쓰!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 의념 실체화 능력에 대한 질문과 이해도 확인에 대한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../성장가속/facts.html">성장가속</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../이벤트/facts.html">이벤트</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727526334" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727526334</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아, 성장가속은 경험치 버프고, 행운은 이벤트 연속발생?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 더 직관적인 이해가 맞겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 스탯과 성장 가속 능력의 차이점을 경험치 버프와 이벤트 연속 발생으로 비유하여 이해를 구하는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../위력/facts.html">위력</a>, <a href="../베테랑/facts.html">베테랑</a>, <a href="../능숙도/facts.html">능숙도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559728368" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559728368</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4-2.한 우물 설명에 &#x27;대신, 네가 선택한 기술이 너의 숙련도에 비해서 강해져.&#x27;라고 되어 있는데 숙련도에 비해 대충 얼마나 더 강해지나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4-2. 해당 분야에 보다 능숙하고 보다 빨리 경험이 쌓이며 이를 기반으로 늘어나는 위력이 증가한다는 뜻입니다. 경험치에 비례한 위력 상승이라 보시면 되겠네요. 좀 더 빨리 베테랑이 되고, 베테랑일 때 보다 강력한 위력을 발휘할 겁니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 익스퍼트/facts.html">오러 익스퍼트</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../재능/facts.html">재능</a>, <a href="../수련/facts.html">수련</a>, <a href="../성장 속도/facts.html">성장 속도</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../실전 경험/facts.html">실전 경험</a>, <a href="../시간 투자/facts.html">시간 투자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560546493" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560546493</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸아 시점 특성상 완성형을 기준으로 짜다보면 포인트가 모자라기 십상입니다.
+아일란이 그나마 시간 때려박아서 여러 이능들을 마스터하고 있는 것 같아 좀 희망인데,
+기연을 비롯한 여러 변수들을 제쳐두고 생각했을 때 오러 익스퍼트에서 마스터가 되기까지를 대략 얼마 정도로 계산중이신사요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠...........본인 능력이 뭐인지에 따라 다르네요.
+
+그냥 순수 마법사와 무인이 오러를 배운다고 했을 때, 아무래도 성장 속도가 크게 차이날 수밖에 없으니깐요.
+
+또한 성장 시간에 대한 질문을 공식이 못 박아버린다면, 
+&#x27;~~~만큼의 시간을 투자한다면 그냥 이 경지가 되는구나&#x27;가 되어버립니다.
+
+수련은 게임처럼 경험치를 얻는 구조가 아니니깐요.
+누구나 몇십 년을 공부한다고 아인슈타인이 되는 건 아니잖아요?
+
+그래서 항상 재능이 있고 큰 노력을 들이며, 적절한 실전 경험이 곁들여진다면 몇년만에 될 수도,
+반대로 몇십년은 넘게 걸릴 수도 있다고 대답해드리고 있습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 익스퍼트에서 마스터로 승급하는 데 필요한 시간 추정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../아일린/facts.html">아일린</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../시간/facts.html">시간</a>, <a href="../200년/facts.html">200년</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=4#c_563145611" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=4#c_563145611</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>둘 다 시간으로 따지면 대략 얼마나 걸리까요? 
+
+아일린은 현경 찍는데 얼마나 걸렸나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 오피셜로 정할 수 없는 부분입니다.
+&#x27;몇년 투자하면 초월할 수 있다/이 정도 스탯을 얻을 수 있다&#x27;를 정한다면 그게 루트가 되어버리니깐요.
+충분한 실전 경험과 노력, 기연이 있다면 몇년 만에 할 수도, 아니라면 영원히 못 할 수도 있죠. 초월이란 그런 것입니다!
+
+2. 이백 년입니다!
+
+3. 네!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>초월 및 스탯 향상에 걸리는 시간, 그리고 아일린의 현경 달성 기간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../성장성/facts.html">성장성</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../고위종족/facts.html">고위종족</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565243103" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565243103</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제로 특전보면 성장성과 잠재력이 상승한다고 나와있는데 이건 구체적으로 다른 고위종족에 비해 얼마나 잠재력과 성장성이 대단한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>심플하게 경험치 버프라고 봐주세요. 대략 3할 정도죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로 특전의 성장성 및 잠재력 증가 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../잠재력/facts.html">잠재력</a>, <a href="../제로의 개화/facts.html">제로의 개화</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../능력 상승/facts.html">능력 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=1#c_569163300" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=1#c_569163300</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아~ 잠재력은 한계레벨, 제로의 개화는 경험치 버프로 이해하면 되는 거구나, 
+그럼 하나 더 질문 잠재력이 높다면 잠재력이 낮은 애랑 동일한 노력을 했다고 가정 할 시 제로의 개화가 없다면 똑같이 능력이 상승함? 아니면 잠재력이 높을 수록 어느정도 보정이 있음??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사람이 다르니까 그러긴 어렵겠지만 이론적으로 보면 그렇겠죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재력 레벨과 제로의 개화 효과에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../각성/facts.html">각성</a>, <a href="../경험치/facts.html">경험치</a>, <a href="../격전/facts.html">격전</a>, <a href="../도약/facts.html">도약</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_570934071" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_570934071</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초월의 계기가 뭔가요? 격전 중의 깨달음? 아니면 경험치식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그것들을 모두 포함한 아주 강렬한 도약</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월의 계기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">탈것  ·  탈 것</div>
+<div class="total">총 QnA 수: 10</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../탈것/facts.html">탈것</a>, <a href="../커스텀/facts.html">커스텀</a>, <a href="../자동주행/facts.html">자동주행</a>, <a href="../무한동력/facts.html">무한동력</a>, <a href="../공중함/facts.html">공중함</a>, <a href="../초호화/facts.html">초호화</a>, <a href="../편안함/facts.html">편안함</a>, <a href="../인터넷/facts.html">인터넷</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_621030698" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_621030698</a></div>
+      <div class="meta-line">날짜: 2024년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>커스텀 탈것 다섯번 고르면
+
+여객기 수준에, 자동주행이 가능하고, 자체적인 에너지 생산이 가능한 무한동력, 흔들림 없는 편안함, 기본적인 인터넷 잘 터지고, 푹신한 침대까지 있는 초호화 고급 공중함을 얻을 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨 어림도 없는데요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 커스텀 탈것 관련 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../커스텀 탈것/facts.html">커스텀 탈것</a>, <a href="../탈것/facts.html">탈것</a>, <a href="../내구도/facts.html">내구도</a>, <a href="../자동 주행/facts.html">자동 주행</a>, <a href="../네비게이션/facts.html">네비게이션</a>, <a href="../지상 주행/facts.html">지상 주행</a>, <a href="../비행/facts.html">비행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622294676" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622294676</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>21-2. 커스텀 탈것의 내구도는 어느정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>완전 자동 주행-네비게이션이 있고, 지상 주행과 비행을 양용할 수 있는데다가, 내구도 나쁘지 않은 정도로 하려면 이 정도는 하는 게 맞음.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 커스텀 탈것의 내구도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../탈것/facts.html">탈것</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../이동 속도/facts.html">이동 속도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622947945" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622947945</a></div>
+      <div class="meta-line">날짜: 2024년 12월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아냐가 주는 탈 것은 초월자의 이동 속도보다 빠른가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 뭣. 아니 어케 그럼......그건 너무 빠르잔아...</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../기수/facts.html">기수</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../탑승물/facts.html">탑승물</a>, <a href="../전투/facts.html">전투</a>, <a href="../간지/facts.html">간지</a>, <a href="../탈것/facts.html">탈것</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_820053559" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_820053559</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 기수는 탑승시 방해만 없게 하는거지 평범한 탑승물타고 싸우면 1초만에 부셔질까요? 간지용으로 타고 다닐건데,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 평소엔 간지용이라면 뭐 문제 없지 않으려나? 싸우면 글쎄요. 싸우는 순간부턴 두 유형뿐이죠. 여유가 있어서 비효율적이라도 멋을 챙기거나, 못 하거나입니다. 초월자 수준의 전투에서 활약할 수 있는 탈것이 아니라면 어렵죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기수의 전투 활용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../귀신들림/facts.html">귀신들림</a>, <a href="../풀 플레이트 아머/facts.html">풀 플레이트 아머</a>, <a href="../커스텀/facts.html">커스텀</a>, <a href="../탈것/facts.html">탈것</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709059253" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709059253</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진짜 뜬금없이 갑자기 든 생각인데 귀신들린 풀 플레이트 아머를 커스텀 탈 것으로 개조할 수 있나..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어.........정확히 어떻게........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 귀신들린 풀 플레이트 아머를 커스텀 탈것으로 개조 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../커스텀 탈것/facts.html">커스텀 탈것</a>, <a href="../개조/facts.html">개조</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../탈것/facts.html">탈것</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709059253" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709059253</a></div>
+      <div class="meta-line">날짜: 2025년 05월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>커스텀 탈것 골라놓고 아냐한테 들고가면? 알아서? 개조해주지? 않을?까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>일단 붙이고 형태 변환하는 것 정도야 가능할지도.........?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 귀신들린 풀 플레이트 아머를 아냐에게 맡겨 커스텀 탈것으로 개조하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../커스텀 탈것/facts.html">커스텀 탈것</a>, <a href="../탈것/facts.html">탈것</a>, <a href="../허공을 밟는 신발/facts.html">허공을 밟는 신발</a>, <a href="../비행/facts.html">비행</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=9#c_709331070" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=9#c_709331070</a></div>
+      <div class="meta-line">날짜: 2025년 05월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 허공을 밟는 신발은 비행가능 커스텀 탈것으로 인정되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 흠. 아뇨 탈것은 아닙니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../커스텀 탈것/facts.html">커스텀 탈것</a>, <a href="../탈것/facts.html">탈것</a>, <a href="../하늘고래/facts.html">하늘고래</a>, <a href="../생물 지정/facts.html">생물 지정</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../가능/facts.html">가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_734043418" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_734043418</a></div>
+      <div class="meta-line">날짜: 2025년 07월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 커스텀 탈것 설명문에 말이 들어가는 것을 보면 생물도 지정할 수 있는 것 같은데, 현실은 물론이고 이데아에조차 (아마도) 없는 하늘고래 같은걸 커스텀 탈것으로 지정하는건 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가능합니다. 그렇다고 보죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 커스텀 탈것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../안타레스/facts.html">안타레스</a>, <a href="../위성/facts.html">위성</a>, <a href="../수직 착륙선/facts.html">수직 착륙선</a>, <a href="../이동 수단/facts.html">이동 수단</a>, <a href="../탈것/facts.html">탈것</a>, <a href="../기체/facts.html">기체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558032491" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558032491</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3) 위성 안타레스의 경우 어떻게 오고 갈수 있나요? 텔레포트 장치가 있습니까? 아니면 직접 가는 방법(이능) 이나 기체를 타고 가야 합니까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 안타레스에서 수직 착륙선을 내려줄 겁니다. 가는데 한 15분에서 20분 정도 걸릴 테고, 한 번에 25명 정도가 탈 수 있죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안타레스 위성으로 이동하는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../탈 것/facts.html">탈 것</a>, <a href="../커스텀/facts.html">커스텀</a>, <a href="../크기/facts.html">크기</a>, <a href="../여객기/facts.html">여객기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711990950" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711990950</a></div>
+      <div class="meta-line">날짜: 2025년 06월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-7. 커스텀 탈 것에서 여객기 크기라고 적혀있는거...여객기도 크기가 30m~80m로 크기 편차가 큰 편인데 이 범주 내에서 자유롭게 설정 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6-7. 그 정도야 자유롭게</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 커스텀 탈 것 크기 설정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

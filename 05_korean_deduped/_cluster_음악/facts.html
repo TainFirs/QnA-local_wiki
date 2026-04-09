@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">음악  ·  노래</div>
+<div class="total">총 QnA 수: 37</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../요리/facts.html">요리</a>, <a href="../디자인/facts.html">디자인</a>, <a href="../음악/facts.html">음악</a>, <a href="../레스토랑/facts.html">레스토랑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586671798" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586671798</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>요리 신재 디자인 음악 상담 기타 등등 신재로 디자인 음악 요리까지 전부 최고인 레스토랑을 만든다면 잘 설득해서 도로시를 선악대전에 참가시킬 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 글쎄요......어려운 일입니다만, 가능성이 있을지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시를 선악대전에 참가시키기 위한 방법 문의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../진명/facts.html">진명</a>, <a href="../음악/facts.html">음악</a>, <a href="../가사 없는 음악/facts.html">가사 없는 음악</a>, <a href="../인외형 육체/facts.html">인외형 육체</a>, <a href="../부속기관/facts.html">부속기관</a>, <a href="../연주/facts.html">연주</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_587029735" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_587029735</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진명 하니까 생각난건데 인간이 부르는게 가능하다는 조건 하에 가사 없는 음악도 진명 취급 가능한가요?
+인외형 육체에 부속기관 달아서 연주하면 좀 멋있을 것 같은데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>부르는 게 가능하다면.....오케이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 진명에 대한 질문입니다. 가사 없는 음악을 진명으로 취급할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../초월/facts.html">초월</a>, <a href="../불꽃/facts.html">불꽃</a>, <a href="../기술/facts.html">기술</a>, <a href="../요리/facts.html">요리</a>, <a href="../음악/facts.html">음악</a>, <a href="../교육/facts.html">교육</a>, <a href="../운명/facts.html">운명</a>, <a href="../재능/facts.html">재능</a>, <a href="../이능/facts.html">이능</a>, <a href="../역재/facts.html">역재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588980280" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588980280</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 가장 밝게 타오르는 불꽃의 적용 분야는 요리/음악/교육 같은 기술 분야도 적용 되나요?
+1-1. 된다면 신재면 운명급 재능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흐음........그걸 감안한 건 아닌데.....그치만 테마상 문제 없기도 하네요. 네. 포함하는 걸로!
+1-1. 노노. 신재가 초월은 아닙니다. 이건 이능이 아니라서 아예 다른 분류법........흠. 뭐라고 할까요? 역재? 일단은 그 너머의 영역이라고 부르죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가장 밝게 타오르는 불꽃의 적용 분야와 신재의 재능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../이능/facts.html">이능</a>, <a href="../기술/facts.html">기술</a>, <a href="../요리/facts.html">요리</a>, <a href="../음악/facts.html">음악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_588980280" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_588980280</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.한우물 골라도 이능 말고는 기술(요리, 음악 등)은 괜찮죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그럼요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 한 우물을 선택했을 때 이능 외의 기술 분야에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../프 루 에 늄/facts.html">프 루 에 늄</a>, <a href="../인연/facts.html">인연</a>, <a href="../최상위 초월자/facts.html">최상위 초월자</a>, <a href="../쵸야/facts.html">쵸야</a>, <a href="../전이자청/facts.html">전이자청</a>, <a href="../음악/facts.html">음악</a>, <a href="../노래/facts.html">노래</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606305104" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606305104</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 인연이나 최상위 초월자, 쵸야 시작하면 만나는 전이자청에 있는 이름 기억 안나는 프 머시기 중에 노래 잘하거나 음악에 조예가 있는 사람이 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 프 루 에 늄.
+글쎄요. 이 또한 열린 가능성.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전이자청의 프루에늄을 포함해 음악적 조예가 있는 초월자가 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../음악/facts.html">음악</a>, <a href="../능력/facts.html">능력</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../의식공유/facts.html">의식공유</a>, <a href="../신위/facts.html">신위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_610764642" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_610764642</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 현인신으로 음악의 신같은거 지정하고 신도한테 음악적 영감같은거 주려면 개연성 장점 의식공유도 있어야 하나요? 아니면 그런 신위를 가진 순간부터 그정도는 패시브는 생기는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>신으로써 그럴 능력이 있다면 그럴 수 있겠지?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신 지정과 신도에게 영감을 주는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../영혼 MP3 플레이어/facts.html">영혼 MP3 플레이어</a>, <a href="../음악/facts.html">음악</a>, <a href="../기억/facts.html">기억</a>, <a href="../재생/facts.html">재생</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625599222" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625599222</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영혼 MP3 플레이어는 확실하게 알고있는 음악만?
+
+아니면 아 그 노래 뭐더라... 이름이 기억이 안나는데 들어본적 있는것같은데... 하는 어렴풋이 기억나는 노래도 들을 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음.........뭐 후자도 된다고 하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼 MP3 플레이어의 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../스피커/facts.html">스피커</a>, <a href="../영혼 MP3/facts.html">영혼 MP3</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../음악/facts.html">음악</a>, <a href="../듣기/facts.html">듣기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631545594" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631545594</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영혼 MP3의 노래는 다른 사람도 들을 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로는 아닌데, 쵸붕이가 원하면 스피커 수준으로 들리게 할 수도 있답니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼 MP3의 노래 청취 가능 여부에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../재능/facts.html">재능</a>, <a href="../음악/facts.html">음악</a>, <a href="../공연/facts.html">공연</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 증가/facts.html">스탯 증가</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649037066" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649037066</a></div>
+      <div class="meta-line">날짜: 2025년 02월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5-1. 재능 찍으면 해당 재능 분야에서 스탯증가 되는거로 알고 있는데 매력s 쵸붕이가 음악 관련 재능들 신재까지 다 찍으면 공연할 때 매력보정걸리거나 마이클 잭슨처럼 팬들 우르르 기절하고 그러나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5-1. 충분히 그렇다고 봐도 된답니다. 다들 기절하고도 남겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 S 쵸붕이가 음악 관련 재능을 모두 찍으면 공연 시 팬들이 기절하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../음악/facts.html">음악</a>, <a href="../Mr. Blue Sky/facts.html">Mr. Blue Sky</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=1#c_656627560" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=1#c_656627560</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>(대충 훌륭한 선곡 센스라는 뜻)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>Mr. Blue Sky~</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선곡에 대한 칭찬에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../음악/facts.html">음악</a>, <a href="../악기/facts.html">악기</a>, <a href="../작곡/facts.html">작곡</a>, <a href="../능력/facts.html">능력</a>, <a href="../2.0/facts.html">2.0</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_663705383" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_663705383</a></div>
+      <div class="meta-line">날짜: 2025년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>지금 음악, 악기, 작곡 신재 찍어서 음악 끝판왕 하려면 너무 비싼데
+
+2.0에 세개 하나로 통합시킬 예정 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 얘기가 들어오긴 했죠.....아마 그렇게 할 것 같긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 시스템의 음악 관련 능력치 및 스킬 통합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../쵸아쵸아 프로젝트/facts.html">쵸아쵸아 프로젝트</a>, <a href="../비현현/facts.html">비현현</a>, <a href="../BGM/facts.html">BGM</a>, <a href="../브금/facts.html">브금</a>, <a href="../음악/facts.html">음악</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_820165399" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_820165399</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸아쵸아 프로젝트 제작자인데, 혹시 비현현에 브금이 따로 추가될 계획이 있음?
+현재는 메인 브금이랄게 없는걸로 아는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>다른 비현실 시리즈와 다르게, 앞으로도 없다는 거시야.....본인의 생각이 크게 바뀌지 않는 한 쵸아 내에 BGM이 삽입될 일은 그냥 없다고 봐도 되긴 하겠군아.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현에 브금이 추가될 계획이 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../비현현/facts.html">비현현</a>, <a href="../BGM/facts.html">BGM</a>, <a href="../음악/facts.html">음악</a>, <a href="../분위기/facts.html">분위기</a>, <a href="../몰입/facts.html">몰입</a>, <a href="../작가 의도/facts.html">작가 의도</a>, <a href="../독자 상상/facts.html">독자 상상</a>, <a href="../Sereno/facts.html">Sereno</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../CYOA Plus/facts.html">CYOA Plus</a>, <a href="../음악 기능/facts.html">음악 기능</a>, <a href="../게임 디자인/facts.html">게임 디자인</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_676794724" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_676794724</a></div>
+      <div class="meta-line">날짜: 2025년 03월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 최근 CYOA Plus에 음악 기능이 추가된 만큼,
+비현현을 플레이하면서 듣기 좋거나 비현현을 제작하시면서 들었을 어울리는 음악이 있을까요?
+딱히 없다면 답변 안 해주셔도 괜찮습니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....이건 말할 게 좀 많죠. 약간 깊게 돌아가야 하는데.....우선 제가 최근 제작한 작품들은 다 BGM을 넣어뒀단 말이죠.
+비현실적 계약이나 IN CYOA 등등. 비현실적 지옥은 급하게 만드느라고 시간이 없어서 그랬지 원래 넣어보려고 했었고.....
+
+비현실적 현실에만 BGM을 안 넣은 이유가 있는데, 일단 만들던 당시의 이유는, BGM 기능이 좀 늦게 나왔습니다. 쵸아가 상당수 완성된 중간에 BGM을 넣기엔 좀 애매했고, 제가 그때는 좀 미숙했거든요. 쵸작 뉴비였어서...
+
+그리고 언제든 업데이트할 수 있지만, 지금까지도 안 넣어둔 이유도 따로 있습니다. 
+그게 제일 어울려서 그래요.
+
+음악과 노래는 청자의 감정을 이끌어내는 아~주 훌륭한 장치입니다. 당장 애니메이션/영화 등의 소리를 동반하는 영상 매체만 봐도 청각적 경험의 영향이 엄청나게 크죠. 저도 글에 관심이 많은 사람으로써 청각적 장치에 대한 욕심은 진짜 많은데.....아쉽게도 가장 관심이 많았던 웹소설 등에선 독자 간의 독서 속도, 장치의 한계로 인해 청각적 장치를 못 썼죠. 하지만 쵸아에는 가능하다!
+
+간단한 노래를 하나 넣는 것만으로 쵸아의 분위기를 제작자의 의도대로 깔끔하게 다듬고, 설정하는 게 가능하죠. 이거 굉장히 엄청난 겁니다. 이때까지 텍스트 작품에 대한 독자의 인상은 독자 스스로에게 더 많은 게 달려 있었다고 한다면, BGM 기능 하나만으로 작품의 분위기 형성과 여러가지 연출 및 인상의 비중이 제작자에게 넘어오는 겁니다. 쉽게 얘기해서 퀼리티 상승.
+
+그치만 이게 단점도 있어요. 우선 완벽하게 상황에 맞게 BGM을 설정하는 것이 불가능합니다. 현실적 한계죠.
+비현현만 봐도 각 파트마다, 각 선택지마다, 각 빌드마다 분위기가 각각 다른데, BGM을 설정하면 독자가 느끼는 쵸아의 분위기와 파트/선택지 사이에서 괴리가 발생하죠. 굉장히 진지하고 무서운 부분인데 밝은 BGM이 나오면 기괴하잖아요? 그런 겁니다. 몰입에 방해가 될 수도 있다는 거죠.
+
+게다가 이걸로 쵸아의 인상이 일원화된다는 것도 단점이 될 수 있어요.....밝은 BGM이 깔리면 당연히 분위기가 해당 BGM에 맞게 밝게, 활발하게 바뀌잖아요. 이게 고정되듯이 느껴지고. 이게 기본적으로는 장점인데.....
+
+비현현은 작가의 이야기잖습니까. 작품의 분위기를 이끌어가고, 펜대를 잡는 사람은 작가인 쵸붕이란 말이죠. 그러니 전 이런 부분에선 쵸아가 최대한 열려 있기를 바랐답니다. 적어도 무의식적으로는 그렇지 않게 느껴지면 안 되거든요. 한 명 한 명의 쵸붕이에 따라 어울리는 노래는 모두 다를 텐데, 제가 BGM을 넣으면 이 부분이 모두 사라지는 것 아니겠습니까. 너무 아깝죠.
+BGM이 없다면 분위기와 인상을 결정하는 비중이 다시 쵸붕이에게 넘어가니, 어찌보면 작가라는 포지션에 딱 맞는 겁니다.
+
+정적은 그 자체로 감정을 이끌어내는 BGM이 될 수는 없지만, 대신 독자가 상상할 수 있는 여백을 남겨줍니다. 
+이번 경우는 이것이 작가가 상상할 수 있는 여백이 되죠. 제 생각에는 이게 비현실적 현실에 딱 맞아요. 
+그래서 BGM을 안 넣었습니다. 작가가 상상하는 것이 곧 BGM이 되게 말이죠.
+
+그러니까.....정적이라는 최적의 음악이 이미 깔려 있는 셈입니다. 즉, 쵸붕이는 이미 충분히 어떤 음악이 적절한지 알고 있을 것이다...그야 쵸붕이 생각에 가장 맞는 음악일 테니깐.
+
+
+뭐 그런 겁니다. 의도가 이렇다는 거죠. 나름 깊게 생각해본 부분이라 말이 좀 길어졌군요.....아주 좋은 질문이었어요.
+
+하지만 위에서 말한 걸 반대로 하자면, 쵸붕이가 원하는 BGM을 듣는 것도 좋은 방법이라는 말이 된답니다. 상상에 제약을 주지 않으려고 했을 뿐, 이미 상상이 명확하다면 그걸 구체화해야 하겠죠. 
+
+개인적으로는 Sereno라는 유튜버의 노래를 좋아한답니다. 지금 이 QnA의 최상단에 올려둔 음악의 작곡자죠. 장르와 분위기도 다양하니, 해당 유튜버의 노래 중에 본인의 생각과 빌드에 알맞는 노래를 찾아보는 것도 쵸아를 즐기는 훌륭한 한 갈래일 것 같기도 하네요. 그러니 쵸붕이가 원하시는 대로 생각하는 것이 좋을 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 CYOA Plus의 음악 기능 추가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../음악/facts.html">음악</a>, <a href="../취향/facts.html">취향</a>, <a href="../잔잔한 음악/facts.html">잔잔한 음악</a>, <a href="../카페/facts.html">카페</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_684243817" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_684243817</a></div>
+      <div class="meta-line">날짜: 2025년 04월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 아일란은 음악 안들어서 노래취향이 딱히 없다 들었는데, 만약이지만 노래 듣는 취향이 생긴다면 어떤 분위기의 음악을 선호?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>13. 글쎄요. 선호하는 게 없으니, 어떤 일로 인해 음악에 흥미가 생겼냐가 중요하겠죠.
+아마 카페에서 들을 법한 잔잔한 음악을 좋아하지 않을까 싶은데......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 음악 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../음악/facts.html">음악</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../베토벤/facts.html">베토벤</a>, <a href="../중세/facts.html">중세</a>, <a href="../음유시인/facts.html">음유시인</a>, <a href="../현대/facts.html">현대</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764451430" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764451430</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이데아의 음악은 베토벤 시대같은 클래식이나 중세시대 음유시인 정도? 아니면 현대랑 비슷함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현대빳따죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 세계관의 음악 스타일에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../장르/facts.html">장르</a>, <a href="../음악/facts.html">음악</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285620</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 장르 지정으로 음악이나 게임의 장르도 지정할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 어떤 장르인 거실까 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장르 지정 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../장르/facts.html">장르</a>, <a href="../음악/facts.html">음악</a>, <a href="../게임/facts.html">게임</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414866" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414866</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q. 장르 지정으로 음악이나 게임의 장르도 지정할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>A. 어떤 장르인 거실까 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 장르 지정 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../음악/facts.html">음악</a>, <a href="../노래/facts.html">노래</a>, <a href="../연주/facts.html">연주</a>, <a href="../재능/facts.html">재능</a>, <a href="../능력/facts.html">능력</a>, <a href="../가격/facts.html">가격</a>, <a href="../작곡/facts.html">작곡</a>, <a href="../가수/facts.html">가수</a>, <a href="../저렴/facts.html">저렴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558495140" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558495140</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음악, 노래, 연주의 재능은 왜 다른 재능들보다 저렴한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 세 분야가 어느 정도 겹치기 때문이에요. 작곡가라고 노래를 잘 부르는 게 아니고, 가수라고 노래를 잘 쓰진 않지만,
+작곡가는 본인 노래를 잘 부를 수 있고, 가수는 자기 스타일에 맞는 노래를 잘 부를 수잖아요?
+
+비슷한 분야를 나눠뒀기 때문에, 같이 찍으라고 저렴한 것입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음악, 노래, 연주 재능의 가격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../후기/facts.html">후기</a>, <a href="../연재/facts.html">연재</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../음악/facts.html">음악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558681438" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558681438</a></div>
+      <div class="meta-line">날짜: 2024년 07월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작품 잘 하고 있습니다
+후기를 한번 써보려했는데 필력이 부족하여 인물이나 사건들과 어울리는 음악들을 선정해 올려봐도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어우 당연하죠! 후기를 써주시는 것 자체가 감사합니다..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작품에 대한 후기 작성 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../음악/facts.html">음악</a>, <a href="../연주/facts.html">연주</a>, <a href="../공격/facts.html">공격</a>, <a href="../버프/facts.html">버프</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../가락/facts.html">가락</a>, <a href="../마법/facts.html">마법</a>, <a href="../무형의 검/facts.html">무형의 검</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560532133" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560532133</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그래서 음악을 제대로 쳤을 때, 어떤 현상이 일어나서 상대를 공격하거나 버프가 들어오는 건가요?
+
+죽음의 영감이 담긴 가락을 쳤다고 그냥 상대가 죽어버리면 밸런스가 말이 안 되니깐요.
+
+그냥 돌의 단단함이 담긴 주먹으로 상대를 패면 맞으면 아프고 안 맞으면 괜찮다겠지만,
+이런 식의 연주로는 어떤 현상이 어떻게 일어날지는 잘 상상이 안 되네요.
+
+공격의 가락을 치거나 노래를 부른다면 무형의 검이 날아가거나 그런 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>ㅗㅜㅑ...........QnA에서 처음 보는 초장문 질문이군요...........................
+
+일단 얼추 이해했는데, 먼저 근본적으로 한 가지를 묻고 싶습니다.
+그래서 음악을 제대로 쳤을 때, 어떤 현상이 일어나서 상대를 공격하거나 버프가 들어오는 건가요?
+
+죽음의 영감이 담긴 가락을 쳤다고 그냥 상대가 죽어버리면 밸런스가 말이 안 되니깐요.
+
+그냥 돌의 단단함이 담긴 주먹으로 상대를 패면 맞으면 아프고 안 맞으면 괜찮다겠지만,
+이런 식의 연주로는 어떤 현상이 어떻게 일어날지는 잘 상상이 안 되네요.
+
+공격의 가락을 치거나 노래를 부른다면 무형의 검이 날아가거나 그런 건가요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공을 활용하는 음악가 빌드에 대한 질문과 *censoredUsername*의 답변입니다. 영감 시스템의 밸런스 및 구현 가능성에 대한 논의가 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../영감/facts.html">영감</a>, <a href="../무빙 메디테이션/facts.html">무빙 메디테이션</a>, <a href="../음악/facts.html">음악</a>, <a href="../전투 시스템/facts.html">전투 시스템</a>, <a href="../버프/facts.html">버프</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../깨달음/facts.html">깨달음</a>, <a href="../무공/facts.html">무공</a>, <a href="../침식형 초능력/facts.html">침식형 초능력</a>, <a href="../클라이막스/facts.html">클라이막스</a>, <a href="../연주/facts.html">연주</a>, <a href="../곡/facts.html">곡</a>, <a href="../전투 방식/facts.html">전투 방식</a>, <a href="../즉사 효과/facts.html">즉사 효과</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../몸/facts.html">몸</a>, <a href="../장송곡/facts.html">장송곡</a>, <a href="../마나 회복/facts.html">마나 회복</a>, <a href="../예술적 해석/facts.html">예술적 해석</a>, <a href="../능력 복사/facts.html">능력 복사</a>, <a href="../치유술/facts.html">치유술</a>, <a href="../비현현 시스템/facts.html">비현현 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560532133" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560532133</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제가 준비 과정만 말해놓고 결과물에 대해선 설명을 안했군욥... 죄송합니다... 
+
+우선 제가 의도한 전투방식은 곡의 가락 하나하나를 이용하기 보다는 곡의 처음부터 끝까지가 하나의 공격 사이클이 되는 방식입니다
+
+일단 곡이 시작되면 성능이 미묘하거나 패널티가 있는 공격이나 버프들이 곡 연주중에 계속 중첩되면서 점점 효과를 발휘하게 됩니다
+
+곡의 클라이막스로 다다를수록 버프와 공격이 강화되고 단점들이 보완되어서 연주자가 의도한 효과를 내게되고 곡이 끝나며 얻은 버프나 기타 변화들은 사라지게 됩니다
+
+MMORPG 게임에서 흔히 보이는 버프 걸고 공격기 욱여넣고 다시 준비하는 사이클을 좀더 부드럽게 만드는 방식입니다
+
+곡의 전개 양상에 따라 원거리 위주의 전투방식에서 근거리로 전환 되기도 하고 싸우는 환경이 하기도 하며 곡을 연주하면서 계속 싸워나가게 될겁니다
+
+제가 원한건 어떤 강력한 능력을 마구 훔쳐와 사용하기 보다는 전투시에 이용할수 있는 단일로는 약한 수단을 최대한 많이 가지는거라 쵸작자님이 염려하시는 일은 일어나지 않을겁니다...
+
+가령 쵸작자님이 말씀하신 즉사효과를 위해서는 영혼과 몸을 분리하는 효과와 분리된 영혼과 몸이 다시 연결될수 없게 하는 효과등이 필요할것 같은데 
+
+저런 효과를 단일로 내는건 제 무공으로는 절대로 불가능하고 1시간 가까이되는 장송곡을 연주하면서 온갖 디버프를 대상이 알게모르게 덕지덕지 붙여서 결과적으로 완전한 죽음에 이르게 한다 정도가 될것같습니다
+
+단일로 강력한 효과를 내려고 할수록 곡의 클라이막스와 도입부의 효과 편차가 커져 무방비해지는 밑준비 시간이 늘어날겁니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러니 일종의 침식형 초능력과 비슷한 원리인 것이군요.............
+
+우선 무공의 표현을 음으로 대체한다는 발상은 아주 훌륭합니다.
+확실히 음악만큼 심상과 대상을 표현하기에 좋은 방식이 없을 정도니깐요.
+
+말씀하신 &#x27;영감&#x27;을 사용하는 방식 또한 창의적입니다.
+영감을 모아 일시적으로 새로운 깨달음을 만들거나, 
+이런 영감을 통해 적재적소에 필요한 효과를 구현하는 것도 구현에 무리가 없을 테고요.
+
+곡을 완벽하게 연주했을 때의 버프량 증가나 연주에 실패했을 때의 캔슬도 말씀하신 것과 같이 구현될 수 있습니다.
+오히려 일장일단이 확실해서 이쪽에는 딱히 문제가 없는 것 같아요.
+
+
+다만 한 가지 문제가 되는 것은, &#x27;영감&#x27;을 획득하는 방법과 응용하는 방식입니다.
+
+영감을 &#x27;깨달음&#x27;의 하위 개념으로 이해한다 치고 보자면 영감을 얻기가 지나치게 간편할 수 있다는 생각이 드네요.
+물론 영감을 획득하는 방법을 자세히 설명하지는 않으셨지만,
+기본적으로 설명하신 문맥에 빗대어 보았을 때, 전투 중에도 영감처럼 얻고 쓸 수 있는 개념으로 여겨집니다.
+
+최소한 깨달음의 하위 개념이라면 이렇게 손쉽게 얻어져서는 안 되는 것이거든요.
+
+그러니 영감의 획득 방식을 이런 식으로 정하셨으면 좋겠습니다.
+
+1. 깨달음보다는 얻기 쉬운 작은 번뜩임에 해당됨.
+2. 깨달음처럼 거창하고 복잡한 고찰이 필요하지는 않지만, 그렇다고 막 얻을 수 있는 것은 아니다.
+3. 예를 들어, &#x27;인상 깊은 적&#x27;과의 전투에서 상대의 모습이나 인생관, 능력의 응용을 유심히 관찰한다면 영감 &#x27;하나&#x27;를 얻을 수 있다.
+평균적으로 하나이며, 강렬한 전투라면 두 개나 세 개. 간단하다면 아예 얻지 않을 수도 있다.
+4. 마치 손패를 수집하듯이 이렇게 영감을 수집하며, 이런 식으로 경험이 쌓일수록 다양하고 많은 영감을 얻게 된다.
+5. 충분한 영감을 수집한다면 본문의 설명처럼 복잡하고 상황에 맞는 운용도 가능해지게 된다.
+
+또한 제약이 하나 더 있었으면 좋겠습니다.
+&#x27;영감은 자신의 예술적인 해석이지, 능력의 복사는 아니다.&#x27;
+즉. 상대에게 깨달음을 얻고 깨달은 &#x27;원리&#x27;를 이용하는 거지, 복사가 아니다.
+
+증오의 마법에서 깨달음을 얻는다면 이와 관련된 응용이 가능한 것이지,
+특정한 마법의 효과를 그대로 복사해올 수는 없다-입니다.
+
+그러니 말씀하신 것처럼 치유술과 무빙 메디테이션을 합쳐서 그냥 마나 회복 기술을 만드는 것은 불가능합니다.
+......사실 이건 마나 회복 기술이 사기라서 불가능한 것이긴 하지만요. 이거랑 비슷한 기믹은 될지도요.
+
+
+
+
+위의 사항을 참조하신다면 빌드에 전혀 문제가 없는 것으로 보입니다!
+이런 참신한 질문은 언제든지 환영이죠.
+
+......그런데 이걸 비현현 속 시스템으로 구현할 수 있나요......?
+이런 참신한 아이디어까지는 염두에 두지 못 했는걸요................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공을 활용하는 음악가 빌드에 대한 질문과 *censoredUsername*의 답변입니다. 영감 시스템의 밸런스 및 구현 가능성에 대한 논의가 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../마공/facts.html">마공</a>, <a href="../정공/facts.html">정공</a>, <a href="../음악/facts.html">음악</a>, <a href="../심상/facts.html">심상</a>, <a href="../작곡가/facts.html">작곡가</a>, <a href="../해석/facts.html">해석</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562311874" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562311874</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>....세상을 음악으로 바라보는 시선이라는건 도대체가 마공인가열 정공인가열? 아니면 음악이라는 것이 객관적인 정공의 시선으로 보더라도 애시당초 어떠한 감정이나 생각 따위를 작곡가가 해석하여 만드는 것이기 때문에 정공이지만 마공과 같은 성질을 띄기도 하는 그런 무공이 될까열?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>정공 반 마공 반 같은 것은 불가능합니다!
+
+어떤 심상인지에 따라 직접 정하시는 게 맞을 듯......정확히 어떤 인물을 만들고 싶은지는 제가 알 수 있는 것이 아니니......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 튜바 기사의 무공이 마공인지 정공인지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../노래/facts.html">노래</a>, <a href="../우회/facts.html">우회</a>, <a href="../가사/facts.html">가사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=5#c_572796307" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=5#c_572796307</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 언령으로 부셔져라 같은게 아닌 노래 라든지 그런 걸로 우회할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그 정도야! 그게 말이니깐요! 물론 가사가 중요할 겁니다 그런 방식이라면</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언령 마법을 노래로 우회하여 시전할 수 있는지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../개성/facts.html">개성</a>, <a href="../단점 개성/facts.html">단점 개성</a>, <a href="../노래/facts.html">노래</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575775051" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575775051</a></div>
+      <div class="meta-line">날짜: 2024년 08월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 단점 개성은 노래도 평범하게 못 부르나요? 평범하게 노래하는 가수는 무리인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;어떤&#x27; 개성인지가 중요하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 단점 개성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../오타/facts.html">오타</a>, <a href="../노래/facts.html">노래</a>, <a href="../재능/facts.html">재능</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582914470" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582914470</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9.노래 재능 설명에 노래를 부르는 것에 것에 재능이 생겨라고 적혀있는데 오타 맞나요? 내가 이상하게 나오는 건가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 아.....오타일 겁니다. 그런데서 이상하게 나오기 어려운 구조라.........확인!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 노래 재능 설명의 오타 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../고운 목소리/facts.html">고운 목소리</a>, <a href="../증오/facts.html">증오</a>, <a href="../노래/facts.html">노래</a>, <a href="../능력/facts.html">능력</a>, <a href="../광신도/facts.html">광신도</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../발성훈련/facts.html">발성훈련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_623326937" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_623326937</a></div>
+      <div class="meta-line">날짜: 2024년 12월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 매력은 목소리에도 영향을 끼친다고 들었는데
+
+매력 Ex + 고운 목소리 + 노래 신재 작가가 각잡고 발성훈련한 뒤 노래 부르면 증오나 아일란도 순간 홀려서 멍하니 바라볼 정도의 노래 부르기 가능?
+
+이정도면 노래만으로 광신도들 양산도 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 가능할 수도 있다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 캐릭터 설정(세라프, 드래곤 로드) 간의 상호작용 및 매력 능력치를 이용한 노래의 효과에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../고운 목소리/facts.html">고운 목소리</a>, <a href="../증오/facts.html">증오</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../노래/facts.html">노래</a>, <a href="../신재 작가/facts.html">신재 작가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../앨범/facts.html">앨범</a>, <a href="../다운로드/facts.html">다운로드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=8#c_626208188" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=8#c_626208188</a></div>
+      <div class="meta-line">날짜: 2024년 12월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 매력 Ex + 고운 목소리 + 노래 신재 작가의 전력 노래면 이데아 안에서도 노래 1황 될것같은데, 이정도면 증오도 작가의 노래 다운받아서 듣거나 앨범같은거 구해서 소장할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음........글쎄요? 아마도 아니지 않을까 싶은데........가능성이야 열려 있긴 하지만, 얘는 노래를 그리 즐기는 편은 아닙니다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../전투/facts.html">전투</a>, <a href="../MP3/facts.html">MP3</a>, <a href="../노래/facts.html">노래</a>, <a href="../버프/facts.html">버프</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_631545594" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_631545594</a></div>
+      <div class="meta-line">날짜: 2024년 12월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전투 시에 MP3에서 노래가 들리면서 소소한 버프가 들어온다던데, 그럼 싸울 때마다 노래가 들려오는걸 보고 증오는 거 참 시끄럽게 싸우네라고 반응할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노래 거지 같네, 같은 반응일듯...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투 중 MP3 노래에 대한 반응에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../찬트/facts.html">찬트</a>, <a href="../마력/facts.html">마력</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../초월기/facts.html">초월기</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../기모으기/facts.html">기모으기</a>, <a href="../노래/facts.html">노래</a>, <a href="../효과/facts.html">효과</a>, <a href="../싸움/facts.html">싸움</a>, <a href="../눈폭풍베기/facts.html">눈폭풍베기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670706778" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670706778</a></div>
+      <div class="meta-line">날짜: 2025년 03월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>찬트가 각잡고 노래할 수록 효과가 좋아진댔는데, 그럼 한가지 성법을 쓰기 위해 길게 노래할 수록 효과가 강함? 최상위 싸움은 0.001초 싸움이랬으니, 0.001초 부르는 찬트로 유의미한 위력 상승이 있을것 같진 않고, 타나토포비아 5초 캐스팅이나 눈폭풍베기 냉기모으는 시간처럼, 초월기로 쓰려면 찬트 노래 부르는 시간이 초월기 기모으는 시간이 되는식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>길게 노래할수록 강해지는 건 핀트가 다릅니다. 아닌 건 아닌데, 잘못 잡은 느낌.
+중요한 건 여러명이 부른다는 점이에요. 그리고 찬트를 혼자 초월기로 쓰려면 뭔가 새로운 조합을 개발해야 할듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 찬트의 지속 시간과 위력, 그리고 여러 명이 함께 부르는 찬트의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../증오/facts.html">증오</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../노래/facts.html">노래</a>, <a href="../캐릭터 해석/facts.html">캐릭터 해석</a>, <a href="../능력/facts.html">능력</a>, <a href="../홀림/facts.html">홀림</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>매력 Ex, 노래 신재에 빡세게 노래연습하고 각잡고 노래하면, 증오나 아일란도 순간 홀려서 멍하니 바라보게 할 수 있다고 했는데
+
+증오라면 자신이 잠깐이나마 타인의 노래에 홀렸다는게 자존심 상해서 죽여버리겠다고 발광할것 같은데
+
+캐해석 정확함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 정도는 아니고.....악의적인 흥미에 가까울듯 하군요. 오 저건 뭐지? 궁금하군....같은 느낌.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력과 노래를 이용한 증오와 아일란 홀리기 캐해석에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../이능/facts.html">이능</a>, <a href="../최상위 이능/facts.html">최상위 이능</a>, <a href="../전투/facts.html">전투</a>, <a href="../노래/facts.html">노래</a>, <a href="../집중력/facts.html">집중력</a>, <a href="../성법 기적/facts.html">성법 기적</a>, <a href="../전투 굉음/facts.html">전투 굉음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거, 증오랑 아일란이 싸우는 도중, 서로에게 집중하고 있을 때 기습적으로 노래 불러서 증오의 빈틈을 만들 수 있음? 아일란은 여러번 작가 노래 들려줘서 익숙해지게 하고, 전투의 굉음은 성법 기적같은거로 커버한다 치고</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>노래만으로 해당 생사결의 집중력을 깨려면 노래를 매개로 하는 동급의 최상위 수준 이능을 써야 할 것이다 쵸붕...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 노래를 이용한 증오의 빈틈 만들기 전략에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../노래/facts.html">노래</a>, <a href="../납치/facts.html">납치</a>, <a href="../괴롭힘/facts.html">괴롭힘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_675228003" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_675228003</a></div>
+      <div class="meta-line">날짜: 2025년 03월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 매력 Ex + 노래 신재로 증오조차 한순간 홀려서 멍하니 바라보는 노래를 부르면, 저거 재밌네 하고 나쁜 의미로 흥미를 끌거라 했는데, 이때 어떤 식으로 괴롭힘?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 열여놔도 되겠지만, 역시 일단 납치는 기본일듯....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 Ex와 노래 신재 능력을 사용했을 때 발생할 수 있는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../납치/facts.html">납치</a>, <a href="../비명소리/facts.html">비명소리</a>, <a href="../ASMR/facts.html">ASMR</a>, <a href="../새장/facts.html">새장</a>, <a href="../카나리아/facts.html">카나리아</a>, <a href="../노래/facts.html">노래</a>, <a href="../고문/facts.html">고문</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_675228003" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_675228003</a></div>
+      <div class="meta-line">날짜: 2025년 03월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 납치해서 비명소리 아리아 부르게 하기
+
+비명소리 ASMR에 어울리는 노래 부르게 하기
+
+새장같은데에 카나리아처럼 가둬넣고 노래부르게 하기
+
+뭐 이런것들 하려나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241217sac/906db762400fae8bf1e9f40b0d0990df232145df03fe4296f12a4374f6e09e78.png?expires=1777597200&amp;key=uAPyO4H4FKhKBmjvIwRbFA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 Ex와 노래 신재 능력을 사용했을 때 발생할 수 있는 상황에 대한 질문에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../취향/facts.html">취향</a>, <a href="../노래/facts.html">노래</a>, <a href="../싫어함/facts.html">싫어함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693045502" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693045502</a></div>
+      <div class="meta-line">날짜: 2025년 04월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아냐는 노래를 부르거나, 듣거나 하는걸 싫어함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>딱히 큰 흥미는 없워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 노래에 대한 취향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../바바 야가/facts.html">바바 야가</a>, <a href="../노래/facts.html">노래</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_727359232" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_727359232</a></div>
+      <div class="meta-line">날짜: 2025년 07월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>얘들아 바바 야가가 노래 부른대</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230308sac/69b27a93e25edf7d73378c4948ec0f160642d2ee26ae2d1e0f3139bd4bfe6d78.png?expires=1777597200&amp;key=2FA1ZLvRAwImFWtfAHQTbA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바 야가가 노래를 부르는 것에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../2차각성/facts.html">2차각성</a>, <a href="../자증계/facts.html">자증계</a>, <a href="../기술 강화/facts.html">기술 강화</a>, <a href="../재능탭류 기술/facts.html">재능탭류 기술</a>, <a href="../비이능류 기술/facts.html">비이능류 기술</a>, <a href="../노래/facts.html">노래</a>, <a href="../상상/facts.html">상상</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769975486" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769975486</a></div>
+      <div class="meta-line">날짜: 2025년 09월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 자증계-기술 강화(재능탭류 기술, 비이능류 기술 강화). 2차각성으로 노래 신재가 노래 부름. 어느정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 직접 상상해보도록 하거라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자증계-기술 강화의 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../천재/facts.html">천재</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../작곡/facts.html">작곡</a>, <a href="../연주/facts.html">연주</a>, <a href="../노래/facts.html">노래</a>, <a href="../재능/facts.html">재능</a>, <a href="../마법/facts.html">마법</a>, <a href="../지니/facts.html">지니</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=7#c_571327784" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=7#c_571327784</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.빛 마법사면 작곡 재능 1개로 나머지 노래,연주 재능을 커버 할 수 있나요?
+
+천재 작곡가가 상상한 노래와 연주를 환상으로 실현시키면 그게 천재적인 노래,연주가 아닌가 싶어서
+
+알리딘 영화의 지니도 작곡은 몰라도 노래랑 연주는 마법으로 다 해먹잖아요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 작곡 잘한다고 연주랑 노래를 잘 하는 건 아니니 만들 수 있다고 해도 한계가 있죠! 
+작곡가한테 모든 음을 낼 수 있는 피아노가 있어도 못 쓸 사람은 못 쓰는 것처럼........
+무엇보다 지니는.....지니잔아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법사의 재능과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

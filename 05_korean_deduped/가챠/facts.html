@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>가챠</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>가챠</h1>
+
+<div class="total">총 QnA 수: 35</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../아일란의 일기장/facts.html">아일란의 일기장</a>, <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../일기/facts.html">일기</a>, <a href="../복사본/facts.html">복사본</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581865413" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581865413</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 청개구리에 창의력 9의 가치를 가진 아이템을 계속 가챠를 돌려서 아일란의 일기장을 얻을 수 있나요? 만약 그렇다면 아일란은 갑자기 책장에 자신의 일기장이 사라진 걸 보고 경악하는 건가? 죽음으로 맛있는데!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 됩니다! 다만 기본적으로는 복사본이 나올 것.......이런다면 아냐가 서비스로, 그동안 밀린 시간만큼 쓰인 일기를 더 얹어줄겁니다! 몇달에서 몇년 치를 더 볼 수 있겠죠!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../샬리트/facts.html">샬리트</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../옷/facts.html">옷</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=3#c_581865413" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=3#c_581865413</a></div>
+      <div class="meta-line">날짜: 2024년 09월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 혹시 아냐 말고 샬리트 옷도 승화제 청개구리 가챠로 얻을 수 있을까요? 무기보다 이쪽이 여러모로 가치가 있을 수도...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 에? 그냥 노란색 후드티인데..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변 이후, 샬리트 옷의 획득 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../폭탄/facts.html">폭탄</a>, <a href="../함정/facts.html">함정</a>, <a href="../폭사/facts.html">폭사</a>, <a href="../위험 물질/facts.html">위험 물질</a>, <a href="../무기/facts.html">무기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584894376" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584894376</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 청개구리로 인공승화제 가챠 돌리다가 창조력(3) 수준의 폭탄 혹은 그에 준하는 위험 물질이나 손에 닿기만 해도 정신을 아작내는 무기 같은 함정 카드가 나와서 폭사하는 경우도 존재할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.......아마도 아닐 겁니다. 근데 창조력 3짜리 아이템은 저도 뭔지 몰루?서 그냥 안 하시는 게 마즘......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리 가챠를 통한 아이템 획득의 위험성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../마수/facts.html">마수</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../흑마법사/facts.html">흑마법사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=4#c_587091838" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=4#c_587091838</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9. 흑마탑에는 왜 마수 전력이 없나요? 증오가 마수는 쓸모 없다 생각하나요? 아님 가챠라?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>9. 그거 할 시간에 흑마법사 육성하고 탑 키우는 게 더 나아서! 불확실성이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마탑에 마수 전력이 없는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../힘든 일/facts.html">힘든 일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613802399" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613802399</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>가능성만 열려있으면 되니 ㅇㅋ
+안되면 행운S가져가서 가챠해야지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 가능하다고는 해도, 더럽게 어려운 일이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 긍정적인 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../보구/facts.html">보구</a>, <a href="../확률/facts.html">확률</a>, <a href="../QNA2/facts.html">QNA2</a>, <a href="../QNA5/facts.html">QNA5</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_614205851" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_614205851</a></div>
+      <div class="meta-line">날짜: 2024년 11월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음란 포인트 가챠기에서 보구급이 뽑힐 확률이 qna2에서는 0.05% qna5에서는 0.5%라는데 뭐가 맞나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그랬던가.............그냥 외우기 편하게 0.1%로 하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠기의 보구급 아이템 획득 확률에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../드블/facts.html">드블</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../확률/facts.html">확률</a>, <a href="../비현현 2.0/facts.html">비현현 2.0</a>, <a href="../업데이트/facts.html">업데이트</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615965924" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615965924</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 생각보다 드블 가챠의 확률은 낮았다..... 천장 어디갓어.
+
+7. 나는 오늘도 비현현 2.0을 기다린다......</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 핫하......요즘 너무 바쁘고 일도 많아서 하고는 있는데 속도가 느려졌다는 것이다........
+하지만 걱정마라 쵸붕! 2.0이 나오지 않을 일은 결단코 없을 테니.
+
+머지 않아서 2.0이 출시될 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비현현 2.0 출시 일정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../파멸 조교 기계/facts.html">파멸 조교 기계</a>, <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../포인트 충전/facts.html">포인트 충전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15. 파멸 조교 기계에 하루 들어갔다 나오면 음란 포인트 가챠기 포인트 어느정도 충전됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>15. 꽤나.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../가챠/facts.html">가챠</a>, <a href="../확률/facts.html">확률</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15-2. 가챠기의 괜찮은 물건/좋은 물건/아주 좋은 물건은 확률이 각각 어느정도?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>15-2. 다른 건 노코멘트로 하고, 제일 좋은 것이 0.5%였던가.........이건 기억이 잘 안 나네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠기의 등급별 획득 확률에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../가챠/facts.html">가챠</a>, <a href="../확률/facts.html">확률</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15. 0.5%... 가챠겜 확률이잖아? 도전할만 하네!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>15. 가챠겜을 하다보면........그런 생각이 사라질 것이다...........................</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가챠 확률 0.5%에 대한 체감 난이도에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-E/facts.html">행운-E</a>, <a href="../행운-D/facts.html">행운-D</a>, <a href="../행운-C/facts.html">행운-C</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../음란 가챠기/facts.html">음란 가챠기</a>, <a href="../Ex/facts.html">Ex</a>, <a href="../스탯 영향/facts.html">스탯 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625091262" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625091262</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>14-2. 그러면 청개구리에도 음란 가챠기처럼 행운에 영향 안받는다, 다만 Ex 제외 라고 적어두는게 좋지 않을지
+
+가챠기에는 그렇게 나와있어서 알기 쉬운데, 청개구리는 Ex 제외 행운스탯에 영향 안받는다고 안나와있어서 헷갈려</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>14-2. 그래야 함..........이건 리스트에 포함해두죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리 아이템의 행운 영향 여부를 명확히 표기해달라는 제안에 관한 대화입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../제국/facts.html">제국</a>, <a href="../히치하이커/facts.html">히치하이커</a>, <a href="../보물/facts.html">보물</a>, <a href="../영약/facts.html">영약</a>, <a href="../신병/facts.html">신병</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625600085" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625600085</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제국에 히치하이커 공유해서 찾는데 협력 받고, 보물이나 영약같은건 전부 제국에 주고 신병이기만 챙겨서 청개구리 가챠 돌리는데 쓰기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아. 이건 많습니다. 이런 성능은 흔치 않겠지만.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 히치하이커에서 신병이기 획득 후 활용 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../음란/facts.html">음란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=7#c_625613905" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=7#c_625613905</a></div>
+      <div class="meta-line">날짜: 2024년 12월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음란 가챠기나 청개구리로 NSFW 아이템이 나올 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 전자는 되는데, 후자는 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 가챠기나 청개구리로 NSFW 아이템이 나올 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../밤하늘의 끝자락/facts.html">밤하늘의 끝자락</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../일기장/facts.html">일기장</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627140770" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627140770</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>청개구리에 창조력 1급 아이템을 먹이면, 밤하늘의 끝자락이 나올 수도 있나요?
+
+청개구리 가챠를 아일란이랑 같이 하다 아일란의 일기장이 튀어나오면 즉시 얼려버리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..............일단은 그렇습니다. 쵸붕이를 얼립니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리와 창조력 아이템, 아일란의 일기장과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../운명급 무기/facts.html">운명급 무기</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../보구/facts.html">보구</a>, <a href="../남극째/facts.html">남극째</a>, <a href="../이데아 정상화/facts.html">이데아 정상화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661224107" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661224107</a></div>
+      <div class="meta-line">날짜: 2025년 02월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약, IF지만 승화제 청개구리에 먹여서 운명급 무기 가챠하기가 안막힌다면, 창조력 3짜리 운명급 보구를 획득한다면 남극째로 부숴서 이데아 정상화 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 음........글쎄요. 사실 창조력 3짜리 무기를 만든다는 생각을 한 적이 없어서. 얼마나 강할지는 정해져 있진 않읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화제를 이용한 가챠와 창조력 3의 운명급 무기 획득 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../신의 손길/facts.html">신의 손길</a>, <a href="../무회검/facts.html">무회검</a>, <a href="../청개구리 보구/facts.html">청개구리 보구</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../신의 손길 복제/facts.html">신의 손길 복제</a>, <a href="../픽스/facts.html">픽스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_667572867" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_667572867</a></div>
+      <div class="meta-line">날짜: 2025년 03월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>청개구리 보구가챠로 이데아에 원본이 있는 신의 손길이나 무회검도 나오는거면, 신의손길만 10개 나와서 신의 손길 사방팔방 뿌릴 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....이 부분은 아직 제대로 생각해본 적이 없긴 한데. 예전에는 또 안 된다고 했던 것 같기도 하고......그냥 된다고 보고 나중에 픽스해버리겠다! 아니면 그냥 냅둘 수도 있는 거고....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리 보구가챠에서 신의 손길이나 무회검이 나오는 경우에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../창조력/facts.html">창조력</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../보구/facts.html">보구</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../남극이/facts.html">남극이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_781342943" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_781342943</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 승화제 먹이는 것보다, 창조력 3짜리 운명급 보구를, 무기든 뭐든 뽑아서 쓰는게 훨씬 강할듯한...
+
+보구는 창조력짜리 이능이나 스탯보다, 파손이나 분실 위험이 있어서인지 밸류가 더 높던데
+
+창조력 3짜리 운명급 약으로 최상위 &gt; 준운명급 강화보다, 창조력 3짜리 운명급 보구 그대로 쓰는쪽이 남극이도 원킬 낼듯한데
+
+그럼 승화제를 청개구리한테 먹여서 창조력 3짜리 운명급 보구 가챠하는건 안막히고, 오히려 창의적이고 좋은 플레이라고 봐도 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>밸런스상 좋은 플레이는 아니군아......그거 써봤자 그렇게 안 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 승화제, 청개구리, 창조력 3급 운명급 보구의 효율성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../가울파편/facts.html">가울파편</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../운명급/facts.html">운명급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_782134020" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_782134020</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월 못한 자까가 가울파편가챠 성공하면 초월급임, 아니면 운명급 직행임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>후자입니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가울 파편 가챠 성공 시 초월 등급 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../음란 포인트 가챠기/facts.html">음란 포인트 가챠기</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_851682659" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_851682659</a></div>
+      <div class="meta-line">날짜: 2026년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. EX 이상의 행운도 음란 포인트 가챠기에 적용되나요
+
+2-1. 된다면 그냥 EX랑은 어떤 느낌으로 다를지 표현으로만도 상관없음</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>EX 이상의 행운은 사실 표현할 어휘도 없고 방법도 마땅치 않은 수준이군아. 그냥 어느 정도일지 직접 상상해보는 것이 답이라고 할 수 있겠다는 거시야.......물론 적용은 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 스탯과 가챠 시스템에 대한 질문입니다. EX 이상의 행운에 대한 구체적인 효과를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../창조력/facts.html">창조력</a>, <a href="../정보 공유/facts.html">정보 공유</a>, <a href="../창조경제/facts.html">창조경제</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715146606" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715146606</a></div>
+      <div class="meta-line">날짜: 2025년 06월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-2. 만약 창조력으로 판정된다면
+
+청개구리가 다른 창조력 아이템 뱉어낸 이후는, 이미 사라지고 없는 정보니까 기존에 먹였던 정보 다른 사람들이랑 공유해서 가챠는 가챠대로 하고 정보는 그대로 공유하는 창조경제 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3-2. 정보식 물건은 원래 그게 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청개구리가 창조력 아이템을 뱉어낸 후 정보 공유 및 창조경제 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../증오/facts.html">증오</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../윤리/facts.html">윤리</a>, <a href="../범죄/facts.html">범죄</a>, <a href="../악당/facts.html">악당</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_721115609" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_721115609</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사람 하나 잡아다가 굴려서 대신 가챠 뽑게하는 건 되는 행위일까요? 망가지면 다시 교체하거나 교체가 안 되면 죽이고 새로... 음 너무 쓰레기 같으니까 증오 같은 나쁜 애들한테만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 가챠를 대신 뽑게 하는 행위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../성적 콘텐츠/facts.html">성적 콘텐츠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743149756" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743149756</a></div>
+      <div class="meta-line">날짜: 2025년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 음란 포인트 가챠기로 같은 성적인 아이템 파트의 물건들을 뽑을 수도 있나용</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>킹능성은 열려 있읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠기의 기능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../증증/facts.html">증증</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../조교 기계/facts.html">조교 기계</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../투덜거림/facts.html">투덜거림</a>, <a href="../반응/facts.html">반응</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743686344" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743686344</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 증증이 조교 기계에 처넣고 열심히 가챠머신 돌려서 유용한거 뽑아낸다음
+
+진즉에 나에게 줬으면 더 유효활용 가능했다고 아일란에게 투덜거리면 어케 반응함?
+
+
+&#x27;아 저건좀;;&#x27; or &#x27;와 저딴식으로 세상에 도움이 되네&#x27;
+
+어느쪽? 아니면 다른반응을?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 아끼야아아아아아아앗하다가 생각을 포기하는 쪽으로 갈 겁니다.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증증이에게 유용한 아이템을 늦게 준 것에 대해 아일란에게 투덜거릴 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../설정집/facts.html">설정집</a>, <a href="../청개구리/facts.html">청개구리</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767285620" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767285620</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 설정집은 실시간 업데이트가 되나요? 청개구리 가챠로 나온 물건이 무엇인지도 확인할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 따로 실시간으로 볼 정도는 아닌데, 그건 알려줄 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 설정집 업데이트 및 청개구리 가챠 정보 확인 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../청개구리/facts.html">청개구리</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../주작/facts.html">주작</a>, <a href="../내구성/facts.html">내구성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770414866" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770414866</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그럼 청개구리도 정령술로 복속시킬 수 있을까요? 가챠 주작은 못하겠지만, 내구성 향상만으로 의미가 있을 거 같아서.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그건 안 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 청개구리를 정령술로 복속시킬 수 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../침잠제/facts.html">침잠제</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_770415008" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_770415008</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 엣, 침잠제의 존재 가능성이 삭제되었을까요? 승화제 고르고 침잠제 나올 때까지 무한 가챠 돌릴 생각이었는데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨 있다고 봐도 되는데, 일단은 그걸 노리는 건 어리석은 일인 것 같구나.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 침잠제의 존재 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../쾌락 공유기/facts.html">쾌락 공유기</a>, <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../작가 귀속/facts.html">작가 귀속</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772828250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772828250</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 음란 포인트 가챠기는 야한 걸 할수록 포인트가 쌓이고 그걸 사용해서 뽑기를 하는식이잖아요
+
+이 포인트가 정확히 어떻게 쌓이는지 명시되지 않았는데, 그냥 쾌락 공유기랑 비슷하게 작가한테 귀속되는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 맞다고 봐도 되겠군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠 시스템의 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../작가/facts.html">작가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772828250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772828250</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 맞다면 음란 포인트 가챠기는 작가만 쓸 수 있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 맞다고 봐도 되겠군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 음란 포인트 가챠기 사용 주체에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../자아의 거울 파편/facts.html">자아의 거울 파편</a>, <a href="../성장/facts.html">성장</a>, <a href="../자아거울/facts.html">자아거울</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558390958" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558390958</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 자아거울썼는데 자아가챠실패해서 안쓰는스탯 올라가도 본인노력 여하에따라 ex~운명급 올라갈수있는 성장력 붙겠지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 자아의 거울 파편에 대해서 잘못 이해하고 계시네요. 우선 자아의 거울 파편은 등급 상승기 같은 게 아닙니다.
+그저 본인을 직접 마주하고 그 위의 힘을 움켜잡을 수 있는 &#x27;기회&#x27;를 주는 아이템이죠.
+그러니 이미 운명급이 되었다는 가정 하에, 가챠 실패 같은 일은 일어나지 않습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자아의 거울 사용 후 가챠 실패 시 스탯 상승에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../성적인 아이템/facts.html">성적인 아이템</a>, <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559601639" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559601639</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음란 포인트 가챠기로 성적인 아이템 탭에 있는것도 뽑을 수 있습니까?!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 안 될 건 없죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../포인트 획득/facts.html">포인트 획득</a>, <a href="../성적 행위/facts.html">성적 행위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563612741" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563612741</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 음란 포인트 가챠기의 포인트는 대략 어느정도 음란한 일을 해야 1p가 쌓이나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠....................50시간 정도 &#x27;그것&#x27; 한다면 1챠?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠기의 포인트 획득량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../레드 드래곤/facts.html">레드 드래곤</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../쵸붕이/facts.html">쵸붕이</a>, <a href="../너프/facts.html">너프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563612741" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563612741</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>음란 레드드래곤 행운 가챠 돌리는 쵸붕이가 보이는 듯 하군요 ㅋㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약간만 너프해야겠다.....행운 공장은 너무 사기야.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 가챠기 행운 시스템의 사기성에 대한 언급입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../가챠/facts.html">가챠</a>, <a href="../메테오폴/facts.html">메테오폴</a>, <a href="../운빨/facts.html">운빨</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=1#c_564916176" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=1#c_564916176</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역시 운빨인가.. 메테오폴 가챠계획은 보류다..</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220825sac2/58f851e6aff0cc194e4665b2a2ce34f6bc34ffe02cebe78f93a1e62a6407936f.jpg?expires=1777597200&amp;key=EVBbHqHV0jSdE1-kRT0Lkw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메테오폴 가챠 계획 보류 결정에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../음란 포인트/facts.html">음란 포인트</a>, <a href="../가챠/facts.html">가챠</a>, <a href="../성행위/facts.html">성행위</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../100p/facts.html">100p</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565327324" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565327324</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7.음란 포인트 가챠기 사용에 필요한 100p는 어느 정도 성행위를 해야 모이는 포인트인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 1챠에 50시간 가량의 성행위를 필요로 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 음란 포인트 획득량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../가챠/facts.html">가챠</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=3#c_568434135" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=3#c_568434135</a></div>
+      <div class="meta-line">날짜: 2024년 08월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인과제어로 모은 행운들을 찔끔찔끔 쓸 수 있나요?
+아니면 인과제어 풀자마자 강제로 행운이 몰아닥쳐 오는 식인가요?
+
+예) 아 오늘 최애캐 가챠 픽업인데 오늘만 인과제어 풀고 원래의 행운으로 돌아가야지</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......일단 쓰기로 했으면 한 번에 써야하지만, 축적할지 말지, 다시 돌아갈지는 자유입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인과제어 능력의 행운 사용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

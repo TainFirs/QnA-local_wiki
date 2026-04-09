@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>마법 구현</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>마법 구현</h1>
+
+<div class="total">총 QnA 수: 7</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마력 조작/facts.html">마력 조작</a>, <a href="../자연 마력/facts.html">자연 마력</a>, <a href="../마법 구현/facts.html">마법 구현</a>, <a href="../마법 실력/facts.html">마법 실력</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../2서클/facts.html">2서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583531350" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583531350</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 효율 문제는 넘어가고, 초능력을 &#x27;마력 조작&#x27;(외부 조작 계열)으로 한다면 자연 마력으로 마법을 구현하는 것도 가능할까요?
+1 - 1. 생명체가 소유한 마력 말고 자연적인 마력은 마법을 구현하기에 양이 충분한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 가능합니다. 9서클 마법 실력으로 2서클도 간신히 쓰겠지만 가능합니다! 구조상 이 이상은 사람 머리로 못 할짓이죠.
+
+1-1. 아닐 것 같네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력을 마력 조작으로 설정하고 자연 마력을 이용한 마법 구현 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../환상 실체화/facts.html">환상 실체화</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법 구현/facts.html">마법 구현</a>, <a href="../마력 손실/facts.html">마력 손실</a>, <a href="../불 마법/facts.html">불 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628087287" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628087287</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-3 환상 실체화로 다른 마법을 구현하면 마력손실이 얼마나 남?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법을 구현하는 것 자체가 불가능합니다. 결론적으로 비슷한 현상을 구현할 수는 있을지 몰라도........
+그러니까 불 마법을 쓰는 것과, 환상으로 용암을 만드는 것의 차이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환상 실체화를 통한 마법 구현 가능성과 마력 손실에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../서클/facts.html">서클</a>, <a href="../마나/facts.html">마나</a>, <a href="../마법 시스템/facts.html">마법 시스템</a>, <a href="../현실 수학/facts.html">현실 수학</a>, <a href="../구조/facts.html">구조</a>, <a href="../형태/facts.html">형태</a>, <a href="../상태/facts.html">상태</a>, <a href="../마법 구현/facts.html">마법 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649741113" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649741113</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 설정을 보면 마법서 중요한건 3가지 캐스팅 영창 서클인데 영창이야 주문 외우는거고 서클도 타입문 마술각인 비슷한거러 이해가 되는데 캐스팅은 어떤것입니까 쵸아내 예시를 보긴 했는데 구체적으로 어떻게  해야 캐스팅이 되서 마법이 써지는 건가요 
+
+일단 전 캐스팅이 현실 수학이라 머리속에서 구구단(캐스팅) 외우면서 입으로 영창외워서 쓴다 뭐 이정도로 추측했는데 맞나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>0. 오히려 재밌게 해줘서 내가 고맙다 쵸붕!
+
+1. 수학으로 비유를 하자면 그게 맞습니다.
+설정을 좋아하는 쵸붕이를 위해 조금 더 사실적이고 구체적으로 설명을 드리겠습니다.
+
+마법은 구름 만들기라고 볼 수 있습니다. 구름 하나가 있다고 보죠. 이게 바로 마법입니다.
+이 구름을 구성하는 수분 입자들이 마나고요. 이 마나의 구조와 형태, 상태를 조작하는 것으로 구름이 변하며, 그러니까 마법이 각기 다른 현상을 구현하게 됩니다. 그러니까 마나를 조작해서 현상을 구현하는 것을 마법이라고 할 수 있죠.
+
+이때 구름의 입자인 마나는 뇌의 뉴런처럼 서로 얽혀 있습니다. 입자 하나를 건드리면 옆의 입자도 영향을 받고, 특정 성질을 부여하면 이에 따라 다른 입자도 형태와 상태가 변하죠. 이게 마법의 난이도가 높은 이유입니다. 
+
+그러니까 최고위 마법의 캐스팅은 이 구름의 입자를 하나하나 다 고려하며 거대한 한 가지의 현상을 구현하는 싸움이라고 할 수 있겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 캐스팅에 대한 질문입니다. 질문자가 마법 설정에 대한 이해를 바탕으로 캐스팅의 작동 방식에 대해 구체적으로 질문하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../엘더 뱀파이어/facts.html">엘더 뱀파이어</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../종족특성/facts.html">종족특성</a>, <a href="../마법 구현/facts.html">마법 구현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_686961016" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_686961016</a></div>
+      <div class="meta-line">날짜: 2025년 04월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 혈마법에 유독 패시브가 많은건, 엘더 뱀파이어의 종족특성을 마법으로 구현하다보니 그렇게 된거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 오 맞워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 패시브가 많은 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../초월/facts.html">초월</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../환상실체화/facts.html">환상실체화</a>, <a href="../마법 구현/facts.html">마법 구현</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../공격기/facts.html">공격기</a>, <a href="../장단점/facts.html">장단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_693807472" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_693807472</a></div>
+      <div class="meta-line">날짜: 2025년 04월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 빛마법의 장단점은
+
+장점 - 빛마법 초월자가 없어서 대응방법도 정립이 안되어있음
+
+환상실체화 찍었으면 환상실체화 하나로 거의 모든 마법을 구현 가능함
+
+물리적인 효과에 한정된 상상구현화
+
+단점 - 초월 전까지는 공격기가 아예 없음
+
+초월 하더라도 환상실체화로 다른 마법을 구현하는데 소모되는 마력이, 그 마법을 그냥 배우는 것보다 몇배에 달하는 마력을 소모해야함
+
+이게 맞음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 생각하기 나름인 게 아닐까?
+제가 봤을 때는 어느 정도 맞는 말이지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛마법의 장단점에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../단일 초월자/facts.html">단일 초월자</a>, <a href="../공학적 무기/facts.html">공학적 무기</a>, <a href="../마법 구현/facts.html">마법 구현</a>, <a href="../불덩이/facts.html">불덩이</a>, <a href="../바위/facts.html">바위</a>, <a href="../정배/facts.html">정배</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743416067" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743416067</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.그으런데 빛 마법 단일 초월자는 공학적 무기 구현해서 공격하는게 정배라 생각했었는데 그럼 혹시 그냥 불덩이나 바위같은거 구현해서 싸우는게 정배인건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그게 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법 단일 초월자의 공격 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../마법(물리)/facts.html">마법(물리)</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마법 캐스팅/facts.html">마법 캐스팅</a>, <a href="../마법 구현/facts.html">마법 구현</a>, <a href="../이능/facts.html">이능</a>, <a href="../마나/facts.html">마나</a>, <a href="../정신력/facts.html">정신력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563416268" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563416268</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아마 이미 누가 물어봤을거 같은데 못찾아서 질문함
+
+마법(물리)는 정확히 어떤 식으로 작동하는 거임? 마법으로 할 수 있는건 몸으로도 할 수 있다는데 캐스팅 그런거 없이 몸을 매개로 마법을 발동하는거임?
+
+한 우물에서 물계열 마법을 선택하면 얼음까지 포함 맞음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>마법을 캐스팅 한다 -&gt; 똑같이 마법이 캐스팅되고 마나도 소모된다 -&gt; 근데 마법이 나가는 게 아니라 몸이 마법을 구현한다. 입니다.
+
+파이어볼 쓰면 불주먹으로 화권을 날리는 식.....
+다른 이능도 마찬가지입니다. 염동력으로 빌딩을 든다 -&gt; 정신력 소모 그대로 된다 -&gt; 근데 손으로 빌딩을 든다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 시스템 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

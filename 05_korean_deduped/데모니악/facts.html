@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>데모니악</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>데모니악</h1>
+
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../마법/facts.html">마법</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마법 인기 순위/facts.html">마법 인기 순위</a>, <a href="../5계파/facts.html">5계파</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573651937" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573651937</a></div>
+      <div class="meta-line">날짜: 2024년 08월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 마법 중에서 사용자 많은 순서가 어떻게 되나요? 불&gt;빛&gt;혈 이런 식으로. 흑마법도 5계파 내의 인기순위가 궁금합니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 기본적으로 사대 원소와 일반마법은 비슷합니다! 애초에 얘넨 대부분 하나씩은 익히고 있는 마법이기도 하고.......
+혈마법은 뱀파이어들과 몇몇 인간이 익히고 있고, 빛마법은 합법적인 마법 중에는 가장 마이너! 이보다 더 마이너는 지하실인 흑마법으로, 크로노스티어=네크로멘시&gt;도미네이션&gt;데모니악&gt;인보케이션 입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 인기 순위에 대한 질문입니다. 사대 원소, 혈마법, 빛마법, 흑마법의 순위를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../블랙 드래곤/facts.html">블랙 드래곤</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../저항/facts.html">저항</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612712784" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612712784</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아직은 안 나오긴 했지만 데모니악이 추가된다면, 데모니악도 흑마법이니 언데드나 블랙 드래곤은 저항이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 오 그건 생각치 못 해본 시각입니다만.......핫하 하지만 있을 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데모니악 능력 추가에 대한 질문이며, 언데드나 블랙 드래곤의 저항 여부를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../빛마법/facts.html">빛마법</a>, <a href="../뇌/facts.html">뇌</a>, <a href="../재생/facts.html">재생</a>, <a href="../파훼/facts.html">파훼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_612712784" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_612712784</a></div>
+      <div class="meta-line">날짜: 2024년 11월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>데모니악이나 빛마법을 뇌 일부를 박살내고 재생하는 걸 반복해서 뇌를 싹 갈아치우면 파훼할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 정신 = 뇌가 아니기 때문에 그건 아닙니다. 다만 그걸로 방해 정도야.....할 수 있지 않을까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 데모니악이나 빛마법에 대한 파훼 방법을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../능력/facts.html">능력</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633777556" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633777556</a></div>
+      <div class="meta-line">날짜: 2024년 12월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>쵸작자가 생각하는 흑마법의 메리트는 어떤 게 있을까?
+학파별로 구분해서 적어주면 더 좋고...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 현재 개발 중인 방향성을 기준으로 말씀드리겠습니다. 테마로 잡고 있는 것들 말이죠.
+그러니 현재 선택지나 밸런스와는 괴리가 있을 수 있음........
+
+
+크로노스티어: 기괴한 활용법과 시체와 사기를 이용한 강력한 공격. 흑마법 계통의 원소 마법 포지션.
+사실 &#x27;천재 흑마법사&#x27; 보고 재밌어 보여서 낭만으로 창작.
+
+네크로멘시: 언데드를 부리고 사역하는 등의 사령술이 메인. 자연스럽게 계통의 장점은 언데드의 장점과 같아지는데,
+일단은 죽인 상대를 그대로 자신의 힘으로 부릴 수 있다는 것에 집중하려고 함. 게다가 이것도 자세히 보면 멋있다. 낭만 한 티스푼.
+
+인보케이션: 자력으로는 할 수 없는 일을 가능의 영역으로 끌어내려주는 계통. 거래가 메인 테마.
+
+도미네이션: 몇 안 되는 직접적인 정신 공격 이능. 사실상 상대의 정신을 직접적으로 조종한다는 게 장점 그 자체.
+도미네이션 업데이트와 더불어서 정신 이능 간섭에 대한 매커니즘이 대대적으로 변화할 예정이다.
+
+데모니악: 저주술답게 크로노스티어와 비슷한 매우 직접적인 공격 이능이 될 예정.
+단순 파괴력만 따지면 밀리지만, 대상에 대한 견제력과 위력, 까다로움을 더 강하게 포커싱해보려고 함.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법의 학파별 메리트에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../지네/facts.html">지네</a>, <a href="../힘법사/facts.html">힘법사</a>, <a href="../드래곤 브레스/facts.html">드래곤 브레스</a>, <a href="../마법 부여/facts.html">마법 부여</a>, <a href="../이능/facts.html">이능</a>, <a href="../독/facts.html">독</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../뱀 수인/facts.html">뱀 수인</a>, <a href="../수배/facts.html">수배</a>, <a href="../인챈트/facts.html">인챈트</a>, <a href="../메모라이즈/facts.html">메모라이즈</a>, <a href="../물리 마법사/facts.html">물리 마법사</a>, <a href="../마법 부여 조건/facts.html">마법 부여 조건</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_842302816" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_842302816</a></div>
+      <div class="meta-line">날짜: 2026년 01월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. QnA에서 힘법사로 드래곤 브레스에 마법 입히기가 가능하다는 것을 봤는데 다른 종족들도 아무 신체적 특징에 이능을 담을 수 있을까요?
+예시: 독에 데모니악을 입힌 담은 지네나 뱀 수인(수배된다)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 되긴 됩니다. 뭐 저것도 되긴 하는데, 매개체가 몸이 되는 것뿐 마법을 독으로 가공해서 보관했다가 여기저기 타서 쓰고 그런 건 인챈트에 메모라이즈라 다른 문제가 되기는 하구나. 이런 운용은 단순히 물리 마법사뿐만 아니라 원래도 독에 마법을 부여할 수 있어야하겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 브레스에 마법을 입히는 것과 유사하게 다른 종족의 신체적 특징에 이능을 담을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../계파/facts.html">계파</a>, <a href="../마법/facts.html">마법</a>, <a href="../자아 조종/facts.html">자아 조종</a>, <a href="../음습한/facts.html">음습한</a>, <a href="../인식/facts.html">인식</a>, <a href="../순위/facts.html">순위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_845199007" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_845199007</a></div>
+      <div class="meta-line">날짜: 2026년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 도미네이션 계파가 인보케이션처럼 좋은 곳에도 응용될 수 있는 것 치곤 인식 나쁜 순위가 &#x27;네크로맨시 &gt; 도미네이션 &gt; 크로노스티어, 데모니악 &gt;&gt;&gt;인보케이션&#x27; 일 수준으로 네크로맨시 다음으로 인식이 나쁘던데 이는 뭔가 특별한 사유가 있나요, 아니면 그냥 어쩌다 보니 그렇게 된 것에 가까운 가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>좋은 곳에 응용될 여지가.....너무 보이지 않는걸? 이걸 좋게 쓸 수 있는 일이라면 빛 마법을 쓰는 게 훨씬 좋게 먹힐거사와요. 게다가 남의 자아를 부수고 조종하는 기술이니만큼 물리적인 파괴보단 더 음습하고 무서운 계파가 된 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도미네이션 계파의 낮은 인식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../네크로멘시/facts.html">네크로멘시</a>, <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../마법 인기 순위/facts.html">마법 인기 순위</a>, <a href="../이계의 존재/facts.html">이계의 존재</a>, <a href="../계약/facts.html">계약</a>, <a href="../크로우 크루아흐/facts.html">크로우 크루아흐</a>, <a href="../아지다하카/facts.html">아지다하카</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713916015" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713916015</a></div>
+      <div class="meta-line">날짜: 2025년 06월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.예전 qna에서 마법 인기순위 중에서 흑마법 순위는 크로노스티어=네크로멘시&gt;도미네이션&gt;데모니악&gt;인보케이션이라고 하셨는데 인보케이션이 가장 인기순위가 낮은 이유가 이계의 존재들이 기본적으로 크로우 크루아흐나 아지다하카급 인성에 계약도 잘 안지키고 계약자 등쳐먹으려고 해서 그런건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 인식이 곱창나지 않은 순위일 텐데.......게다가 잘못 알고 있는걸. 네크로멘시가 제일 곱창이고, 인보케이션이 제일 낫읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법 순위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../저주/facts.html">저주</a>, <a href="../아일란 머리카락/facts.html">아일란 머리카락</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713916015" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713916015</a></div>
+      <div class="meta-line">날짜: 2025년 06월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 데모니악이 잘 알려지지 않은 이유가 뭔가요? 증오 인성상 어떻게든 아일란 머리카락 같은 저주 매개체를 구해서 저주 걸고 난리를 쳤을거 같은데 데모니악이 다른 흑마법에 비해 어려워서 그런건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데모니악 마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../영혼 뽑기/facts.html">영혼 뽑기</a>, <a href="../영혼 간섭/facts.html">영혼 간섭</a>, <a href="../데모니악/facts.html">데모니악</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722313618" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722313618</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영혼 뽑기는 타나토포비이아만 그런거 아녔음?
+
+그냥 평타에 영혼간섭이 있었음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&#x27;데모니악&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼 공격 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../데모니악/facts.html">데모니악</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../단점/facts.html">단점</a>, <a href="../방지/facts.html">방지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_722829257" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_722829257</a></div>
+      <div class="meta-line">날짜: 2025년 06월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 데모니악 대처방안이 있긴 하구나... 다행이다
+
+2. 어우, 안찍어야겠다
+
+정령술이나 혈마법이 있어도 이게 있으면 빈틈 드러나는 거잖아...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 단점을 방지한다면야 일단.....은 괜찮을?듯?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데모니악 대처방안에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../초월마법/facts.html">초월마법</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../마법/facts.html">마법</a>, <a href="../영혼 간섭/facts.html">영혼 간섭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723233238" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723233238</a></div>
+      <div class="meta-line">날짜: 2025년 06월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 데모니악도 모든 마법이 영혼 간섭은 아니라 초월마법만 그런거였음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그것은 당연하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데모니악 마법 중 영혼 간섭을 사용하는 마법의 종류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../동반자/facts.html">동반자</a>, <a href="../정령/facts.html">정령</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../영혼 공격/facts.html">영혼 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_724208669" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_724208669</a></div>
+      <div class="meta-line">날짜: 2025년 06월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 동반자가 정령이 작가의 영혼에 깃드는 거라는데, 이 상태에서 타나토포비아나 데모니악, 꽃무덤같은 영혼공격 당하면 영혼에 깃든 정령까지 위험함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음 그럴 수 있겠네요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼에 깃든 정령의 안전에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../요르문간드/facts.html">요르문간드</a>, <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../뱀/facts.html">뱀</a>, <a href="../불사/facts.html">불사</a>, <a href="../내구/facts.html">내구</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_729687777" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_729687777</a></div>
+      <div class="meta-line">날짜: 2025년 07월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 요르문간드가 심장 5개 남아있으면 절대 안죽어서 타나토포비아 맞아도 안죽는댔는데
+
+그럼 데모니악 당해도, 영혼이 일정 이상으로는 부숴지지 않음?
+
+뱀형태로 돌아가면 크기때문에 맞으면서 싸우는건 어쩔 수 없을것같은데, 그럼 데모니악에 필요한 매개를 상대한테 퍼주는건 아닌가 해서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 네 안 죽습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요르문간드의 불사성과 데모니악에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영혼의 내구도/facts.html">영혼의 내구도</a>, <a href="../꽃무덤/facts.html">꽃무덤</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../영혼 공격/facts.html">영혼 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730184006" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730184006</a></div>
+      <div class="meta-line">날짜: 2025년 07월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 정신적 장점을 많이 찍으면 영혼이 강해진다는게, 꽃무덤/데모니악/아일란의 영혼공격 버티는 영혼의 내구도가 정신스탯에 비해 단단해진다는 의미?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 정신 스탯에 비해 단단해지는 건 아니고, 그냥 좀 더 고등해진다, 더 좋은 영향을 받는다고 보는 게 맞아요. 애초에 이건 그냥 제쳐두는 부분이 맞을 것 같긴 한데 이제 보니....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 정신적 장점과 영혼의 내구도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../유지비/facts.html">유지비</a>, <a href="../조종/facts.html">조종</a>, <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../자아/facts.html">자아</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766568652" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766568652</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 만약 지배가 문제라면 도미네이션/데모니악 등으로 자아나 영혼을 없애버린 언데드라면 유지비는 들지 않거나 적게 들까요? 대신 이 경우엔 조종이 수동이라 더 힘들고 마력이 더 든다든가 하는 단점이 있겠지만요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능한데, 가치가 좀 낮아지긴 하겠네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언데드 유지비에 대한 답변 이후, 자아나 영혼을 없앤 언데드의 유지비에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../리빙 그라운드/facts.html">리빙 그라운드</a>, <a href="../스톤 어시밀레이션/facts.html">스톤 어시밀레이션</a>, <a href="../석화/facts.html">석화</a>, <a href="../마법/facts.html">마법</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../바위 마법/facts.html">바위 마법</a>, <a href="../스톤 스컬터/facts.html">스톤 스컬터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_770800682" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_770800682</a></div>
+      <div class="meta-line">날짜: 2025년 09월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 7서클 바위 마법 스톤 스컬터
+하위마법 리빙 그라운드, 스톤 어시밀레이션
+몸이나 자신이 조종하는 바위 마법에 접촉한 적에게 대지의 기운을 때려박아 점점 굳게 만든다. 수준 차이가 심하면 즉시 석화된다. 정화나 해주로 너무 쉽거나 어렵진 않은 정도로 적당히 극복할 수 있다.
+공격력은 셉시스 핸드보다 낮지만 자신이 조종하는 바위 마법에도 적용시킬 수 있다는 점이 차별점, 시전자가 원하면 그냥 풀어 줄 수도 있기 때문에 의외로 생포에도 적합하다. 풀어 줄 마음이 있으면
+숙련도가 높아지면 어째서인지 시선으로도 영향을 줄 수 있다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>석화 마법이라. 아쉽게도 이건 데모니악쪽이랍니다. 매커니즘 자체가 다르네오</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조 관련 질문입니다. 여러 마법의 가능성에 대한 질문 중 여섯 번째입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../정신/facts.html">정신</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../영혼 공격/facts.html">영혼 공격</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../캐스팅 슬롯/facts.html">캐스팅 슬롯</a>, <a href="../9서클 마법/facts.html">9서클 마법</a>, <a href="../저주/facts.html">저주</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772242040" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772242040</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 증오의 영혼공격 수단이 데모니악이랬는데, 증오는 어떻게 평타로 영혼공격이 가능? 모든 마법 시전에 데모니악을 섞어넣는건가? 그래도 영혼공격이면 못해도 8서클은 될텐데, 증오는 캐스팅 슬롯 1개를 상시 데모니악에 소모하면서 공격하는거?
+
+아니면 평타로 영혼공격은 아니고 초월마법으로 강하게 치는식?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저주 자체가 기본적으로 정신-영혼 관련의 간섭입니다. 이쪽 극의에 이르면 당연히 이쪽 힘이 생기는 법이라 보시면 된다는 거시다. 보다 구체적으로 말하면 9서클 마법이겠구나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 영혼 공격 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../정신/facts.html">정신</a>, <a href="../마력/facts.html">마력</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../데모니악 9서클/facts.html">데모니악 9서클</a>, <a href="../저주/facts.html">저주</a>, <a href="../영혼 공격/facts.html">영혼 공격</a>, <a href="../마법 난이도/facts.html">마법 난이도</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772242040" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772242040</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 아, 데모니악 9서클에 패시브가 있어서 데모니악 9서클에 이르면 모든 공격에 저주효과가 서리고 영혼공격이 생겨나는식?
+
+그럼 데모니악은 다른 마법에 비해 9서클 마법 익히는 난이도가 좀 높다고 봐도 될지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저주 자체가 기본적으로 정신-영혼 관련의 간섭입니다. 이쪽 극의에 이르면 당연히 이쪽 힘이 생기는 법이라 보시면 된다는 거시다. 보다 구체적으로 말하면 9서클 마법이겠구나.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 증오의 영혼 공격 방식과 데모니악 마법의 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../매개체/facts.html">매개체</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../데모니악/facts.html">데모니악</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../마탑/facts.html">마탑</a>, <a href="../힘의 근원/facts.html">힘의 근원</a>, <a href="../도덕성/facts.html">도덕성</a>, <a href="../사대마탑/facts.html">사대마탑</a>, <a href="../저주술/facts.html">저주술</a>, <a href="../정신 지배술/facts.html">정신 지배술</a>, <a href="../경계/facts.html">경계</a>, <a href="../희귀도/facts.html">희귀도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567335311" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567335311</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>흑마법의 다섯 학파가 경계되는 순위가 어떻게 될까?
+인보케이션은 마탑 소속으로 있을 정도로 경계가 제일 덜하고 네크로맨시가 제일 심한 건 알겠는데 데모니악이나 도미네이션이 문제네....
+
+가능하다면 크로노스티어-사기, 네크로맨시-시체, 인보케이션-계약과 소환처럼 주로 사용되는 매개체나 힘의 근원 같은 부분도 적어줘...
+공모전에 흑마법 주력 선 성향 사대마탑 인원 제작 중이라 각 학파가 어느 수준까지 도덕에 걸리지 않고 써먹을 수 있을지가 중요함...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네크로맨시 &gt; 도미네이션 &gt; 크로노스티어, 데모니악 &gt;&gt;&gt; 인보케이션 입니다!
+
+흠..........데모니악은 저주술입니다. 매개체는 당연히 저주를 걸려는 상대의 일부죠. 사실 꺼림칙함과 대처만 따지면 얘가 네크로맨시보다 더 하지만 희귀해서 경계가 낮은 케이스.......
+도미네이션에는 매개가 딱히 필요 없습니다. 웬만해선 마나만을 사용하죠. 근데 정신 지배술이라..........경계를 따지면 상당한 수준입니다. 힘의 근원을 보자면 사용자의 정신력에 비례하는 느낌?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 흑마법의 다섯 학파의 경계 순위와 각 학파의 매개체 및 힘의 근원에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../데모니악/facts.html">데모니악</a>, <a href="../도미네이션/facts.html">도미네이션</a>, <a href="../크로노스티어/facts.html">크로노스티어</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../영혼 피해/facts.html">영혼 피해</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../마법 사용 목적/facts.html">마법 사용 목적</a>, <a href="../도덕 기준/facts.html">도덕 기준</a>, <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../지성체/facts.html">지성체</a>, <a href="../괴이 시체/facts.html">괴이 시체</a>, <a href="../사기/facts.html">사기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=4#c_567335311" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=4#c_567335311</a></div>
+      <div class="meta-line">날짜: 2024년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하... 그럼 데모니악은 오직 대인전에만 써먹을 수 있는걸까? 아니면 괴이 조각 떼어다 괴이에도 쓸 수 있을까?
+도미네이션은.... 그거 좀 어떻게 선한 목적으로 쓸 수 있는 마법일까?
+
+크로노스티어는 지성체 시체 사용 없이 괴이 시체에서 뽑은 사기만 써먹고 주력이 인보케이션 쪽인 수준으로 도덕 기준 빡세게 잡은 인연이라....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.......아뇨! 디버프도 겸하기 때문에 대상을 완전 가리지는 않습니다. 약간만 스포하자면 데모니악의 초월 마법은 영혼에 직접 피해를 주는 마법일 예정이라.....아마 괴이한테도 꽤나 유효할 거예요.
+도미네이션을 나쁜 놈한테 걸면 그게 선한 목적이 아닐까 싶긴 한데.....문제는 이걸 쓰는 것 자체가 문제라는 것이죠.....
+다만 솔직히 가능만 하다면 유용한 계열은 맞습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데모니악의 사용 대상과 도미네이션의 선한 목적 사용 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

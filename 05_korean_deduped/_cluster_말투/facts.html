@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">말투  ·  말투 예시</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../인간/facts.html">인간</a>, <a href="../송곳니/facts.html">송곳니</a>, <a href="../용사/facts.html">용사</a>, <a href="../여성/facts.html">여성</a>, <a href="../창/facts.html">창</a>, <a href="../메스가키/facts.html">메스가키</a>, <a href="../외형/facts.html">외형</a>, <a href="../말투/facts.html">말투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578561792" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578561792</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>루시퍼와 한바탕 했던 용사의 외형적 특징은 어찌되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약간 키작은 꼬맹이입니다. 여자에, 인간이긴 한데 송곳니가 나와 있죠.
+자기 몸보다 큰 창을 들고 다니고, 머리색이나 다른 건 비밀. 그러나 아주 밝은 느낌이 드는 인상일 거예요.
+
+추가로 3분의 1 정도 메스가키 말투를 씁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 용사의 외형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../말투/facts.html">말투</a>, <a href="../캐릭터/facts.html">캐릭터</a>, <a href="../대사/facts.html">대사</a>, <a href="../세계관/facts.html">세계관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=2#c_579577608" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=2#c_579577608</a></div>
+      <div class="meta-line">날짜: 2024년 09월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그런데 아일란 말투는 원래 저렇게 딱딱한건가요?
+아니면 자신의 위치를 자각하고 공적인 자리에서만 쓰고 사적으로는 다른 말투를 쓰는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 저 말투 그대로 씁니다. 근데 별로 딱딱하지는 않을 겁니다......이게 대사가 적어서 그렇게 느껴지는 거지, 실제로는 되게 다채로워요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 말투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../말투/facts.html">말투</a>, <a href="../친밀도/facts.html">친밀도</a>, <a href="../관계/facts.html">관계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582664523" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582664523</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 메타트론의 평소 말투랑 메타트론이 세라프를 대할 때 말투랑 차이가 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>차이는 없을 겁니다. 대신 친해지면 말수가 좀 늘고, 공감해보려고 하는 게 티가 날 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 버법 님이 질문한 여러 질문 중 두 번째 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../데 이 오 스/facts.html">데 이 오 스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../참교육/facts.html">참교육</a>, <a href="../순애 야스/facts.html">순애 야스</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../연인 관계/facts.html">연인 관계</a>, <a href="../말투/facts.html">말투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583320994" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583320994</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>NSFW도 열어주고
+아냐 참교육도 해주고
+공략대상되서 순애야스도 햐주고
+신앙쌓이면 작가 대신 이데아도 지켜주고
+진짜 다 해주는 대 이 오 스
+
+만약 연인관계가 되면 본편처럼 계속 사무적인 말투일까요? 아니면 바뀌나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>말투는 그대로인데, 내용이 변할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스와 연인 관계가 되었을 때 말투 변화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../인보케이션/facts.html">인보케이션</a>, <a href="../계약 대상/facts.html">계약 대상</a>, <a href="../말투/facts.html">말투</a>, <a href="../참조 용어 우선 사용/facts.html">참조 용어 우선 사용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584847659" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584847659</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 인보케이션에서 계약할 수 있는 각 계약 대상들의 말투 예시를 알려주실 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 너무 많아서 다 말씀드리기 어렵습니다........몇명을 꼽아주세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인보케이션 계약 대상의 말투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../부탁권/facts.html">부탁권</a>, <a href="../마망/facts.html">마망</a>, <a href="../아냐냥이/facts.html">아냐냥이</a>, <a href="../함께 지내기/facts.html">함께 지내기</a>, <a href="../관계/facts.html">관계</a>, <a href="../말투/facts.html">말투</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../대화/facts.html">대화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588563078" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588563078</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>캐릭터 메이킹하고 부탁권으로 아냐한테 마망이 되어줘!하고 같이 지낼 수 있나요?
+
+아니면 아냐냥이로...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 영구 부탁은 어려울 겁니다........아, 말투를 말이죠.
+행동을 이렇게 대해달라! 는 되지 않을까........그러나 같이 지내준다는 것 자체가 몸이 나오는 건 아닐 겁니다. 그냥 안 보이는 곳에서 도서관을 움직이고, 멀리서 대화를 하는 정도......
+
+2. 같이 있죠. 다만 아냐가 웬만해서는 안 나타날걸요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹 후 아냐와 함께 지내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../말투/facts.html">말투</a>, <a href="../톤/facts.html">톤</a>, <a href="../대화 내용/facts.html">대화 내용</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602177357" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602177357</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1) 그… 말투를 유지한다는게 말투는 똑같은데ㅜ톤이 달라진다는 건가요, 아니면 대화 내용이ㅜ달라지는건가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 내용이 달라집니다! 톤도 바뀌고!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 청장님의 말투 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../순수/facts.html">순수</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../말투/facts.html">말투</a>, <a href="../정중함/facts.html">정중함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_606643898" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_606643898</a></div>
+      <div class="meta-line">날짜: 2024년 11월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 도로시 말투가 헷갈리는데 뭔가요?
+1번 ~하군
+2번 ~합니다
+3번 ~했다
+4번 그외</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되게 정중한 말투를 씁니다. 한편으로는 순수하기도 하고요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도로시의 말투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../클라우디아/facts.html">클라우디아</a>, <a href="../말투/facts.html">말투</a>, <a href="../특징/facts.html">특징</a>, <a href="../미소년/facts.html">미소년</a>, <a href="../상식적인 말투/facts.html">상식적인 말투</a>, <a href="../정상인/facts.html">정상인</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../고위 초인/facts.html">고위 초인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=5#c_607020706" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=5#c_607020706</a></div>
+      <div class="meta-line">날짜: 2024년 11월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6.클라우디아의 생활이나, 매력이나, 그런게 궁금합니다. 말투 같은것도 환영입니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생활-하루종일 단련하기 
+매력-얼굴이 잘생김 미소년임
+말투-상식적인 말투!
+특징-초월자나 고위 초인이 아니라서 그런지, 정상인이다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 클라우디아의 생활, 매력, 말투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../의사 전달/facts.html">의사 전달</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../말투/facts.html">말투</a>, <a href="../본성/facts.html">본성</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_613149759" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_613149759</a></div>
+      <div class="meta-line">날짜: 2024년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐 말투가 소녀소녀스러운데 도라에몽 진체 얻기전에도 똑같은 말투였나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 아냐 정도 되는 존재에게 말투는 그다지 중요한 게 아니죠. 의사 전달이라는 과정의 사소한 부분일뿐.
+
+다만 여기서 중요한 건 말투라는 게 존재의 성향을 나타낸다는 부분 아니겠습니까?
+
+아냐의 말투는 소녀소녀하기보단 부드럽고 상냥한 느낌에 가깝죠.
+그리고 아냐는 자기 정체 빼곤 일부러 쵸붕이에게 숨기는 사실은 없으니 이게 아냐의 본성인 것이고요.
+
+무엇보다 본성이라는 물건은 바꾸려고 해도 바꿀 수 없는 종류의 것이다!
+아냐의 본성은 예전이나 지금이나 그대로였을 것이다!
+
+그러니 차이가 있을 수는 있지만, 말투에서 묻어나는 상냥함은 그대로였겠지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 말투 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../친밀도/facts.html">친밀도</a>, <a href="../애정/facts.html">애정</a>, <a href="../말투/facts.html">말투</a>, <a href="../스킨십/facts.html">스킨십</a>, <a href="../표정/facts.html">표정</a>, <a href="../행동/facts.html">행동</a>, <a href="../애정 표현/facts.html">애정 표현</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=4#c_622647646" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=4#c_622647646</a></div>
+      <div class="meta-line">날짜: 2024년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>친밀도에 비례해 행동, 말투, 표정에서 상대가 귀하고 아껴서 어쩔 줄 모르겠다는듯 애정이 듬뿍 담기는거
+
+말투에 ♡가 붙는것 같다던가, 껴안거나 손을 잡는 등 스킨십에 적극적이라던가, 보자마자 후광이 보일 정도로 표정이 크게 밝아지면서 환하게 웃는것같은</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>예시를 보면, &#x27;말을 하면서 계속 헤드뱅잉하기&#x27; 정도가 이상한 사람이고......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 추가 설명입니다. &#x27;이상한 사람&#x27; 특성의 구체적인 예시를 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../말투/facts.html">말투</a>, <a href="../고어체/facts.html">고어체</a>, <a href="../반말/facts.html">반말</a>, <a href="../캐릭터/facts.html">캐릭터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629055638" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629055638</a></div>
+      <div class="meta-line">날짜: 2024년 12월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15. 아일란 말투는 대충 어떤 느낌인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아직 대사가 줄줄이 등장한 게 아니라 오해가 많던데, 딱딱한 말투와 반말을 섞어 씁니다. 스스로를 특이하게 자칭하거나 고어체 언어를 쓰지는 않고요.
+일단 대부분은 &#x27;~~한 것이 아닌가?&#x27; &#x27;~~~~이다&#x27; 같은 느낌인데, 친하다면 반말이 좀 섞여요. &#x27;하지만 너 때문이잖아.&#x27; 같은 느낌........물론 사이가 정말 안 좋아도 반말이 섞입니다. &quot;증오 이 버러지 같은 놈.&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 말투 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../개성/facts.html">개성</a>, <a href="../약화/facts.html">약화</a>, <a href="../사극체/facts.html">사극체</a>, <a href="../말투/facts.html">말투</a>, <a href="../중원국/facts.html">중원국</a>, <a href="../극존칭/facts.html">극존칭</a>, <a href="../소녀스러운 말투/facts.html">소녀스러운 말투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_634881677" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_634881677</a></div>
+      <div class="meta-line">날짜: 2025년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 개성으로 ~~공, ~~하시오, ~~하옵소서 ~~하신가 같은 사극체 말투를 지정할 수도 있나요?
+은근 중원국 출신이면 어울릴 것 같은데
+
+범위가 좁혀져야 한다면 아예 극존칭은 소녀, ~~옵니다. 하는 말투, 평대는 요로 끝나는 정도의 말투 정도는 괜찮을까요?
+막상 정하다 보니 사극체 전반인 전자보다 좀 더 소녀스러운 분위기의 후자가 구분감이 커서 그쪽으로 가닥이 잡히긴 하는데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다!
+하지만 심플하게 그것만 친다면 약화 하나는 써야 할 것 같군요....
+사실 그런 말투를 쓰는 사람은 중원국에 상당히 많으니 말이죠.
+
+약간 더 &#x27;특이&#x27;한 점이 있다면 약화가 없어도 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 사극체 말투 지정 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아지다하카/facts.html">아지다하카</a>, <a href="../오로치/facts.html">오로치</a>, <a href="../착각/facts.html">착각</a>, <a href="../커뮤/facts.html">커뮤</a>, <a href="../말투/facts.html">말투</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=6#c_635860073" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=6#c_635860073</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아붕게이 qna중 오로치랑 착각한 아지다하카 말한 것 같네요
+오로치 커뮤말투 질문인듯</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230401sac/972957501d1c58948ef42d9c9a0900952074bc5ad7b62f2854cd3964899b0391.png?expires=1777597200&amp;key=LNgKm-EZkwnJwujZWGuFsw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아붕게이가 오로치에 대해 질문한 것에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../프나라/facts.html">프나라</a>, <a href="../세계수/facts.html">세계수</a>, <a href="../말투/facts.html">말투</a>, <a href="../호칭/facts.html">호칭</a>, <a href="../존댓말/facts.html">존댓말</a>, <a href="../어버이 나무/facts.html">어버이 나무</a>, <a href="../어머님/facts.html">어머님</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638937200" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638937200</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 프나라랑 세계수는 평소에 어떤 말투를 쓰나요? 마망 같은 느낌? 프나라는 세계수에게 과할 정도로 존대하는 타입? 프나라가 세계수를 부르는 호칭은? 주님? 세계수님?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 세계수 말투는 상대에 따라 상당히 오락가락 합니다. 일단 프나라한테는 자상한 존댓말을 써줄 거예요. 프나라는 과할 정도로 존대를 하는 게 맞고, 지칭할 때는 어버이 나무(께서는~/께 등등등), 세계수 본인과 대화할 때는 어머님이라고 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 프나라와 세계수의 말투 및 호칭에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../프나라/facts.html">프나라</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../목소리/facts.html">목소리</a>, <a href="../말투/facts.html">말투</a>, <a href="../캐릭터 묘사/facts.html">캐릭터 묘사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664416242" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664416242</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란, 증오, 메타트론, 프나라, 도로시의 목소리와 말투가 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>목소리라............
+
+아일란: 목소리 자체만 놓고 보면 어린 소녀와 다 큰 성인 사이의 음색이 아닐까 싶음. 청순한 느낌의. 그치만 들었을 때 어려보인다는 느낌은 전혀 안 들 겁니다. 대부분 침착한 톤이고, 듣다보면 안심되는 느낌이 들지 않을까........다만 감정이 드러날 땐 오히려 대조적으로 상당히 가볍거나 어려보인다는 느낌이 들 수 있습니다.
+
+증오: 얘는 음색만 따지자면 능글거리는 날라리 고등학생에 가까울 거예요. 욕을 하든 뭘 하든 목소리 자체는 그 느낌. 아일란이랑 달리 약간만 감정이 변해도 목소리에 굉장히 잘 묻어나는 편입니다. 어떨 땐 섬뜩하거나 불쾌할 수도 있겠죠.
+
+메타트론: 나긋하지만 굉장히 잘 들리는......그러니까 선생이나 교사에게 적합한 목소리겠네요. 참고로 변성기는 안 온 수준으로 톤이 중성적일 겁니다. 또한 어떤 상황에도 목소리 톤이 거의 변하지 않겠네요.
+
+프나라: 전형적인 순정 만화 정실 히로인 목소리. 근데 가끔 오락가락할 땐 목소리가 다소.....기묘해질 수도 있겠습니다. 얘도 대부분 톤이 일정한 편인데, 세계수가 엮이지 않은 대부분의 일에서 그러합니다.
+
+도로롱: 도로도로시</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 등장인물들의 목소리 특징에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../기록자/facts.html">기록자</a>, <a href="../말투/facts.html">말투</a>, <a href="../성격/facts.html">성격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668649266" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668649266</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기록자의 말투가 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 재수없는 반말 스타일.......자뻑이 좀 심합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기록자의 말투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../말투/facts.html">말투</a>, <a href="../극존칭/facts.html">극존칭</a>, <a href="../콘/facts.html">콘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728966882" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728966882</a></div>
+      <div class="meta-line">날짜: 2025년 07월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 맞다면 말투는 어떻게 되나요? 침잠되면 전부 다 반대로 된다하니까, 기억유무랑은 상관없이 누구에게나 극존칭?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 음....사실 좀 열린 부분이긴 한데, 콘에 나오는 말투랑 비슷할지도? 열려 있는 부분이지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 크슈아쟝의 말투 변화에 대한 질문입니다. 앞선 질문에서 기억이 남아있다고 답변한 상황입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../말투/facts.html">말투</a>, <a href="../건의함/facts.html">건의함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743696609" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743696609</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭐예요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐 말투 제대로 표현해준 거 기특하네요.......일루와잇
+
+고려해볼 테니 건의함에 옮겨둬다오......!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐 말투를 표현한 선택지에 대한 *censoredUsername*의 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../개성/facts.html">개성</a>, <a href="../이상한 사람/facts.html">이상한 사람</a>, <a href="../극복/facts.html">극복</a>, <a href="../언성/facts.html">언성</a>, <a href="../말투/facts.html">말투</a>, <a href="../행동/facts.html">행동</a>, <a href="../제스쳐/facts.html">제스쳐</a>, <a href="../합쳐짐/facts.html">합쳐짐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=3#c_562698266" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=3#c_562698266</a></div>
+      <div class="meta-line">날짜: 2024년 08월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만약 [개성]과 [이상한 사람]의 특이한 말투, 행동, 제스쳐를 [언성을]처럼 시도때도 없이 멋있는 말을 하는걸로 정하면 극복이 더 힘들어 질 뿐 사실상 [언성을]과 합쳐지는것에 가까워 지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.....그래도 헛소리의 빈도나 질은 언성을 높히지 마라가 근소한 우위일 것 같네요.......
+일단 가까워지긴 할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 [개성], [이상한 사람], [언성을] 등의 능력에 대한 언급이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../개성/facts.html">개성</a>, <a href="../약화/facts.html">약화</a>, <a href="../말투/facts.html">말투</a>, <a href="../어색함/facts.html">어색함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565187293" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565187293</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 개성에서 고른 말투 외에는 약화가 없다면 다른 말투를 어색하게라도 쓸 수 없는 건가요? 아니면 엄청 어색하게는 쓸 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>엄청 어색하지만 가능합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 개성에서 고른 말투 외 다른 말투 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../연재/facts.html">연재</a>, <a href="../종장/facts.html">종장</a>, <a href="../네모네모/facts.html">네모네모</a>, <a href="../말투 예시/facts.html">말투 예시</a>, <a href="../□□□/facts.html">□□□</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813153154" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813153154</a></div>
+      <div class="meta-line">날짜: 2025년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>연재를 위해 종장과 네모네모의 말투 예시를 한번만 들려다오...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>□ □□□.....□□□.□ □□ □□ □ □□□□ □□□?□□ □□...□□□□□□□□□□?□,□□ □□□□ □□. □□ □□□ □□ □ □□□....□□ □ □□ □□□□. □□. □□ □□ □□....□ □□ □ □□□□ □□ □□□□ □□□□. □□□ □□□□. □□□□ □□□□ □ □□□□ □ □□. □□□ □□ □□□? □□ □□.□□□ □□ □□ □□□□.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종장과 네모네모의 말투에 대한 요청입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

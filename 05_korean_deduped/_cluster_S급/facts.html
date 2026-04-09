@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">S급  ·  S랭크  ·  S 랭크  ·  s급</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../등급/facts.html">등급</a>, <a href="../A급/facts.html">A급</a>, <a href="../S급/facts.html">S급</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../한 단계 상승/facts.html">한 단계 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572413990" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572413990</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 스탯 한단계 강화 = 강화치 2개 증가인데 스탯이 s 미만일때는 강화치 3개가 붙어야 한등급 상승, s등급은 강화치 6개가 븥어야 등급이 상승하잖아요? 그럼 스탯 한단계 증가 버프는 a급까지는 그냥 그대로 스탯이 올라가고 s등급부터 강화치 2개로 취급된다고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. A급부터 안 된다고 보셔야 합니다! 한 단계 상승과 강화치를 별개로 보시면 이해가 편해요!
+F~B까지는 한 단계 상승이 통용됩니다. F는 E로, B는 A가 되죠. 하지만 A급부터는 강화치 두 개로 변환됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 강화와 등급 상승에 대한 질문입니다. 앞선 대화를 이어받는 접속어로 시작합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../강화치/facts.html">강화치</a>, <a href="../EX스탯/facts.html">EX스탯</a>, <a href="../EX+++/facts.html">EX+++</a>, <a href="../S급/facts.html">S급</a>, <a href="../EX/facts.html">EX</a>, <a href="../한 단계 상승/facts.html">한 단계 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572604580" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572604580</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>공청석유 한 단계 상승이 EX스탯에 사용하면 강회치 3개 붙어서 EX+++ 되는 게 맞나요?
+S급에서 EX는 강화치 6개 붙어야 한 단계 상승이라 좀 헷갈려서...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨아뇨! 한 단계 상승은 강화치 두 개죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공청석유의 EX 스탯 상승 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../미션/facts.html">미션</a>, <a href="../남극탐험/facts.html">남극탐험</a>, <a href="../올스탯/facts.html">올스탯</a>, <a href="../A급/facts.html">A급</a>, <a href="../S급/facts.html">S급</a>, <a href="../위험/facts.html">위험</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../탐지기/facts.html">탐지기</a>, <a href="../초월자/facts.html">초월자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556394711" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556394711</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>미션에서 남극탐험에서 무조건 도망치라고 하는데 올스탯A~S급이어도 위험할 정도여서 그런건가요 아님 다른 무언가가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>올스탯 A~S급이라면 어느 정도는 괜찮지만 위험할 만한 괴이가 몇 있긴 합니다
+
+그리고 아냐가 준 탐지기가 울리면 무조건 도망가야 합니다 최상위급의 초월자도 예외 없음</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 남극 탐험 미션의 난이도와 아냐가 준 탐지기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../행운/facts.html">행운</a>, <a href="../정령술사/facts.html">정령술사</a>, <a href="../원소조작/facts.html">원소조작</a>, <a href="../초능력자/facts.html">초능력자</a>, <a href="../해양합일/facts.html">해양합일</a>, <a href="../S급/facts.html">S급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../전력/facts.html">전력</a>, <a href="../현실왜곡/facts.html">현실왜곡</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=2#c_616520199" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=2#c_616520199</a></div>
+      <div class="meta-line">날짜: 2024년 11월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 행운 A급은 무리고 S급은 되어야한다는 소리군요...S급 너무 비싸다....
+
+혹시 1위계 정령술사의 원소조작이나 오메가급 원소계열, 현실왜곡계열 초능력자면 육지에서 해양합일을 전력으로 발동할수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 중 세 개 정도를 복합 전력으로 발동한다면 가능합니다.
+
+.....사실상 현실성이 아주 적다는 뜻이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해양합일 전력 발동 가능 조건에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../힘-S/facts.html">힘-S</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../지능-S/facts.html">지능-S</a>, <a href="../강화/facts.html">강화</a>, <a href="../제약/facts.html">제약</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../음란도/facts.html">음란도</a>, <a href="../S급/facts.html">S급</a>, <a href="../10억년 작가/facts.html">10억년 작가</a>, <a href="../열매/facts.html">열매</a>, <a href="../스탯/facts.html">스탯</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_745402498" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_745402498</a></div>
+      <div class="meta-line">날짜: 2025년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>저번에 NSFW EXEXEX를 찍어버리면 10억년 작가가 되도 고칠 생각이 아예 안들것이기 때문에 극복 못한다고 했는데, 그럼 혹시 단점 거의 전부, 제약 전부, 강화 전부 찍은 딱 &#x27;그 열매&#x27;만 사용하지 않은 수준의 SSS라면 할 수 있을까요? 마찬가지로 10억년 작가 기준으로요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것도 뭐 비슷할 것 같긴 한데......음란도의 무서운 점은 말이지? 그게 좋아진다는 거라고.............? 애초에 S급을 다른 스탯에 비교하면, 힘 S, 행운 S, 지능 S랑 동급인걸........? 자 현실 지구의 사람 스펙과 타 S급 스탯의 차이만큼이나 야해지는 거라고........? 뭐 NSFW 파트인만큼 그렇게 심각한 건 아니라고 볼 수 있긴 합니다만......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: NSFW 스탯과 관련된 질문입니다. 이전 답변을 언급하며, 특정 조건을 만족했을 때 극복 가능성이 있는지 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../육체적 이능/facts.html">육체적 이능</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../오메가급/facts.html">오메가급</a>, <a href="../S급/facts.html">S급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=4#c_558544580" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=4#c_558544580</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 스탯 체력의 설명을 보면 육체적 이능이라는 키워드가 많이 보이는데 육체적 이능에는 자기 증강 계열 초능력자의 초능력도 포함일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 확실히 자기 증강 계열이면 체력이 좀 필요할 겁니다. 오메가급을 무리 없이 소환하려면 S급은 되는 게 안정적이겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 증강 계열 초능력과 체력 스탯의 연관성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../매지션 체인지/facts.html">매지션 체인지</a>, <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../힘/facts.html">힘</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../S급/facts.html">S급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561833140" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561833140</a></div>
+      <div class="meta-line">날짜: 2024년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-3.매지션 체인지는 마력과 민첩뿐만 아니라 기타 다른 스탯도 상승한다는데 대충 각 스탯당 어느 등급 이하면 얼마나 상승하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-3. 대충 강화치 하나? 이건 좀 미미할 거라.....S급 이상인 스탯이라면 거의 영향이 없을 듯.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매지션 체인지 능력으로 상승하는 다른 스탯의 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../환골탈태/facts.html">환골탈태</a>, <a href="../천무지체/facts.html">천무지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../내구/facts.html">내구</a>, <a href="../체력/facts.html">체력</a>, <a href="../무공/facts.html">무공</a>, <a href="../아카데미/facts.html">아카데미</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../무공 경지/facts.html">무공 경지</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../힘순찐/facts.html">힘순찐</a>, <a href="../수련/facts.html">수련</a>, <a href="../마법/facts.html">마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../A급/facts.html">A급</a>, <a href="../S급/facts.html">S급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564515279" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564515279</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>제 빌드는 환골탈태랑 천무지체 등 무공 관련 특전을 이것저것 들고있으면서 무공 경지는 절정따리인 허접 9서클 마법사가 아카데미에 입학해서 무공을 수련하는 힘순찐 아카데미아물입니다.
+평온함 켜고 따로 큰 이벤트 없이 수련하면서 무공 경지를 끌어올리고 환골탈태로 능력치를 향상시킨다고 했을 때
+힘 F 내구 F 체력 C라는 완전 허접 능력치가(다른 능력치는 준수함) 아카데미 입학 전 1년, 아카데미 재학 중 6년, 도합 7년 동안 대충 어느 정도 오르는 게 자연스러울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>글쎄요.............이런 부분은 제가 구체적으로 답변해드리지 않는 부분입니다만........................흠.
+
+일단 경지는 높으니 경지가 오르는 것보단 수련이 메인이 될 텐데, 이렇다면 S급 이상의 높은 능력치가 되기는 힘들 겁니다.
+또한 이능이 마법/무공으로 힘이 의외로 중요하지 않은 이능이기도 하고요......제 생각에 A급 이상도 힘들 것 같습니다! 물론 하기에 따라서 더 오를 수도 있지만요.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘 F, 내구 F, 체력 C의 허접한 능력치를 가진 9서클 마법사의 7년 수련에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../음란도/facts.html">음란도</a>, <a href="../성애도/facts.html">성애도</a>, <a href="../감도/facts.html">감도</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../S랭크/facts.html">S랭크</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556490989" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556490989</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 감도 성애도 음란도에서 무조건 성애도는 먼저 s 찍히는건가요? 아무리해도 음란도가 먼저 s로 안찍히네요.. 그냥 자체적으로 생각하는게 편하겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음란도 성애도, 감도는 서로 아무 관계가 없습니다
+딱히 뭐가 먼저 오르고 그런 게 없어요
+
+음란도는 모든 성적인 선택에서 오르고,
+성애도는 주로 제약 파트,
+감도는 신체 단점에서 오르죠.
+
+아마 장점-&gt;단점-&gt;제약 식으로 선택한다면 음란도가 먼저 S를 찍을 겁니다
+
+.....근데 음란도가 먼저 S를 찍을 필요가 있나요......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성애도, 음란도, 감도 스탯 획득 순서에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../지능/facts.html">지능</a>, <a href="../체력/facts.html">체력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../정신/facts.html">정신</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../S랭크/facts.html">S랭크</a>, <a href="../EX랭크/facts.html">EX랭크</a>, <a href="../쵸작/facts.html">쵸작</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617070216" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617070216</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>Q : 행운 안 찍은 상태에서 초능력으로 행운 증폭하면 s++++? 정도까지 갈 수 있다하셨는데 그러면 행운이 몇인 상태에서 초능력을 적용해야 행운 ex가 될 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠........S? 왜냐면 S와 EX 사이의 벽이 너무나 두껍기 때문........
+
+말해봐요 쵸작. 왜 그랬어요? 왜 나에게 초능력을 사용하니 모든 운명이 나를 위해 움직이는 듯한 캐릭터를 구상하게 했어요?
+대답해 쵸작자...!!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 능력치 증폭과 EX 달성에 필요한 행운 수치에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../관대함/facts.html">관대함</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../비현시/facts.html">비현시</a>, <a href="../능력/facts.html">능력</a>, <a href="../감도/facts.html">감도</a>, <a href="../S랭크/facts.html">S랭크</a>, <a href="../야외노출/facts.html">야외노출</a>, <a href="../광장섹스/facts.html">광장섹스</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787388234" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787388234</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 비현시에서, 로프트가 야외노출 광장섹스 해도 사람들이 이상하게 생각하지 않는, 관대함 상위호환 능력을 주는것처럼, 로프트 계약하면 감도 S랭크여도 힘들게가 아니라 여유롭게 움직일 수 있게 해주는 능력 줄 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트 계약과 감도 S랭크에 대한 능력 부여 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../잠재포/facts.html">잠재포</a>, <a href="../감도/facts.html">감도</a>, <a href="../S랭크/facts.html">S랭크</a>, <a href="../성적/facts.html">성적</a>, <a href="../단점/facts.html">단점</a>, <a href="../사건/facts.html">사건</a>, <a href="../미션/facts.html">미션</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../종족 정상화/facts.html">종족 정상화</a>, <a href="../NSFW/facts.html">NSFW</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=14#c_723360481" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=14#c_723360481</a></div>
+      <div class="meta-line">날짜: 2025년 06월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그래도 여전히 잠재포 2000단 하려면 nsfw쪽에 감도를 엄청 올리긴 해야하더라고요 ㅋㅋㅋㅋ
+감도S랭크 성적 단점 대부분 찍힌 암타단은 강하다...
+단점 뿐 아니라 사건이나 미션으로 얻는 포인트가 더 늘어도 좋을 것 같긴 해요
+일을 많이 벌려놓고 얻은 포인트로 열심히 구르기
+
+종족 정상화는 좋았쓰!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사건이나 미션은 제한이 없으면 거의 기본 포인트로 전락해버리는 특성이 커서......몬가몬가 단순 선택 제한말고 다른 방법을 고려해보고 있긴 하다는 거시에오.......재밌는 방법이 반 정도 있긴 하다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 잠재포인트 획득 방법 및 사건/미션 포인트 시스템 개선에 대한 논의입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../힘-S/facts.html">힘-S</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../S랭크/facts.html">S랭크</a>, <a href="../음타/facts.html">음타</a>, <a href="../감도/facts.html">감도</a>, <a href="../EX/facts.html">EX</a>, <a href="../조교/facts.html">조교</a>, <a href="../성애/facts.html">성애</a>, <a href="../음란/facts.html">음란</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../제작자 의도/facts.html">제작자 의도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557439035" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557439035</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 음타 없이 올 S랭크로만 하고, 조교 가능해지는 선택지 고르면 성애도, 음란도 S로 유지시키고 감도만 EX 되는건 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......감도는 초월급이라 그런 식으로는 힘들 것 같은데요......
+
+제작자의 의도 밖이지만, 안 될 건 없습니다! 시간은 좀 걸리겠지만요.
+
+........근데 EX급을 굳이 찍으시는 이유가......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력치 조합(음타 없이 S랭크, 조교 선택지)으로 감도만 EX를 찍는 것이 가능한지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../매력 보정/facts.html">매력 보정</a>, <a href="../흉신악살/facts.html">흉신악살</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../S 랭크/facts.html">S 랭크</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../취향/facts.html">취향</a>, <a href="../패션/facts.html">패션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_582955371" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_582955371</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-1. 위 경우 매력 활용에 제약이 생긴다면 어느정도로 제약받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-1. 행동 자체가 제약이죠. 근데 입다물고 얌전히 있으면 괜찮을 수도 있습니다.......패션은 맛 갔지만.......아니 근데, 흉신악살이랑 매력이 공존되나? 이건 상대의 취향에 달리지 않았을까.........매력 EX면 매력이 다 씹어먹을 수도 있는데, S라서 용호상박........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 매력 s를 가진 쵸붕이의 제약에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../매력/facts.html">매력</a>, <a href="../월영/facts.html">월영</a>, <a href="../인연/facts.html">인연</a>, <a href="../호감도/facts.html">호감도</a>, <a href="../고백/facts.html">고백</a>, <a href="../작가/facts.html">작가</a>, <a href="../S 랭크/facts.html">S 랭크</a>, <a href="../게이/facts.html">게이</a>, <a href="../성적 묘사/facts.html">성적 묘사</a>, <a href="../선택지/facts.html">선택지</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586658732" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586658732</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>월영 인연 호감 찍고 월영에게 고백했을때 작가 매력이 S이면 작가가 보추여도 기꺼이 게이가 되서 받아주겠죠? 근데 작가가 똥꼬에 자지 넣어달라고 하면 게이섹스도 해주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220824sac2/cab1b9334610c79645b4711806b986d30ae71c1b930963696cea7c99202ea461.png?expires=1777597200&amp;key=qRNXE6eh07ahzQbbNrIFIg</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../위험 회피/facts.html">위험 회피</a>, <a href="../자연적 이벤트/facts.html">자연적 이벤트</a>, <a href="../세계관/facts.html">세계관</a>, <a href="../능력/facts.html">능력</a>, <a href="../S 랭크/facts.html">S 랭크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_653122680" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_653122680</a></div>
+      <div class="meta-line">날짜: 2025년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운 S쯤 되면 자기 스스로 위험에 머리 들이밀지 않는 한 원하는대로 평온하게 살 수 있다고 보면 됨?
+전쟁이건 페름이건 악신 강림이건 스스로 선택하지 않고 자연적으로 발생한 이벤트는 모두 자기가 모르는데서 잘 해결되고 끝나는 식으로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으로는 그게 맞는데, 모두 알아서 잘 해결,은 아닐 겁니다. 오히려 일은 터지는데 본인에겐 손해가 없는 식이 맞죠. 알아서 원하는 방향으로 간단히 해결되지는 않을 것 같네요. 그건 너무 큰 일들이라......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 S 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 성장/facts.html">스탯 성장</a>, <a href="../재능/facts.html">재능</a>, <a href="../운/facts.html">운</a>, <a href="../동료/facts.html">동료</a>, <a href="../성장 속도/facts.html">성장 속도</a>, <a href="../F 랭크/facts.html">F 랭크</a>, <a href="../S 랭크/facts.html">S 랭크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558463382" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558463382</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 스탯 성장을 스탯 강화라고 했었네요
+초월에 있는 스탯 성장을 첨가하면 3배 빠르니까 잘하면 1년만에 F에서 S로 올릴 수 도 있는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 될 건 없죠. 대신 진격의 거인마냥 주인공이 엄청나게 굴러야 할 거예요.
+애초에 그 정도가 아니라면 F가 1년만에 S가 될 수 있을 리가 없으니깐요.
+
+물론 해당 이능에 재능이 있는 것도 중요하고, 운, 동료 모두가 있어야 할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스탯 강화 효과와 F에서 S로의 빠른 성장에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../고위종족/facts.html">고위종족</a>, <a href="../s급/facts.html">s급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556520547" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556520547</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>와 그래도 제로가 확실히 고위종족이긴 하네요 s급까지 15~20년밖에 안걸리다니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이제 거기서 더럽게 안 오를 겁니다.......
+그리고 이건 이쪽에 아예 인생을 바쳤을 때 기준이라.......
+좀 길게 보면 나쁘지 않기는 해도 좀 힘들죠......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제로의 능력치 성장 난이도에 대한 추가 설명입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

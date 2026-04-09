@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">실력  ·  실력자</div>
+<div class="total">총 QnA 수: 63</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../문 라이트 아카데미/facts.html">문 라이트 아카데미</a>, <a href="../기숙사/facts.html">기숙사</a>, <a href="../주택급/facts.html">주택급</a>, <a href="../실력/facts.html">실력</a>, <a href="../지원/facts.html">지원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=2#c_571728716" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=2#c_571728716</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>실력이 되면 주택급 기숙사도 받을수있는건가..모든걸 지원해주는 문 라이트 아카데미ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력이 되면 주택급 기숙사도 받을수있는건가..모든걸 지원해주는 문 라이트 아카데미ㄷㄷ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 문 라이트 아카데미의 지원에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../무공/facts.html">무공</a>, <a href="../전투/facts.html">전투</a>, <a href="../상성/facts.html">상성</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572588749" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572588749</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러와 무공은 서로 전투 상성이 어떻게 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......스타일은 상극인데, 결과치는 비슷하죠! 실력 대전이 아닐까 싶네요. 뭐 대부분 그렇지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 무공의 전투 상성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../상성/facts.html">상성</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572588749" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572588749</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>결론은 무기술과 무공끼리의 상성은 있을 수 있어도 오러와 무공끼리의 에너지로 인한 상성은 없다. 가 되는거군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠.......스타일은 상극인데, 결과치는 비슷하죠! 실력 대전이 아닐까 싶네요. 뭐 대부분 그렇지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러와 무공의 상성에 대한 *censoredUsername*의 요약에 대한 *censoredUsername*의 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../마력/facts.html">마력</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../살상공격/facts.html">살상공격</a>, <a href="../그로기/facts.html">그로기</a>, <a href="../능력 사용 금지/facts.html">능력 사용 금지</a>, <a href="../마법/facts.html">마법</a>, <a href="../마법 사용 늦춤/facts.html">마법 사용 늦춤</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573308787" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573308787</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>서술개변을 초월자에게 살상공격으로 쓰면 그로기 정도로 만드는데, 대상을 일시적으로 모든 능력사용 금지 같은 식으로 쓰면 얼마동안 지속될까요?
+예를들어 증오 상대로 모든 마법 사용불가 걸어버리는 식으로요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠......그건 어려운 질문이네요. 상대의 실력에 비례해서 난이도가 올라가기도 할 텐데 말이죠........모든 마법 사용 불가는 그냥 즉사랑 같은 거라 힘들고, 마법의 사용을 크게 늦춘다면 5초? 정도 적용될 수 있을 겁니다? 아마.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자에게 서술개변을 사용했을 때 능력 사용 금지 효과의 지속 시간에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../힘/facts.html">힘</a>, <a href="../불칸의 영매/facts.html">불칸의 영매</a>, <a href="../능력/facts.html">능력</a>, <a href="../검/facts.html">검</a>, <a href="../경지/facts.html">경지</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_576956186" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_576956186</a></div>
+      <div class="meta-line">날짜: 2024년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>23-1. 불칸의 영매의 성능은 대충 어느정도인가요? 불칸의 한계 이상으로 끌어올린다는게 어느정도인지 이해가 잘 안돼서요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>검이라는 물건의 성능을 100% 다 쓰게 해주는 겁니다. 아무리 강한 검사라 하더라도 가진 무기의 성능을 정말로 100% 다 쓰기는 힘들잖아요? 그러나 불칸은 경지나 실력을 무시하고 이걸 가능하게 해주는 거죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸의 영매 성능에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../환생/facts.html">환생</a>, <a href="../아벨/facts.html">아벨</a>, <a href="../이능/facts.html">이능</a>, <a href="../실력/facts.html">실력</a>, <a href="../고아원/facts.html">고아원</a>, <a href="../입양/facts.html">입양</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579947329" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579947329</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 환생 찍고 아벨 입양까지 찍는다면 이능 발현도 막 되서 아직 실적도 없는 상태에 15살에 13살 애?가 딸린다는 건데 고아원이나 아벨은 납득할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>환생이라면 서서히 이능이 돌아오는 형식이라, 본판이 초월자였다면 10살 때에도 소드 마스터 실력은 나올 겁니다! 그러니 실적이 없지는 않을 것........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생, 아벨 입양, 이능 발현, 실적, 나이에 대한 복합적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=6#c_583173919" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=6#c_583173919</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월자는 거진 1급내지 0급은 확정이나 다름없나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력만 따지자면 그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월자 해결사의 등급에 대한 질문입니다. 앞선 질문에서 초인 해결사의 등급에 대한 답변이 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../오러/facts.html">오러</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586410016" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586410016</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>17. 오러의 위력은 오러 양보단 실력이 중요한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>17. 둘 다 엄청 중요합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 위력에 영향을 미치는 요소에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../신재/facts.html">신재</a>, <a href="../증오/facts.html">증오</a>, <a href="../별점/facts.html">별점</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../제국 총마탑주/facts.html">제국 총마탑주</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../재능/facts.html">재능</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=2#c_586443668" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=2#c_586443668</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-1. 현재 이데아에 신재급 재능을 지닌 인물은 전투 방면에선 아일란과 증오, 학문엔 제국 총마탑주 밖에 없다고 하는데, 그럼 도로시 별점 3점을 받은 식당들은 전부 신재 미만이라는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-1. 그렇다고 보셔도 좋습니다. 
+다만 이런 시선으로 보면 신재가 없을 리는 없겠죠! 해당 질문은 &#x27;초월자&#x27; 중에 재능이 몇명 있냐고 물었던 것 같습니다.
+또한 꼭 재능만이 실력은 아니죠. 이를 헷갈리면 안 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 내 신재급 재능 보유자에 대한 질문입니다. 도로시의 식당 별점과 연관되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../무공/facts.html">무공</a>, <a href="../제자/facts.html">제자</a>, <a href="../실력/facts.html">실력</a>, <a href="../경지/facts.html">경지</a>, <a href="../심상/facts.html">심상</a>, <a href="../무인의 방식/facts.html">무인의 방식</a>, <a href="../필요성/facts.html">필요성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589440542" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589440542</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 아일란 무공 스승 될라면 어느정도야 할까요?
+1-1. 아일란은 자신보다 무력, 경지, 심상의 깊이가 낮아도 배울만한 무공이 있다면 제자로 들어 갈까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 오러는 몰라도 무공이라..........당연히 실력은 최상위 수준. 그리고 가장 중요한 건, 아일란의 무공 방식에 맞아야 한다는 겁니다!
+무공이란 무인이 세상을 보는 방식이기도 한데, 아일란쯤 되는 초월자라면 이게 아주 고강하고 굳건하단 말이죠. 즉, 다른 방향성의 무인은 실력이 어떻든지 배울 것이 없다는 뜻입니다!
+
+1-1. 흐음........필요성을 느낀다면 기꺼이?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란을 스승으로 모시는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../해독기/facts.html">해독기</a>, <a href="../컨트롤 패널/facts.html">컨트롤 패널</a>, <a href="../AI/facts.html">AI</a>, <a href="../오버드라이브/facts.html">오버드라이브</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=5#c_601043265" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=5#c_601043265</a></div>
+      <div class="meta-line">날짜: 2024년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 해독기랑 AI랑 컨트롤 패널이랑 오버드라이브 기능을 사용한?다면</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력이 된다면?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해독기, AI, 컨트롤 패널, 오버드라이브 기능 사용 여부에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../트라이던트/facts.html">트라이던트</a>, <a href="../마나/facts.html">마나</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602659849" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602659849</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 트라이던트 같은것도 마나만 충분하면 똑같이 난사는 가능하겠죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력이 된다면 가능하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 언급된 &#x27;마탄&#x27;과 유사하게 &#x27;트라이던트&#x27;도 난사가 가능한지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../검기/facts.html">검기</a>, <a href="../강기/facts.html">강기</a>, <a href="../무공/facts.html">무공</a>, <a href="../내공/facts.html">내공</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=2#c_603090299" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=2#c_603090299</a></div>
+      <div class="meta-line">날짜: 2024년 10월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>무공 - 절정 미만의 경지에서도 검기, 강기 등이 선택 가능한데 원래도 내공만 충분하다면 시전 자체는 가능한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력만 된다면 가능하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무공 시스템 내에서 검기, 강기 등의 기술 시전에 필요한 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../선악대전/facts.html">선악대전</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../변수/facts.html">변수</a>, <a href="../도마뱀/facts.html">도마뱀</a>, <a href="../흰 도마뱀/facts.html">흰 도마뱀</a>, <a href="../흑 도마뱀/facts.html">흑 도마뱀</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_604036084" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_604036084</a></div>
+      <div class="meta-line">날짜: 2024년 10월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 선악대전 전까진 도로도로하게 여기저기 돌아댕기며 예측불허이며 실력도 숨기고 다닌 초월자가
+
+선악대전이 무르익었을때 &#x27;야! 도마뱀!&#x27; 이라고 소리치며
+
+흰/흑 도마뱀 싸움에 난입하면 시선을 끌어 변수로 작용할 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 실력이 된다면 충분히 변수입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선악대전 중 초월자의 난입 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../시간정지/facts.html">시간정지</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../마법/facts.html">마법</a>, <a href="../시간정지 마법/facts.html">시간정지 마법</a>, <a href="../시간 지배력/facts.html">시간 지배력</a>, <a href="../실력/facts.html">실력</a>, <a href="../타임 스톱/facts.html">타임 스톱</a>, <a href="../초능력/facts.html">초능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=3#c_605011992" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=3#c_605011992</a></div>
+      <div class="meta-line">날짜: 2024년 10월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 막 시간정지 초능력하고 9서클 시간정지 마법을
+동시에 걸면 시간정지를 인식하고 저항할수 있는
+다른 9서클 마법사들도 더 느리게 할수 있을까요?
+자신의 시간지배력이 더 우월하다는 가정하에</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>더 느리게 한다는 게 타인의 시간을 조종하겠다! 라는 것이라면 실력에 따라 가능할지도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 시간 정지 능력과 다른 시간 관련 마법의 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../레스트릭션/facts.html">레스트릭션</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../제어/facts.html">제어</a>, <a href="../강탈/facts.html">강탈</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=7#c_609222952" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=7#c_609222952</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>레스트릭션으로 타인의 언데드 제어권 강탈이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 실력이 엥간히 차이나지 안 고서야 불가능.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프 작가의 제국 합류 시 증오의 반응 관련</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../운명보정/facts.html">운명보정</a>, <a href="../페이즈/facts.html">페이즈</a>, <a href="../피/facts.html">피</a>, <a href="../전투/facts.html">전투</a>, <a href="../출력/facts.html">출력</a>, <a href="../사망/facts.html">사망</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609677487" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609677487</a></div>
+      <div class="meta-line">날짜: 2024년 11월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그치만 운명보정도없이 이대로 가면 
+페이즈 넘어가도 죽기직전인게 회복되는게 아니라서 피채울시간도없이 바로전투 -&gt; 상대가 방심안하면 복구된 출력 쓸새도도없이 그대로 사망이라는 사소한 단점이 있는데요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 실력이 모자라서 그런 것이에오 쵸붕쿤.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페이즈 전환 후 회복 문제에 대한 지적입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../심상/facts.html">심상</a>, <a href="../무공/facts.html">무공</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=8#c_609988464" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=8#c_609988464</a></div>
+      <div class="meta-line">날짜: 2024년 11월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>민첩EX++면 40가지 심상을 동시에 사용하는 무공을 쓸때 충분할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 일반적인 방법........그러니까 따로 따로 표현하는 형식으로는 민첩이 EX++(40)이라도 어려울 수 있는 부분이다. 그러니 이것은 40가지의 심상을 얼마나 잘 엮고, 얼마나 잘 이해하고 있냐는 근본적인 심상에 대한 실력이 더 중요한 부분인 것이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 민첩 스탯과 심상 동시 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../에테르/facts.html">에테르</a>, <a href="../초월 다운로딩/facts.html">초월 다운로딩</a>, <a href="../그랜드 오러 마스터/facts.html">그랜드 오러 마스터</a>, <a href="../오러/facts.html">오러</a>, <a href="../실력/facts.html">실력</a>, <a href="../마력 운용법/facts.html">마력 운용법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_613581042" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_613581042</a></div>
+      <div class="meta-line">날짜: 2024년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 작가가 오러 없이 에테르로 그랜드 오러 마스터를 찍은 경우에 초월 다운로딩으로 그랜드 오러 마스터를 다운로딩하면 제 실력을 발휘할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 그건 검술은 배울 수 있어도 오러 운용법은 달라서 못 배울 것 같다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 다운로딩과 오러 운용법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../인간/facts.html">인간</a>, <a href="../마력/facts.html">마력</a>, <a href="../상어수인/facts.html">상어수인</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../8서클 물마법사/facts.html">8서클 물마법사</a>, <a href="../바다/facts.html">바다</a>, <a href="../능력 비교/facts.html">능력 비교</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=10#c_615184980" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=10#c_615184980</a></div>
+      <div class="meta-line">날짜: 2024년 11월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 상어수인+오러마스터랑 인간+8서클 물마법사 둘중에 바다에서 더 강한건 어느쪽일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 애초에 오러의 마스터 계급은 실력에 따라 7서클~8서클 사이이기 때문에..........
+비교군이 애매해서 답변하기가 어려운 것이다! 실력 싸움이 되는 게 아닐까...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 캐릭터의 바다에서의 전투력 비교 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../성물/facts.html">성물</a>, <a href="../선악대전/facts.html">선악대전</a>, <a href="../재료/facts.html">재료</a>, <a href="../대증오/facts.html">대증오</a>, <a href="../제작/facts.html">제작</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=5#c_624193532" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=5#c_624193532</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위의 성물은 임시로 쓰고 진짜 각잡고 만드는건 선악대전 끝난 이후나 가능하겠네
+
+임시치고는 재료가 좀 휘황찬란한 느낌이지만</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저거 보다 더 빠를 수도, 느릴 수도 있으니 시도해보셔도 좋을 겁니다.
+대증오는 바쁜데다, 실력을 좀 쌓아서 제작한 거라.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성물 제작 시기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../포션/facts.html">포션</a>, <a href="../재료/facts.html">재료</a>, <a href="../효과/facts.html">효과</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=10#c_628688728" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=10#c_628688728</a></div>
+      <div class="meta-line">날짜: 2024년 12월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>같은 등급의 포션이여도 재료의 질이나 만드는 사람에 따라 효과가 더 강해질 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>충분히 그럴 수 있는 거죠. 실력 차이.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 포션의 효과와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../극양지체/facts.html">극양지체</a>, <a href="../힘/facts.html">힘</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=11#c_629176705" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=11#c_629176705</a></div>
+      <div class="meta-line">날짜: 2024년 12월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>세라프가 극양지체 가졌으면요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력이 비슷해야죠 그럼</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다. 세라프가 극양지체를 가졌을 경우의 상황을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../실력/facts.html">실력</a>, <a href="../어려움/facts.html">어려움</a>, <a href="../기하급수적/facts.html">기하급수적</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=12#c_629871095" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=12#c_629871095</a></div>
+      <div class="meta-line">날짜: 2024년 12월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>17. 됩니다. 하지만 할수록 기하급수적으로 어려워지니 얼마나 가능하냐?는 실력의 문제.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>17. 됩니다. 하지만 할수록 기하급수적으로 어려워지니 얼마나 가능하냐?는 실력의 문제.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>마법 강화 중복 적용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../최강/facts.html">최강</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../실력/facts.html">실력</a>, <a href="../대련/facts.html">대련</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=13#c_630891155" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=13#c_630891155</a></div>
+      <div class="meta-line">날짜: 2024년 12월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아니면 그냥 최강이면 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그냥 최강이면 됩니다! 그리고 웬만큼 실력차가 큰 게 아니라면야 대련 정도는 해야 함......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 최강 미션의 클리어 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../이데아 지도/facts.html">이데아 지도</a>, <a href="../제작/facts.html">제작</a>, <a href="../실력/facts.html">실력</a>, <a href="../불안감/facts.html">불안감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_632652946" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_632652946</a></div>
+      <div class="meta-line">날짜: 2024년 12월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감사합니다. 폐사하지 않고 완성할 수 있을지는 모르지만, 부족한 실력으로 이데아 지도를 제작중입니다...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>갑자기 지리에 대해 모순된 답변을 한 게 아닐까라는 불안감이...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아 지도를 제작 중인 *censoredUsername*에게 *censoredUsername*이 지리 정보의 정확성에 대한 불안감을 표현합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../제국/facts.html">제국</a>, <a href="../예언자/facts.html">예언자</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=4#c_633271300" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=4#c_633271300</a></div>
+      <div class="meta-line">날짜: 2024년 12월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 제국 소속 예언자의 실력은 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제국에 그런 건 없습니다. 현재로썬.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제국 소속 예언자의 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../해결사 등급/facts.html">해결사 등급</a>, <a href="../등급/facts.html">등급</a>, <a href="../승급 시험/facts.html">승급 시험</a>, <a href="../실력/facts.html">실력</a>, <a href="../의뢰/facts.html">의뢰</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_639389532" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_639389532</a></div>
+      <div class="meta-line">날짜: 2025년 01월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 해결사 등급은 처음에 어떻게 받고(책정되고) 어떤식으로 올림?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본 9등급 시작이고, 의뢰를 맡고 해결하는 실력에 따라 다음 등급으로 가기에 충분하다고 판단된다면 승급 시험이 떨어지고, 시험에 통과하면 다음 등급으로, 뭐 대충 요렇게 표현할 수 있겠네요.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../특이성/facts.html">특이성</a>, <a href="../유하연/facts.html">유하연</a>, <a href="../특별 교습/facts.html">특별 교습</a>, <a href="../지식/facts.html">지식</a>, <a href="../실력/facts.html">실력</a>, <a href="../팁/facts.html">팁</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_640334630" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_640334630</a></div>
+      <div class="meta-line">날짜: 2025년 01월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>43-1. 맞다면 혹시 유하연의 특별 교습도 이런 식으로 효과를 지니게 되는 건가요? 아님 그건 진짜 지식, 실력, 팁의 영역?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>43-1. 아뇨. 특이성의 영역이죠. 그냥 하연하연이나 특수한 케이스인 겁니다. 아무한테나 이러는 건 아님.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 유하연의 특별 교습이 정령술적 효과를 지니는지 아니면 지식 전달의 영역인지에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../물리마법/facts.html">물리마법</a>, <a href="../부여마법/facts.html">부여마법</a>, <a href="../공간절단/facts.html">공간절단</a>, <a href="../오러마스터/facts.html">오러마스터</a>, <a href="../오러블레이드/facts.html">오러블레이드</a>, <a href="../마검사/facts.html">마검사</a>, <a href="../실력/facts.html">실력</a>, <a href="../장단점/facts.html">장단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_649742025" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_649742025</a></div>
+      <div class="meta-line">날짜: 2025년 02월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 물리마법으로 공간절단하거나 부여마법으로 공간절단을 부여한
+검하고 오러마스터의 오러블레이드가 서로 붙으면 누가이길까요?
+마법사랑 전사의 실력은 비등하다는 전제하에 말이지요
+오러 안쓰고 물리마법으로 싸우는 마검사 생각하고 있어서
+장단점이 뭔지 궁금함</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 음.........단순히 그렇게만 붙으면 보통 공간 절단의 출력이 더 강할 수밖에 없죠. 다만 이건 일반적인 관점이라 아닌 경우도 많을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 물리마법 공간절단과 오러블레이드의 대결에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../성법/facts.html">성법</a>, <a href="../성법사/facts.html">성법사</a>, <a href="../버프/facts.html">버프</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657491156" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657491156</a></div>
+      <div class="meta-line">날짜: 2025년 02월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법 버프 텍스트로 서술된 성능은 최소한의 기본 성능? 성법사의 격이 높으면 높을 수록 성능은 더 강해짐?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 최소한의 기본 성능은 아니지만, 당연히 실력이 좋으면 더 좋아질 수 있는 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 버프 성능과 성법사의 격에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../무공/facts.html">무공</a>, <a href="../심상/facts.html">심상</a>, <a href="../약코/facts.html">약코</a>, <a href="../제운종/facts.html">제운종</a>, <a href="../진삼재/facts.html">진삼재</a>, <a href="../운룡대팔식/facts.html">운룡대팔식</a>, <a href="../문라이트 아카데미/facts.html">문라이트 아카데미</a>, <a href="../절정 후기/facts.html">절정 후기</a>, <a href="../무인/facts.html">무인</a>, <a href="../실력/facts.html">실력</a>, <a href="../정도 조절/facts.html">정도 조절</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776555410" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776555410</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 현경이면, 무공 없이 심상만으로 싸우면서, 적당히 이건 XX라는 무공이다라고 무공 쓰는척 가능?
+
+찍은 빌드가 제운종, 진삼재, 운룡대팔식이라 하나같이 약코가 힘들거나 너무 눈에 띄는 무공들이라
+
+문라이트 아카데미에서 절정 후기에요~하고 약코할 때 적당히 힘조절한 심상만으로 싸우는게 가능할지?
+
+아니면 나름 고수들이라고 무공이 아닌건 알아봄?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 척이야 가능하죠. 근데 티가 날 수 있고, 어느 정도 실력이 되는 무인이라면 느낌부터 달라서 눈치챌 확률은 꽤 있습니다. 정도 조절을 잘 하면 괜찮을 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현경 단계의 심상으로 무공을 흉내내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../영차원 이동/facts.html">영차원 이동</a>, <a href="../쿨타임/facts.html">쿨타임</a>, <a href="../부담/facts.html">부담</a>, <a href="../한계/facts.html">한계</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=3#c_779788548" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=3#c_779788548</a></div>
+      <div class="meta-line">날짜: 2025년 10월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 영차원 이동에 쿨타임 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쿨타임이라기보단 부담이나 한계라는 표현이 좋겠구나....어느 정도 있다고 보는 게 맞으나, 실력에 달린 부분입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영차원 이동 능력의 쿨타임 또는 제한에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../전투신재/facts.html">전투신재</a>, <a href="../무공/facts.html">무공</a>, <a href="../오러/facts.html">오러</a>, <a href="../이능/facts.html">이능</a>, <a href="../전이/facts.html">전이</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_782278495" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_782278495</a></div>
+      <div class="meta-line">날짜: 2025년 10월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 전투신재는 있으면 좋고, 무공이나 오러처럼 근접 이능일 때 효과가 크지만, 없어도 문제는 없다고 했는데
+
+그럼 전이 이후, 이능에 완전히 익숙해진 이후라면, 무공이나 오러같은 근접 이능으로도 동격의 전투신재 보유 상대와 대등히 싸울 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 그냥 실력 문제고, 없는 것보단 있는 게 당연히 낫다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전투신재와 근접 이능의 전투력 비교에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../엘릭서/facts.html">엘릭서</a>, <a href="../포션/facts.html">포션</a>, <a href="../신성-특전/facts.html">신성-특전</a>, <a href="../치유/facts.html">치유</a>, <a href="../질병/facts.html">질병</a>, <a href="../내상/facts.html">내상</a>, <a href="../단점/facts.html">단점</a>, <a href="../제작/facts.html">제작</a>, <a href="../제작 기간/facts.html">제작 기간</a>, <a href="../제작 비용/facts.html">제작 비용</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=9#c_820319392" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=9#c_820319392</a></div>
+      <div class="meta-line">날짜: 2025년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 신성-특전: 포션은 부상, 외상만 치료하나?
+질병이나 내상은 불가능?
+포션으로 신체적 단점의 질병등을 치료할 수 있나? (극복, 탈피말고 단발성 치유)
+하급, 중급, 상급 포션의 제작기간과 비용은 얼마나 할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 됩니다. 그러나 질병엔 거의 듣지 않습니다. 약화/극복이 없다면 단점은 뭘로도 약화시키거나 극복할 수 없답니다. 엘릭서나 그 아래의 영약쯤 되면 잠시 억누를 순 있는데, 일반 포션 정도야 어림도 없죠. 비용은....직접 만들 줄 알면 그렇게 비싸진 않습니다. 제작 기한은 실력에 따라 천차만별인데, 실력이 좋다면 하루만에 최상급 포션을 만들 수도 있습니다. 물론 이 경우는 체력과 신성, 정신력의 소모도 클 테고, 공들여서 오래 주조한 것보단 약간 질이 내려갈 수밖에 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 포션의 효능과 제작에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../거주/facts.html">거주</a>, <a href="../공짜 거주/facts.html">공짜 거주</a>, <a href="../실력/facts.html">실력</a>, <a href="../획득/facts.html">획득</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_827748623" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_827748623</a></div>
+      <div class="meta-line">날짜: 2025년 12월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오 실력으로 못내쫓으면 공짜거주 획득</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20251010sac/21019ed97721742845a5d1ab017257a10c98d10b12dacc7f65affdf5d855baa4.png?expires=1777597200&amp;key=tgtlNmDfIOhgCjsI7yQ86Q</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 카를을 내쫓지 못할 경우의 거주에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../검은오러/facts.html">검은오러</a>, <a href="../오러/facts.html">오러</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828372057" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828372057</a></div>
+      <div class="meta-line">날짜: 2026년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>검은오러의 위력은 원본 오러와도 비견될만 할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력 문제인데, 보통으론 어렵긴 합니다. 동수의 실력이라면 비견되긴 힘들겠네오</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../리빙 데드/facts.html">리빙 데드</a>, <a href="../콥스 파티/facts.html">콥스 파티</a>, <a href="../우로보로스/facts.html">우로보로스</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../소체/facts.html">소체</a>, <a href="../술자/facts.html">술자</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828743619" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828743619</a></div>
+      <div class="meta-line">날짜: 2026년 01월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 리빙 데드, 콥스 파티 같은 경우 언데드를 즉시 제작하는 효과를 지녔는데 우로보로스, 데스 나이트, 리치 같은 고위급 언데드도 튀어나올 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>소체와 술자의 실력에 따라 가능합니다. 하지만 공을 들여 제작한 것에 비하면 같은 소체라도 약해요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 즉시 언데드 제작 효과와 고위급 언데드 제작 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../만다라/facts.html">만다라</a>, <a href="../강화/facts.html">강화</a>, <a href="../심상/facts.html">심상</a>, <a href="../실력/facts.html">실력</a>, <a href="../기억/facts.html">기억</a>, <a href="../초식/facts.html">초식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_832052803" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_832052803</a></div>
+      <div class="meta-line">날짜: 2026년 01월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 무인이 심상을 만다라에 씀 어케되나요? 강화해봤자 본 실력이 사라지니 약화? 아님 그만큼 중대한 기억이니 강화?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 글쎄오....단기적으론 엄청난 강화가 되지 않을까 싶은데.....마지막으로 펼치는 초식인 거임....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무인이 심상을 만다라에 사용하는 것에 대한 질문입니다. 앞선 질문에서 무인의 심상에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_835201974" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_835201974</a></div>
+      <div class="meta-line">날짜: 2026년 01월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 한단계 상승 처럼 위력이 정해진 마법들은 사용자의 실력에 어떻게 대응되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 위력이 강해진다고 보는 게 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법의 위력 상승에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../성법/facts.html">성법</a>, <a href="../버프/facts.html">버프</a>, <a href="../전투력/facts.html">전투력</a>, <a href="../합연산/facts.html">합연산</a>, <a href="../술자/facts.html">술자</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668648974" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668648974</a></div>
+      <div class="meta-line">날짜: 2025년 03월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 성법 버프는 합연산? 그러니까, 버프를 받는 대상의 전투력이 10이고 버프가 30이면 40으로 4배가 강해지지만, 대상의 전투력이 1000인데 버프가 30이면 1030으로 별 의미가 없을것 같은데, 판정이 어떻게 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 저번에 답했던 걸로 기억하는데, 이건 술자의 실력에 달린 거죠. 굳이 따져보면 복합적.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법 버프의 계산 방식에 대한 질문입니다. 이전 답변을 언급하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../성검/facts.html">성검</a>, <a href="../리치/facts.html">리치</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../크기/facts.html">크기</a>, <a href="../아카식의 편린/facts.html">아카식의 편린</a>, <a href="../검격/facts.html">검격</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_671195382" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_671195382</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-4. 성검기의 크기를 무식하게 늘려서 거대한 검으로 만들어서 리치를 늘리고 아카식의 편린 검격을 쓸 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능하죠. 실력이 된다면..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성검기 크기 조절과 아카식의 편린 조합에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../매혹적인/facts.html">매혹적인</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../취미/facts.html">취미</a>, <a href="../작가/facts.html">작가</a>, <a href="../노래 듣기/facts.html">노래 듣기</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_674333624" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_674333624</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란이 홀려서 멍하니 바라볼 정도의 실력을 가지게 되면, 아일란의 새로운 취미로 작가 노래 듣기가 생기게 할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 이것은 가능.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 새로운 취미로 작가 노래 듣기 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../바바야가/facts.html">바바야가</a>, <a href="../순수 검술/facts.html">순수 검술</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_684319773" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_684319773</a></div>
+      <div class="meta-line">날짜: 2025년 04월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>바바야가 인격 자체가 가진 순수 검술 실력은 어느정도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>열린 부분이긴 하지만, 엄청나다고 봐도 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 바바야가의 검술 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../검술/facts.html">검술</a>, <a href="../실력/facts.html">실력</a>, <a href="../루머/facts.html">루머</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_690102168" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_690102168</a></div>
+      <div class="meta-line">날짜: 2025년 04월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 애초에 그거 루머고.....(검술 실력에서) 못 이긴다임</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 애초에 그거 루머고.....(검술 실력에서) 못 이긴다임</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술과 웨펀마스터의 조합으로 아일란을 이길 수 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../창의력 검술/facts.html">창의력 검술</a>, <a href="../창조력 검술/facts.html">창조력 검술</a>, <a href="../실력/facts.html">실력</a>, <a href="../승패/facts.html">승패</a>, <a href="../그랜드마스터/facts.html">그랜드마스터</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=6#c_690590672" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=6#c_690590672</a></div>
+      <div class="meta-line">날짜: 2025년 04월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 그랜드마스터의 무기술 실력이 대등할 때, 익힌 무기술의 격으로 승패가 나뉠 수도 있음?
+
+A는 창의력 검술, B는 창조력 검술을 쓰는것 때문에 B가 이기는 식으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>근데 실력이 대등하다는 것 자체가 실력이 대등하다는 뜻입니다.
+무기술도 실력에 포함해서 봐야 하는 게 아닐까?
+
+무기술이 좋으면 실력이 올라가는 그런........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무기술의 실력 반영 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../오러/facts.html">오러</a>, <a href="../오러초전도체/facts.html">오러초전도체</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_704054484" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_704054484</a></div>
+      <div class="meta-line">날짜: 2025년 05월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 오러를 100% 전도하는 오러초전도체가 이데아에 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 또 신기한 발상이군아.........그건 실력 문제다!</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../타나토포비아/facts.html">타나토포비아</a>, <a href="../불가해/facts.html">불가해</a>, <a href="../개념 간섭/facts.html">개념 간섭</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../공격/facts.html">공격</a>, <a href="../위력/facts.html">위력</a>, <a href="../타이밍/facts.html">타이밍</a>, <a href="../실력/facts.html">실력</a>, <a href="../받아치기/facts.html">받아치기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710774283" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710774283</a></div>
+      <div class="meta-line">날짜: 2025년 05월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위력이 하늘을 찢을 정도여도, 개념 간섭력이 없으면 타나토포비아 쳐내는건 불가능이랬는데
+
+불가해로 간섭내성을 부여한 초능력의 공격은 타나토포비아 쳐내기 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위력과 타이밍, 실력이 된다면 받아치기가 될 수 있겠는데, 위력이 안 되면 그래도 밀려서 맞을 수 있습니다. 웬만해선 이게 애초에 발동된 것부터 한 박자 진 거라........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 타나토포비아의 간섭내성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../위력/facts.html">위력</a>, <a href="../타이밍/facts.html">타이밍</a>, <a href="../실력/facts.html">실력</a>, <a href="../받아치기/facts.html">받아치기</a>, <a href="../발동/facts.html">발동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_710774283" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_710774283</a></div>
+      <div class="meta-line">날짜: 2025년 06월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>하긴, 5초 동안 도망다니는 것도 간신히인 상대한테 발동하게 냅둔것만 해도...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>위력과 타이밍, 실력이 된다면 받아치기가 될 수 있겠는데, 위력이 안 되면 그래도 밀려서 맞을 수 있습니다. 웬만해선 이게 애초에 발동된 것부터 한 박자 진 거라........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../창조력-2급/facts.html">창조력-2급</a>, <a href="../장비/facts.html">장비</a>, <a href="../걸작/facts.html">걸작</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_713220456" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_713220456</a></div>
+      <div class="meta-line">날짜: 2025년 06월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-4. 제작계 재능 신재 불칸이면 인생의 역작으로 창조력 2급 장비를 만들 수 있다고 했는데, 단순한 걸작 정도면 창의력/창조력 몇급일까요..?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-4. 이 또한 실력 문제고, 쵸붕이가 하기에 달린 거라 결과론에 치중된 질문이랍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 제작계 재능 신재 불칸의 창작물 등급에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../역량/facts.html">역량</a>, <a href="../숙련도/facts.html">숙련도</a>, <a href="../실력/facts.html">실력</a>, <a href="../정령왕 소환/facts.html">정령왕 소환</a>, <a href="../근접전투/facts.html">근접전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720884371" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720884371</a></div>
+      <div class="meta-line">날짜: 2025년 06월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>역량 이슈라면, 초반엔 부담스러워도 계속 훈련하고 노력하다보면 정령왕 소환과 근접전투 병행도 가능해진다?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그것도 있는데, 그건 숙련도고, 역량은 그냥 실력이랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령왕 소환과 근접 전투 병행 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../정령술/facts.html">정령술</a>, <a href="../신체변형/facts.html">신체변형</a>, <a href="../기억/facts.html">기억</a>, <a href="../원래 몸/facts.html">원래 몸</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_724539560" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_724539560</a></div>
+      <div class="meta-line">날짜: 2025년 06월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 정령술 신체변형같은거 하다보면, 원래의 몸이 어떤 구조였는지 잊어버려서 되돌리는게 어려워질 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....그것도 아닐 거시야. 원래 몸이 아예 생각 안 날 정도로 비틀려면 상당한 실력자일 텐데, 그쯤되면 잊을 리가 없워요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정령술 신체변형의 부작용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-53">
+    <div class="pair-header">
+      <span class="pair-num">QnA 53</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../오러/facts.html">오러</a>, <a href="../현경무인/facts.html">현경무인</a>, <a href="../신체강화/facts.html">신체강화</a>, <a href="../속도/facts.html">속도</a>, <a href="../실력/facts.html">실력</a>, <a href="../상성/facts.html">상성</a>, <a href="../무공/facts.html">무공</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=23#c_750201551" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=23#c_750201551</a></div>
+      <div class="meta-line">날짜: 2025년 08월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 오러 그랜드마스터랑 현경 무인이 싸운다면 근접전으로 갈텐데 오러의 신체강화로 강화된 힘스탯에서 나오는 속도차이 때문에 무공쪽이 되게 불리할 것 같은 느낌인데 아닐까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>되게 불리하다, 라고 말할 수 있는 상성인 정말 최대 포텐이 나오는 상태에서의 성법-흑마법 빼곤 없습니다. 이외엔 사실 어느 정도 일반적으로 그런 면이 있다, 정도지 사실 제일 중요한 건 그냥 실력이랍니다. 하기 나름이죠 뭐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러 그랜드마스터와 현경 무인의 전투 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-54">
+    <div class="pair-header">
+      <span class="pair-num">QnA 54</span>
+      <div class="tags">태그: <a href="../깃들기/facts.html">깃들기</a>, <a href="../실력/facts.html">실력</a>, <a href="../정령/facts.html">정령</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772734904" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772734904</a></div>
+      <div class="meta-line">날짜: 2025년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 한가지 물건에 정령을 얼마나 깃들게 할 수 있는지는 실력인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>13. 실력이긴 한데, 한계가 있죠 그래도.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 물건에 정령을 깃들게 하는 능력의 한계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-55">
+    <div class="pair-header">
+      <span class="pair-num">QnA 55</span>
+      <div class="tags">태그: <a href="../해결사/facts.html">해결사</a>, <a href="../지원/facts.html">지원</a>, <a href="../선정/facts.html">선정</a>, <a href="../협회/facts.html">협회</a>, <a href="../9급/facts.html">9급</a>, <a href="../시험/facts.html">시험</a>, <a href="../절대 평가/facts.html">절대 평가</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=1#c_561526510" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=1#c_561526510</a></div>
+      <div class="meta-line">날짜: 2024년 07월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>해결사의 지원 신청 및 선정 방식은 어찌되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그냥 협회에 가서 9급 등록 신청 -&gt; 시험에서 합격하면 끝입니다! 절대 평가라 실력만 된다면 떨어질 일도 없음.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 해결사의 지원 신청 및 선정 방식에 관한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-56">
+    <div class="pair-header">
+      <span class="pair-num">QnA 56</span>
+      <div class="tags">태그: <a href="../운룡대팔식/facts.html">운룡대팔식</a>, <a href="../광역공격/facts.html">광역공격</a>, <a href="../스킬/facts.html">스킬</a>, <a href="../능력/facts.html">능력</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562281054" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562281054</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 그럼 운룡대팔식으로 광역공격도 쉽게 피할수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네. 실력만 된다면 이걸 어케 피함? 하는 것도 피할 수 있을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 운룡대팔식으로 광역 공격을 피할 수 있는지에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-57">
+    <div class="pair-header">
+      <span class="pair-num">QnA 57</span>
+      <div class="tags">태그: <a href="../전이자/facts.html">전이자</a>, <a href="../신원 보증/facts.html">신원 보증</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563437847" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563437847</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>전이자의 경우 이 확실한 신원 보증이 어느정도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>별로 안 된다고 봐야죠......다만 오히려 과거가 깨끗하기에 신원보다는 실력을 더 보게 될 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 전이자의 신원 보증에 대한 질문입니다. 앞선 질문에서 0급 해결사 조건으로 &#x27;확실한 신원&#x27;이 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-58">
+    <div class="pair-header">
+      <span class="pair-num">QnA 58</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../작가/facts.html">작가</a>, <a href="../현경/facts.html">현경</a>, <a href="../마스터/facts.html">마스터</a>, <a href="../실력/facts.html">실력</a>, <a href="../소드 마스터/facts.html">소드 마스터</a>, <a href="../전문가/facts.html">전문가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563437847" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563437847</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 작가 진입시 현경이나 마스터 찍었으면 실력  쪽으론 충분한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 사실 소드 마스터만 되어도 현대 기준 최소 해당 분야 최고 전문가 중 하나라.......
+의대 교수, 카이스트 교수 이런 거죠. 충분하고도 남음.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작가 진입 시 능력치(현경, 마스터)와 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-59">
+    <div class="pair-header">
+      <span class="pair-num">QnA 59</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../환생/facts.html">환생</a>, <a href="../월반/facts.html">월반</a>, <a href="../실력/facts.html">실력</a>, <a href="../18세 미만/facts.html">18세 미만</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563604524" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563604524</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>환생 선택하면 531기 입학 시기에 16세라 18세 미만...
+이러면 특출난 실력을 보이며 월반해서 들어가거나 하는건가여</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 월반해야죠! 압도적인 실력이 있다면 가능할 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 환생 후 아카데미 입학 시기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-60">
+    <div class="pair-header">
+      <span class="pair-num">QnA 60</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../랑/facts.html">랑</a>, <a href="../추격대/facts.html">추격대</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=4#c_564552747" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=4#c_564552747</a></div>
+      <div class="meta-line">날짜: 2024년 08월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>랑을 추적하는 구성원들의 실력은 대략 어떠한가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>초월자라면 간단하게 이길 수 있을 정도입니다! 애초에 랑이 도망치는 것에 성공했다는 것부터 추격대가 엄청난 실력자가 아니라는 것이 드러나죠.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 랑의 추격자 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-61">
+    <div class="pair-header">
+      <span class="pair-num">QnA 61</span>
+      <div class="tags">태그: <a href="../그림자 비술/facts.html">그림자 비술</a>, <a href="../그림자/facts.html">그림자</a>, <a href="../능력 범위/facts.html">능력 범위</a>, <a href="../실력/facts.html">실력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571008870" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571008870</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 그림자 비술의 접목으로 그림자를 가져올 수 있는 범위는 어느 정도인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>실력에 따라 다르지만 보통 100m이내가 아닐까 싶네요.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 그림자 비술의 그림자 소환 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-62">
+    <div class="pair-header">
+      <span class="pair-num">QnA 62</span>
+      <div class="tags">태그: <a href="../온건파/facts.html">온건파</a>, <a href="../실력자/facts.html">실력자</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583292469" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583292469</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하.
+
+그런데 온건파에는 실력자가 별로 없나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 천마신교 온건파의 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-63">
+    <div class="pair-header">
+      <span class="pair-num">QnA 63</span>
+      <div class="tags">태그: <a href="../요리/facts.html">요리</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../오메가급/facts.html">오메가급</a>, <a href="../요리 신재/facts.html">요리 신재</a>, <a href="../세계수산급/facts.html">세계수산급</a>, <a href="../증황/facts.html">증황</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../환상 딸깍/facts.html">환상 딸깍</a>, <a href="../실력자/facts.html">실력자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_766637492" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_766637492</a></div>
+      <div class="meta-line">날짜: 2025년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3-1. 요리 강화 오메가급 초능력과 요리 신재를 풀개화하고도 한단계 더 나아간 정도면 운명급에서도 막 환상 딸깍이 아닌 이상 요리로는 흔치 않는 실력자일까요? 일단 재료는 세계수산급.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 초능력이......? 뭐 그건 정말로 엄청나게 맛있겠죠........대략 증황한테 먹이면 기분 작살난 상태에서도 다시 기분이 엄청 좋아져서 누구 죽이다가 그냥 무상으로 살려줄 뭐 그런.....맛이겠군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 요리 실력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

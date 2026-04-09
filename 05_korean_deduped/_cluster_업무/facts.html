@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">업무  ·  일  ·  업무량</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../메타트론/facts.html">메타트론</a>, <a href="../로드/facts.html">로드</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../통신 기기/facts.html">통신 기기</a>, <a href="../전전대 로드/facts.html">전전대 로드</a>, <a href="../관계/facts.html">관계</a>, <a href="../업무/facts.html">업무</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582783717" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582783717</a></div>
+      <div class="meta-line">날짜: 2024년 09월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>메타트론-현 로드 간의 사이를 알 수 있을까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;허접한 동생~ ! 안녕~ 오랜만에 놀러왔어 &quot;
+
+&quot;안녕하십니까 로드? 또 여기로 도망오셨나보군요.&quot;
+
+&quot;그.럴.리.가~ 우리 무뚝뚝한 동생이나 보러-어 잠깐! 그거 뭐야.........? 익숙한 느낌이 나는데............&quot;
+
+&quot;저번에 받은 통신 기기입니다. 전전대 로드가 직접 주셨습니다. 또 로드가 일하다 도망치는 걸 본다면 즉시 연락하라고 하셨죠.&quot;
+
+&quot;.......................그거 눌렀어? 아니지? 응?&quot;
+
+&quot;32초쯤 전에 이미 눌렀습니다. 신호가 갔으니 몇분 내로 드래곤들이 들이닥칠 겁니다. 전 이만 업무를 해야 하니, 안녕히 가십시오.&quot;
+
+
+....즉, 로드가 비교적 일방적으로 찾아오는 관계라고 할 수 있겠네요. 의외로 이런 만남이 그렇게 잦지는 않습니다. 다만 이런 일이 꽤나 예전부터 있었다는 점............</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론과 현 로드의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../일/facts.html">일</a>, <a href="../과로/facts.html">과로</a>, <a href="../업무/facts.html">업무</a>, <a href="../흑마탑/facts.html">흑마탑</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=5#c_589583387" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=5#c_589583387</a></div>
+      <div class="meta-line">날짜: 2024년 09월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 총탑주가 싫어하는건 뭘까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 일, 과로, 업무, 흑마탑</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 싫어하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../천재/facts.html">천재</a>, <a href="../업무/facts.html">업무</a>, <a href="../업무 강도/facts.html">업무 강도</a>, <a href="../보고서/facts.html">보고서</a>, <a href="../신재정/facts.html">신재정</a>, <a href="../퇴근/facts.html">퇴근</a>, <a href="../기한/facts.html">기한</a>, <a href="../시간/facts.html">시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589919781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589919781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>업무강도가 어느정도길래 학문 신재정도의 천재가 퇴근을 못하는거지 ㄷㄷ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상부에 올릴 보고서 1000장을 쓰시오. (기한 9시간 59분 59초.)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 업무 강도가 심한 이유에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../보고서/facts.html">보고서</a>, <a href="../업무/facts.html">업무</a>, <a href="../기한/facts.html">기한</a>, <a href="../시간 제한/facts.html">시간 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589919781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589919781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>상부에 올릴 보고서 1000장을 쓰시오. (기한 9시간 59분 59초.)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>상부에 올릴 보고서 1000장을 쓰시오. (기한 9시간 59분 59초.)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변을 반복하는 것으로 보입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아일란 황실 암부/facts.html">아일란 황실 암부</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../업무/facts.html">업무</a>, <a href="../X/facts.html">X</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589919781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589919781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란 황실 암부는 킹정이지
+총탑주가 됐으면서 하루종일 업무에 시달리는 총탑주에게 X를</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>X..........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 고충에 대한 공감과 함께 &#x27;X&#x27;를 언급하는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../업무/facts.html">업무</a>, <a href="../스카웃 제의/facts.html">스카웃 제의</a>, <a href="../아일란 승화제/facts.html">아일란 승화제</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../충신/facts.html">충신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=1#c_615957104" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=1#c_615957104</a></div>
+      <div class="meta-line">날짜: 2024년 11월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>즉 제국에선 초월자라도 자기가 원한다고 업무에서 벗어날 수 없고 시키면 시키는 대로 굴러야 한다...
+아일란 승화제 먹인 후 스카웃 제의 받아도 거절해야겠군...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그 의미보단..........총탑주가 충신이기 때문.................이런 쪽으로는 모범생이라 말을 잘 들어.......
+사실 초월자쯤 된다면 막 나가도 선 넘는 거 아니면 뭐라 못 하는 게 맞다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 업무 부담과 권한에 대한 이전 대화에 이은 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../페리/facts.html">페리</a>, <a href="../업무/facts.html">업무</a>, <a href="../과학 연구/facts.html">과학 연구</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_635318121" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_635318121</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 페리는 혹시 저기에 속하는 모든 업무를 다 해결할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 과학 연구 빼곤 가능할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 암부 부서에 대한 이전 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../직권남용/facts.html">직권남용</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../업무/facts.html">업무</a>, <a href="../공평함/facts.html">공평함</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=5#c_635318121" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=5#c_635318121</a></div>
+      <div class="meta-line">날짜: 2025년 01월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5) 이건 직권남용이네요. 감히 업무 시간도 아니고 밖에서 쉬고있는데 다른 업무를 부리다니. 아일란(?)에게 신고할거야</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 이게 공평함이지!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 암부 방문 빈도에 대한 이전 답변에 대한 반박에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../거래/facts.html">거래</a>, <a href="../드래곤 의회/facts.html">드래곤 의회</a>, <a href="../로드/facts.html">로드</a>, <a href="../지팡이/facts.html">지팡이</a>, <a href="../대출/facts.html">대출</a>, <a href="../업무/facts.html">업무</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=8#c_706145970" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=8#c_706145970</a></div>
+      <div class="meta-line">날짜: 2025년 05월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 드래곤 의회 업무를 매우 성실히 하기+로드가 해야할 업무 일부 대신 해준다는 둿거래를 통해. 실용성을 면목으로 로드한테 대출의 형식으로 지팡이를 장기 대출 받을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>오. 바로 빌려주기 X100배 들어갑니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 의회 업무와 로드의 업무를 대신 해주는 조건으로 지팡이를 대출받는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../총탑주/facts.html">총탑주</a>, <a href="../업무/facts.html">업무</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../야근/facts.html">야근</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_715695236" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_715695236</a></div>
+      <div class="meta-line">날짜: 2025년 06월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 총탑주가 바쁜 가장 큰 이유는 뭐임?
+
+어떤 업무가 그렇게 많길래 초월자가 야근야근열매를 먹은거임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 총탑주의 일 기준 =&gt; 
+총탑주가 하면 잘할 수 있는 일이다 O
+-&gt; 그럼 시켜</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주가 매우 바쁜 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../야근/facts.html">야근</a>, <a href="../업무/facts.html">업무</a>, <a href="../총탑주의/facts.html">총탑주의</a>, <a href="../작업 속도/facts.html">작업 속도</a>, <a href="../작업량/facts.html">작업량</a>, <a href="../체감/facts.html">체감</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725540155" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725540155</a></div>
+      <div class="meta-line">날짜: 2025년 06월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 총탑주의 업무를 도와줘서 작업속도가 2배가 되었지만
+
+작업의 절대량을 4배로 늘려 실질 체감은 2배로 만들어주고싶구나....
+
+
+흐흐흐 야근하러 일루와잇!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>눈치...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 업무량 증가에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../정복/facts.html">정복</a>, <a href="../공무 수행/facts.html">공무 수행</a>, <a href="../업무/facts.html">업무</a>, <a href="../회의/facts.html">회의</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=15#c_725540155" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=15#c_725540155</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 10시간 정도 일하고, 그 다음엔 회의에 참가했다가 다시 일하러 가야 하니 즉시 공무 수행 가능하게 일단 정복으로.......맨날 입고 다녀서 불편함은 전혀 느끼지 못한다......</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 10시간 정도 일하고, 그 다음엔 회의에 참가했다가 다시 일하러 가야 하니 즉시 공무 수행 가능하게 일단 정복으로.......맨날 입고 다녀서 불편함은 전혀 느끼지 못한다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 복장에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../마력/facts.html">마력</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../경지/facts.html">경지</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../마법/facts.html">마법</a>, <a href="../업무/facts.html">업무</a>, <a href="../환생/facts.html">환생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_743641741" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_743641741</a></div>
+      <div class="meta-line">날짜: 2025년 07월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각해보니 총탑주는 그 개쩌는 재능을 갖고도 루시퍼급은 커녕 최하위 초월자에 머물러 있는데, 이게 과중한 업무 때문에 경지 올릴 시간이 없어서 그런 게 클까요?
+만약 그렇다면 총탑주 일을 대신 맡아서 처리해주고 촐탑주가 마법에 집중할 시간을 벌어주면 총탑주가 쭉쭉 클까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>놀랍게도 아직 이걸 말하지 않았는데, 총탑주는 초월자가 된지 1년도 되지 않았습니다. 따라서 환생하면 0서클 총탑주를 볼 수도 있을 거예요.....아기 때겠지만!
+
+쉽게 말해서, 너무 빨리 경지가 올라서 그렇게 보이는 거랍니다. 거리만 있다면 알아서 금방 경지가 오를 겁니다...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 경지 상승 속도와 업무량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../부활/facts.html">부활</a>, <a href="../시간/facts.html">시간</a>, <a href="../년/facts.html">년</a>, <a href="../단위/facts.html">단위</a>, <a href="../달/facts.html">달</a>, <a href="../일/facts.html">일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=1#c_571559841" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=1#c_571559841</a></div>
+      <div class="meta-line">날짜: 2024년 08월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>진짜 쌍둥이 부활 시간은 년단위 인가요 달인가요 일인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>달 단위!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 특정 이벤트(쌍둥이 부활)의 시간 단위를 묻는 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../신념/facts.html">신념</a>, <a href="../총탑주/facts.html">총탑주</a>, <a href="../제국/facts.html">제국</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../일/facts.html">일</a>, <a href="../애국심/facts.html">애국심</a>, <a href="../마법 연구/facts.html">마법 연구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=6#c_589962239" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=6#c_589962239</a></div>
+      <div class="meta-line">날짜: 2024년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 총탑주는 일을 싫어 하는데  왜 제국에서 이렇게 구르며 일하나요? 초월자 정도면 일 하기 싫어 비상 상황에만 불러 해도 될건데 아님 일 줄여달라 해도 될거고 애국심? 마법 연구때문에? 호구라?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>본인의 신념이 있어서요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 총탑주의 제국 내 역할에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../라미엘/facts.html">라미엘</a>, <a href="../암타 쵸붕/facts.html">암타 쵸붕</a>, <a href="../운명체/facts.html">운명체</a>, <a href="../일/facts.html">일</a>, <a href="../제안/facts.html">제안</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=4#c_606260753" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=4#c_606260753</a></div>
+      <div class="meta-line">날짜: 2024년 11월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어이 라미엘.... 너 나랑 일 하나 같이 하자</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>제가 염두에 둔 건 암타 쵸붕이 만들기를 좋아하는 어떤 운명체를 말한 거였는데, 그 녀석도 확실히 동급이긴 하죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라미엘과 암타 쵸붕에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../괴이사냥꾼/facts.html">괴이사냥꾼</a>, <a href="../쵸붕/facts.html">쵸붕</a>, <a href="../왕급괴이/facts.html">왕급괴이</a>, <a href="../정직/facts.html">정직</a>, <a href="../일/facts.html">일</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636939315" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636939315</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 제일 많은 괴이를 잡은
+괴이사냥꾼이 왕급괴이
+여러마리 잡은 쵸붕이보고
+당신이 진짜 괴이사냥꾼이라고
+인정한다면?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그런 건 없다 쵸붕. 정직하게 수를 채워라! 핫하 일해라</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문으로, 다른 플레이어의 인정 여부에 따른 괴이 사냥꾼 미션 완료 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마탑/facts.html">마탑</a>, <a href="../헤드/facts.html">헤드</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../일/facts.html">일</a>, <a href="../죽음/facts.html">죽음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726581816" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726581816</a></div>
+      <div class="meta-line">날짜: 2025년 06월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 마탑은 헤드가 일거리에 깔려 죽어나가는중인대
+
+주체적인 집단으로서 행동이 가능함??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 초월자라서 안 죽음.....그냥 슬플 뿐이다.........일 열심히 해서 잘 돌아가고 있읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마탑의 헤드 상황과 주체적인 행동 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../쵸작자/facts.html">쵸작자</a>, <a href="../2.0/facts.html">2.0</a>, <a href="../업데이트/facts.html">업데이트</a>, <a href="../연재/facts.html">연재</a>, <a href="../현생/facts.html">현생</a>, <a href="../QnA/facts.html">QnA</a>, <a href="../업무량/facts.html">업무량</a>, <a href="../작가 질문/facts.html">작가 질문</a>, <a href="../메타/facts.html">메타</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_670204152" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_670204152</a></div>
+      <div class="meta-line">날짜: 2025년 03월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이제는 물어볼 것도 거의 없을 정도로 긴 시간이 흘러버렸다 쵸작자
+
+예전이었으면 지금쯤 4페이지까지 늘어났을텐데
+
+2.0을 원해...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러면 그냥 서로 좀 쉬죠 쵸붕. 본인은 나쁘지 않은데........
+애초에 일반적인 사람 기준으로 QnA 되게 살인적인 업무량이었고.......QnA도 좀 느긋해질 때가 있어야지.......
+예전이었다면 4페이지였다는 말은, 그만큼 쵸작자가 갈려나가고 있었다는 것. 물론 재밌었지만.
+하지만 지금 현생에 그 템포를 더하면 진짜 하루가 36시간이 아닌 이상 폐사할 수밖에 없음........
+
+그리고 2.0을 만들고 싶다고 빨리 만들 수 있는 것도 아닌 것이다. 
+그러니까 조급하게 기다리지 말고 다른 걸 하고 있는 것을 추천함.
+적어도 조급하게 기다리는 동안 나올 정도로 빨리 나올 수는 없는 것이 확실.........
+
+그러니까 잘자 콘이나 달아라!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: CYOA 제작자와의 Q&amp;A 스레드에서 2.0 업데이트에 대한 질문과 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../업무량/facts.html">업무량</a>, <a href="../수정/facts.html">수정</a>, <a href="../재미/facts.html">재미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_743718459" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_743718459</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 +) 그럼 텍스트 수정이라도 안될지?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>한다고 치면 업무량은 똑같은 거시야.......몬가 그걸 수정하는 건 재미가 없을 것 같구나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 텍스트 수정 요청에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

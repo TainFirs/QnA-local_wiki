@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>UI</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>UI</h1>
+
+<div class="total">총 QnA 수: 6</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../레비아탄/facts.html">레비아탄</a>, <a href="../구현/facts.html">구현</a>, <a href="../인터 쵸아/facts.html">인터 쵸아</a>, <a href="../UI/facts.html">UI</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../저작권/facts.html">저작권</a>, <a href="../팁/facts.html">팁</a>, <a href="../디자인/facts.html">디자인</a>, <a href="../장편/facts.html">장편</a>, <a href="../배경/facts.html">배경</a>, <a href="../시스템/facts.html">시스템</a>, <a href="../참고/facts.html">참고</a>, <a href="../선행자/facts.html">선행자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=3#c_584036200" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=3#c_584036200</a></div>
+      <div class="meta-line">날짜: 2024년 09월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>위대하신 레비아탄이시여... 현재 제가 만들고 있는 인터 쵸아가 그대의 쵸아와 ui가 상당히 유사합니다... 최대한 다르게 만들어 보고는 있는데 어떻게 하면 좋을지 알려주십시요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>https://arca.live/b/cyoa/116398622 요거를 말씀하시는 거라면 당연히, 전혀 문제 없죠.
+
+제가 저작권 낸 것도 아닌데 뭐.......오히려 그 이유가 &#x27;재밌게 플레이 한 인상 깊은 쵸아라서&#x27;라면 기쁩니다!
+출저 같은 건 귀찮게 남기실 필요도 없음.......
+
+다만 일종의 유사 선행자로써 몇가지 팁을 드리자면, 저거 좀 귀찮습니다.........여러모로 구현할 게 많거든요..........
+저처럼 질문/상호작용 같은 거 만드시려면 디자인상 해줘야 하는 일이 한두개가 아니죠......
+
+그리고 하나 더. 여러 디자인을 시도해보신 결과인가요?
+사실 디자인이라 하는 게 아주 중요한 부분이라........저도 디자인을 참 많이 바꿨습니다.
+이것저것 시도해보시다 보면 더 좋은 디자인을 찾을 수도 있죠! 독창적인 아이디어가 나올 수도 있고요.
+
+만일 꽤 장편으로 만드시겠다면 배경이나 다른 여러 요소를 고려해서 일단 막 갈아보시는 걸 추천합니다!
+그러다 보면 좋은 게 하나는 나오거든요. 물론 저거 그대로 써주면 저야 기쁩니다..........!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 다른 사용자가 만든 인터 쵸아가 *censoredUsername*의 쵸아와 유사하다는 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../언데드/facts.html">언데드</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../종족/facts.html">종족</a>, <a href="../종족 특전/facts.html">종족 특전</a>, <a href="../UI/facts.html">UI</a>, <a href="../목록 열기/facts.html">목록 열기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557311647" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557311647</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>종족 란 언데드만 뚫려있고
+
+해당 목록이랑 종족 특전이 안떠요
+
+전 이만 언데드 드래곤 짜러 이만!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거는 목록 열기 버튼이잖습니까.........
+거기에는 제한을 안 걸어둬서 그런 식으로는 수인-드래곤-언데드가 가능하다구........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드 드래곤을 만들 때 종족 목록과 특전이 뜨지 않는 문제에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../쵸아/facts.html">쵸아</a>, <a href="../UI/facts.html">UI</a>, <a href="../디자인/facts.html">디자인</a>, <a href="../버그/facts.html">버그</a>, <a href="../icc 2.0/facts.html">icc 2.0</a>, <a href="../설정 오류/facts.html">설정 오류</a>, <a href="../캐시 삭제/facts.html">캐시 삭제</a>, <a href="../브라우저 호환성/facts.html">브라우저 호환성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_862693232" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_862693232</a></div>
+      <div class="meta-line">날짜: 2026년 03월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 2.쵸작자... 쵸아가 고장났다...
+선택지 모서리 위 아래 부분이 둥글둥글해져서 양쪽 끝에 있는 글자가 잘리고 포인트 표시하는 곳에 창의력과 창조력 부분의 색이 빠져 하얀색이 됨...
+창의력 소모랑 증가 선택지도 노란색 빨간색이었는데 검은색으로 변해서 잘 안보이고 이것저것 고장남...
+혹시 몰라서 캐시 삭제도 여러번 해보고 다른 브라우저도 써봤는데도 이러는 거 보니 쵸아 설정이 뭔가 망가진듯...
+이미지 배치도 멀쩡하고 디자인 관련만 망가짐...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 젠장 icc 2.0으로 건드렸구나</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쵸아 설정 오류에 대한 보고입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../비현현 로프트/facts.html">비현현 로프트</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../계약/facts.html">계약</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../도네/facts.html">도네</a>, <a href="../비현계/facts.html">비현계</a>, <a href="../UI/facts.html">UI</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763878811" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763878811</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 비현현 로프트 계약은 일단 지켜보다 재밌으면 도네하기인데
+
+아일란한테 로프트 소개시켜주면 힘을 위해 암타하는 계약을 한다고 했었잖음
+
+그럼 로프트는 계약 상대에 따라, 단순히 지켜보다 재밌으면 도네하기 계약/비현계나 아일란처럼 암타하고 뭔가를 얻기 식으로 계약 내용을 다르게 함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 100% 로프트 마음임......비현계는 하나의 예시일뿐 다 자기 마음이죠 뭐......실제로 비현계와 비현시 NSFW 파트의 UI가 완전히 다른 것처럼...........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트 계약 방식에 대한 질문입니다. 계약 상대에 따라 계약 내용이 달라지는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../선택지/facts.html">선택지</a>, <a href="../UI/facts.html">UI</a>, <a href="../여백/facts.html">여백</a>, <a href="../투명도/facts.html">투명도</a>, <a href="../필터/facts.html">필터</a>, <a href="../조건문/facts.html">조건문</a>, <a href="../배열/facts.html">배열</a>, <a href="../로우/facts.html">로우</a>, <a href="../선택지 크기/facts.html">선택지 크기</a>, <a href="../텍스트 줄바꿈/facts.html">텍스트 줄바꿈</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_568067927" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_568067927</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 row 사이 사이에 여백을 어떻게 만들었는지 여쭤볼 수 있을까요? 보이지 않는 선택지를 넣은것도 아닌것 같고...뭔가 놓친 부분이 있는거 같은데 음, 잘 모르겠네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 사이사이에 여백은.....
+
+필터에서 조건을 불만족 시 꺼지지 않게 만들어 줍니다.(hide choice completely 끄기) 
+동시에 불만족 선택지의 투명도(opacity)를 0%로 만들어주고요!
+또한 만족할 수 없는 조건문을 붙인 선택지를 만들어주고, 원하는 위치에 배열해주면 끝!
+
+선택지의 크기로 가로 배열을 조정하고,
+선택지의 텍스트를 그냥 엔터 쳐서 줄을 내려준다면 세로 길이를 조정할 수 있습니다!
+
+한 로우 안에서나, 여러 로우 사이에서나 다 쓸 수 있는 방법입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 선택지 사이의 여백을 만드는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../UI/facts.html">UI</a>, <a href="../화면/facts.html">화면</a>, <a href="../이미지/facts.html">이미지</a>, <a href="../로딩/facts.html">로딩</a>, <a href="../쿠키/facts.html">쿠키</a>, <a href="../캐시/facts.html">캐시</a>, <a href="../브라우저/facts.html">브라우저</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_570018833" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_570018833</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 종족 선택 이후로 이미지가 조금씩 당겨지는거 같아서 얘기하러 왔는데, 아무도 이 말이 없는거 보면 제 문제같네요... 쿠키 삭제에 다시 로딩을 몇 번을 했는데...! ㅠㅠ 뭐가 문제인 걸까요ㅠ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>쿠키 삭제를 브라우저 들어가서 하셨나요? 캐시 새로고침은 ctrl + F5로 하셨구요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이미지 당겨짐 문제에 대한 최초 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

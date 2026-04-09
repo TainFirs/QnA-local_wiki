@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>도서관</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>도서관</h1>
+
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../필요/facts.html">필요</a>, <a href="../고의/facts.html">고의</a>, <a href="../행동/facts.html">행동</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_574741223" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_574741223</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 에이도스가 아냐의 도서관을 부순건 &#x27;필요&#x27;(에이도스가 이로 인해 발생하는 &#x27;결과&#x27;를 원해서)에 의해서 &#x27;고의&#x27;로 한건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아냐 만나겠다고 부수고 들어간 겁니다! 도서관을 부수는 것 자체는 큰 관심이 없었을 것......다만 필요한 행동이었을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스가 아냐의 도서관을 부순 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../삼라만상의 비급서/facts.html">삼라만상의 비급서</a>, <a href="../마력/facts.html">마력</a>, <a href="../폐관수련/facts.html">폐관수련</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../빌드/facts.html">빌드</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../수련장/facts.html">수련장</a>, <a href="../복기/facts.html">복기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578827003" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578827003</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 삼라만상의 비급서로 폐관수련했더니 어느세 이데아가 개판이 났다 빌드가 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그거 폐관 수련용 아니라 못 할걸요.....그냥 도서관이고, 수련장은 절대 아닙니다. 안에 마력도 없고 먹을 것도 없음.....그냥 보고 와서 이데아에서 복기하셔야죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 삼라만상의 비급서를 이용한 특정 빌드(폐관 수련 후 이데아 상황 변화)의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../엡실론/facts.html">엡실론</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../시간 비율/facts.html">시간 비율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580170330" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580170330</a></div>
+      <div class="meta-line">날짜: 2024년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 시간 비율로 뭐 하려는건 없어서 &#x27;도서관은 도서관으로써의 기능으로 밖에 사용하지 못한다.&#x27;까지 넣었슴미다. 저 초능력 구현 자체는 엡실론만 되어도 가능할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐 그렇다면야?
+
+됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억의 도서관 초능력의 구현 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../매개체/facts.html">매개체</a>, <a href="../마력/facts.html">마력</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../지능/facts.html">지능</a>, <a href="../힘/facts.html">힘</a>, <a href="../정신/facts.html">정신</a>, <a href="../사고 가속/facts.html">사고 가속</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../혼에 깃든 아이템/facts.html">혼에 깃든 아이템</a>, <a href="../소울 아티팩트/facts.html">소울 아티팩트</a>, <a href="../사용 범위/facts.html">사용 범위</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=4#c_580170330" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=4#c_580170330</a></div>
+      <div class="meta-line">날짜: 2024년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.도서관에 들어가려면 잠시 집중해야 한다, 도서관은 도서관의 용도로 밖에 사용할 수 없다. 첫 번째 때문에 전투에서 사용이 힘들고 두 번째 때문에 도서관에서 이상한 행동도 불가능한데 10배도 안되나요...? 
+
+2.혼에 깃든 아이템에 소울 아티팩트, 매개체 단점은 어떻게 되나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그동안 전략을 생각한다든지, 무공의 깨달음을 계속 명상한다든지, 마법식을 눈으로 한 번 훑은 뒤에, 아주 끈덕지게 공부한다든지. 민첩의 사고 가속을 포함하지 않으셨다고 했잖아요? 사용 범위가 너무 무궁무진하죠!
+
+2. 혼에 깃든 아이템에는 사용할 수 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 기억의 도서관 초능력의 시간 가속 배율과 혼에 깃든 아이템의 사용 제한에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../우주적 시간관념/facts.html">우주적 시간관념</a>, <a href="../군만두/facts.html">군만두</a>, <a href="../캐릭터 메이킹/facts.html">캐릭터 메이킹</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583284291" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583284291</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>캐릭터 메이킹후 아냐가 줍줍해서 도서관에 쳐박힌 작가가
+작가힘 안쓰고 다른책보는데 정신팔려서 이데아 유기하고 있으면
+우주적 시간관념을 가진 아냐가 작가 갈구면서 군만두 먹이려들때까지 몇년정도 걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>한 달? 딱밤 맞을 겁니다. 그러면</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../이능지식/facts.html">이능지식</a>, <a href="../무기술/facts.html">무기술</a>, <a href="../무공비급/facts.html">무공비급</a>, <a href="../마법/facts.html">마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../영창/facts.html">영창</a>, <a href="../지식/facts.html">지식</a>, <a href="../도서관/facts.html">도서관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=6#c_586026901" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=6#c_586026901</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 이능지식, 응용법 등이 저장되어 도서관처럼 이용할수있다는것은 무기술이나 무공비급, 마법의 캐스팅과 영창 등을 
+    지식으로서 열람할 수 있다고 이해해도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6-2. 이능지식, 응용법 등이 저장되어 도서관처럼 이용할수있다는것은 무기술이나 무공비급, 마법의 캐스팅과 영창 등을 
+    지식으로서 열람할 수 있다고 이해해도 될까요?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;초월 다운로딩&#x27; 기술을 통해 얻는 지식의 형태에 대한 질문입니다. 앞선 답변(6)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../부탁권/facts.html">부탁권</a>, <a href="../마망/facts.html">마망</a>, <a href="../아냐냥이/facts.html">아냐냥이</a>, <a href="../함께 지내기/facts.html">함께 지내기</a>, <a href="../관계/facts.html">관계</a>, <a href="../말투/facts.html">말투</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../대화/facts.html">대화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=3#c_588563078" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=3#c_588563078</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>캐릭터 메이킹하고 부탁권으로 아냐한테 마망이 되어줘!하고 같이 지낼 수 있나요?
+
+아니면 아냐냥이로...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 영구 부탁은 어려울 겁니다........아, 말투를 말이죠.
+행동을 이렇게 대해달라! 는 되지 않을까........그러나 같이 지내준다는 것 자체가 몸이 나오는 건 아닐 겁니다. 그냥 안 보이는 곳에서 도서관을 움직이고, 멀리서 대화를 하는 정도......
+
+2. 같이 있죠. 다만 아냐가 웬만해서는 안 나타날걸요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹 후 아냐와 함께 지내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../서술 개변/facts.html">서술 개변</a>, <a href="../작가/facts.html">작가</a>, <a href="../캐릭터 메이킹/facts.html">캐릭터 메이킹</a>, <a href="../능력 개방/facts.html">능력 개방</a>, <a href="../롤백/facts.html">롤백</a>, <a href="../수정/facts.html">수정</a>, <a href="../전지전능/facts.html">전지전능</a>, <a href="../챗GPT/facts.html">챗GPT</a>, <a href="../주인공/facts.html">주인공</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../힐링/facts.html">힐링</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624477099" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624477099</a></div>
+      <div class="meta-line">날짜: 2024년 12월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>사실 캐릭터 메이킹을 한 1일차 작가가 뭘 할 수 있는 건지 잘 상상이 안갑니다... 작가라면 서술 개변 삭제 등등은 당연히 사용 가능한건데 이게 되면 그냥 전지전능이고... 일단은 챗GPT 돌려놓은 작가 호소인이라고 생각하는 게 맞을까요? 능력이 개방될수록 롤백이나 수정이 가능해지는 거고요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아무것도 못 합니다. 간단하죠.
+그저 지켜보는 거예요. 스스로 만든 주인공이 어떤 이야기를 써내려갈지를........
+물론 겸사겸사 도서관에서 힐링도 좀 하고.......애초에 다른 건 못 합니다. 아무리 봐도 주인공의 이야기가 끝나기 전에 뭔가를 할 힘이 돌아오지는 못 할 것 같군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹 후 작가의 능력 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../10억년 작가/facts.html">10억년 작가</a>, <a href="../작가/facts.html">작가</a>, <a href="../필터/facts.html">필터</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627144533" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627144533</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10억년 작가 정도면 필터 없이 아냐 마주하고도 아무렇지도 않고, 도서관 한쪽 벽 투쾅 하면서 들어오는 것도 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20241203sac/44973689e0a4f2ebbdec96dd8b24c3acdf23474aafbec67f8ba0950bc0e2bb5c.png?expires=1777597200&amp;key=DMEiICi98iTxOuGmca0H0g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 10억년 작가의 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../책/facts.html">책</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627144533" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627144533</a></div>
+      <div class="meta-line">날짜: 2024년 12월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아냐는 평소에 이데아를 지켜보고, 책들을 읽는거 말고도 도서관의 책들을 정리하거나 청소하기도 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>여담으로, 말이 도서관이지 물리적인 책들이 있는 건 아니라 그럴 일은 없을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 도서관 업무에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../계획가/facts.html">계획가</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../기록자/facts.html">기록자</a>, <a href="../사기/facts.html">사기</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../10억년 작가/facts.html">10억년 작가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../능력/facts.html">능력</a>, <a href="../쵸부이/facts.html">쵸부이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_661701511" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_661701511</a></div>
+      <div class="meta-line">날짜: 2025년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>기록자한테 아냐의 정보 주면서 사기칠 때, 아냐가 엄청 강하니까 조심해라라고 경고해줘도, 기록자는 가능하다! 나라면! 을 외치며 도서관으로 갈까요?
+
+그런데 도서관은 10억년 작가도 맘대로 놀러가기 힘들다는데, 초월급인 기록자가 갈 수 있나요?
+
+10억년 작가가 되도 아냐를 껴안고 부비부비하려면 아냐를 이데아로 초대해야함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇게 멍청하게 행동하진 않겠죠. 굉장히 오랜 시간 동안 준비하고, 계획을 짤 겁니다.
+
+2. 그냥 쵸부이가 찾아가도록 하자</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐의 정보와 도서관 접근 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../도서관/facts.html">도서관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_787276312" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_787276312</a></div>
+      <div class="meta-line">날짜: 2025년 10월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 캐릭터 메이킹을 통해 분리된 본래 작가는 이데아가 멸망하면 힘을 상실하는 듯한데, 힘을 잃은 작가는 도서관에서 추방당함?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아냐가 그렇게 박하진 않죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 캐릭터 메이킹을 통해 분리된 작가의 운명에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../황궁/facts.html">황궁</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../백색대모리/facts.html">백색대모리</a>, <a href="../까까도야지/facts.html">까까도야지</a>, <a href="../부사서/facts.html">부사서</a>, <a href="../빨강파랑 관장/facts.html">빨강파랑 관장</a>, <a href="../대체품/facts.html">대체품</a>, <a href="../예산/facts.html">예산</a>, <a href="../책/facts.html">책</a>, <a href="../콘/facts.html">콘</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=12#c_838733335" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=12#c_838733335</a></div>
+      <div class="meta-line">날짜: 2026년 01월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 조촐하게 황궁 2배규모에 3배높이로 도서관을 세우고싶군아...
+
+백색대모리 까까도야지 부사서와 빨강파랑 관장을 들여두고싶군아...
+
+완공당일에 대체품은 진짜가 될수없다고 몽땅 때려부수고싶군아...
+
+천문학적 예산따위는 책이될수없어 쵸붕...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. (대충 바라보는 콘)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 도서관 건설 계획에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../아냐의 보너스/facts.html">아냐의 보너스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../사서/facts.html">사서</a>, <a href="../도서관/facts.html">도서관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_726581816" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_726581816</a></div>
+      <div class="meta-line">날짜: 2025년 06월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 아냐냐냐 로프트를 도서관 사서로 처박아버리고싶은밤이구나...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 아끼야아아아앗</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 로프트에 대한 개인적인 감정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../피드백/facts.html">피드백</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../대필/facts.html">대필</a>, <a href="../nsfw/facts.html">nsfw</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../사랑/facts.html">사랑</a>, <a href="../순애보/facts.html">순애보</a>, <a href="../고백/facts.html">고백</a>, <a href="../도서관/facts.html">도서관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_728101758" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_728101758</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 광애처럼 특정 무언가를 정해야 하는 단점을 집을 때 아냐도 그 내용을 모르게끔 설정하는 건 역시 대필해주는 게 아냐라 불가능할까요?
+
+사실 광애나 이런 거 만들 때 뭐에 사랑에 빠질 거냐고 묻는 아냐한테 비밀이라고 해두고 몰래 아냐 지정해둬서 아냐만 사랑하는 순애보 밟으며 평소에도 피드백이나 나만 보이는 친구로 차근차근 가까워지다가 나중에 아냐 도서관 도달했을 때 고백하는 것도 맛도리일 것 같아서 ㅋㅋㅋㅋ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 모른다고 봐도 좋으나......nsfw를 개방했다면 에이도스의 도움으로 몰래 할 수 있다고 봐도 좋답니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 광애 CYOA 게임에서 아냐의 설정을 숨기는 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../아냐/facts.html">아냐</a>, <a href="../차원추방/facts.html">차원추방</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../죽음/facts.html">죽음</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=24#c_756346416" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=24#c_756346416</a></div>
+      <div class="meta-line">날짜: 2025년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 그렇다면 차원추방과 자신을 합치면 살아있는 아냐의 도서관 직행 통로(들어가면 못나옴)가 되는 것인가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그거랑 합치면 그냥 주글듯........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 차원추방과 자신을 합치는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../기연/facts.html">기연</a>, <a href="../흑마법/facts.html">흑마법</a>, <a href="../주술/facts.html">주술</a>, <a href="../아카데미아/facts.html">아카데미아</a>, <a href="../도서관/facts.html">도서관</a>, <a href="../독학/facts.html">독학</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760098062" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760098062</a></div>
+      <div class="meta-line">날짜: 2025년 08월 31일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 만약 이 정도로 비주류 과목들은 흑마법이나 주술을 빼면 평범하게 배우는 사람들은 어떻게 배울까요? 또한 아카데미아 도서관 같은 곳에 독학 할 정보라도 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러므로 &#x27;평범하게&#x27;는 배울 수 없다......죄다 이상한 기연 루트겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 비주류 과목을 평범하게 배우는 방법에 대한 질문입니다. 앞선 질문(7)에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마탑/facts.html">마탑</a>, <a href="../마법/facts.html">마법</a>, <a href="../고위 마법/facts.html">고위 마법</a>, <a href="../7서클/facts.html">7서클</a>, <a href="../정식 소속/facts.html">정식 소속</a>, <a href="../도서관/facts.html">도서관</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565438770" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565438770</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 마탑에 가서 7서클이상 고위 마법에 대해 배우고 싶다고 하면 마탑소속이 아니더라도 알려주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 안 될 겁니다. 적어도 정식 소속은 하고 마탑 도서관 가서 읽어야죠.
+
+억지로 못 알게 하는 건 아니지만 막 퍼주는 것도 아니니깐요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에서 고위 마법 지식의 공개 여부에 대한 대화 중입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

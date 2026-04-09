@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">능력치 상승  ·  능력치 증가  ·  능력 증가 효과  ·  능력치 버프  ·  능력치 상승폭  ·  능력치 상향</div>
+<div class="total">총 QnA 수: 18</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../힘-E/facts.html">힘-E</a>, <a href="../힘-D/facts.html">힘-D</a>, <a href="../힘-C/facts.html">힘-C</a>, <a href="../힘-B/facts.html">힘-B</a>, <a href="../힘-A/facts.html">힘-A</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩-E/facts.html">민첩-E</a>, <a href="../민첩-D/facts.html">민첩-D</a>, <a href="../민첩-C/facts.html">민첩-C</a>, <a href="../민첩-B/facts.html">민첩-B</a>, <a href="../민첩-A/facts.html">민첩-A</a>, <a href="../민첩-S/facts.html">민첩-S</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../감각-E/facts.html">감각-E</a>, <a href="../감각-D/facts.html">감각-D</a>, <a href="../감각-C/facts.html">감각-C</a>, <a href="../감각-B/facts.html">감각-B</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../체력-E/facts.html">체력-E</a>, <a href="../체력-D/facts.html">체력-D</a>, <a href="../체력-C/facts.html">체력-C</a>, <a href="../체력-B/facts.html">체력-B</a>, <a href="../체력-A/facts.html">체력-A</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../내구-E/facts.html">내구-E</a>, <a href="../내구-D/facts.html">내구-D</a>, <a href="../내구-C/facts.html">내구-C</a>, <a href="../내구-B/facts.html">내구-B</a>, <a href="../내구-A/facts.html">내구-A</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../정신-E/facts.html">정신-E</a>, <a href="../정신-D/facts.html">정신-D</a>, <a href="../정신-C/facts.html">정신-C</a>, <a href="../정신-B/facts.html">정신-B</a>, <a href="../정신-A/facts.html">정신-A</a>, <a href="../정신-S/facts.html">정신-S</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../능력치 상승/facts.html">능력치 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=1#c_556440939" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=1#c_556440939</a></div>
+      <div class="meta-line">날짜: 2024년 07월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>힘, 민첩, 감각, 체력, 내구 F인 상태에서 정신 EX급, 오메가 랭크, 자기 증강 계열 능력자가 위 5가지 신체 능력을 패시브로 강화하면 전체적으로 무슨 급까지 상승하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>*수정됨 2차 각성까지 하셨다면 대략 죄다 여섯 단계 정도는 오를 것 같네요.....
+
+아 패시브구나 그러면 한 단계에서 한 단계 반?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 힘, 민첩, 감각, 체력, 내구 F인 상태에서 정신 EX급, 오메가 랭크 능력자의 신체 능력 패시브 강화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../오버 드라이브 프로토콜/facts.html">오버 드라이브 프로토콜</a>, <a href="../기능 강화/facts.html">기능 강화</a>, <a href="../초월/facts.html">초월</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../마력 소모/facts.html">마력 소모</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617230187" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617230187</a></div>
+      <div class="meta-line">날짜: 2024년 11월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오버 드라이브 프로토콜(기능 강화 - 초월)이면 사용 시 능력치는 전체적으로 얼마나 상승할까요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어마어마하게. 대신 그만큼 소모도 어마어마해짐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오버 드라이브 프로토콜 사용 시 능력치 상승폭에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../오러/facts.html">오러</a>, <a href="../오러 어빌리티/facts.html">오러 어빌리티</a>, <a href="../종족 특성/facts.html">종족 특성</a>, <a href="../어빌리티 강화/facts.html">어빌리티 강화</a>, <a href="../만월광란/facts.html">만월광란</a>, <a href="../야성/facts.html">야성</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../시너지/facts.html">시너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664690751" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664690751</a></div>
+      <div class="meta-line">날짜: 2025년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오러가 &#x27;할 수 있는것을 더 강하게&#x27; 느낌인 것 같은데 혹시 오러 어빌리티를 이용해서 종족특성을 강하게 하는것이 가능한가요?
+예를들어 라이칸슬로프를 고른 후 오러 어빌리티로 &#x27;만월광란&#x27;의 효과를 강화해서 야성이 더욱 강하게 깨어나지만 능력치 상승폭이 커지는 어빌리티를 만드는 식으로요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 안 되지만, 해당 효과와 시너지가 나는 어빌리티를 선택하면 똑같겠네요. 달을 받을수록 강해지는 어빌리티라거나.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 라이칸슬로프 종족 특성 &#x27;만월광란&#x27;과 오러 어빌리티의 조합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../아타락시아/facts.html">아타락시아</a>, <a href="../감각/facts.html">감각</a>, <a href="../감각-A/facts.html">감각-A</a>, <a href="../감각-S/facts.html">감각-S</a>, <a href="../감각-EX/facts.html">감각-EX</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../지속시간/facts.html">지속시간</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_803372129" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_803372129</a></div>
+      <div class="meta-line">날짜: 2025년 11월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 아타락시아 한병 다 마시게 하면 감도가 A보다 높게 상승한다와 지속시간이 길어진다, 둘 중 어느쪽?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아타락시아 아이템 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../창의력/facts.html">창의력</a>, <a href="../매력/facts.html">매력</a>, <a href="../매력-S/facts.html">매력-S</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../대필/facts.html">대필</a>, <a href="../별점 보상/facts.html">별점 보상</a>, <a href="../매력-EX/facts.html">매력-EX</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../시간 경과/facts.html">시간 경과</a>, <a href="../천천히 변화/facts.html">천천히 변화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714345514" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714345514</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 시간이 지나면서 자연스레 모인 창의력을, 별점 보상으로 아냐한테 대필해달라 해서 안찍은 선택지 두번정도는 얻을 수 있댔는데
+
+그럼 매력 Ex 대필해서 찍어달라 하고, 대신 한번에 얻는게 아니라 천천히 변화하게 해달라 부탁할 수 있음?
+
+1~10년에 걸쳐 천천히 S &gt; Ex로 상승하게 부탁하기 같은거</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>된다고 봐도 좋긴 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 별점 보상과 대필을 이용한 능력치 상승에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../신체 능력/facts.html">신체 능력</a>, <a href="../감정/facts.html">감정</a>, <a href="../능력치 상승/facts.html">능력치 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_720070611" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_720070611</a></div>
+      <div class="meta-line">날짜: 2025년 06월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 또 힘이 EX++++++, 내구와 체력이 EX 정도일까. 라는 건 기본 스탯이고 감정이 강해질수록 신체 능력이 따라서 상승해.로 상승한 정도가 힘/내구 EX+25 정도인건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 맞읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름의 스탯과 감정 상승에 따른 능력치 변화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../스탯 강화/facts.html">스탯 강화</a>, <a href="../오메가/facts.html">오메가</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../스탯 상승 배율/facts.html">스탯 상승 배율</a>, <a href="../초능력 설계/facts.html">초능력 설계</a>, <a href="../게임 시스템/facts.html">게임 시스템</a>, <a href="../밸런스/facts.html">밸런스</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=16#c_725930912" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=16#c_725930912</a></div>
+      <div class="meta-line">날짜: 2025년 06월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>단순 스탯 증가 초능력을 만들고 싶어요! 정신 EX + 오메가라면 어느 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>개인적으로 추천하지 않는 초능력입니다! 왜냐면 낭만도 재미도 적단 말이야 그거......
+
+한 가지 스탯을 강화한다면 F급이 단숨에 EX가 될 정도, 그러니까 열 단계 강화될 테고,
+
+다른 스탯을 같이 강화한다면 스탯이 네 개인 것을 기준, 대략 다섯 단계 강화될 겁니다.
+
+
+
+또한 이때 초능력이 N배 상승하는 능력으로 다섯 단계 강화가 X n배,
+
+그러니까 두배 강해지는 효과로 다섯 단계 강화가 열 단계 강화가 되지는 않습니다.
+
+능력 자체가 두 배 강해질 때마다 스탯 상승 강화치가 3개 정도 오르고 말 테니 주의하세요!
+
+위의 기준은 단순 오메가 초능력 기준입니다!
+
+에 선택지 당 예외는 있지만 선택지 당 배율 최대치가 1.5배에서 2배는 되지 않는 정도임. 여기에 정신EX에 강화치 8당 위력 2배됨.
+
+뭐 옛날거라 바뀌거나 기억이 틀렸을 수도 있음.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 질문자가 스탯 증가 초능력에 대한 정보를 요청했으며, 답변자가 초능력의 효율과 스탯 상승 정도에 대해 설명하고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../초월자/facts.html">초월자</a>, <a href="../기억 능력/facts.html">기억 능력</a>, <a href="../축복/facts.html">축복</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../상위 존재/facts.html">상위 존재</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=5#c_566190430" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=5#c_566190430</a></div>
+      <div class="meta-line">날짜: 2024년 08월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 완전 기억 능력, 살아있다는 축복 가진 하위 초월자가 1년만 바친다면 어디까지 상승하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>글쎄요.........잠시나마 상위?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력을 가진 하위 초월자의 만다라 수행 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../내구/facts.html">내구</a>, <a href="../정신/facts.html">정신</a>, <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../자기 증강 계열/facts.html">자기 증강 계열</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../F급/facts.html">F급</a>, <a href="../EX급/facts.html">EX급</a>, <a href="../능력치 상승/facts.html">능력치 상승</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569771749" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569771749</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.힘, 민첩, 감각, 체력, 내구 F인 상태에서 정신 EX급, 오메가 랭크, 2차 각성 자기 증강 계열 능력자는 전체적으로 6단계 정도 상승시킨다고 했는데 이건 위 스탯들이 F급이 아니라 A나 S급이라도 6단계 상승하나요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 네.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../신력 극대화/facts.html">신력 극대화</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../이능 위력/facts.html">이능 위력</a>, <a href="../능력치 상승/facts.html">능력치 상승</a>, <a href="../계산/facts.html">계산</a>, <a href="../수치/facts.html">수치</a>, <a href="../배율/facts.html">배율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=5#c_570738657" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=5#c_570738657</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이능 위력(상승폭)도 4배가 되니, 신력극대화가 +24가 되는건 아닌가요?
+힘 4배는 따로 +6이구,,,</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>이능의 위력, 그러니까 결과치가 네배가 되는 것이죠! 그건 수치가 네배인 것이고, 결과치는 256배가 되버립니다........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신력 극대화와 이능 위력의 상승폭 계산에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../야수화/facts.html">야수화</a>, <a href="../괴수화/facts.html">괴수화</a>, <a href="../과부하/facts.html">과부하</a>, <a href="../혼신의 일격/facts.html">혼신의 일격</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../탈진/facts.html">탈진</a>, <a href="../능력치 증가/facts.html">능력치 증가</a>, <a href="../효율/facts.html">효율</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=2#c_573448030" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=2#c_573448030</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.그럼 강화치는 2개에서 4개로 야수화는 3개에서 6개로 괴수화면... 효율이 더 좋아지는데 ? 대충 괴수화부터는 정상적으로 2배인 7개 된다고 생각하면 되려나요 ? 
+
+2.과부하를 4:1 비율로 효율을 창내면 16배 소모 4배 강화까지는 가능한가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아 몰라몰라. 그냥 이렇게 보죠! 짐승 같은 힘이 증가폭이 두배 강화치 하나 -&gt; 두 개가 되고, 오러 신력 증강의 증가폭이 두배 강화치 여섯 개 -&gt; 아홉 개가 되는 겁니다. 이러면 둘 다 두배 느는 것 맞으니깐요!
+
+2. 약간 순서가 다릅니다. 과부하를 이미 쓴 상태에서, 혼신의 일격을 써야죠. 이 상태에서 혼신의 일격에 과부하를 또 쓸 수는 없죠! 결론적으로 사흘간 탈진하지는 않을 겁니다! 장점 효과가 세배되지는 않으니.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과부하와 다른 어빌리티의 조합, 그리고 탈진에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../내구/facts.html">내구</a>, <a href="../체력/facts.html">체력</a>, <a href="../육체적 활동/facts.html">육체적 활동</a>, <a href="../능력치 증가/facts.html">능력치 증가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_642388446" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_642388446</a></div>
+      <div class="meta-line">날짜: 2025년 01월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>9-1. 위 설명의&#x27;육체적 활동의 위력이 미약하게 좋아질 거야&#x27;는 단순 힘뿐만이 아니라 민첩, 감각, 내구까지 다 좋아지는건가요 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>육체적 &#x27;능력&#x27;이 아니라 &#x27;활동&#x27;이 증가이기 때문에, 몸을 움직여서/이용해서 뭘 하면 다 증가하는 것입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력치 상승 효과의 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../제어력/facts.html">제어력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../힘-S/facts.html">힘-S</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../능력치 증가/facts.html">능력치 증가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=4#c_786561153" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=4#c_786561153</a></div>
+      <div class="meta-line">날짜: 2025년 10월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 제어력 증가같은걸 포함해서 10배인 걸까요? 만약 그런거라면 마력이 10배 좀 안되게 늘었으니 다른건 10배 넘게 늘어난 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐야 그냥 잘못 쓴 거군아...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력 B(2만 MP)에서 마력 A(15만 MP)로 증가했을 때, 제어력 증가 등의 요인이 포함된 10배 증가인지, 아니면 마력 자체의 증가가 10배에 미치지 못했는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../감도+/facts.html">감도+</a>, <a href="../창의력/facts.html">창의력</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../감도/facts.html">감도</a>, <a href="../능력치/facts.html">능력치</a>, <a href="../능력치 증가/facts.html">능력치 증가</a>, <a href="../시스템/facts.html">시스템</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_772238213" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_772238213</a></div>
+      <div class="meta-line">날짜: 2025년 09월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>감도 S 찍으면 나오는 감도+가 창의력 10 주고, 감도 25% 정도 늘어난다는데
+
+감도가 늘어나는건 정직하게 창의력에 비례? 아니면 이 감도+가 특별히 더 많이 증가함?
+
+그러니까, 감도가 늘어나는 창의력 5짜리 선택지 2개를 골랐을 때 증가하는 감도와, 창의력 10짜리 감도+를 골랐을 때 증가하는 감도는 동일?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>나도 몰루고 정한 적이 없다.....어느 쪽이든 정할 필요는 없는 거시다....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 감도 S, 감도+, 창의력 증가량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../신체 강화/facts.html">신체 강화</a>, <a href="../행운/facts.html">행운</a>, <a href="../지능/facts.html">지능</a>, <a href="../재생력 증가/facts.html">재생력 증가</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../자가증강/facts.html">자가증강</a>, <a href="../코인/facts.html">코인</a>, <a href="../데미지 증가/facts.html">데미지 증가</a>, <a href="../디버프/facts.html">디버프</a>, <a href="../능력 증가 효과/facts.html">능력 증가 효과</a>, <a href="../능력 발동 확률/facts.html">능력 발동 확률</a>, <a href="../초월급/facts.html">초월급</a>, <a href="../동전 던지기/facts.html">동전 던지기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583536829" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583536829</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.근데 자가증강 능력이 지능이나 행운 올릴수있나요?
+(행운은 사기라안될거같긴함)
+2.코인사용해서 다음공격한정 데미지증가나 재생력증가 같은방식으로 사용가능한가요
+
+3. 50%디버프 제약이면 능력증가효과 풀로받을수있나요?
+
+4.확률조작으로 능력발동확률 올리기 ㄱㄴ?
+
+5.행운A기준으로 동전던지기 틀리려면 몆번던져야하나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 신체 강화 능력은 FAQ를 참조해주세요!
+
+2. 됩니다. 행운 지능 둘 다. 물론 일반 스탯보다는 몇배 넘게 상승폭이 줄긴 하겠지만요.
+
+3. 그렇죠!
+
+4. 흠. 초월급에서는 그게 좀 감면되는데................실패 확률이 존재합니다. 
+그리고 확률론적으로 언젠가 한 번은 터질 겁니다. 이것만 명심하세요!
+
+5. 그냥 동전은 몰루겠네요.........몇시간은 던져야 하지 않을까요......물론 초월급 초능력은 이게 좀 덜 받을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자가증강 초능력의 세부적인 기능 및 제한 사항에 대한 여러 질문을 묶어서 답변했습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../황족/facts.html">황족</a>, <a href="../혈통의 힘/facts.html">혈통의 힘</a>, <a href="../이복동생/facts.html">이복동생</a>, <a href="../디폴트/facts.html">디폴트</a>, <a href="../메타트론/facts.html">메타트론</a>, <a href="../드래곤 로드/facts.html">드래곤 로드</a>, <a href="../성장환경/facts.html">성장환경</a>, <a href="../환생/facts.html">환생</a>, <a href="../능력치 버프/facts.html">능력치 버프</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/119633275?cp=9#c_611151195" target="_blank" class="source-link">https://arca.live/b/cyoa/119633275?cp=9#c_611151195</a></div>
+      <div class="meta-line">날짜: 2024년 11월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 이복동생 디폴트, 대신 황족이면 어렸을 때부터 메타트론이나 드래곤 로드가 키워주고, 그거보다 낮아질 수록 성장환경의 질적 차이가 있었다로 생각해도 되나요?
+
+환생탭 혈통의 힘, 이거 고르면 능력치에 소소하게나마 버프가 붙을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇다고 보셔도 될 것 같습니다.
+
+그리고 이것은 당연한 것이다! 소소하지만.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이복동생 디폴트와 황족 선택에 따른 성장 환경, 그리고 환생탭 혈통의 힘에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../강화치/facts.html">강화치</a>, <a href="../이능/facts.html">이능</a>, <a href="../신력극대화/facts.html">신력극대화</a>, <a href="../능력치 상승폭/facts.html">능력치 상승폭</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_617876391" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_617876391</a></div>
+      <div class="meta-line">날짜: 2024년 11월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 마력&lt;&lt; 초월이후 강화치당 상승폭이 다른 스탯들처럼 3개당 2배인가요, 정신력처럼 8개당 2배일까요?
+만약 후자라면 마력으로 할수 있는 모든 이능의 출력이 2배상승하는걸까요?
+
+즉, 마력기반 이능 2배라면, 신력극대화가 강화치 9개가 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 둘 다 아니긴 합니다.
+하지만 이것도 확실히 정해두는 게 좋으려나.
+일단은 정신력과 같다고 보죠.
+1-1. 흠. 그런 걸로 할까요? 다만 EX부터 봐야 할 테니 EX++++++++이여야 그렇게 되겠군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마력과 초월, 그리고 신력 극대화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../공모전/facts.html">공모전</a>, <a href="../능력치 상향/facts.html">능력치 상향</a>, <a href="../능력치 하향/facts.html">능력치 하향</a>, <a href="../설정/facts.html">설정</a>, <a href="../이능/facts.html">이능</a>, <a href="../밸런스 조정/facts.html">밸런스 조정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_854745892" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_854745892</a></div>
+      <div class="meta-line">날짜: 2026년 02월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 공모전 인연들 중에서 너무 강해서 하향 조정된 애들말고 설정에 비해 능력치나 이능이 약해서 상향 먹은 애들도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 대표적으론 https://arca.live/b/cyoa/113534346?category=%EA%B3%B5%EB%AA%A8%EC%A0%84&amp;p=6 요 친구가 있겠읍니다. https://arca.live/b/cyoa/113762505?category=%EA%B3%B5%EB%AA%A8%EC%A0%84&amp;p=5 요 친구도</p>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

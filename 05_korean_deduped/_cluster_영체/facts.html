@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">영체  ·  영체화  ·  고위 영체  ·  영체 갈아타기</div>
+<div class="total">총 QnA 수: 52</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../영혼 컨트롤/facts.html">영혼 컨트롤</a>, <a href="../영체/facts.html">영체</a>, <a href="../마법/facts.html">마법</a>, <a href="../육체 재생/facts.html">육체 재생</a>, <a href="../능력/facts.html">능력</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../가불가/facts.html">가불가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114243238?cp=4#c_572534365" target="_blank" class="source-link">https://arca.live/b/cyoa/114243238?cp=4#c_572534365</a></div>
+      <div class="meta-line">날짜: 2024년 08월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 네크로맨시로 영혼컨트롤이 가능해진다면 몸이 터지면 영체로 버티면서 영체로 마법써서 바로 육체재생하고 들어간다던지. 이런 응용이 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠.......많이도 못 하고, 죽을 것을 버티는 정도에 불과하겠지만 일단 가불가를 따지면 가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로맨시와 영혼 컨트롤을 이용한 생존 및 부활 응용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../절단/facts.html">절단</a>, <a href="../마력/facts.html">마력</a>, <a href="../오러/facts.html">오러</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../영체/facts.html">영체</a>, <a href="../개념/facts.html">개념</a>, <a href="../운명/facts.html">운명</a>, <a href="../출력/facts.html">출력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=1#c_573278093" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=1#c_573278093</a></div>
+      <div class="meta-line">날짜: 2024년 08월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>&#x27;절단&#x27;의 오러 어빌리티면 원라 벨 수 없는 불이라던가 영체, 그리고 마력이나 개념도 베서 절단할수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 개념은 못 뱁니다. 그건 운명급이고.......그 외에 다른 건....역량에 따라서?
+그러나 물리적인 것에 비하면 출력이 크게 떨어질 테니 유의하세요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;절단&#x27; 오러 어빌리티의 능력 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../영체/facts.html">영체</a>, <a href="../물리 면역/facts.html">물리 면역</a>, <a href="../마력 데미지/facts.html">마력 데미지</a>, <a href="../데미지/facts.html">데미지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_579750923" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_579750923</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>크윽 영체는 물리면역 마력뎀에 10배대미지가 아니였다니</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 맞으니까 오케이랍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 오러가 귀신에게 통하지 않는다는 답변에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../영체/facts.html">영체</a>, <a href="../빙의/facts.html">빙의</a>, <a href="../신체적 약점/facts.html">신체적 약점</a>, <a href="../능력/facts.html">능력</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=2#c_581422621" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=2#c_581422621</a></div>
+      <div class="meta-line">날짜: 2024년 09월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 내가 영혼체라는 가정 하에
+&#x27;타인의 육신에 빙의하는 경우&#x27; 내가 가진 신체적 약점은 적용이 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영체? 그리고 빙의라............사실 빙의 기능은 없습니다만, 일단 할 수 있다고 해도 그럴 일은 없습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼체 상태에서 타인의 육신에 빙의할 때 신체적 약점이 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../2차 각성/facts.html">2차 각성</a>, <a href="../포커싱/facts.html">포커싱</a>, <a href="../패시브/facts.html">패시브</a>, <a href="../내구-S/facts.html">내구-S</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582355834" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582355834</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.초능력으로 염동력을 사용한다고 했을 때 불가해랑 내가 그것을 원한다가 있다면 영체에게도 염동력을 사용할 수 있을까요?
+
+2.그리고 정신ex+(8)짜리 오메가급 염동력 초능력자가 2차 각성을 찍고 포커싱으로 위력을 상승시켰을때 패시브로 자신에게 향하는 공격을 염동력장으로 막는 방어용 염동력을 지정한다면 기본 내구가 F더라도 내구S급 정도의 내구력은 갖출 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 됩니다.
+
+2. 패시브라..................흠. 그 정도의 위력인데, 아무리 패시브라도 EX는 되지 않겠어요? 될 것 같은데......단순 물리력 한정이라면 염동력도 어디 가서 밀리는 건 아니고. 스탯이 그 정도에 2차 각성까지 했으니.......패시브로도 그 출력은 나와야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 염동력 사용 가능 여부와 염동력 기반 방어 빌드의 내구력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../라이칸슬로프/facts.html">라이칸슬로프</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../부패 정치인/facts.html">부패 정치인</a>, <a href="../악당/facts.html">악당</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582355834" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582355834</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.영체한테도 염동력 사용이 된다니 좋았쓰!
+
+2.이거저거 챙기느라 내구가 F인 염동력 빌드가 있어서 이거 때문에 개복치 당할까봐 늘 걱정했는데 다행히 생각보다 엄청 내구가 오르네요...
+
+3.씁... 라이칸슬로프 초월자 라이벌 대상으론 안되겠네요
+
+4.뒤로 이거저거 해처먹는 부패 정치인...? 생각보다도 더 썩어있잖아...? 나름대로 썩어빠진 신념이라도 있을 줄 알았는데 그냥 삼류 악당이었어!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1.영체한테도 염동력 사용이 된다니 좋았쓰!
+
+2.이거저거 챙기느라 내구가 F인 염동력 빌드가 있어서 이거 때문에 개복치 당할까봐 늘 걱정했는데 다행히 생각보다 엄청 내구가 오르네요...
+
+3.씁... 라이칸슬로프 초월자 라이벌 대상으론 안되겠네요
+
+4.뒤로 이거저거 해처먹는 부패 정치인...? 생각보다도 더 썩어있잖아...? 나름대로 썩어빠진 신념이라도 있을 줄 알았는데 그냥 삼류 악당이었어!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 후속 질문 및 감상입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../신테시스트/facts.html">신테시스트</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582448156" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582448156</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 리빙 아머랑 다른 육체가 있는 언데드를 신테시스트로 결합시키면 어떻게 되나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아. 리빙 아머는 영체인걸요. 결합 못 합니다 일단은!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙 아머와 언데드의 결합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582448156" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582448156</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.영체는 영체끼리? 아니면 그냥 영체는 조합불가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 일단 영체는 영체끼리.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영체끼리의 조합 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../이능/facts.html">이능</a>, <a href="../밴시/facts.html">밴시</a>, <a href="../엡실론/facts.html">엡실론</a>, <a href="../시그마/facts.html">시그마</a>, <a href="../감면/facts.html">감면</a>, <a href="../상성/facts.html">상성</a>, <a href="../염동력/facts.html">염동력</a>, <a href="../영체화/facts.html">영체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583307568" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583307568</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>타격에 마력이 필수적으로 들어가는 영체 언데드를 초능력으로 공격 가능할까?
+
+만약 불가능하다면 초능력 단일 이능인 경우엔 영체화 한 밴시 상대로 뭘 할 수 있을까...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>저번에 비슷한 질문이 있었는데, 결론만 말하자면 감면과 별개로 고위의 이능이라면 닿을 수 있다-입니다!
+
+아마 엡실론은 몰라도 시그마부터는 영향을 줄 수 있을 겁니다!
+
+다만.......상성에 따라 감면이 크게 들어갈 수는 있죠. 특히 염동력이라든지? 크게 약화되지 않을까.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영체 언데드와 초능력 공격 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../불가해/facts.html">불가해</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../밴시/facts.html">밴시</a>, <a href="../정신력/facts.html">정신력</a>, <a href="../영체/facts.html">영체</a>, <a href="../피해/facts.html">피해</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583307568" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583307568</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아하.... 도로시를 죽여버릴 생각이라면 밴시를 하면 되겠구나!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>어 그렇게 되나.......? 도로시는 &#x27;불가해&#x27;가 있어서 정신력 추가 소모로 영체에게 직접 피해가 될걸요.......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 밴시를 이용해 도로시를 죽이는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마력 스톡/facts.html">마력 스톡</a>, <a href="../자기 증강/facts.html">자기 증강</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../마나화/facts.html">마나화</a>, <a href="../마력화/facts.html">마력화</a>, <a href="../영체/facts.html">영체</a>, <a href="../마법/facts.html">마법</a>, <a href="../스탯 보정/facts.html">스탯 보정</a>, <a href="../원피스/facts.html">원피스</a>, <a href="../자연계/facts.html">자연계</a>, <a href="../물리적 영향/facts.html">물리적 영향</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583371948" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583371948</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 자기 증강 초능력으로 원피스 자연계마냥 신체를 마나화시켜서 영체 특성+마법 관련 스탯 보정을 받는 게 가능할까?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 마나화는 어렵습니다. 대신 마력화는 될 것 같네요. 영체 특성과 보정........도 받으실 수는 있을 겁니다! 물론 이게 엄청 크지는 않습니다. 영체 특성도 &#x27;일부&#x27;이니 주의하시고요. 완벽한 영체는 아니라는 것. 물체 통과 같은 건 문제 없지만 물리적인 것의 영향을 아예 벗어나지는 않을 겁니다. 혼만 남은 것과 달리 일시적으로 있는 몸을 없애는 것이니 말이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자기 증강 초능력과 마나화/마력화 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../영체/facts.html">영체</a>, <a href="../충돌/facts.html">충돌</a>, <a href="../감면 판정/facts.html">감면 판정</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583522744" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583522744</a></div>
+      
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 영체와 마력이 담긴 물질이 일방적으로 부디치면 영체가 일방적으로 튕기는 느낌인가요 아님 충격량이 서로에게 전해지는 느낌인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>11. 후자에 가깝긴 할 겁니다! 감면 판정에 따라 확 달라지니 유의미한 대답은 아닐지 몰라도........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영체와 마력이 담긴 물질이 충돌했을 때의 물리적 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../타격/facts.html">타격</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../도로시/facts.html">도로시</a>, <a href="../영체/facts.html">영체</a>, <a href="../영체 대상 타격/facts.html">영체 대상 타격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583531350" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583531350</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>도로시 불가해로 영체에게 직접 피해는 영체 대상 타격 가능이라 그런 건가요, 다른 방법으로 우회하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대상으로 일반적으로 물리적 힘이 통하지 않거나, 반감되는 물질.
+
+이런 거라서 그렇습니다! 마력 같은 건 영향 못 주는데, 사람은 포함되죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;도로시&#x27; 불가해 초능력으로 영체에게 피해를 줄 수 있는 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../오토마톤/facts.html">오토마톤</a>, <a href="../마력/facts.html">마력</a>, <a href="../영체/facts.html">영체</a>, <a href="../신비거부/facts.html">신비거부</a>, <a href="../자연적인 귀신/facts.html">자연적인 귀신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583595108" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583595108</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신비거부 오토마톤은 영체를 공격할 수단이 없나요? 아니면 그냥 신비거부의 체질 자체가 영체 공격 가능인가요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 마법이나 다른 이능으로 인한 영체라면 존재 자체가 카운터입니다. 근데 단점의 여우 창문처럼 자연적인 귀신의 경우는 순리이기 때문에 아무 피해도 줄 수 없을 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신비거부 오토마톤의 영체 공격 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../영체/facts.html">영체</a>, <a href="../영체화/facts.html">영체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=2#c_583617249" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=2#c_583617249</a></div>
+      <div class="meta-line">날짜: 2024년 09월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 리빙 아머는 갑옷에도 영체 특성이 적용되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 놉. 그치만 영체화할 수 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙 아머의 영체 특성 적용 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../영체/facts.html">영체</a>, <a href="../실체화/facts.html">실체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584501989" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584501989</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5.벤시는 영체니까 영체화 상태가 오히려 기본 상태일텐데, 실체화는 어떻게 하는 건가요? 마력이 밀집되서 실체화하는 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 마력을 써서 물리적 형상을 입는다, 정도로 보시면 될 것 같습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시의 실체화 과정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../영체/facts.html">영체</a>, <a href="../구울 능력/facts.html">구울 능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_584710157" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_584710157</a></div>
+      <div class="meta-line">날짜: 2024년 09월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 구울이 영체를 잡아먹는게 가능할까요? 마력을 빨아들인다는 느낌으로</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 구울 자체의 능력으로는 불가능!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 영체를 잡아먹을 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../자유 의지/facts.html">자유 의지</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../영체/facts.html">영체</a>, <a href="../자아/facts.html">자아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586689392" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586689392</a></div>
+      <div class="meta-line">날짜: 2024년 09월 21일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 리빙 아머나 벤시같은 영체 기반 언데드는 자유의지의 유무와 상관 없이 일단 자아가 있다고 봐도 되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙 아머나 벤시 같은 영체 기반 언데드의 자아 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../영혼합일/facts.html">영혼합일</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=3#c_586817446" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=3#c_586817446</a></div>
+      <div class="meta-line">날짜: 2024년 09월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>리빙아머의 경우 영혼합일을 고르면 본체가 되는 도깨비불은 어떻게 되나요?
+이쪽은 영체라고 알고 있지만 약한 피해에도 죽기 쉬운 특성이 있기 때문에 어떻게 되는지 궁금하네요.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠. 어려운 질문이네요. 사실 영혼합일이라는 게, 물질적인 쪽으로 혼이 붙잡혀서, 바로 안 죽는 장점이란 말이죠? 근데 리빙 아머 같은 언데드는 이미 영체의 형태로 잡혀 있는 종족이니까.........별 효과가 없을 것 같네요! 
+
+리빙 아머의 갑옷이 인간의 몸이라고 할 수 있는 부분인데, 인간은 몸이 죽으면 죽지 않습니까? 이때 영혼 합일이 발동되는 것이고요. 근데 리빙 아머는 갑옷이 깨져도 혼이 멀쩡하면 어차피 안 죽고, 혼이 작살나면 어차피 죽으니까.....그냥 창의력 낭비입니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙 아머와 영혼 합일에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../도깨비불/facts.html">도깨비불</a>, <a href="../내구/facts.html">내구</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력 저항/facts.html">마력 저항</a>, <a href="../갑옷/facts.html">갑옷</a>, <a href="../영체/facts.html">영체</a>, <a href="../마력 공격/facts.html">마력 공격</a>, <a href="../방어/facts.html">방어</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=6#c_602405102" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=6#c_602405102</a></div>
+      <div class="meta-line">날짜: 2024년 10월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.귀신들린 풀 플레이트 아머도 리빙아머의 일종이던데 내부 영체(도깨비불)은 갑옷 착용시 작가의 체네에 숨어있는것 처럼 되나요?
+이 경우 갑옷이 파손 된상태에서 마법등 마력 공격 받을시 작가의 몸이 방패가 되서 소멸을 막아줄수있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그렇다고 보시면 되겠습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 리빙 아머와 귀신들린 풀 플레이트 아머의 작동 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../합성/facts.html">합성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557306148" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557306148</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 그리고 영체 언데드들끼리도 합성할 수 있는지도 궁금</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 됩니다! 합성이 가능해요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영체 언데드 간의 합성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../영혼합일/facts.html">영혼합일</a>, <a href="../환수/facts.html">환수</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../스펙터 메이크/facts.html">스펙터 메이크</a>, <a href="../라이프 버닝/facts.html">라이프 버닝</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영체/facts.html">영체</a>, <a href="../귀신/facts.html">귀신</a>, <a href="../환생/facts.html">환생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111681196?cp=4#c_557463051" target="_blank" class="source-link">https://arca.live/b/cyoa/111681196?cp=4#c_557463051</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 영혼/영체/귀신의 차이는 결국 무엇?
+영혼합일/하이브마인드/레스트릭션/스펙터 메이크/라이프 버닝 등의 설명을 보면 영혼이란 것도 딱히 불가침의 것은 아니고 쪼개거나 합치거나 소모할 수 있는 것 같은데...또 영혼합일의 5초는 귀신에 가까운 상태라고 보면 됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 영혼은 말 그대로 영혼 사람의 영을 얘기하는 겁니다. 영체는 육신이 아닌 영혼의 형태로 존재할 수 있는 능력입니다. 벤시나 환수가 대표적이죠. 귀신은 죽은 사람의 영혼이 환생의 순환고리로 돌아가지 않고 남아 있는 것을 말합니다! 네! 맞습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼, 영체, 귀신의 차이에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../밴시/facts.html">밴시</a>, <a href="../마력 공격/facts.html">마력 공격</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627312964" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627312964</a></div>
+      <div class="meta-line">날짜: 2024년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 밴시의 내구EX는 마력 공격에도 저항이 생김? 아니면 그냥 의미 없는 스탯임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 적어도 영체 상태에선 의미가 없는 것이죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 밴시의 내구EX 스탯에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../피부 미용/facts.html">피부 미용</a>, <a href="../윤기나는 머릿결/facts.html">윤기나는 머릿결</a>, <a href="../청결/facts.html">청결</a>, <a href="../면역체계/facts.html">면역체계</a>, <a href="../재생력/facts.html">재생력</a>, <a href="../잘 자요/facts.html">잘 자요</a>, <a href="../해독 능력/facts.html">해독 능력</a>, <a href="../신체적 장점/facts.html">신체적 장점</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627312964" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627312964</a></div>
+      <div class="meta-line">날짜: 2024년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 밴시는 영체니까 피부 미용, 청결, 윤기나는 머릿결, 면역체계, 재생력, 잘 자요, 골격 강화, 해독 능력, 살 안 찌는 체질, 침묵... 아무튼 그런 류의 물질적으로 작용하는 신체적 장점이 적용되기 힘듦?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨. 일단 웬만해선 문제 없이 적용될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 밴시에게 물질적인 신체적 장점이 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../마력/facts.html">마력</a>, <a href="../흡수/facts.html">흡수</a>, <a href="../영체/facts.html">영체</a>, <a href="../성화/facts.html">성화</a>, <a href="../물리적 영향/facts.html">물리적 영향</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=7#c_636825644" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=7#c_636825644</a></div>
+      <div class="meta-line">날짜: 2025년 01월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>영체는 구울이 못 잡아먹는다고 하셨는데, 성화로 그슬려서 물리적인 영향을 받는 막을 만들면 먹어서 흡수할 수 있을까요?
+만약 된다면, 마력만 흡수되고 영혼은 빠져나올까요, 아니면 영혼까지 사라질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>핫하 그런 건 안 된다. 그건 흡성대법 정도는 되는 기술이 있어야.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 영체를 먹을 수 있는지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../정령화/facts.html">정령화</a>, <a href="../부활/facts.html">부활</a>, <a href="../정령/facts.html">정령</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../육체/facts.html">육체</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=8#c_638720850" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=8#c_638720850</a></div>
+      <div class="meta-line">날짜: 2025년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>27. 정령화로 정령이 되면 죽었을 때 영혼의 손상이 없으면나중에 부활하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 정령화된 상태에서 혼이 멀쩡하면, 그냥 죽은 게 아니지 않을까.......라는 생각이 드는군요.
+육체가 망가져서 영체로 옮겨갔다고 봐야죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 후속 질문입니다. 특정 능력의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../초능/facts.html">초능</a>, <a href="../속성 부여/facts.html">속성 부여</a>, <a href="../여우창문/facts.html">여우창문</a>, <a href="../귀신/facts.html">귀신</a>, <a href="../괴이/facts.html">괴이</a>, <a href="../영체/facts.html">영체</a>, <a href="../물리 법칙 무시/facts.html">물리 법칙 무시</a>, <a href="../간섭 불가능/facts.html">간섭 불가능</a>, <a href="../공격 가능/facts.html">공격 가능</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_645777419" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_645777419</a></div>
+      <div class="meta-line">날짜: 2025년 01월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능 속성 부여에서 여우창문의 귀신이나 괴이를 효과적으로 처치 할 수 있는 속성이 있나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>속성 부여는 없는데
+
+그 지평선인가? 물리법칙 무시하는거, 거기서 간섭 불가능한 것에 대해 간섭할 수 있는거로 하면 귀신같은 영체도 위력이 줄어들긴 하지만 공격 가능함</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여우창문의 귀신이나 괴이를 처치할 수 있는 초능력 속성 부여에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../드레드 오러/facts.html">드레드 오러</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../영체/facts.html">영체</a>, <a href="../고통/facts.html">고통</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657510274" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657510274</a></div>
+      <div class="meta-line">날짜: 2025년 02월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>드레드 오러로 인한 피해는 언데드에게도 고통이 느껴질까요? 영체의 경우는 어떨까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음. 일단 둘 다 따로 고통을 느끼진 않을 것 같긴 합니다. 영체의 경우는 직접적인 영혼의 손상이 있다면 고통을 느낄 수 있긴 하지만요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드레드 오러의 효과와 언데드 및 영체의 고통 감각에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../혼/facts.html">혼</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../생전 스탯/facts.html">생전 스탯</a>, <a href="../서클/facts.html">서클</a>, <a href="../원한/facts.html">원한</a>, <a href="../술자/facts.html">술자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660571869" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660571869</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 벤시 같은 영체 계열 언데드에 경우 스탯이 어떻게 되나요? 영혼으로 만드는데 생전 신체 스탯을 따르나요? 또 서클이나 이런것들은? 아님 원한 이런거에 따라 정해지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭐에요 왜 3이 두 개야.......기묘하군.
+혼에 붙어올 스탯은 현상유지되는 쪽으로 붙어온다고 보시면 됩니다. 술자가 실력이 된다는 가정 하에요. 하지만 약한 혼은 오히려 좀 강해질 여지가 있을만 하긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시와 같은 영체 언데드의 스탯 결정 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../흑마법/facts.html">흑마법</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../영체/facts.html">영체</a>, <a href="../시체/facts.html">시체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=4#c_660571869" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=4#c_660571869</a></div>
+      <div class="meta-line">날짜: 2025년 02월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 원념이 없는 영혼도 따로 시체에서 흑마법으로 영혼 뽑아서 만들면 영체 계열 언데드를 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재로써는 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원념이 없는 영혼으로 영체 언데드를 만들 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../불로/facts.html">불로</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마법/facts.html">마법</a>, <a href="../능력/facts.html">능력</a>, <a href="../가능성/facts.html">가능성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816640758" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816640758</a></div>
+      <div class="meta-line">날짜: 2025년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>오...그럼 영체 언데드 본인이 읊으면 그 자리에서 불붙는 것도 가능하려나요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....가능성은 열려 있는데, 그건 보통 상황에선 여전히 어렵지 않나.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영체 언데드가 기도를 읊을 경우의 가능성에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../개조/facts.html">개조</a>, <a href="../영체/facts.html">영체</a>, <a href="../육체/facts.html">육체</a>, <a href="../실용성/facts.html">실용성</a>, <a href="../용/facts.html">용</a>, <a href="../소체/facts.html">소체</a>, <a href="../드래곤/facts.html">드래곤</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=11#c_832347125" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=11#c_832347125</a></div>
+      <div class="meta-line">날짜: 2026년 01월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>육체 따로 영혼 따로 개조하고 영체를 육체에 깃들게 하는 건 실용성이 없?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>영체 이점을 받으려면 육체를 버려야 하는데, 일회용에 가까운 이점을 위해 용이라는 소체를 쓰긴 힘들지 않나 싶군아.....머 가능하지만</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 다중언데드 개조 질문에 대한 후속 질문입니다. 육체와 영혼을 분리하여 개조하는 방식의 실용성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-33">
+    <div class="pair-header">
+      <span class="pair-num">QnA 33</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../힘/facts.html">힘</a>, <a href="../체력/facts.html">체력</a>, <a href="../스탯/facts.html">스탯</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=14#c_857516779" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=14#c_857516779</a></div>
+      <div class="meta-line">날짜: 2026년 02월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 벤시에겐 힘이나 체력같은 스탯이 어떻게 적용되나요? 아예 의미 없는 스탯인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 아냐아냐입니다. 원한다면 영체 형태에서 벗어나서 힘을 쓸 수도 있읍니다. 다만 이 경우는 영체의 이점을 잃게 되어요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시의 스탯 적용 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-34">
+    <div class="pair-header">
+      <span class="pair-num">QnA 34</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../원한/facts.html">원한</a>, <a href="../강력한 언데드/facts.html">강력한 언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_859431908" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_859431908</a></div>
+      <div class="meta-line">날짜: 2026년 03월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 벤시 등 영체 언데드들은 일반인이여도 아주 강렬한 원한을 지니면 강한 언데드가 나올 수도 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능할듯하군아</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 질문에 대한 답변을 이어받아, 벤시와 같은 영체 언데드의 생성 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-35">
+    <div class="pair-header">
+      <span class="pair-num">QnA 35</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../영체/facts.html">영체</a>, <a href="../고속이동/facts.html">고속이동</a>, <a href="../마법/facts.html">마법</a>, <a href="../바람 마법/facts.html">바람 마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_860928041" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_860928041</a></div>
+      <div class="meta-line">날짜: 2026년 03월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>뭣 그럼 벤시가 영체상태로 고속이동을 하는 건 불가능하다는 말이냐</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>기본적으론 불가능하지만 마법이 있으면 가능하다는 거시야...바람 마법을 쓰면 됩니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시의 영체화 상태에서의 이동 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-36">
+    <div class="pair-header">
+      <span class="pair-num">QnA 36</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../카운터/facts.html">카운터</a>, <a href="../페름/facts.html">페름</a>, <a href="../영체/facts.html">영체</a>, <a href="../순수 물리 공격/facts.html">순수 물리 공격</a>, <a href="../메테오폴/facts.html">메테오폴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673426025" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673426025</a></div>
+      <div class="meta-line">날짜: 2025년 03월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 페름은 마력 F의 순수 물리 공격만 하는 괴이같은데 영체한테 피해를 줄 수 있는 수단이 있나요?
+아니면 영체가 메테오폴도 무시하는 것처럼 페름의 극 카운터여서 페름의 분노의 주먹질도 탭댄스치면서 무시가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아, 있다고 봐도 됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름의 공격 방식과 영체의 속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-37">
+    <div class="pair-header">
+      <span class="pair-num">QnA 37</span>
+      <div class="tags">태그: <a href="../타격/facts.html">타격</a>, <a href="../영체 타격/facts.html">영체 타격</a>, <a href="../영체/facts.html">영체</a>, <a href="../물리적 실체/facts.html">물리적 실체</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=3#c_673973591" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=3#c_673973591</a></div>
+      <div class="meta-line">날짜: 2025년 03월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7-1. 영체 타격이 가능해도 들어오는 영향은 물리적 실체가 있을 때보다 적나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>물론 그럴 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페름의 영체타격 관련 후속 질문입니다. 영체타격의 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-38">
+    <div class="pair-header">
+      <span class="pair-num">QnA 38</span>
+      <div class="tags">태그: <a href="../자연의 대리인/facts.html">자연의 대리인</a>, <a href="../정령/facts.html">정령</a>, <a href="../번개의 정령/facts.html">번개의 정령</a>, <a href="../물의 정령/facts.html">물의 정령</a>, <a href="../불의 정령/facts.html">불의 정령</a>, <a href="../이동 가옥/facts.html">이동 가옥</a>, <a href="../나무 개조/facts.html">나무 개조</a>, <a href="../자급자족/facts.html">자급자족</a>, <a href="../정령 거주/facts.html">정령 거주</a>, <a href="../정령 괴롭힘/facts.html">정령 괴롭힘</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_729687777" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_729687777</a></div>
+      <div class="meta-line">날짜: 2025년 07월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 나무 개조해서, 엔트처럼 뿌리로 걸어다니는데 안이 비어서 집의 역할을 하는 이동가옥 만들 수 있댔는데
+
+자연의 대리인으로 번개의 정령, 물의 정령, 불의 정령 등을 그 안에 살게 해서 자급자족 가능?
+
+하급, 중급 정령들이 집안에만 머무는거 싫어하지 않을까 싶어서,괴롭힘이 되지는 않을까 싶은...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 됩니다. 오히려 그런 거라면 좋아하겠네오....정령은 영체라서 답답함의 기준이 매우 다르니까 걱정 안 해도 될 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 나무를 개조하여 정령과 함께 사는 이동 가옥에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-39">
+    <div class="pair-header">
+      <span class="pair-num">QnA 39</span>
+      <div class="tags">태그: <a href="../네크로모프/facts.html">네크로모프</a>, <a href="../결계술/facts.html">결계술</a>, <a href="../봉안/facts.html">봉안</a>, <a href="../영체/facts.html">영체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730903972" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730903972</a></div>
+      <div class="meta-line">날짜: 2025년 07월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 결계술이나 봉안 등으로 네크로모프의 육신에 영체가 묶여 벗어나지 못하게 해도 비슷하게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 뭐 그럴 수도 있죠</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로모프의 영체를 봉인하는 방법과 그 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-40">
+    <div class="pair-header">
+      <span class="pair-num">QnA 40</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../영혼계/facts.html">영혼계</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../마력 소비/facts.html">마력 소비</a>, <a href="../영체/facts.html">영체</a>, <a href="../초인/facts.html">초인</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_731853912" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_731853912</a></div>
+      <div class="meta-line">날짜: 2025년 07월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 그...진짜 밑도끝도 없는 질문 해서 죄송한데, 영혼계 언데드의 실체화에 대해서 정보를 좀 풀어주실 수 있을까요? 마력 소비라던가, 실체화 능력이 가능한 최소한의 급이라던가...진짜 두서없는 질문이긴 한데 그냥 생각나는대로 말씀해주시면 감사하겠습니다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......실체화에 관한 정보라. 일단 느낌으로 설명해보자면......바람이 비닐로 된 인형 안에 들어간다는 느낌이네요. 따로 뭔가를 하지 않는다면 마력 소비가 심하진 않고, 실체화 능력은.....웬만하면 다 있다고 보는 게 맞겠네요.......기본적으로 영체 계열 언데드는 영체이기 때문에 수준 이하 초인에겐 굉장히 유리한 고지를 차지한다는 것 정도로 있고.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영혼계 언데드의 실체화에 대한 질문입니다. 마력 소비 및 실체화 가능 최소 급에 대한 질문이 포함되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-41">
+    <div class="pair-header">
+      <span class="pair-num">QnA 41</span>
+      <div class="tags">태그: <a href="../스펠 브레이크/facts.html">스펠 브레이크</a>, <a href="../그랜드 오러 마스터/facts.html">그랜드 오러 마스터</a>, <a href="../오러/facts.html">오러</a>, <a href="../이능/facts.html">이능</a>, <a href="../영체/facts.html">영체</a>, <a href="../어빌리티/facts.html">어빌리티</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=19#c_734010213" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=19#c_734010213</a></div>
+      <div class="meta-line">날짜: 2025년 07월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 그랜드 오러 마스터 정도면 따로 특별한 어빌리티 없이도 이능이나 영체에 타격을 줄 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다. 스펠 브레이크나, 오러 운용 정도만 해도 닿을 수 있을 거예요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이능력이나 영체에 대한 공격 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-42">
+    <div class="pair-header">
+      <span class="pair-num">QnA 42</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../신/facts.html">신</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../ai비서/facts.html">ai비서</a>, <a href="../커스텀신/facts.html">커스텀신</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../영체/facts.html">영체</a>, <a href="../마력 스탯/facts.html">마력 스탯</a>, <a href="../신체 기반/facts.html">신체 기반</a>, <a href="../정신 기반/facts.html">정신 기반</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=22#c_744319054" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=22#c_744319054</a></div>
+      <div class="meta-line">날짜: 2025년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. ai비서를 커스텀신+성장형 신으로 신으로 만들 어떻게 될까요? 영혼을 지니게 될까요? 그리고 벤시 마냥 영체가 될까요?
+
+2. 마력 스탯은 신체 기반인가요 정신 기반인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 당연한 질문이네요. 신이 됩니다. 그 과정에서 영혼이 생기는 것도 당연한 일일듯......영체는 아닙니다만.
+
+2. 마력을 담는 그릇은 신체, 다루는 힘은 정신에서 나옵니다. 하지만 극의에 이르면 정신으로도 마력을 담을 수 있긴 하니, 후자에 더 가까운 힘이라 할 수 있어요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: ai 비서와 신으로 만드는 과정, 그리고 마력 스탯의 기반에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-43">
+    <div class="pair-header">
+      <span class="pair-num">QnA 43</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../슬라임/facts.html">슬라임</a>, <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../근육통/facts.html">근육통</a>, <a href="../닳은 관절/facts.html">닳은 관절</a>, <a href="../기름 없는 기계/facts.html">기름 없는 기계</a>, <a href="../영체/facts.html">영체</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../마력 무효화/facts.html">마력 무효화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558382039" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558382039</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>종족이 슬라임인가 쇼거스면 근육통이랑 닳은 관절 같은 단점이 우회되는 걸로 기억하는데 벤시의 경우는 영체인데 어떻게 판정되나요? 또 기름 없는 기계 단점도 우회되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>벤시는 몸이 없으니 기본적으로 다 무효화되겠지만, 실체화한다면 그때는 터질 겁니다.
+
+평소에 귀신 형태로 살면 해결!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 슬라임이나 쇼거스 종족의 단점 우회에 대한 질문에 이어, 벤시 종족의 단점 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-44">
+    <div class="pair-header">
+      <span class="pair-num">QnA 44</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../혼원일기공/facts.html">혼원일기공</a>, <a href="../정령/facts.html">정령</a>, <a href="../영체/facts.html">영체</a>, <a href="../즉사/facts.html">즉사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=2#c_563777592" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=2#c_563777592</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 정령이나 벤시같은 영체에게 혼원일기공을 사용한다면 무슨 일이 벌어지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>존재가 마력으로 이루어진 친구들이라 제대로 흡수당하면 즉사할 겁니다......마력도 엄청 많이 들어올 테고요.....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-45">
+    <div class="pair-header">
+      <span class="pair-num">QnA 45</span>
+      <div class="tags">태그: <a href="../환상 실체화/facts.html">환상 실체화</a>, <a href="../메테오 폴/facts.html">메테오 폴</a>, <a href="../마력/facts.html">마력</a>, <a href="../빛 마법/facts.html">빛 마법</a>, <a href="../초월 마법/facts.html">초월 마법</a>, <a href="../정신 공격/facts.html">정신 공격</a>, <a href="../정신 스탯/facts.html">정신 스탯</a>, <a href="../영체/facts.html">영체</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../물리력/facts.html">물리력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=2#c_565337519" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=2#c_565337519</a></div>
+      <div class="meta-line">날짜: 2024년 08월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 빛 마법 분류의 초월마법들은 정신 공격 분류일까?
+1-1. 정신 공격 분류라면 정신 ex에 막힐까?
+
+2. 영체 분류의 언데드면 메테오 폴에 면역인걸까? 전에 운석을 만드는 것 까지만 마력 들어가고 그 이후는 순수 물리력이라 본 기억이 있는데.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 빛 마법 초월 마법이라면 관념의 세계, 환상 실체화인데, 관념의 세계는 정신 스탯 무시 발동, 환상 실체화는 환상을 그냥 실체화하는 거라서 정신 공격이 아닙니다.
+아, 환상은 애초에 정신 마법이 아니예요. 빛을 조작해서 만드는 거라......
+
+2. 흠.....그렇습니다! 근데 바보가 아닌 이상 영체한테 메테오 폴을 떨어트리진 않을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 빛 마법과 영체 언데드의 능력 분류, 그리고 메테오 폴의 공격 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-46">
+    <div class="pair-header">
+      <span class="pair-num">QnA 46</span>
+      <div class="tags">태그: <a href="../제로/facts.html">제로</a>, <a href="../원소/facts.html">원소</a>, <a href="../부정형/facts.html">부정형</a>, <a href="../신체/facts.html">신체</a>, <a href="../화염/facts.html">화염</a>, <a href="../대지/facts.html">대지</a>, <a href="../영체/facts.html">영체</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567073864" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567073864</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 종족-제로에서 특정 원소로 이루어진 부정형의 신체가 가능할까요? 화염으로 이루어진 몸이나 대지가 뭉쳐져 형상을 이룬다거나</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 아뇨. 그건 영체쪽이라 능력이 되어림......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 종족-제로의 신체 구성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-47">
+    <div class="pair-header">
+      <span class="pair-num">QnA 47</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../부활/facts.html">부활</a>, <a href="../오러/facts.html">오러</a>, <a href="../능력 계승/facts.html">능력 계승</a>, <a href="../영체/facts.html">영체</a>, <a href="../육체/facts.html">육체</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567166965" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567166965</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그거 최고군요. 근데 의문이 있어열.
+
+가령 마력이나 오러 따위의 이능이, 육체 귀속인가 영체 귀속인가 하는 거졀.
+
+즉, 부활하면 모든 능력치가 날아가고 경험만 남느냐, 능력이 계승되는가 하는...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>적당히 오러 유저 정도인데, 다른 영혼은 자아가 죽고, 유일하게 버티고 있는 한 영혼만이 목표를 가지고 노력 중인 것입니다. 이러면 부활해도 남죠!
+
+근데 여기서 포인트는 약하고, 어마어마한 부활 능력을 가지고 있다는 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스켈레톤의 능력치 계승 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-48">
+    <div class="pair-header">
+      <span class="pair-num">QnA 48</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마력/facts.html">마력</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../영체/facts.html">영체</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../NSFW DLC/facts.html">NSFW DLC</a>, <a href="../실체화 가능/facts.html">실체화 가능</a>, <a href="../영체화/facts.html">영체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_570961594" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_570961594</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그렇다면 괴식이나 미식 계열 장단점도 적용된다고 보면 되겠군요.
+
+근데... 순수 영체가 실체화가 가능하던가요? nsfw dlc로 nsfw 상황에서 실체화 가능한게 전부로 알고 있었는데....?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>NSFW 실체화는 영체화 특전으로 NSFW 단점을 우회하는 것을 막기 위한 방벽!
+
+기본적으로 실체화는 가능합니다! 그러니 벤시가 보이는 것!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 밴시의 실체화 가능성에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-49">
+    <div class="pair-header">
+      <span class="pair-num">QnA 49</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../원피스/facts.html">원피스</a>, <a href="../자연계 열매/facts.html">자연계 열매</a>, <a href="../신체원소화/facts.html">신체원소화</a>, <a href="../밴시/facts.html">밴시</a>, <a href="../영체화/facts.html">영체화</a>, <a href="../오러블레이드/facts.html">오러블레이드</a>, <a href="../무효화/facts.html">무효화</a>, <a href="../물리 공격/facts.html">물리 공격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582392144" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582392144</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 원피스 자연계 열매의 신체원소화 능력은 밴시의 영체화처럼 오러블레이드 등의 물리공격을 무효화 하는 능력이라고 보면 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠..............약간 다릅니다만, 일단은 그렇게 이해하셔도 문제는 없을 겁니다. 아마.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 원피스 자연계 열매의 신체원소화 능력과 밴시의 영체화 능력의 유사성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-50">
+    <div class="pair-header">
+      <span class="pair-num">QnA 50</span>
+      <div class="tags">태그: <a href="../마력 포션/facts.html">마력 포션</a>, <a href="../사탕/facts.html">사탕</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../영체화/facts.html">영체화</a>, <a href="../식품/facts.html">식품</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116792564?cp=5#c_587958291" target="_blank" class="source-link">https://arca.live/b/cyoa/116792564?cp=5#c_587958291</a></div>
+      <div class="meta-line">날짜: 2024년 09월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3.마력포션이나 사탕처럼 마력을 회복시켜주는 식품은 영체화 상태에서도 먹을 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 흐음.........아뇨. 그건 어려울 것 같네요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 영체화 상태에서 마력 회복 식품 섭취 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-51">
+    <div class="pair-header">
+      <span class="pair-num">QnA 51</span>
+      <div class="tags">태그: <a href="../신테시스트/facts.html">신테시스트</a>, <a href="../융합/facts.html">융합</a>, <a href="../부활/facts.html">부활</a>, <a href="../네크로모프/facts.html">네크로모프</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../고위 영체/facts.html">고위 영체</a>, <a href="../시독/facts.html">시독</a>, <a href="../자아/facts.html">자아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=18#c_730903972" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=18#c_730903972</a></div>
+      <div class="meta-line">날짜: 2025년 07월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 죽은 사람을 고위 영체 언데드로 부활시키고 시신을 시독으로 네크로모프화한 뒤 신테시스트로 융합하면 자아를 가진 네크로모프(아님)을 만들 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 음....그건 정확히 말하면 그냥 네크로모프에 깃든 다른 언데드죠. 되는 거야 맞아요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 네크로모프, 언데드, 신테시스트 융합 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-52">
+    <div class="pair-header">
+      <span class="pair-num">QnA 52</span>
+      <div class="tags">태그: <a href="../스켈레톤/facts.html">스켈레톤</a>, <a href="../종족 특징/facts.html">종족 특징</a>, <a href="../영체 갈아타기/facts.html">영체 갈아타기</a>, <a href="../유해/facts.html">유해</a>, <a href="../제한/facts.html">제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113444614?cp=3#c_567147845" target="_blank" class="source-link">https://arca.live/b/cyoa/113444614?cp=3#c_567147845</a></div>
+      <div class="meta-line">날짜: 2024년 08월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>스켈레톤의 종족 특징은 어케되나열? 지금은 이친구만의 특징으로 &#x27;다른 시체에 영체를 갈아탈 수 있다&#x27;라고 생각하고 있어열. 제한은 &#x27;섞여버린 영혼의 원래 유해였던 것 중 하나&#x27;정도로?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그렇다면야 뭐.....문제 없음!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 스켈레톤의 종족 특징과 영체 갈아타기 능력에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

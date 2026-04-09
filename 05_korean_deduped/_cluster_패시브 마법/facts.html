@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">패시브 마법  ·  패시브 스킬  ·  패시브형 마법</div>
+<div class="total">총 QnA 수: 20</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../신성 마법/facts.html">신성 마법</a>, <a href="../체내신전/facts.html">체내신전</a>, <a href="../성법/facts.html">성법</a>, <a href="../마나/facts.html">마나</a>, <a href="../신성/facts.html">신성</a>, <a href="../용언/facts.html">용언</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../혈마법/facts.html">혈마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602860326" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602860326</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>체내신전 익히면 성법 외의 다른 이능을 못 쓰지만 신성 마법을 통해 마나 대신 신성을 써서 성법의 성질을 지닌 마법을 발동하는 건 가능한데
+신성마법과 체내신전을 모두 익힌 경우 패시브형 마법이나 용언 같은 구조적으로 마나를 안 쓰는 마법도 성법 판정이 되어서 사용 가능하다고 보면 되나요?
+심장에 형성된 서클이 근본적으로 신성이라 가능할거 같긴 한데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠..........일단 용언은 원래도 안 막힙니다. 마법 발동하는 거긴 한데, 본인은 명령만 하고 자연이 알아서 움직이는 거란 말이죠.........
+어쨌든 패시브? 패시브 마법은 혈마법 only인데, 흠...........일단은 된다고 보겠습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체내신전과 신성마법을 함께 익혔을 때의 마법 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../신성마법/facts.html">신성마법</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../성물주조/facts.html">성물주조</a>, <a href="../보석/facts.html">보석</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602860326" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602860326</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신성마법+마법창조로 혈마법 패시브 마법 계속 만들어서 쌓은 다음에 이걸 성물주조로 붉은색 보석에 담아서 성혈이라는 이름을 붙이면 뭔가 그럴듯할 거 같긴 함....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220828sac2/98cd2b05f5774043236518a2acb04c6e1c115a4149f02f602aa48e2dfc73c67f.png?expires=1777597200&amp;key=K2K2O8Xj9XbsOyfYb-vR3g</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;성혈&#x27;이라는 이름의 아이템 제작 방법에 대한 아이디어입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../신성마법/facts.html">신성마법</a>, <a href="../마법창조/facts.html">마법창조</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../성물주조/facts.html">성물주조</a>, <a href="../보석/facts.html">보석</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/118596913?cp=7#c_602860326" target="_blank" class="source-link">https://arca.live/b/cyoa/118596913?cp=7#c_602860326</a></div>
+      <div class="meta-line">날짜: 2024년 10월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신성마법+마법창조로 혈마법 패시브 마법 계속 만들어서 쌓은 다음에 이걸 성물주조로 붉은색 보석에 담아서 성혈이라는 이름을 붙이면 뭔가 그럴듯할 거 같긴 함....</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230111sac/f3920229d75e4097380a0dbaf725df2b7151c531d91b66501a70b662d2f6e913.png?expires=1777597200&amp;key=4g-nboEgblgJQR-Hzf1Etw</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: &#x27;성혈&#x27;이라는 이름의 아이템 제작 방법에 대한 아이디어에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../마법/facts.html">마법</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../재생/facts.html">재생</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../마법 난이도/facts.html">마법 난이도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=2#c_657988398" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=2#c_657988398</a></div>
+      <div class="meta-line">날짜: 2025년 02월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 피를 소모해 영혼까지 재생하는 가능하게 하는 마법이나 피를 소모해 영혼을 보호하는 패시브 마법을 만든다면 어느정도 난이도일까요? 그리고 둘 중 어느게 더 어려울까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10. 무조건 전자가 어려울 수밖에 없죠........이건 혈마법이니 제한적으로 가능한 수준의 고위 마법일 겁니다. 당연히 서클은 9일듯.......그리고 패시브 마법이 서큘레이션 같은 거라면, 이 마법은 8서클 수준일 가능성이 높겠네요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법을 이용한 영혼 관련 마법 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../의지검/facts.html">의지검</a>, <a href="../마법/facts.html">마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../의지력/facts.html">의지력</a>, <a href="../명천진결/facts.html">명천진결</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=1#c_774733948" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=1#c_774733948</a></div>
+      <div class="meta-line">날짜: 2025년 09월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 창조로 의지검이나 명천진결처럼 의지력에 비례해서 마법이 강해지는 패시브 마법을 창조할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전혀 상상이 가지 않는구나 그건..........게다가 패시브라. 이건 논란의 여지가 크군아.......웬만해선 안 된다고 하고 싶군요</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../혈마법/facts.html">혈마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../이능/facts.html">이능</a>, <a href="../하얀 그림자 비술/facts.html">하얀 그림자 비술</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_804597885" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_804597885</a></div>
+      <div class="meta-line">날짜: 2025년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 혈마법에 패시브 마법이 많은 이유가 뭔가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 혈마법이 하얀 그림자 비술처럼 개조된 이능이라 그렇읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법에 패시브 마법이 많은 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../악귀의 심장/facts.html">악귀의 심장</a>, <a href="../아공간/facts.html">아공간</a>, <a href="../포탈/facts.html">포탈</a>, <a href="../마력/facts.html">마력</a>, <a href="../혈계/facts.html">혈계</a>, <a href="../9서클/facts.html">9서클</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../마법/facts.html">마법</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_804597885" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_804597885</a></div>
+      <div class="meta-line">날짜: 2025년 11월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10-1.
+이름: 혈계
+서클: 9서클.
+계열: 혈마법
+하위 마법: 악귀의 심장, 아공간, 포탈
+-제한
+: 혈계와 연될된 포탈에서 뽑아쓰는 방식으로 써야해서 뽑는데는 시간이 걸림.
+효과: 심장을 피 전용 아공간인 혈계와 실시간 연결하여 체내에 피를 무제한 보관할 수 있음.
+설명: 패시브 마법</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>10-1. 문제 없읍니다. 사실 9서클치곤 수수해서 뭘 더 넣어도 됩니다. 심장에 피가 넘처흘러서 더 강해진다든가.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈계라는 9서클 혈마법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../마력/facts.html">마력</a>, <a href="../마법/facts.html">마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../마법 강화/facts.html">마법 강화</a>, <a href="../마법 술식/facts.html">마법 술식</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=2#c_672123157" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=2#c_672123157</a></div>
+      <div class="meta-line">날짜: 2025년 03월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 마법을 강화하는 패시브 마법을 만들 수 있음? 배운 것만으로 마법의 범위가 늘어난다던가, 마법으로 만든 투사체의 속도가 빨라진다던가</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 핫하 안 되지. 그건 마법 술식의 영역이 아니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 강화 패시브 마법의 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../혈마법/facts.html">혈마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../마법 수련/facts.html">마법 수련</a>, <a href="../마스터 난이도/facts.html">마스터 난이도</a>, <a href="../마법 숙련도/facts.html">마법 숙련도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695715434" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695715434</a></div>
+      <div class="meta-line">날짜: 2025년 05월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 쵸붕이들이 상상을 못할 뿐 혈마법 패시브 마법이나 정령술을 수련하는 방법들도 확실하게 있고, 그런 패시브 마법이나 일반적인 캐스팅형 마법이나 마스터 난이도 비슷하게 힘듬?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6. 그건 당연하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 및 정령술 수련 난이도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../마법/facts.html">마법</a>, <a href="../9서클 마법사/facts.html">9서클 마법사</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../캐스팅형 마법/facts.html">캐스팅형 마법</a>, <a href="../마법 유형/facts.html">마법 유형</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=7#c_695715434" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=7#c_695715434</a></div>
+      <div class="meta-line">날짜: 2025년 05월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6-2. 9서클 마법사면, 패시브 마법이나 캐스팅형 마법이나 습득 및 마스터 난이도는 똑같음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>6-2. 문제가 생겨도 마법 자체 문제지, 유형 문제는 아닐 것.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 9서클 마법사의 패시브/캐스팅형 마법 습득 난이도에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../마법/facts.html">마법</a>, <a href="../패시브 마법/facts.html">패시브 마법</a>, <a href="../마법 시전/facts.html">마법 시전</a>, <a href="../서클/facts.html">서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=25#c_760556356" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=25#c_760556356</a></div>
+      <div class="meta-line">날짜: 2025년 09월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>11. 벤시 처럼 노래로 마법쓰는 패시브 마법은 몇서클 정도일까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.......마법 시전 능력과 마법의 사이에 있는 건데, 글쎄요. 서클로 보긴 어렵지만 쉬운 마법은 절대 아니죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시처럼 노래로 마법을 쓰는 패시브 마법의 서클 정도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../만신전/facts.html">만신전</a>, <a href="../퀘스트/facts.html">퀘스트</a>, <a href="../보상/facts.html">보상</a>, <a href="../권능/facts.html">권능</a>, <a href="../액티브 스킬/facts.html">액티브 스킬</a>, <a href="../패시브 스킬/facts.html">패시브 스킬</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_656595624" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_656595624</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>만신전 퀘스트 보상으로 받는 권능들은 액티브 스킬인가요, 패시브 스킬인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>열린 부분이죠. 둘 다 가능하다고 보셔도 됩니다. 액티브 패시브로 나눠보는 건 약간 부정확하겠지만......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 만신전 퀘스트 보상 권능의 스킬 분류에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../능력/facts.html">능력</a>, <a href="../지식/facts.html">지식</a>, <a href="../권능/facts.html">권능</a>, <a href="../액티브 스킬/facts.html">액티브 스킬</a>, <a href="../패시브 스킬/facts.html">패시브 스킬</a>, <a href="../헌터물/facts.html">헌터물</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_656595624" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_656595624</a></div>
+      <div class="meta-line">날짜: 2025년 02월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>부정확하다? 어째서인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그야 헌터물이 아니라서 액티브 스킬/패시브 스킬로 이뤄진 게 아닌걸......
+지식과 능력, 권능으로 보는 게 정확하다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에서 &#x27;액티브 패시브로 나눠보는 건 약간 부정확하다&#x27;는 *censoredUsername*의 발언에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../초능력/facts.html">초능력</a>, <a href="../오메가 랭크/facts.html">오메가 랭크</a>, <a href="../전력 소모/facts.html">전력 소모</a>, <a href="../전력 충전/facts.html">전력 충전</a>, <a href="../패시브 스킬/facts.html">패시브 스킬</a>, <a href="../마력 소모/facts.html">마력 소모</a>, <a href="../마력 충전/facts.html">마력 충전</a>, <a href="../합연산/facts.html">합연산</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=10#c_711459845" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=10#c_711459845</a></div>
+      <div class="meta-line">날짜: 2025년 06월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 초능력이, 오메가 랭크면 전력의 10% 정도는 소모보다 충전속도가 빠르고
+
+패시브가 8% 정도는 아예 소모 없이 쓸 수 있는거면
+
+둘이 합쳐서, 전력의 18%는 소모 없이 사용 가능?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 말한 건 단순 합연산이라 그거보단 낮을 텐데, 맞긴 합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력의 충전 및 소모 효율에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../원소 조작/facts.html">원소 조작</a>, <a href="../드래곤/facts.html">드래곤</a>, <a href="../드래곤 종족/facts.html">드래곤 종족</a>, <a href="../원소 생성/facts.html">원소 생성</a>, <a href="../원소 가공/facts.html">원소 가공</a>, <a href="../드래곤 브레스/facts.html">드래곤 브레스</a>, <a href="../강화 원소/facts.html">강화 원소</a>, <a href="../패시브 스킬/facts.html">패시브 스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=13#c_719810379" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=13#c_719810379</a></div>
+      <div class="meta-line">날짜: 2025년 06월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 드래곤 종족 특성 원소 조작을 모조리 원소 생성과 가공에만 할당하고 다른 원소 조작 이능으로 그걸 조종는 방식으로 드래곤 브레스에 사용되는 강화 원소를 패시브화 시키는것도 가능할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 정확히 어떤 것이고, 어떻게 쓸 것일까요 쵸붕?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 브레스 강화 원소 패시브화에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../아일란/facts.html">아일란</a>, <a href="../어빌리티/facts.html">어빌리티</a>, <a href="../액티브 스킬/facts.html">액티브 스킬</a>, <a href="../패시브 스킬/facts.html">패시브 스킬</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../얼음 원소/facts.html">얼음 원소</a>, <a href="../게임 시스템/facts.html">게임 시스템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=28#c_765056121" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=28#c_765056121</a></div>
+      <div class="meta-line">날짜: 2025년 09월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아일란의 동결 어빌리티는, 정령술 얼음원소 조작처럼 얼음 원소를 생성하거나 얼리는 식의 액티브 스킬? 아니면 공격에 냉기속성이 추가되는 패시브 스킬?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>요즘 이런 질문이 많은데, 액티브 패시브는 게임 느낌이라 그걸 적용하는 것 자체가 낭만 불합격입니다. 어빌리티는 그저 어빌리티일뿐....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 동결 어빌리티의 스킬 유형에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../버프/facts.html">버프</a>, <a href="../액티브 스킬/facts.html">액티브 스킬</a>, <a href="../패시브 스킬/facts.html">패시브 스킬</a>, <a href="../심상/facts.html">심상</a>, <a href="../무공 봉인/facts.html">무공 봉인</a>, <a href="../이능 활용 저하/facts.html">이능 활용 저하</a>, <a href="../온오프/facts.html">온오프</a>, <a href="../타인에게 부여/facts.html">타인에게 부여</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113590771?cp=2#c_567828492" target="_blank" class="source-link">https://arca.live/b/cyoa/113590771?cp=2#c_567828492</a></div>
+      <div class="meta-line">날짜: 2024년 08월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>패시브가 아니라 액티브 온오프로 타인에게 잠시 부여하는 버프(?) 셔틀이 될 수 있을까요? 대신 적용되는 동안은 심상이 고정되서 무공은 봉인되고, 다른 이능도 활용성이 저하되는 식으로.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20230506sac/f66bbc55c52506d6e3c823ace3a19f8f0c9ca47c44e99b3bcb862965b866b548.mp4?expires=1777597200&amp;key=hPtpIB881NbFe1ETR5qXCA</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 정신 공격 대응 초능력을 버프 형태로 사용하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../실눈 캐릭터/facts.html">실눈 캐릭터</a>, <a href="../감은눈 캐릭터/facts.html">감은눈 캐릭터</a>, <a href="../패시브형 마법/facts.html">패시브형 마법</a>, <a href="../1서클/facts.html">1서클</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=4#c_585041474" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=4#c_585041474</a></div>
+      <div class="meta-line">날짜: 2024년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>마법 창조로 &#x27;자신의 눈꺼풀을 투시하는 마법 / 패시브형&#x27; 같은 걸 만들어서 실눈 캐릭터 단점을 감은눈 캐릭터 컨셉으로 승화시켜 보려고 하는데 만드는 데 얼마 정도 걸릴까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 1서클 수준이네요.....진짜 얼마 안 걸릴듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 마법 창조를 통한 능력 제작에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../언령/facts.html">언령</a>, <a href="../영창/facts.html">영창</a>, <a href="../마법/facts.html">마법</a>, <a href="../서클/facts.html">서클</a>, <a href="../패시브형 마법/facts.html">패시브형 마법</a>, <a href="../마법 강화/facts.html">마법 강화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_806803718" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_806803718</a></div>
+      <div class="meta-line">날짜: 2025년 11월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10. 영창과 언령을 서술로 대체해서 무영창처럼 활용하고 영창과 언령을 한 마법을 전반적으로 강화하고 아브라카다브라나 언령, 잠언 같은 영창 강화도 적용되는 작슝좍 전용 패시브형 마법은 9서클 정도임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>현재로썬 그건 다소 불가능하군아.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 작슝좍 전용 패시브형 마법의 서클 레벨에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../드라큘라/facts.html">드라큘라</a>, <a href="../마법 융화/facts.html">마법 융화</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../악귀 시리즈/facts.html">악귀 시리즈</a>, <a href="../초월마법/facts.html">초월마법</a>, <a href="../패시브형 마법/facts.html">패시브형 마법</a>, <a href="../캐스팅/facts.html">캐스팅</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../체화/facts.html">체화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=1#c_668907343" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=1#c_668907343</a></div>
+      <div class="meta-line">날짜: 2025년 03월 13일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혈마법 악귀 시리즈나 초월마법 드라큘라는 패시브형 마법이라 캐스팅 숙달, 마법 융화 연습 이런게 필요 없는데, 그럼 캐스팅 수식과 영창으로 한번 시전하기만 하면 바로 패시브가 적용되서 사용이 가능해짐?
+
+아니면 패시브형 마법들은 습득 방법이 따로 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>수식보단 정령술의 체화에 비슷한 느낌일 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 악귀 시리즈나 초월마법 드라큘라의 패시브형 마법 습득 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

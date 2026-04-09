@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>대식가</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>대식가</h1>
+
+<div class="total">총 QnA 수: 32</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../체력/facts.html">체력</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../네크로맨시/facts.html">네크로맨시</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574163650" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574163650</a></div>
+      <div class="meta-line">날짜: 2024년 08월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>페일라이더는 먹거나 자거나 할수있나요? 그리고 네크로맨시 배우면 스스로 강화가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>언데드는 대기 중의 마력을 식사로 합니다. 먹지는 않는다고 봐야죠. 그리고 이 때문에 대식가 단점은 함정픽이 되서 찍으면 안 됨.....자는 건 그대로 잡니다. 체력이 존재해서요.
+
+네크로멘시가 있다면 스스로 강화할 수 있을 겁니다! 물론 이게 만능은 아닙니다. 그냥 파워 업 수단이 하나 더 생긴 것 정도에 불과할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페일라이더의 생존 활동과 네크로맨시 스킬 습득에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../무결한 신체/facts.html">무결한 신체</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../옵션/facts.html">옵션</a>, <a href="../정신 단점/facts.html">정신 단점</a>, <a href="../흉터/facts.html">흉터</a>, <a href="../구조/facts.html">구조</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=3#c_574528602" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=3#c_574528602</a></div>
+      <div class="meta-line">날짜: 2024년 08월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.흉터나 대식가같이 여러번 고를 수 있는 옵션의 경우에 무결한 신체, 정신 단점에서 1개로 취급되는 거 같은데 의도한 건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 의도입니다. 구조상 어쩔 수 없기도 하고....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 여러 번 선택 가능한 옵션과 단점의 중복 적용에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../마력/facts.html">마력</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../식사/facts.html">식사</a>, <a href="../애도/facts.html">애도</a>, <a href="../마력 먹고 사나요/facts.html">마력 먹고 사나요</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575023837" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575023837</a></div>
+      <div class="meta-line">날짜: 2024년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1.쇼거스는 식사가 필요하나요? 필요 없다면 대식가 찍을시 어떻게 되나요? 애도 마력 먹고 사나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 필요합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 쇼거스의 생존 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../별의 눈물/facts.html">별의 눈물</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../핵융합 에너지원/facts.html">핵융합 에너지원</a>, <a href="../칼로리 소모/facts.html">칼로리 소모</a>, <a href="../특전/facts.html">특전</a>, <a href="../식사 대체 능력/facts.html">식사 대체 능력</a>, <a href="../동력원/facts.html">동력원</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=1#c_579094840" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=1#c_579094840</a></div>
+      <div class="meta-line">날짜: 2024년 09월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>별의 눈물이 이래뵈도 소형 핵융합 에너지원인데
+전투에 들어가는 동력과는 별개로 대식가 4개 찍어서 보통 성인남성의 16배의 칼로리를
+소모하는건 충분히 감당이 될까요? 좀 불안해서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>특전 탭의 식사 대체 능력만 있다면야 당연히!
+
+그게 안 되면 불량 동력원이죠.....아냐는 중국산 핵융합로를 준 것이 아닙니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 별의 눈물의 에너지 효율과 대식가 능력의 조합에 대한 질문입니다. &#x27;16배&#x27;라는 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../승화/facts.html">승화</a>, <a href="../완전 각성/facts.html">완전 각성</a>, <a href="../체력/facts.html">체력</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../작가/facts.html">작가</a>, <a href="../능력/facts.html">능력</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../이능력/facts.html">이능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_580074020" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_580074020</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인공 승화제를 작가가 사용하면 작가 능력이 승화해서 감당 못하고 영혼이 터져버린다고 되어 있는데, 이 승화제를 10억년 존버 후 운명급 최상위가 된 완전 각성 작가가 사용해도 마찬가지 결과가 나오나요? 아니면 그때 사용하면 더 엄청난 작가가 될 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠............그때라면 오케이! 다만 작가 개인 권능은 늘지 않고 그냥 이능력이 강해질 것 같네요.......
+
+2. 아뇨! 체력이 EX라도 식사량은 그대로입니다! 다만 대식가를 저만큼 찍고 몇달 굶어도 멀쩡하게 안 죽을 겁니다.
+물론 배고픔은 그대로 느끼니 주의!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제 사용에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../신진대사 효율화/facts.html">신진대사 효율화</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../식사량/facts.html">식사량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115564693?cp=3#c_580074020" target="_blank" class="source-link">https://arca.live/b/cyoa/115564693?cp=3#c_580074020</a></div>
+      <div class="meta-line">날짜: 2024년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그리고 추가로 체력 스텟이 신진대사랑도 관련 있다고 적혀있는데 체력이ex라면 신진대사 효율화랑 조합했을 때 대식가를 2~4번 골라도 일반인 수준의 식사만 해도 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아뇨! 체력이 EX라도 식사량은 그대로입니다! 다만 대식가를 저만큼 찍고 몇달 굶어도 멀쩡하게 안 죽을 겁니다.
+물론 배고픔은 그대로 느끼니 주의!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력 스텟과 대식가 스킬 조합에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../공복/facts.html">공복</a>, <a href="../생존/facts.html">생존</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588203366" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588203366</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.체력S로 대식가 3회를 찍어서 일반인보다 8배의 식사량을 먹어야 하는 상태라면 며칠까지 죽지 않고 공복을 견딜 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흐음.......몇주 정도가 아닐까 싶군요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력과 대식가 스킬에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../힘/facts.html">힘</a>, <a href="../굶어죽음/facts.html">굶어죽음</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588203366" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588203366</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.대식가 많이 찍으면 굶어죽을까봐 체력EX를 자주 챙겼는데 몇주씩이나 버티면 S로도 감당이 되긴 하겠네요
+감사합니다!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20220829sac/e17bd2a8af38f7aeb211fa7bdbcadd322b470def76c38c34b4acc92a3467c1b7.png?expires=1777597200&amp;key=hFKNs1JqNf7sRE7qIkEZ5w</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가 스킬과 체력 수치에 대한 추가적인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../쇼거스/facts.html">쇼거스</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_625267955" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_625267955</a></div>
+      <div class="meta-line">날짜: 2024년 12월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>10.대식가를 찍은 쇼거스는 어느정도의 식사가 필요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대식가를 찍은 만큼 필요하죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가 스킬을 찍은 쇼거스의 식사량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../수수깡도 못 부수는/facts.html">수수깡도 못 부수는</a>, <a href="../기립성 저혈압/facts.html">기립성 저혈압</a>, <a href="../닳은 관절/facts.html">닳은 관절</a>, <a href="../기름 없는 기계/facts.html">기름 없는 기계</a>, <a href="../강제 묵언수행/facts.html">강제 묵언수행</a>, <a href="../과통증/facts.html">과통증</a>, <a href="../근손실/facts.html">근손실</a>, <a href="../불결/facts.html">불결</a>, <a href="../골다공증/facts.html">골다공증</a>, <a href="../수분 부족/facts.html">수분 부족</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../약점/facts.html">약점</a>, <a href="../잔병치례/facts.html">잔병치례</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=9#c_627312964" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=9#c_627312964</a></div>
+      <div class="meta-line">날짜: 2024년 12월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 마찬가지로 수수깡도 못 부수는, 기립성 저혈압, 닳은 관절, 기름 없는 기계, 강제 묵언수행, 과통증, 근손실, 불결, 골다공증, 수분 부족, 산성피, 잔병치례, 대식가 같은 단점도 무시할 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 위와 마찬가지입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 수수깡에게 단점이 적용되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../서큐버스/facts.html">서큐버스</a>, <a href="../NSFW/facts.html">NSFW</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=3#c_633093475" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=3#c_633093475</a></div>
+      <div class="meta-line">날짜: 2024년 12월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대식가는 NSFW 서큐버스에도 적용임?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 노노. 별개!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가 능력과 NSFW 서큐버스의 관계에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-S/facts.html">체력-S</a>, <a href="../신진대사 효율화/facts.html">신진대사 효율화</a>, <a href="../굶어죽음/facts.html">굶어죽음</a>, <a href="../능력치/facts.html">능력치</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802129946" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802129946</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 대식가 4번 찍어서 16배로 먹어야 하면, 굶어죽는 속도도 빠를것 같은데
+
+대식가 4번, 체력이 S에 신진대사 효율화를 찍었다면 어느정도의 시간을 밥 안먹고 버틸 수 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 굶어죽는 건 비슷하다고 치죠.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가 스킬과 굶주림에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../식비/facts.html">식비</a>, <a href="../여행/facts.html">여행</a>, <a href="../임무수행/facts.html">임무수행</a>, <a href="../초고칼로리/facts.html">초고칼로리</a>, <a href="../에너지바/facts.html">에너지바</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=5#c_802129946" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=5#c_802129946</a></div>
+      <div class="meta-line">날짜: 2025년 11월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>5. 이데아에는 하나만 먹어도 정상적인 식사 4~5끼니의 열량과 영양분을 공급하는 초고칼로리 에너지바같은거 있음? 식비 아끼거나, 어딘가 멀리 여행할 때 들고다니면서 먹거나, 장기간의 임무수행같은거 할 때 쓰는 용도의
+
+대식가 단점 찍었을 때 그런거 있으면 좋을것같아서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>5. 있죠. 많읍니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에서 초고칼로리 에너지바를 구할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../밑 빠진 독/facts.html">밑 빠진 독</a>, <a href="../자살/facts.html">자살</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813021030" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813021030</a></div>
+      <div class="meta-line">날짜: 2025년 12월 05일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>이거보고 대식가 밑빠진 독 주인공 찍었다
+날 지켜봐줘!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아니 이걸 자살하네</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가 밑빠진 독 주인공 선택에 대한 반응입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../중독자/facts.html">중독자</a>, <a href="../식사량/facts.html">식사량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=15#c_858225448" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=15#c_858225448</a></div>
+      <div class="meta-line">날짜: 2026년 02월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대식가랑 중독자 같이 찍으면 대식가로 늘어난 식사량만큼 다 과자로 채워야 되나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그러고 싶지 않으려나...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대식가와 중독자 특성을 함께 선택했을 때 발생하는 효과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../민첩-EX/facts.html">민첩-EX</a>, <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../내구/facts.html">내구</a>, <a href="../내구-EX/facts.html">내구-EX</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../정신/facts.html">정신</a>, <a href="../정신-EX/facts.html">정신-EX</a>, <a href="../지능/facts.html">지능</a>, <a href="../지능-EX/facts.html">지능-EX</a>, <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../매력/facts.html">매력</a>, <a href="../힘 조절/facts.html">힘 조절</a>, <a href="../기습의 달인/facts.html">기습의 달인</a>, <a href="../2 페이즈/facts.html">2 페이즈</a>, <a href="../최종 페이즈/facts.html">최종 페이즈</a>, <a href="../회광반조/facts.html">회광반조</a>, <a href="../딱 한 걸음 차이/facts.html">딱 한 걸음 차이</a>, <a href="../무기 링크/facts.html">무기 링크</a>, <a href="../완전무결/facts.html">완전무결</a>, <a href="../확률 조작/facts.html">확률 조작</a>, <a href="../인과 제어/facts.html">인과 제어</a>, <a href="../약점/facts.html">약점</a>, <a href="../치명적 약점/facts.html">치명적 약점</a>, <a href="../약화 물질/facts.html">약화 물질</a>, <a href="../강제 묵언수행/facts.html">강제 묵언수행</a>, <a href="../과통증/facts.html">과통증</a>, <a href="../저항불가/facts.html">저항불가</a>, <a href="../근손실/facts.html">근손실</a>, <a href="../불결/facts.html">불결</a>, <a href="../만만함/facts.html">만만함</a>, <a href="../골다공증/facts.html">골다공증</a>, <a href="../소란스러움/facts.html">소란스러움</a>, <a href="../수분 부족/facts.html">수분 부족</a>, <a href="../둔재/facts.html">둔재</a>, <a href="../사고뭉치/facts.html">사고뭉치</a>, <a href="../이능 통제 이상/facts.html">이능 통제 이상</a>, <a href="../산성피/facts.html">산성피</a>, <a href="../맞서 싸워!/facts.html">맞서 싸워!</a>, <a href="../잔병치레/facts.html">잔병치레</a>, <a href="../졸려/facts.html">졸려....</a>, <a href="../기면증상/facts.html">기면증상</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../마력 분해/facts.html">마력 분해</a>, <a href="../마력 거부/facts.html">마력 거부</a>, <a href="../누수/facts.html">누수</a>, <a href="../밑 빠진 독/facts.html">밑 빠진 독</a>, <a href="../노화되는 신체/facts.html">노화되는 신체</a>, <a href="../빈혈/facts.html">빈혈</a>, <a href="../폭주/facts.html">폭주</a>, <a href="../수상한 미소/facts.html">수상한 미소</a>, <a href="../네크로폴리스/facts.html">네크로폴리스</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../매력-EX/facts.html">매력-EX</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=11#c_714641250" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=11#c_714641250</a></div>
+      <div class="meta-line">날짜: 2025년 06월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. &quot;증오가 어디있는지는 모른다, 내부 구조또한 모른다
+
+하지만 최종적으로 모두 죽이면 되는것이다!!!!&quot;
+
+라며 네크로폴리스를 내부에서 다 때려 부수는 놈 과
+
+
+밖에서 칼질하는 아일란
+
+
+증오는 둘중 누굴먼저 죽이려 듬?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. &#x27;일단 2대1은 ㅈ될 것 같으니 혼자 있는 저 무친놈부터 죽여야지&#x27;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 등장인물(증오)의 행동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../소화계/facts.html">소화계</a>, <a href="../모듈/facts.html">모듈</a>, <a href="../단점/facts.html">단점</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764320483" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764320483</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 소화계 모듈의 회복량은 대식가 단점에 영향을 받나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소화계 모듈의 회복량에 영향을 주는 요인에 대한 질문입니다. 대식가 단점과의 연관성을 묻고 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../별의 눈물/facts.html">별의 눈물</a>, <a href="../힘-EX/facts.html">힘-EX</a>, <a href="../마력-EX/facts.html">마력-EX</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../생명활동 대체/facts.html">생명활동 대체</a>, <a href="../동력원/facts.html">동력원</a>, <a href="../성인 남자/facts.html">성인 남자</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557456088" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557456088</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2) 생명활동 대체를 찍고, 단점으로 대식가를 찍을 경우 먹는걸 동력으로 대체 하는데, 동력원 EX 에 별의 눈물의 경우 대식가 몇번 찍어야 좀 부담 가려나요?(성인 남자 기준)</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 흠......대식가를 두 번 정도 찍으면 한 80인분은 먹어야 할듯......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 생명활동 대체와 대식가 스킬, 그리고 별의 눈물 동력원에 대한 질문입니다. 성인 남자를 기준으로 대식가 스킬 레벨에 따른 식사량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557456088" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557456088</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그럼 대식가를 4번 찍으면 320인분을 먹어야 한다는...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그렇습니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 앞선 대화에서 대식가 스킬 레벨에 따른 식사량에 대한 질문에 대한 후속 질문입니다. 대식가 4회 찍었을 때의 식사량에 대한 확인 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../체력/facts.html">체력</a>, <a href="../체력-EX/facts.html">체력-EX</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../식사/facts.html">식사</a>, <a href="../취미/facts.html">취미</a>, <a href="../능력/facts.html">능력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=1#c_557469005" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=1#c_557469005</a></div>
+      <div class="meta-line">날짜: 2024년 07월 22일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 체력 ex찍고 대식가 4번찍으면 평생 배부름 못느끼나요? 아니면 체력 ex찍었을때부터 식사는 취미의 영역이라서 자기 상상 나름대로인가요 후자면 체력 ex찍고 대식가 4번찍으면 차이가 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>체력과 관계 없이 밥은 먹어야 합니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 체력 EX와 대식가 스킬의 상호작용에 대한 질문입니다. 배부름을 느끼는지, 식사가 취미가 되는지, 그리고 스킬 투자 순서에 따른 차이가 있는지 문의합니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../벤시/facts.html">벤시</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../실체화/facts.html">실체화</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마력 흡수율/facts.html">마력 흡수율</a>, <a href="../아사/facts.html">아사</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558382039" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558382039</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아 실체화 할 때 터지는구나ㅋㅋㅋㅋ 큰일날 뻔ㅋㅋㅋㅋ
+
+벤시로 대식가 단점을 고르면 실체화 할 때만 배가 고파지나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>언데드라 밥을 먹을 필요가 없습니다! 
+
+언데드는 대기 중의 마력으로 살아가거든요.
+
+다만 대식가를 고른다면 마력 흡수율 문제로 마력이 많은 곳이 아니라면 아사해버릴지도?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 벤시가 실체화할 때 발생하는 문제에 대한 질문에 이어, 벤시가 대식가 단점을 가질 경우 실체화 시점에만 배고픔을 느끼는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../안드로이드/facts.html">안드로이드</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../육체 개조/facts.html">육체 개조</a>, <a href="../식사/facts.html">식사</a>, <a href="../동력/facts.html">동력</a>, <a href="../에너지/facts.html">에너지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=3#c_558387652" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=3#c_558387652</a></div>
+      <div class="meta-line">날짜: 2024년 07월 24일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3) 안드로이드가 육체 개조로 식사를 동력으로 바꾸는거 찍고 대식가 찍으면 원래 식사량으로 소모 되는 에너지가 인간 성인 기준으로 4번 선택시 400 명분 식사량 에너지 맞죠?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그쯤 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 안드로이드 식사 대체와 에너지 소모량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../힘-S/facts.html">힘-S</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559567126" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559567126</a></div>
+      <div class="meta-line">날짜: 2024년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어어... 마력 S찍은 페일 라이더가 대식가가 되면 그거 의미 있나요...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>큰 의미가 없습니다! 다만 대식가가 많이 붙는다면 소모 마력량이 많아져서 평소에 기운이 계속 빠질 겁니다.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 페일 라이더의 능력치(마력 S)와 특성(대식가) 조합의 효율성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마나 소모량/facts.html">마나 소모량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559752931" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559752931</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>대사 효율을 향상시키는 장점이 있으면 언데드의 마나 소모량도 감소할까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>생존에 필요한 마나 소모량을 말씀하시는 거라면 그렇습니다!
+
+다만 굳이 그럴 필요가 없을 거예요. 대식가 한 번 정도는 붙여도 큰 문제가 없을 정도거든요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 대사 효율을 향상시키는 장점이 있으면 언데드의 마나 소모량도 감소하는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../구울/facts.html">구울</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../신진대사 효율화/facts.html">신진대사 효율화</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=2#c_559752931" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=2#c_559752931</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>구울이 대식가 달면 큰일날 거 같아서요...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아. 구울은 좀.......일단 장점의 신진대사 효율화를 추천드려요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 구울이 대식가 달면 큰일날 거 같아서 하는 후속 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../리빙 아머/facts.html">리빙 아머</a>, <a href="../구울/facts.html">구울</a>, <a href="../신진대사 효율화/facts.html">신진대사 효율화</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../힘/facts.html">힘</a>, <a href="../민첩/facts.html">민첩</a>, <a href="../감각/facts.html">감각</a>, <a href="../체력/facts.html">체력</a>, <a href="../마력/facts.html">마력</a>, <a href="../정신/facts.html">정신</a>, <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../매력/facts.html">매력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../마력 흡수/facts.html">마력 흡수</a>, <a href="../컨디션/facts.html">컨디션</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560245295" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560245295</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4 구울처럼 무언가를 먹는다고 확실히 언급되지 않는 언데드들 그러니까 데스나이트이나 페일라이더, 리빙 아머 이런 애들은 무엇을 먹나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 식사가 필요 하지 않습니다. 보통 언데드는 대기 중의 마력을 자동 흡수하여 에너지를 보충합니다!
+여기서 신진대사 효율화 등을 찍으면 흡수량이 변화하여 컨디션이 좋아지거나,
+반대로 대식가를 여러번 찍는다면 대기 중 마력량이 모자라서 굶주리고 컨디션이 나빠지게 되죠........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 데스나이트, 페일라이더, 리빙 아머 등 식사가 명시되지 않은 언데드의 에너지 보충 방식에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../포인트/facts.html">포인트</a>, <a href="../미디어 링크/facts.html">미디어 링크</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112554533?cp=2#c_562278786" target="_blank" class="source-link">https://arca.live/b/cyoa/112554533?cp=2#c_562278786</a></div>
+      <div class="meta-line">날짜: 2024년 08월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>젠장! 대식가 공짜 포인트가!!! 친절한 답변 감사해여</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>//ac.namu.la/20221026sac2/903a775397f2c28fd2be9291785f94cdf214c3cbe81138b1c07a7d5c2cbcd1d7.jpg?expires=1777597200&amp;key=0lsj_fFBnHhpj4Yq8dxfbQ</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이전 답변에 대한 감사 인사 및 아쉬움을 표현하는 내용입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../마력/facts.html">마력</a>, <a href="../힘/facts.html">힘</a>, <a href="../피/facts.html">피</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563533269" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563533269</a></div>
+      <div class="meta-line">날짜: 2024년 08월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 위 가정이 맞다면 엘더가 대식가 단점을 찍은 경우는 존재하기 위해 소모하는 피의 분량이 늘어나는건가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 일단 대식가를 찍는다면 필요한 피도 늘어날 거예요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 엘더 뱀파이어의 식인 단점과 대식가 단점에 대한 질문입니다. &#x27;갓 짜낸 지성체의 피&#x27;라는 구체적인 수치가 언급되었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../식재료/facts.html">식재료</a>, <a href="../곤충/facts.html">곤충</a>, <a href="../벌레/facts.html">벌레</a>, <a href="../메뚜기/facts.html">메뚜기</a>, <a href="../번데기/facts.html">번데기</a>, <a href="../귀뚜라미/facts.html">귀뚜라미</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_570003283" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_570003283</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 식재료면 곤충 벌레도 되나요? 예 메뚜기 번데기 귀뚜라미 등</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대식가는 하나 판정이며, 뭐.....그것도 식재료라고 할 수는 있죠......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 식재료의 범위에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../무결한 신체/facts.html">무결한 신체</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_570003283" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_570003283</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2.무결한 신체고르고 대식가 중복도 판정되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대식가는 하나 판정이며, 뭐.....그것도 식재료라고 할 수는 있죠......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무결한 신체와 대식가 특성의 중복 판정에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../드래곤 블러드/facts.html">드래곤 블러드</a>, <a href="../대식가/facts.html">대식가</a>, <a href="../식사량/facts.html">식사량</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=6#c_571056202" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=6#c_571056202</a></div>
+      <div class="meta-line">날짜: 2024년 08월 19일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1.대식가 때문에 그런데 드래곤 블러드도 일반인이랑 식사량은 동일한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 흠.....아무래도 조금 더 많이 먹긴 할 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 드래곤 블러드의 식사량에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-32">
+    <div class="pair-header">
+      <span class="pair-num">QnA 32</span>
+      <div class="tags">태그: <a href="../대식가/facts.html">대식가</a>, <a href="../단점/facts.html">단점</a>, <a href="../무결한/facts.html">무결한</a>, <a href="../신체단점/facts.html">신체단점</a>, <a href="../개수 제한/facts.html">개수 제한</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=7#c_571278701" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=7#c_571278701</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>혹시 무결한 골라도 대식가처럼 여러 번 고를 수 있는 단점은 무결한 개수 제한에서 예외인가요? 대식가를 두 번 고른 걸 포함하면 신체단점이 11개가 되어버려서</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>여러번 골라도 하나로 치시면 됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 무결한 골라도 대식가처럼 중복 선택 가능한 단점의 개수 제한에 대한 질문입니다. 신체 단점 개수가 11개가 되는 상황을 언급하고 있습니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

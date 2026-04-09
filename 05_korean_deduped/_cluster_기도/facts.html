@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">기도  ·  기도문</div>
+<div class="total">총 QnA 수: 22</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../수호주/facts.html">수호주</a>, <a href="../기도/facts.html">기도</a>, <a href="../유지/facts.html">유지</a>, <a href="../변경/facts.html">변경</a>, <a href="../전투/facts.html">전투</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_643370041" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_643370041</a></div>
+      <div class="meta-line">날짜: 2025년 01월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>12. 수호주 기도 시간/유지/변경</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>전투 중 무리, 몇 주 유지. (OK)</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../성법/facts.html">성법</a>, <a href="../충전/facts.html">충전</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_643370041" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_643370041</a></div>
+      <div class="meta-line">날짜: 2025년 01월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>15. 성법 마력 충전 기도 기간</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그럴 겁니다. (OK)</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../신앙/facts.html">신앙</a>, <a href="../기도/facts.html">기도</a>, <a href="../충전/facts.html">충전</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_643370041" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_643370041</a></div>
+      <div class="meta-line">날짜: 2025년 01월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>16. 신앙 없는 기도 충전</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>못 씀. (OK)</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../마력/facts.html">마력</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_643370041" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_643370041</a></div>
+      <div class="meta-line">날짜: 2025년 01월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>17-2. 세라프 기도 마력 회복</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>문제 없음. (OK)</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>신앙 없이도...</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../마력/facts.html">마력</a>, <a href="../마력-E/facts.html">마력-E</a>, <a href="../마력-D/facts.html">마력-D</a>, <a href="../마력-C/facts.html">마력-C</a>, <a href="../마력-B/facts.html">마력-B</a>, <a href="../마력-A/facts.html">마력-A</a>, <a href="../마력-S/facts.html">마력-S</a>, <a href="../세라프/facts.html">세라프</a>, <a href="../신성/facts.html">신성</a>, <a href="../회복/facts.html">회복</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../신성 채우기/facts.html">신성 채우기</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=11#c_654080614" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=11#c_654080614</a></div>
+      <div class="meta-line">날짜: 2025년 02월 11일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>13. 마법은 하루면 마력 풀회복이랬는데, 세라프가 따로 기도 안하고 자동으로 차는거로 신성 채우려면 어느정도 걸리나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음......마나보다 몇배 이상 느리다, 정도겠네요. 이 부분은 차후 변화할 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 세라프의 신성 회복 속도에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../탈피/facts.html">탈피</a>, <a href="../약화/facts.html">약화</a>, <a href="../극복/facts.html">극복</a>, <a href="../혈마법/facts.html">혈마법</a>, <a href="../개연성/facts.html">개연성</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776199668" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776199668</a></div>
+      <div class="meta-line">날짜: 2025년 09월 30일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그치만.. 그거하나 찍으려고 혈마법트리 타기도 그렇고..
+그리고 탈피는 미래에 극복할 수 있는 것보다 당장 증상이 약화되는데 더 중요한 것 같아서,,
+아무튼 기도나 하는게 맞겟군
+
+숨겨진 개연성 전용 약화•극복 출시 기원 1일차</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>&quot;기원 1008일차&quot;</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 혈마법 트리와 탈피의 효용성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../메타트론/facts.html">메타트론</a>, <a href="../아버지/facts.html">아버지</a>, <a href="../하위신/facts.html">하위신</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=6#c_809333994" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=6#c_809333994</a></div>
+      <div class="meta-line">날짜: 2025년 11월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 갑작히 아버지의 하위신이 생긴 메타트론 반응은?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 일단 인사겸 기도 한 번</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론이 갑작스럽게 하위신을 얻었을 때의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../힘/facts.html">힘</a>, <a href="../마력/facts.html">마력</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../기도/facts.html">기도</a>, <a href="../신성 축적/facts.html">신성 축적</a>, <a href="../내상/facts.html">내상</a>, <a href="../영체 계열 언데드/facts.html">영체 계열 언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=8#c_816640758" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=8#c_816640758</a></div>
+      <div class="meta-line">날짜: 2025년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>언데드는 신성 축적용이 아닌 단순한 기도를 읊거나 듣는 것 만으로도 내상이 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>약한 언데드는 그러합니다. 특히 힘이 빠진 영체 계열 언데드라면 충분한 공격 수준이죠. 때문에 일반인이 기도를 읊어도 약한 영들은 어느 정도 꺼리게 만들 수 있죠. 물론 영체 계열 언데드가 영향을 좀 세게 받아서 그렇읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 언데드에게 기도가 미치는 영향에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../귀신들림/facts.html">귀신들림</a>, <a href="../여우창문/facts.html">여우창문</a>, <a href="../악령/facts.html">악령</a>, <a href="../질서/facts.html">질서</a>, <a href="../성법/facts.html">성법</a>, <a href="../성불/facts.html">성불</a>, <a href="../제령/facts.html">제령</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=10#c_828404051" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=10#c_828404051</a></div>
+      <div class="meta-line">날짜: 2026년 01월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 정신단점:귀신들림, 여우창문의 악령들은 질서에 반하는 속성인가요? 그렇다면 성법으로 감지나 성불이 가능한가?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>성불되는데, 힘으로 제령한다기보단 기도해주는 쪽으로 가야 하긴 합니다.
+어쨌든 가야 할 존재가 남아 있는 것이니 질서와는 대척.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 정신 단점의 속성과 성법을 이용한 해결 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../하위신/facts.html">하위신</a>, <a href="../성법/facts.html">성법</a>, <a href="../기도/facts.html">기도</a>, <a href="../주신/facts.html">주신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_841486486" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_841486486</a></div>
+      <div class="meta-line">날짜: 2026년 01월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1-2. 선택지에 있는 신 고르고 현인신 골라서 하위신으로 들어갔을 경우에도 역시 해당 신에게 기도해야 성법을 쓸 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1-2. 근데 이 경우는 주신을 믿어야 하긴 합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신으로 하위신이 된 경우 성법 사용에 대한 질문입니다. 앞선 질문에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../성법/facts.html">성법</a>, <a href="../전이/facts.html">전이</a>, <a href="../수련/facts.html">수련</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../기도/facts.html">기도</a>, <a href="../능력/facts.html">능력</a>, <a href="../스킬/facts.html">스킬</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=4#c_677106606" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=4#c_677106606</a></div>
+      <div class="meta-line">날짜: 2025년 03월 29일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>안찍은, 혹은 쵸아에 미출시된 성법 기술을 전이 후 어떻게 익혀야 하는지 진짜 상상도 안가는데
+
+쵸붕이들이 상상을 못할 뿐 새로운 성법 익히는 방법, 수련하는 방법 등이 이데아에 있음?
+
+아니면 성법은 기도하다 신이 내려주는거?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>둘 다 맞는데, 노력 없이는 성취도 없다.</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../세라프/facts.html">세라프</a>, <a href="../성법/facts.html">성법</a>, <a href="../신앙/facts.html">신앙</a>, <a href="../경지/facts.html">경지</a>, <a href="../마력 회복/facts.html">마력 회복</a>, <a href="../오러/facts.html">오러</a>, <a href="../그림자비술/facts.html">그림자비술</a>, <a href="../정령술/facts.html">정령술</a>, <a href="../신성/facts.html">신성</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=5#c_679916335" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=5#c_679916335</a></div>
+      <div class="meta-line">날짜: 2025년 04월 06일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>성법으로 경지 올리려면 경지에 비례하는 신앙이 필요한데, 그 제약에서 자유로운게 작가 아닌감??</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>경지 올리는, 쵸아 내에서 고를 때는 그게 맞는데
+
+전이하고 쓸려면 신앙이 필요한거로 알고있음
+
+그리고, 오러랑 그림자비술은 숨만 쉬면 마력회복, 마법은 숨만 쉬어도 되지만 명상하면 더 빠르고, 정령술은 생명이 가득한 곳에 있어야하지만
+
+성법은 세라프 아니면 반드시 기도를 해야 신성이 회복되는데
+
+그 기도에 신앙이 더해져야 신성이 회복되고, 아니면 회복 안된다고 했음
+
+세라프는 그 제약에서 자유롭고</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 성법의 성장과 관련된 질문입니다. 앞선 대화에서 성법의 제약과 작가의 특전, 그리고 신앙심의 필요성에 대한 논의가 있었습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../성장형 신/facts.html">성장형 신</a>, <a href="../텔레파시/facts.html">텔레파시</a>, <a href="../마력/facts.html">마력</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../신성-특전/facts.html">신성-특전</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=17#c_727910956" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=17#c_727910956</a></div>
+      <div class="meta-line">날짜: 2025년 07월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 1. 신성-특전의 조언이랑 성장형 신 같이 찍으면 그냥 텔레파시 같이 써지나요?
+침대에 누운 채로 에이도스한테 열심히 기도해서 방으로 부른 다음 불 좀 꺼달라 하고 싶다</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 그건 아니고, 에이도스가 직접 와서 말을 걸어줍니다.
+근데 텔레파시는 성장형 신이면 그냥 가능할듯.....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신성-특전의 조언과 성장형 신을 함께 선택했을 때 텔레파시 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../악신/facts.html">악신</a>, <a href="../영생교/facts.html">영생교</a>, <a href="../자멸/facts.html">자멸</a>, <a href="../기도/facts.html">기도</a>, <a href="../에피소드/facts.html">에피소드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=21#c_740671450" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=21#c_740671450</a></div>
+      <div class="meta-line">날짜: 2025년 07월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 행운 ex라면, 내 모든 행운을 치환해서 영생교를 ㅈ망하게 해주십쇼!! 하고 기도하면 악신 강림 에피소드 찍어도 자멸하게 만들 수 있을까요? 아니면 최소한 2년을 한 20년으로 늘릴 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 행운 EX 스킬을 사용하여 영생교에 부정적인 영향을 줄 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../현인신/facts.html">현인신</a>, <a href="../신/facts.html">신</a>, <a href="../기도/facts.html">기도</a>, <a href="../계시/facts.html">계시</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=30#c_769298218" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=30#c_769298218</a></div>
+      <div class="meta-line">날짜: 2025년 09월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 현인신은 신도가 기도함 들을 수 있나요? 계시도 내릴 수 있고?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 현인신이 신도의 기도를 듣고 계시를 내릴 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../귀신/facts.html">귀신</a>, <a href="../성법/facts.html">성법</a>, <a href="../성불/facts.html">성불</a>, <a href="../기도/facts.html">기도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560019024" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560019024</a></div>
+      <div class="meta-line">날짜: 2024년 07월 27일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>귀신들림으로 보이는 귀신들에게 성법사용해서 성불시켜줄수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>네! 성례나 기도를 해주면 성불합니다</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 내 귀신과 성법, 기도 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../초월/facts.html">초월</a>, <a href="../현인신/facts.html">현인신</a>, <a href="../신/facts.html">신</a>, <a href="../신성/facts.html">신성</a>, <a href="../신성 수급/facts.html">신성 수급</a>, <a href="../기도/facts.html">기도</a>, <a href="../마력 변환/facts.html">마력 변환</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112107599?cp=3#c_560302758" target="_blank" class="source-link">https://arca.live/b/cyoa/112107599?cp=3#c_560302758</a></div>
+      <div class="meta-line">날짜: 2024년 07월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초월에서 현인신 고르면 신성 수급은 어떻게 하나요?
+
+여전히 모시는 신한테 기도해야지 신성 수급이 가능한가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아뇨! 현인신이라면 신도의 기도나 염원을 받아서 신성을 수급하거나,
+집중하여 마력을 신성으로 그냥 변환할 수 있습니다. 물론 후자에는 시간과 상당한 심력이 소모될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초월 직업 &#x27;현인신&#x27;의 신성 수급 방법에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../에이도스/facts.html">에이도스</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../작가/facts.html">작가</a>, <a href="../성법/facts.html">성법</a>, <a href="../아디마 교단/facts.html">아디마 교단</a>, <a href="../기도/facts.html">기도</a>, <a href="../조언 특성/facts.html">조언 특성</a>, <a href="../생동감 있는 말투/facts.html">생동감 있는 말투</a>, <a href="../사려 깊은 말투/facts.html">사려 깊은 말투</a>, <a href="../NSFW/facts.html">NSFW</a>, <a href="../티키타카/facts.html">티키타카</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563450397" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563450397</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 성법에서 아디마 교단을 선택 후 기도(조언 특성)를 올린다면 에이도스가 NSFW 탭에서 말하는 것처럼 아냐 및 작가와 티키타카 하듯이 &#x27;생동감 있고 사려 깊은 말투&#x27;로 대답해 주나요? 아니면 &#x27;무뚝뚝하고 사무적&#x27;으로 대답해 주나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 아하...에이도스는 항상 생동감 있고 사려 깊은 말투로 대답해줄 겁니다! 지켜보고 있을 테니깐요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아디마 교단 선택 후 에이도스의 말투에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../에이도스/facts.html">에이도스</a>, <a href="../기도/facts.html">기도</a>, <a href="../대화/facts.html">대화</a>, <a href="../놀이/facts.html">놀이</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563450397" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563450397</a></div>
+      <div class="meta-line">날짜: 2024년 08월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 특별한 이유 없이 평소에도 기도를 올려서 에이도스와 얘기를 나누며 놀아도 괜찮나요? 약간 친구들이랑 통화 하면서 노는 느낌처럼요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 그건 서술 읽기만 할 수 있어도 마음껏 가능합니다! 아냐랑 달리 에이도스는 이데아에 있으니깐요!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스와의 대화 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../서술 읽기/facts.html">서술 읽기</a>, <a href="../조언 특성/facts.html">조언 특성</a>, <a href="../기도/facts.html">기도</a>, <a href="../신탁/facts.html">신탁</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../신과 대화/facts.html">신과 대화</a>, <a href="../작가/facts.html">작가</a>, <a href="../쵸붕이/facts.html">쵸붕이</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/112886563?cp=1#c_563450397" target="_blank" class="source-link">https://arca.live/b/cyoa/112886563?cp=1#c_563450397</a></div>
+      <div class="meta-line">날짜: 2024년 08월 20일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 조언 특성이 있어야만 기도를 올렸을 때 대화가 가능한건가요? 조언 특성이 있다면 서술 읽기는 어떤 역할을 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실 일반적으로는 신탁을 받아야만 신과 대화할 수 있죠. 다만 쵸붕이는 작가라서 특이 케이스.......
+에이도스와 대화하는 것만 보자면 서술 읽기만 해도 충분합니다. 다만 신탁으로는 보다 도움이 되는 정보를 물어다 줄 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스와의 대화 조건 및 서술 읽기의 역할에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../신/facts.html">신</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../기도/facts.html">기도</a>, <a href="../종교/facts.html">종교</a>, <a href="../존재/facts.html">존재</a>, <a href="../차원/facts.html">차원</a>, <a href="../떡밥/facts.html">떡밥</a>, <a href="../확신/facts.html">확신</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113123367?cp=3#c_565454174" target="_blank" class="source-link">https://arca.live/b/cyoa/113123367?cp=3#c_565454174</a></div>
+      <div class="meta-line">날짜: 2024년 08월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>인보케이션 설명의 &quot;차라리 나한테 기도를 하지. 그러면 지켜봐주기라도 할 텐데.&quot; = 아냐가 눈으로 지켜볼 수 있는 차원은 이데아가 유일, 이데아에 아냐의 존재가 이미 알려졌다는 전제하에 말하고 있음, 기도 = 종교, 신
+
+빠져나갈 수단은 없다! 모든 증거가 아냐가 종장의 마침표라고 가리키고 있어!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그래서 확신할 수 있나? 확신할 수 없는 떡밥은 추측일뿐이다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아냐가 종장의 마침표라는 추측에 대한 *censoredUsername*의 반박입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../메타트론/facts.html">메타트론</a>, <a href="../작가/facts.html">작가</a>, <a href="../기도문/facts.html">기도문</a>, <a href="../성경/facts.html">성경</a>, <a href="../교리/facts.html">교리</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=6#c_624316586" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=6#c_624316586</a></div>
+      <div class="meta-line">날짜: 2024년 12월 10일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 메타트론이, 자기 뼈 뽑아서 장비 만드는 작가에게</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2. 그보다는...........일단 감금되서 기도문부터 싹 다 외워야 하겠네요. 성경을 다 읊어봐라 쵸붕.......
+2-2. 아뇨....사실 그건 교리에 어긋나는 거라 그냥 막을 듯.........</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 메타트론이 자기 뼈를 뽑아 장비를 만드는 작가에게 어떤 반응을 보일지에 대한 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>

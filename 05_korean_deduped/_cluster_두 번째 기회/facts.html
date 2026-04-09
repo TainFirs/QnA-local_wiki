@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>클러스터</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 14px;
+    background: #1a1a1a;
+    color: #e0e0e0;
+    padding: 16px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav { margin-bottom: 14px; }
+  .nav a { color: #7ab3e0; text-decoration: none; font-size: 0.85rem; }
+  .nav a:hover { text-decoration: underline; }
+  h1 { font-size: 1.2rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+  .subtitle { font-size: 0.82rem; color: #777; margin-bottom: 4px; }
+  .total { font-size: 0.82rem; color: #888; margin-bottom: 20px; }
+  .pair {
+    border: 1px solid #2e2e2e;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    overflow: hidden;
+  }
+  .pair-header {
+    background: #232323;
+    padding: 8px 12px;
+    border-bottom: 1px solid #2e2e2e;
+    font-size: 0.82rem;
+    color: #999;
+  }
+  .pair-num { font-weight: 600; color: #bbb; margin-right: 10px; }
+  .tags { display: inline; }
+  .tags a { color: #7ab3e0; text-decoration: none; }
+  .tags a:hover { text-decoration: underline; color: #9ecbf5; }
+  .meta-line { margin-top: 4px; }
+  .source-link { color: #668; word-break: break-all; }
+  .source-link:hover { color: #88aacc; }
+  .qa { padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .qa-block { display: flex; gap: 10px; }
+  .qa-label {
+    flex-shrink: 0;
+    width: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #666;
+    padding-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .qa-block p { white-space: pre-wrap; line-height: 1.55; color: #ddd; flex: 1; }
+  .question .qa-label { color: #5a8a6a; }
+  .answer .qa-label { color: #5a7aaa; }
+  .context {
+    margin-top: 4px;
+    padding: 8px 10px;
+    background: #202020;
+    border-left: 2px solid #3a3a3a;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: #888;
+  }
+  .ctx-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .context p { white-space: pre-wrap; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="nav"><a href="../../tag_index_ko_deduped.html">← 색인</a></div>
+<h1>클러스터</h1>
+<div class="subtitle">두 번째 기회  ·  두번째 기회  ·  2번째 기회  ·  두번째기회</div>
+<div class="total">총 QnA 수: 31</div>
+
+  <div class="pair" id="pair-1">
+    <div class="pair-header">
+      <span class="pair-num">QnA 1</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../공모전/facts.html">공모전</a>, <a href="../인연/facts.html">인연</a>, <a href="../흑마탑/facts.html">흑마탑</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../크슈아/facts.html">크슈아</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../모르티스/facts.html">모르티스</a>, <a href="../아냐/facts.html">아냐</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=5#c_582452413" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=5#c_582452413</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>수정됨 이번에 공모전에서 추가된 인연 캐릭터를 보면 흑마탑에서 제작된 언데드 인연이 꽤 있는데, 이런 인연들은 증오를 크슈아로 침잠시키고 두 번째 기회를 쥐어주면 인연으로 만날 수 없게 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>작가가 아닌 다른 존재가 두 번째 기회를 쓸 때 자주 발생하는 딜레마죠! 할아버지 역설이라나.....
+
+어쨌든 원하신다면 존재하는 걸로 하시면 됩니다. 그 정도 개연성 조작은 아냐가 도와준다고 생각해보셔도 됨! &#x27;모르티스&#x27;는 안전합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 공모전에서 추가된 인연 캐릭터 중 흑마탑 제작 언데드 인연의 두 번째 기회 사용 가능성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-2">
+    <div class="pair-header">
+      <span class="pair-num">QnA 2</span>
+      <div class="tags">태그: <a href="../주인공 버프!/facts.html">주인공 버프!</a>, <a href="../황금 사과/facts.html">황금 사과</a>, <a href="../밤하늘의 끝자락/facts.html">밤하늘의 끝자락</a>, <a href="../보구/facts.html">보구</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../진인사대천명/facts.html">진인사대천명</a>, <a href="../이계/facts.html">이계</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=4#c_589101764" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=4#c_589101764</a></div>
+      <div class="meta-line">날짜: 2024년 09월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 보구 무기들은 이데아에도 똑같은게 존재하는걸로 아는데 이데아에서 찾을수 없는 보구 무기들은 어떤게 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>대표적인 것이 주인공 버프, 두 번째 기회, 진인사대천명, 황금 사과, 밤하늘의 끝자락 등등........아냐가 만들거나 이계에서 가져온 것들은 죄다 이데아에서 얻기 어렵죠!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 이데아에서 찾을 수 없는 보구 무기에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-3">
+    <div class="pair-header">
+      <span class="pair-num">QnA 3</span>
+      <div class="tags">태그: <a href="../언데드/facts.html">언데드</a>, <a href="../소울 디비전/facts.html">소울 디비전</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../과거/facts.html">과거</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../자아/facts.html">자아</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/121879470?cp=3#c_618502338" target="_blank" class="source-link">https://arca.live/b/cyoa/121879470?cp=3#c_618502338</a></div>
+      <div class="meta-line">날짜: 2024년 12월 02일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 소울 디비전으로 새로운 자아가 생긴 언데드한테 두번째 기회를 쓰게해서 과거로 가면 이전의 자아로 과거로 가나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그건............영혼이 온전한 언데드는 가능합니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 소울 디비전 후 두 번째 기회 사용 시 과거 이동에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-4">
+    <div class="pair-header">
+      <span class="pair-num">QnA 4</span>
+      <div class="tags">태그: <a href="../에이도스/facts.html">에이도스</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../정상화/facts.html">정상화</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655577089" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655577089</a></div>
+      <div class="meta-line">날짜: 2025년 02월 15일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. https://arca.live/b/cyoa/112107599/560888996?target=comment&amp;keyword=%EC%97%90%EC%9D%B4%EB%8F%84%EC%8A%A4+%EA%B8%B0%ED%9A%8C&amp;p=1#c_560888996 이거 읽어보면 두번째 기회 에이도스한테 주면 이데아 정상화 되는것같던데</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 핫하 본인은 한 번도 확답한 적이 없다만......그리고 처음 댓글만 보는 게 맞다 쵸붕.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 에이도스에게 두 번째 기회를 주는 것에 대한 이전 대화에 대한 후속 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-5">
+    <div class="pair-header">
+      <span class="pair-num">QnA 5</span>
+      <div class="tags">태그: <a href="../침잠/facts.html">침잠</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../침잠 상태/facts.html">침잠 상태</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=6#c_664128172" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=6#c_664128172</a></div>
+      <div class="meta-line">날짜: 2025년 03월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>작가가 침잠 골라서 침잠하고 두번째 기회로 회귀하면 침잠상태로 회귀? 아니면 침잠 초기화시켜줌?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>침잠 유지입니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: CYOA 게임 &#x27;기억의 도서관&#x27;의 침잠 및 회귀 규칙에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-6">
+    <div class="pair-header">
+      <span class="pair-num">QnA 6</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../양도/facts.html">양도</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776428642" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776428642</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 번째 기회를 불칸 종특으로 여러 번 골라서 2개 있다고 한다면 죽을 때 한 개는 타인에게 양도하고 쵸부이는 남은 한 개로 회귀할 수 있나오 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>아 그게 여러 개 고를 수 있던가......?</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 종특과 회귀 관련 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-7">
+    <div class="pair-header">
+      <span class="pair-num">QnA 7</span>
+      <div class="tags">태그: <a href="../불칸/facts.html">불칸</a>, <a href="../쵸부이/facts.html">쵸부이</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../양도/facts.html">양도</a>, <a href="../종특/facts.html">종특</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=2#c_776428642" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=2#c_776428642</a></div>
+      <div class="meta-line">날짜: 2025년 10월 01일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 번째 기회를 불칸 종특으로 여러 번 골라서 2개 있다고 한다면 죽을 때 한 개는 타인에게 양도하고 쵸부이는 남은 한 개로 회귀할 수 있나오 ?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>킹치만 여러 개가 있다고 해도 불가능합니다. 쵸붕이가 소유권을 양도하고 죽어야 타인도 쓸 수 있읍니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 불칸 종특과 회귀 관련 질문에 대한 답변입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-8">
+    <div class="pair-header">
+      <span class="pair-num">QnA 8</span>
+      <div class="tags">태그: <a href="../승화/facts.html">승화</a>, <a href="../아일란/facts.html">아일란</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=7#c_813047236" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=7#c_813047236</a></div>
+      <div class="meta-line">날짜: 2025년 12월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 승화제를 사용한 아일란이 두번째 기회를 양도받아 회귀하게 되면 승화하기 더 쉬워질까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 두 번 승화를 못 하죠. 이미 했을 테니깐.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 아일란의 승화와 회귀에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-9">
+    <div class="pair-header">
+      <span class="pair-num">QnA 9</span>
+      <div class="tags">태그: <a href="../월살/facts.html">월살</a>, <a href="../운/facts.html">운</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../리셋/facts.html">리셋</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847587660" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847587660</a></div>
+      <div class="meta-line">날짜: 2026년 02월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>6. 두 번째 기회를 쓰면 월살의 운을 극복했어도 리셋 될까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>흠터레스팅......아 요건 어려운 문제인데. 열어두겠습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회 사용 시 월살의 운에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-10">
+    <div class="pair-header">
+      <span class="pair-num">QnA 10</span>
+      <div class="tags">태그: <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../악연/facts.html">악연</a>, <a href="../인과율/facts.html">인과율</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_848551742" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_848551742</a></div>
+      <div class="meta-line">날짜: 2026년 02월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 두 번째 기회를 쓰면 악연을 찍은 사람들과 어떻게 해서 악연이 되는 지 알텐데, 악연이 되는 걸 어느 정도 피할 수 있나요? 인과율 같은 걸로 묶인 거라 무리려나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 결과적으로 피할 수는 없지만, 그 이후를 대비할 수는 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 회귀 후 악연을 피할 수 있는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-11">
+    <div class="pair-header">
+      <span class="pair-num">QnA 11</span>
+      <div class="tags">태그: <a href="../마법 창조/facts.html">마법 창조</a>, <a href="../마법/facts.html">마법</a>, <a href="../기억/facts.html">기억</a>, <a href="../과거/facts.html">과거</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=16#c_871869360" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=16#c_871869360</a></div>
+      <div class="meta-line">날짜: 2026년 03월 26일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 두 번째 기회로 과거로 돌아가더라도 마법 창조로 만든 마법들은 기억에 남아 있으니 계속 사용할 수 있을까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>됩니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 과거로 돌아갔을 때 마법 창조로 만든 마법의 지속성에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-12">
+    <div class="pair-header">
+      <span class="pair-num">QnA 12</span>
+      <div class="tags">태그: <a href="../증오/facts.html">증오</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../에이도스/facts.html">에이도스</a>, <a href="../악인플/facts.html">악인플</a>, <a href="../선인플/facts.html">선인플</a>, <a href="../회귀/facts.html">회귀</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=29#c_767550161" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=29#c_767550161</a></div>
+      <div class="meta-line">날짜: 2025년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>7. 악인플 하면 아냐나 에이도스가 조언 줄 수 있는 상황에서 안주는 식으로 외면할 수 있다는데
+
+증오랑 비슷한 급의 악인 빌드에서 두번째 기회를 챙기면, 선인플에서는 영혼이 박살나도 두번째 기회로 회귀가 가능하지만 악인플에서는 아냐가 회귀라는 호의를 베풀지 않고 외면할 수도 있음?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>7. 아뇨 그건 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 악인 플레이 시 회귀 조건에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-13">
+    <div class="pair-header">
+      <span class="pair-num">QnA 13</span>
+      <div class="tags">태그: <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../작가 인지/facts.html">작가 인지</a>, <a href="../아이템 부재/facts.html">아이템 부재</a>, <a href="../추론 과정/facts.html">추론 과정</a>, <a href="../이세계 전생/facts.html">이세계 전생</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569680797" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569680797</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두번째 기회를 다른 사람에게 넘겨주고 나서 발동되면 어찌 되었건 과거로 돌아가긴 할텐데
+
+이러면 작가 입장에서는 두번째 기회를 고르기는 했는데 정작 두번째 기회는 자신한테는 없는 느낌일텐데, 그러면 작가 입장에서는 본능적으로 두번째 기회를 사용했단걸 인지하나요?
+
+아니면 그냥 &quot;두번째 기회는 내 손에 없는데 증오는 백마탑주가 되어 있네? 내가 두번째 기회를 증오한테 넘겨줬나 보구나!&quot; 하는 추론 과정을 거쳐야 하나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>1. 애초에 그런 아이템이 없으니까 상황을 꿈에도 상상 못 하는 거죠.
+이세계 전생했는데 갑자기 누가 오더니 나 덕분에 세계를 구했데! 이런 겁니다......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회 아이템의 존재를 인지하지 못하는 상황에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-14">
+    <div class="pair-header">
+      <span class="pair-num">QnA 14</span>
+      <div class="tags">태그: <a href="../템/facts.html">템</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../두 번째 기회/facts.html">두 번째 기회</a>, <a href="../아이템/facts.html">아이템</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=4#c_570166812" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=4#c_570166812</a></div>
+      <div class="meta-line">날짜: 2024년 08월 18일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>두 번째 기회로 돌아오면 템은 어케되나요? 승화제같은거</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원래대로 돌아올 겁니다! 쓴 것도 다시 생겨 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회에 아이템이 어떻게 되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-15">
+    <div class="pair-header">
+      <span class="pair-num">QnA 15</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../카르고나이트소드/facts.html">카르고나이트소드</a>, <a href="../메이플/facts.html">메이플</a>, <a href="../검/facts.html">검</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=4#c_575016287" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=4#c_575016287</a></div>
+      <div class="meta-line">날짜: 2024년 08월 28일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>*수정됨 창조력 2개이상 먹는게 두번째기회랑 승화제뿐 아니였던데스?!
+설마 +13강 카르고나이트소드 같은거라도 나오나 ㅎㄷㄷ;;</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>뭔가 메이플의 느낌이 물씬 나는 검이름.....</p>
+      </div>
+      
+    </div>
+  </div>
+
+  <div class="pair" id="pair-16">
+    <div class="pair-header">
+      <span class="pair-num">QnA 16</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../천사/facts.html">천사</a>, <a href="../악마/facts.html">악마</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../구원/facts.html">구원</a>, <a href="../감정/facts.html">감정</a>, <a href="../표현/facts.html">표현</a>, <a href="../영혼/facts.html">영혼</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/115893212?cp=4#c_582375158" target="_blank" class="source-link">https://arca.live/b/cyoa/115893212?cp=4#c_582375158</a></div>
+      <div class="meta-line">날짜: 2024년 09월 12일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>어느정도 정신차린 루시퍼한테 두번째 기회를 줬을 때의 반응은!?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>안 믿어줄 겁니다. 그렇지만 믿는다면.............루시퍼의 모든 것을 고치고 바로 잡을 수 있겠죠. 오히려 거의 반응을 보이지 못 할 것 같네요. 모든 걸 잃어버린 사람이, 그렇게 손쉽게 잃어버린 것을 다시 되찾을 수 있다는 말을 들으면 어떤 감정이 들겠어요? 심지어 오랜 시간 동안 괴로워하며, 지옥같은 시간을 보냈는데 말이죠...........형용할 수 없는 감정과 함께, 정말 표현할 수 없는 표정을 지을 겁니다. 그리고 이 표정은 루시퍼의 마지막 비명이자, 구원받는 사람의 얼굴이라고 할 수 있겠죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 루시퍼에게 두 번째 기회를 줄 경우의 반응에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-17">
+    <div class="pair-header">
+      <span class="pair-num">QnA 17</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../초능력/facts.html">초능력</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../사망/facts.html">사망</a>, <a href="../능력 사용/facts.html">능력 사용</a>, <a href="../영혼 붕괴/facts.html">영혼 붕괴</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/116295823?cp=1#c_583353591" target="_blank" class="source-link">https://arca.live/b/cyoa/116295823?cp=1#c_583353591</a></div>
+      <div class="meta-line">날짜: 2024년 09월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>초능력자가 무리하게 능력을 사용하면 영혼이 붕괴되어
+
+흔적조차 없게 사라진다고 나왔었는대
+
+그상태에서 두번째기회를 가지고있다면 어케됨?
+
+그냥 증발? 
+
+아님 킹갓아냐느님이 영혼주워다 합쳐주고 시간되돌려주나?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>원래 증발 사망이 맞는데..............아냐가 특별히 도와 줄 겁니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 초능력 사용으로 인한 영혼 붕괴와 두 번째 기회에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-18">
+    <div class="pair-header">
+      <span class="pair-num">QnA 18</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-EX/facts.html">행운-EX</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../평온함/facts.html">평온함</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../별첨/facts.html">별첨</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../즉사기/facts.html">즉사기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/117119196?cp=2#c_588469781" target="_blank" class="source-link">https://arca.live/b/cyoa/117119196?cp=2#c_588469781</a></div>
+      <div class="meta-line">날짜: 2024년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>3. 예전 qna에 한 질문의 연장 선상인대 서술개변+별첨+두번째 기회+평온함(행운EX 빨로 최대횟수 활용)+평화의 시대 조합으로 작정하고 행운을 백년치로 끌어모으면 남극이에게도 즉사기급 위력을 발휘할 수 있을까?
+
+예전조건은 서술개변+별첨+두번째기회+평온함으로 행운EX를 60년치 축적하면 최후의 한방이 될수있을거라고했는대
+이번껀 얼마만큼의 위력이 나올까...?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 두 번째 기회, 별점, 서술 개변으로는 행운 축적을 할 특별한 수단이 없습니다! 그러나 백 년치의 행운이라면 아주 강한 힘이 될 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 특정 능력 조합과 행운 축적량에 따른 남극이에게 가해지는 위력에 대한 질문입니다. 이전 QnA의 질문과 연관되어 있습니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-19">
+    <div class="pair-header">
+      <span class="pair-num">QnA 19</span>
+      <div class="tags">태그: <a href="../지능/facts.html">지능</a>, <a href="../행운/facts.html">행운</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../피의운명/facts.html">피의운명</a>, <a href="../재능/facts.html">재능</a>, <a href="../스텟/facts.html">스텟</a>, <a href="../과거 회귀/facts.html">과거 회귀</a>, <a href="../능력 유지/facts.html">능력 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=9#c_650256747" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=9#c_650256747</a></div>
+      <div class="meta-line">날짜: 2025년 02월 03일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>피의운명으로 흡수한 지능, 행운 스텟, 각종 재능들은 두번째 기회로 과거로 돌아가도 유지되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>3. 음....네.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 피의 운명으로 흡수한 능력치가 과거로 돌아가도 유지되는지에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-20">
+    <div class="pair-header">
+      <span class="pair-num">QnA 20</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../아냐/facts.html">아냐</a>, <a href="../영혼/facts.html">영혼</a>, <a href="../원상태 복귀/facts.html">원상태 복귀</a>, <a href="../로프트/facts.html">로프트</a>, <a href="../크루아흐/facts.html">크루아흐</a>, <a href="../증오 발악기/facts.html">증오 발악기</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/124664315?cp=12#c_655472628" target="_blank" class="source-link">https://arca.live/b/cyoa/124664315?cp=12#c_655472628</a></div>
+      <div class="meta-line">날짜: 2025년 02월 14일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>1. 두번째 기회는 아냐가 직접 해주는걸로아는대
+
+그럼 작가가 난입한 로프트나
+
+증오 발악기로 불러온 크루아흐 같은거에 영혼째로 조져지더라도
+
+아무문제없이 원상태로 복귀됨?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>사실상 어떤 일이 일어나도 문제는 없을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회와 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-21">
+    <div class="pair-header">
+      <span class="pair-num">QnA 21</span>
+      <div class="tags">태그: <a href="../신테시스트/facts.html">신테시스트</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../언데드/facts.html">언데드</a>, <a href="../과거/facts.html">과거</a>, <a href="../자아/facts.html">자아</a>, <a href="../혼/facts.html">혼</a>, <a href="../합성/facts.html">합성</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/129078165?cp=7#c_666915575" target="_blank" class="source-link">https://arca.live/b/cyoa/129078165?cp=7#c_666915575</a></div>
+      <div class="meta-line">날짜: 2025년 03월 09일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>신테시스트로 여러 언데드를 합친 다음에 두번째 기회를 쓰게하면 여러명을 한번에 과거로 보낼 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그게 한 개체라면 가능. 그러니까 단일 존재라고 할 수 있으면 됩니다. 하지만 그냥 사람 A, B, C를 물리적으로 합쳐두기만 하고 자아나 혼이 살아 있는 언데드를 보낼 수는 없죠.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 신테시스트와 두 번째 기회를 사용하여 여러 명을 과거로 보내는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-22">
+    <div class="pair-header">
+      <span class="pair-num">QnA 22</span>
+      <div class="tags">태그: <a href="../사악한 쌍둥이/facts.html">사악한 쌍둥이</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../기억/facts.html">기억</a>, <a href="../과거/facts.html">과거</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/149001630?cp=13#c_847587660" target="_blank" class="source-link">https://arca.live/b/cyoa/149001630?cp=13#c_847587660</a></div>
+      <div class="meta-line">날짜: 2026년 02월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2. 두번째 기회를 썼을 때 사악한 쌍둥이도 과거를 기억할 수 있나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....기억할 것 같네오. 그치만 원치 않는다면 못 하게 할 수도 있습니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회를 사용했을 때 사악한 쌍둥이의 기억에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-23">
+    <div class="pair-header">
+      <span class="pair-num">QnA 23</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../승화제/facts.html">승화제</a>, <a href="../남극이/facts.html">남극이</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../이데아/facts.html">이데아</a>, <a href="../멸망/facts.html">멸망</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_764297579" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_764297579</a></div>
+      <div class="meta-line">날짜: 2025년 09월 08일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>4. 주인공을 고르면 아이템들이 세계에 퍼져있고 그걸 자연스럽게 얻게 되잖아요. 이 과정에서 승화제나 두번째 기회를 남극이가 뺏어먹으면 이데아 멸망인가요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>4. 아뇨 그럴 일은 없슴........일부러 주려 하거나 포기하지만 않는다면 괜찮을 겁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 주인공이 아이템을 얻는 과정에서 특정 아이템을 남극이가 빼앗을 경우 이데아 멸망 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-24">
+    <div class="pair-header">
+      <span class="pair-num">QnA 24</span>
+      <div class="tags">태그: <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../청개구리/facts.html">청개구리</a>, <a href="../아이템/facts.html">아이템</a>, <a href="../창조력/facts.html">창조력</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=31#c_773497310" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=31#c_773497310</a></div>
+      <div class="meta-line">날짜: 2025년 09월 25일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아이템중 인공 승화제가 창조력3, 두번째 기회가 창조력2. 청개구리에게 두번째 기회 먹이면 어떤것이 나올까요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>열려 있습니다. 사실 뭐 규정하기 어렵달까나......예를 들어오면 판단을 해주겠따...</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제와 두 번째 기회 아이템의 창조력 수치를 언급하며, 청개구리에게 두 번째 기회를 사용했을 때의 결과에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-25">
+    <div class="pair-header">
+      <span class="pair-num">QnA 25</span>
+      <div class="tags">태그: <a href="../행운/facts.html">행운</a>, <a href="../행운-B/facts.html">행운-B</a>, <a href="../행운-A/facts.html">행운-A</a>, <a href="../행운-S/facts.html">행운-S</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../장르 지정/facts.html">장르 지정</a>, <a href="../아일란/facts.html">아일란</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/111883382?cp=2#c_557941008" target="_blank" class="source-link">https://arca.live/b/cyoa/111883382?cp=2#c_557941008</a></div>
+      <div class="meta-line">날짜: 2024년 07월 23일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>행운에 고 포인트 박아넣을 정도는 부족하고 B정도만 투자하려는데 버텨줄지 ...</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>B는 좀 소소해요......전 장르 지정 + 두번째 기회를 추천드립니다.
+
+특히 두번째 기회. 본인이 쓰셔도 좋지만 아일란이나 다른 애들이 만일 사용하게 된다? 역사가 바뀔걸요. 무조건 좋은 쪽으로요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: F- 스탯 극복을 위한 행운 수치 투자에 대한 질문에 대한 답변 이후, 행운 수치에 대한 추가 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-26">
+    <div class="pair-header">
+      <span class="pair-num">QnA 26</span>
+      <div class="tags">태그: <a href="../극복/facts.html">극복</a>, <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../정신적 단점/facts.html">정신적 단점</a>, <a href="../단점 유지/facts.html">단점 유지</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569569780" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569569780</a></div>
+      <div class="meta-line">날짜: 2024년 08월 16일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>극복으로 정신적 단점을 극복하고 두번째 기회로 되돌아가면 단점 극복한거 유지되나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>당연히 유지됩니다!</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 게임 진행 중 정신적 단점 극복과 관련된 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-27">
+    <div class="pair-header">
+      <span class="pair-num">QnA 27</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../쵸아/facts.html">쵸아</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../보구/facts.html">보구</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=2#c_569680797" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=2#c_569680797</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>그러면 쵸아 플레이때 다른건 그대로인데 두번째 기회랑 창조력 하나는 없는 셈 치는거군요</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>창조력은 그대로 있을 겁니다! 대신 두번째 기회라는 보구를 볼 수도 없을 거예요.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회를 넘겨주고 쵸아 플레이를 할 때 창조력과 두 번째 기회의 존재 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-28">
+    <div class="pair-header">
+      <span class="pair-num">QnA 28</span>
+      <div class="tags">태그: <a href="../두번째 기회/facts.html">두번째 기회</a>, <a href="../인공승화제/facts.html">인공승화제</a>, <a href="../창조력/facts.html">창조력</a>, <a href="../가격/facts.html">가격</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/113846343?cp=3#c_569985682" target="_blank" class="source-link">https://arca.live/b/cyoa/113846343?cp=3#c_569985682</a></div>
+      <div class="meta-line">날짜: 2024년 08월 17일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>2-2 어째서 두번째 기회와 인공승화제는 창조력이 드는거죠? ㅠㅠ</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>2-2. 그야....원래 더 비싼 거니깐......</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 두 번째 기회와 인공승화제가 창조력을 요구하는 이유에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-29">
+    <div class="pair-header">
+      <span class="pair-num">QnA 29</span>
+      <div class="tags">태그: <a href="../부활/facts.html">부활</a>, <a href="../좀비/facts.html">좀비</a>, <a href="../구울/facts.html">구울</a>, <a href="../벤시/facts.html">벤시</a>, <a href="../데스 나이트/facts.html">데스 나이트</a>, <a href="../리치/facts.html">리치</a>, <a href="../뱀파이어/facts.html">뱀파이어</a>, <a href="../자아있는 언데드/facts.html">자아있는 언데드</a>, <a href="../2번째 기회/facts.html">2번째 기회</a>, <a href="../죽음/facts.html">죽음</a>, <a href="../언데드/facts.html">언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763816531" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763816531</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>자아있는 언데드로 부활하면 완전한 시체가 될 때까지 2번째 기회는 못 쓰나요?</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음.....그게....그게 아닐까..........? 언데드가 완전한 시체가 되면 죽는 것이다........즉 죽으면 쓸 수 있냐고 묻는 거라구? 당연히 죽으면 쓸 수 있고, 아니면 못 씁니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 자아있는 언데드로 부활했을 때의 2번째 기회 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-30">
+    <div class="pair-header">
+      <span class="pair-num">QnA 30</span>
+      <div class="tags">태그: <a href="../페일 라이더/facts.html">페일 라이더</a>, <a href="../부활/facts.html">부활</a>, <a href="../2번째 기회/facts.html">2번째 기회</a>, <a href="../언데드/facts.html">언데드</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/131112337?cp=27#c_763816531" target="_blank" class="source-link">https://arca.live/b/cyoa/131112337?cp=27#c_763816531</a></div>
+      <div class="meta-line">날짜: 2025년 09월 07일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>아차차 죽자마자 페일라이더같은걸로 되살아나면 처음 비 언데드일 때 죽은 걸로는 2번째 기회를 못 쓰는지에 댜한 질문이었습니다.</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>음....그건 맞습니다. 죽은 게 아닙니다.</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 죽자마자 부활했을 때, 최초 사망 시점의 2번째 기회 사용 가능 여부에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="pair" id="pair-31">
+    <div class="pair-header">
+      <span class="pair-num">QnA 31</span>
+      <div class="tags">태그: <a href="../루시퍼/facts.html">루시퍼</a>, <a href="../승화/facts.html">승화</a>, <a href="../인공 승화제/facts.html">인공 승화제</a>, <a href="../서술개변/facts.html">서술개변</a>, <a href="../두번째기회/facts.html">두번째기회</a>, <a href="../작가 설정/facts.html">작가 설정</a>, <a href="../슬로우 라이프/facts.html">슬로우 라이프</a>, <a href="../초월자/facts.html">초월자</a>, <a href="../운명급/facts.html">운명급</a>, <a href="../초월급/facts.html">초월급</a></div>
+      <div class="meta-line">출처: <a href="https://arca.live/b/cyoa/114562505?cp=5#c_578601940" target="_blank" class="source-link">https://arca.live/b/cyoa/114562505?cp=5#c_578601940</a></div>
+      <div class="meta-line">날짜: 2024년 09월 04일</div>
+    </div>
+    <div class="qa">
+      <div class="qa-block question">
+        <span class="qa-label">질문</span>
+        <p>생각해보니 작가의 힘이 인공 승화제랑 호환되지 않는다는 설정이....
+
+인공승화제+두번째기회+서술개변(승화 가능성 부여) 조합으로 승화 루시퍼를 황금기로 투척해서 해피-이데아를 만든다는 계획이!!!</p>
+      </div>
+      <div class="qa-block answer">
+        <span class="qa-label">답변</span>
+        <p>그것 때문에 막힌 것!
+
+이걸 허용하면 서술 개변 + 승화제로 온갖 초월자들을 다 강화할 수 있게 되버려서......원래 슬로우 라이프 버튼 의도와 달라지기 때문에 불가능.....
+
+근데 루시퍼는 승화하면 운명급의 존재가 될 것 같네요....이미 초월급 완전 끝자락이라....</p>
+      </div>
+      <div class="context"><span class="ctx-label">맥락</span><p>맥락: 인공 승화제, 두 번째 기회, 서술개변 조합으로 루시퍼를 강화하는 것에 대한 질문입니다.</p></div>
+    </div>
+  </div>
+</body>
+</html>
